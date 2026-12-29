@@ -1,0 +1,141 @@
+# Group D Prep: project context
+
+Everything needed to continue this project on another computer or with another Claude account.
+Written on 30 December 2026. For the latest changes, see `git log`.
+
+## Why we made this
+
+The owner is a student preparing for the RRB Group D exam, with about 100 previous-year papers as PDFs.
+Reading 100 PDFs one by one does not show what matters most. This app answers:
+
+- Which chapters and question types are asked most, so what should I study first?
+- Which questions, facts and methods repeat?
+- How do I solve a Maths question quickly, without pen and paper?
+
+## What it is
+
+An offline web app (PWA) that can be installed on a phone. Questions are in Hindi; buttons and labels are in simple English.
+
+| Screen | What it does |
+|---|---|
+| Home | Progress, accuracy and the top chapters to study first |
+| Topics | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
+| Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
+| Mistakes | Questions answered wrongly in practice. One leaves the list when answered correctly |
+
+Every question shows its difficulty, the papers it was asked in, its answer, and the method or fact behind it.
+Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, testing the options, and so on.
+
+### Where it stands
+
+- 8 papers done: 3 August 2026 (shifts 1, 2, 3), 4 August 2026 (shifts 1, 2, 3), 5 August 2026 (shifts 1, 2).
+- 800 questions asked, 789 after joining repeats: Reasoning 240, Maths 198, General Science 198, General Awareness 153.
+- 70 questions use a picture, because they contain a formula, chart or table.
+- All 198 Maths questions have a quick trick, and all their answers were worked out by hand.
+
+## Decisions, and the reasons
+
+| Decision | Reason |
+|---|---|
+| A PWA, not one big PDF | It can sort, count, filter and practise, and it works offline on a phone |
+| Plain HTML, CSS and JavaScript, no framework or build step | Small, fast and easy to host for free |
+| No mock test | The owner does not want one. The focus is good grouping, counts and presentation |
+| Scripts read the PDFs, not Claude | Claude only writes the labels, which saves a lot of tokens |
+| Labels use short codes from `types.list` | The same method always has the same name, so counts are correct. It also saves tokens |
+| The Repeated tab shows full questions | Asked for by the owner, instead of only topic names |
+| Quick trick is separate from "Show answer" | You can take a hint and still try the question |
+| PDFs are not in git, and the repository is private | The papers and pictures are Adda247's content |
+
+**Priority A, B, C:** a chapter's score is the papers it appears in × the sum of (times asked × ease) for its questions.
+Ease is 1 for easy, 0.7 for medium and 0.4 for hard. Chapters covering the first 50% of a subject's score are A, up to 80% are B, the rest are C.
+With fewer than 20 papers the app warns that counts and priorities are not reliable yet.
+
+## How it works
+
+```
+pdf/*.pdf → extract.mjs → tools/work/<paper id>.json ─┐
+                              └→ crop.mjs → images/   ├→ build.mjs → data/questions.json → the app
+            labels written by Claude → tools/labels/ ─┘
+```
+
+A paper id looks like `2026-08-03-s1` (date and shift). A question id adds the number: `2026-08-03-s1-q26`.
+
+| Path | Purpose |
+|---|---|
+| `index.html`, `css/style.css`, `js/app.js` | The whole app |
+| `sw.js`, `manifest.webmanifest`, `icons/` | Offline use and installing |
+| `data/questions.json` | All questions. Made by `build.mjs`, so never edit it by hand |
+| `images/` | Question pictures, with the answer marks removed |
+| `tools/extract.mjs` | Reads questions, options and the ticked answer from a PDF |
+| `tools/crop.mjs` | Saves pictures of questions that cannot be stored as text |
+| `tools/build.mjs` | Checks the labels, joins repeats and writes the data. Stops if anything is missing |
+| `tools/labels/<paper id>.txt` | One label per question |
+| `tools/labels/types.list` | Codes for Maths and Reasoning: chapter, type and method |
+| `tools/labels/same.list` | The same question asked in different words |
+| `tools/labels/tricks.list` | Quick tricks for Maths |
+| `tools/labels/corrections.list` | Answers that are wrong in the PDF |
+| `maths/`, `reasoning/`, `general-science/`, `general-awareness/` | Syllabus checklists |
+
+Progress is saved in the browser of each device (`groupd-progress` in localStorage). It is not in git and does not sync.
+
+## Set up on another computer
+
+1. Install Git and Node.js 22. Google Chrome is needed only for `crop.mjs`.
+2. The repository is private, so sign in to GitHub as its owner, or as an account the owner has added under Settings → Collaborators.
+3. Get the code and start the app:
+
+   ```
+   git clone https://github.com/Vimleshkumari/GroupD.git
+   cd GroupD
+   npx http-server -p 8000 -c-1
+   ```
+
+4. Open <http://localhost:8000>.
+
+That is enough to use the app or change how it looks. **To add papers or run `build.mjs`**, two more things are needed, because they are not in git:
+
+1. Copy the `pdf` folder from the old computer, for example by USB.
+2. In Git Bash, make the working files again:
+
+   ```
+   cd tools
+   npm install
+   for f in ../pdf/*.pdf; do node extract.mjs "$f"; done
+   node build.mjs
+   ```
+
+   It should print `8 paper(s), 789 questions, 70 with pictures`. The pictures are already in git, so `crop.mjs` is not needed for these 8 papers.
+
+Run `git pull` before starting work and `git push` after it, so the two computers do not get different versions.
+
+## Adding a new paper
+
+The commands are in [README.md](README.md#adding-papers). What to know as well:
+
+- The PDF name must contain the date and shift, like `03-08-2026-S1`. The tools are made for Adda247's Hindi papers, where a tick icon marks the answer. Other layouts will need changes in `extract.mjs`.
+- `extract.mjs` prints or flags questions that need a picture. Tables must be named by hand when running `crop.mjs`.
+- Look at every new picture. It must be complete and must not show the answer.
+- A label line starts with the question number, then has one of these forms:
+
+  ```
+  31|T1|medium                                                 code from types.list (Maths, Reasoning)
+  30|Mensuration|Area of a sector|medium|Sector area = θ/360 × πr²   chapter, type, difficulty, method or fact
+  81|Economy and banking|hard|The fact, in one sentence        current affairs topic, difficulty, fact
+  ```
+
+- Use an existing code, chapter or type name whenever one fits. New names split the counts.
+- Work out every Maths answer yourself while writing its trick. The ticks in the PDFs can be wrong.
+
+## Known problems
+
+- **Two PDF answers are wrong** and are corrected in the app with a note: 3 August shift 3 Q.38 (D, not C) and 5 August shift 2 Q.47 (D, not A).
+- **Only Maths answers were worked out.** Reasoning, Science and General Awareness answers are the PDF's ticks, so a few could be wrong.
+- **All 8 papers are from one exam cycle**, within three days. Year-by-year trends need older papers.
+- Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `extract.mjs`; add new ones there.
+- Python and the GitHub command-line tool were not installed on the first computer, so nothing here depends on them.
+
+## Next steps
+
+1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
+2. Add more papers, with older years included. Reaching 20 makes the priorities useful.
+3. Ask the owner for the exam date, to plan the order of study.

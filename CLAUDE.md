@@ -1,0 +1,21 @@
+# Group D Prep
+
+Read [PROJECT.md](PROJECT.md) before starting: it has the purpose, decisions, structure, setup and next steps.
+
+@PROJECT.md
+
+## Working with the owner
+
+- Before coding, explain what you will do, why, and the advantages.
+- Use simple English and short answers. Questions stay in Hindi, app labels in simple English.
+- Keep token use low: let the scripts read PDFs, and do not read whole PDFs or `data/questions.json` into the chat.
+- Do not add a mock test.
+- Commit and push only when asked. Never commit PDFs, and keep the repository private.
+
+## Rules for changes
+
+- Never edit `data/questions.json` by hand. Change `tools/labels/` and run `node build.mjs` in `tools/`.
+- Every Maths question needs a pen-free trick using its own numbers. If there is no real shortcut, give the fastest route; do not invent one.
+- If a PDF answer is wrong, add it to `tools/labels/corrections.list` and tell the owner.
+- After changing the app, check it at phone width (390px) and offline.
+- Keep PROJECT.md up to date when a decision, count or next step changes.

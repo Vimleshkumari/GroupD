@@ -2,6 +2,8 @@
 
 Notes, syllabus checklists and practice for the Railway RRB Group D exam.
 
+For what this project is, why it was made, and how to continue it on another computer, see [PROJECT.md](PROJECT.md).
+
 ## Exam pattern (CBT)
 
 | Subject | Questions | Folder |
