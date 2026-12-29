@@ -1,0 +1,199 @@
+# One pen-free hint for every Maths question: question id|quick trick
+2026-08-03-s1-q26|Last digits. Price left = 50 × 0.86 = 43%. Same profit needs 43 × 1.36, which ends in 48, so the discount must end in 52. Only 41.52 fits.
+2026-08-03-s1-q27|20% half-yearly for 2 years = 10% four times. 1.1⁴ = 1.4641, so the interest is just the digits after the 1: 4641.
+2026-08-03-s1-q28|Leak time = product ÷ difference = 8 × 10 ÷ 2 = 40.
+2026-08-03-s1-q29|Saves 15 out of 50. Double both: 30 out of 100 = 30%.
+2026-08-03-s1-q30|Radius 8, full area 64π. The sector is 16π/3, which is 1/12 of it. 360 ÷ 12 = 30°.
+2026-08-03-s1-q31|Put A = 0: sec = 1, tan = 0, sin = 0. The value is 1 × 1 × 1 = 1.
+2026-08-03-s1-q32|Net change = 40 − 20 − (40 × 20 ÷ 100) = +12%. So 1,00,000 becomes 1,12,000.
+2026-08-03-s1-q33|Two falls of 10% leave 81%. 182 × 81 ends in 2, and only 14,742 ends in 2.
+2026-08-03-s1-q34|Profit goes from 20% to 40%, so the extra 20% = ₹100. Then 100% = ₹500.
+2026-08-03-s1-q35|Last digit. 18 + 13 + 6 = 37%, so the answer is 68 × 37. 8 × 7 ends in 6, and only 2516 ends in 6.
+2026-08-03-s1-q36|Look only at the last term: 6 × (−5)² = +150. Only one option ends in +150.
+2026-08-03-s1-q37|Base ratio: 20 × 20 is 400, the tank is 625, and 400/625 = 0.64. Rise = 20 × 0.64 = 12.8.
+2026-08-03-s1-q38|4 : 5 with sum 90 gives mean 40, median 50. The mode lies beyond the median by twice the gap: 50 + 2 × 10 = 70.
+2026-08-03-s1-q39|Follow the 7. The first 7/2 is on top and nothing below cancels a 7, so the answer has 7 on top. Only D (7/24) does.
+2026-08-03-s1-q40|10.75 is 8.6 plus its quarter (2.15). So 6 plus its quarter = 7.5.
+2026-08-03-s1-q41|Test the options: the answer must divide by both 6 and 9. Only 18 does.
+2026-08-03-s1-q42|6 of the 10 kg is the dearer rice, so go 6/10 of the way from 40 to 50: 46.
+2026-08-03-s1-q43|Last digit. R³ = ¾ × 256 × 72 = 192 × 72, which ends in 4. Only a number ending in 4 has a cube ending in 4: 24.
+2026-08-03-s1-q44|Total is 40, half is 20. The first three groups add to exactly 20 (4 + 6 + 10), so the median is where the third ends: 80.
+2026-08-03-s1-q45|Put A = 45°: 4.5 + 4.5 + 0 = 9. With cot² = 1 only 7 + 2cot²A gives 9.
+2026-08-03-s1-q46|Time = 2.5 + 4 + 0.5 = 7 hours. 500 ÷ 7: any division by 7 gives 71.428…, so pick 71.43.
+2026-08-03-s1-q47|Yearly gives 8%. Half-yearly gives 4 + 4 + 0.16 = 8.16%. 816 : 800 = 51 : 50, only slightly above 1.
+2026-08-03-s1-q48|Mean proportional = √(18 × 45) = √810 = √(81 × 10) = 9√10. It must lie between 18 and 45, near 28.
+2026-08-03-s1-q49|16 h 20 min = 49/3 h. 90 ÷ 3 = 30, and 30 × 49 ÷ 14 = 30 × 3.5 = 105.
+2026-08-03-s1-q50|Use only the powers: z = 2 × 77/99 = 2 × 7/9 = 14/9 ≈ 1.56. It must be a bit less than 2.
+2026-08-03-s2-q26|At 45° height = distance. So 20 m, no working needed.
+2026-08-03-s2-q27|Look for the biggest discounts. 91% then 98% leaves almost nothing (0.09 × 0.02), so IV is cheapest.
+2026-08-03-s2-q28|50 → 60 (+20%) → 51 (−15% of 60 is −9) → 59 with goodwill. 9 more on 50 is 18%.
+2026-08-03-s2-q29|Opposite directions: 60 + 120 = 180 km/h = 50 m/s. In 8 s that is 400 m. 400 − 150 = 250.
+2026-08-03-s2-q30|Last digit. Income rises by 22,400 and spending (51,800) by 23,310. Both end in 0, so the answer ends in 0: only 910.
+2026-08-03-s2-q31|Count steps of 20 from 50: −6 − 12 + 5 + 2y = 70 × 6/20 = 21, so y = 17, x = 33. Then 264 + 34 = 298.
+2026-08-03-s2-q32|Use only the powers: z = 5 × 5/3 = 25/3. 24/3 is 8, so it is 8.33.
+2026-08-03-s2-q33|Test 50 as a balance point. Below it: 36 × 33 + 22 × 81 = 2970. Above it: 365 + 1100 + 1505 = 2970. Equal, so 50.
+2026-08-03-s2-q34|Last digit. HCF × LCM = product of the numbers, so 54 × ? = 1944. 4 × ? ends in 4: only 36 fits.
+2026-08-03-s2-q35|Last digit. πr(l + r) = 22/7 × 17 × 42 = 22 × 17 × 6. 2 × 7 × 6 ends in 4: only 2244.
+2026-08-03-s2-q36|The rise is 300, and 300 is one quarter of 1200: 25%.
+2026-08-03-s2-q37|R − Q = 2 parts = 290, so 1 part = 145. All 10 parts: just add a zero, 1450.
+2026-08-03-s2-q38|Count powers of 7 only. Top: 7 − 5 + 4 = 6. Bottom: 0 − 2 + 5 = 3. 6 − 3 = 3, so 7³ = 343.
+2026-08-03-s2-q39|Compare with 25: the bars 25, 16, 40 differ by 0, −9, +15. Total +6, shared by 3 = +2. So 27.
+2026-08-03-s2-q40|Product ÷ sum = 300/35. The bottom must reduce to 7, and only one option has 7 below: 60/7.
+2026-08-03-s2-q41|8 of the 10 litres cost ₹50, so go 8/10 of the way from 30 to 50: 46.
+2026-08-03-s2-q42|Speed = 4.5 × (35 + 30)/(35 − 30) = 58.5. Time = 2 × 30 × 35/5 = 420 min = 7 h. 58.5 × 7 = 409.5.
+2026-08-03-s2-q43|Curved is 2 parts of 3, so the base is 1 part. Curved : base = l : r = 2 : 1.
+2026-08-03-s2-q44|4% three times. Simple interest is 12% = 1200, and compound is slightly more (about 48): nearest is 1,250.
+2026-08-03-s2-q45|BC = 14 × √0.51. √0.51 ≈ 0.7141, so BC ≈ 9.998. It is almost the diameter (10), so pick the option nearest 10.
+2026-08-03-s2-q46|Money × months: 40×12, 55×12, 60×6 = 8 : 11 : 6, total 25. 47,400 ÷ 25 = 1896, and 1896 × 11 = 20,856.
+2026-08-03-s2-q47|For 2 years the gap is 5% of 5% = 0.25%. 0.25% of 15,000 = 37.50.
+2026-08-03-s2-q48|For 30° and 60° the distances are 150√3 and 50√3. The gap is 100√3 = 100 × 1.7 = 170.
+2026-08-03-s2-q49|B is exactly midway between A and C. 9 + 8 = 17 parts = 68, so 1 part = 4 = A − C. Half of it is 2.
+2026-08-03-s2-q50|6% of 12,000 = 720 a year. 720 × 3 = 2160, so 3 years.
+2026-08-03-s3-q26|Both bases are powers of 3/4, so 8(x + 3) = 2(x − 2). Then 6x = −28, a negative with thirds: only −4⅔.
+2026-08-03-s3-q27|For the 30° and 60° lake question the cloud is always double the point's height: 60 × 2 = 120.
+2026-08-03-s3-q28|7 × 5 = 35% interest, total 20.25 lakh in 60 months. 20 lakh ÷ 60 ≈ 33,300, so the nearest is 33,750.
+2026-08-03-s3-q29|Research: 20% of 24 lakh = 4.8, 15% of 18 lakh = 2.7. The gap is 2.1 lakh.
+2026-08-03-s3-q30|22 km at 11 km/h = 2 h. 12 km at 10 took 1.2 h, so 0.8 h is left. 10 ÷ 0.8 = 12.5.
+2026-08-03-s3-q31|Total weight 5. (3 + 3 + 14) ÷ 5 = 20 ÷ 5 = 4.
+2026-08-03-s3-q32|SAS needs the angle between the two sides. XY and YZ meet at Y, PQ and QR meet at Q, so pick ∠XYZ = ∠PQR.
+2026-08-03-s3-q33|Use only the powers: z = 8 × 44/77 = 8 × 4/7 = 32/7. 28/7 is 4, so it is 4.57.
+2026-08-03-s3-q34|Total 33, half 16.5. The first three groups give 15, so go 1.5 out of 4 into 15–20. That is just under halfway: 16.875.
+2026-08-03-s3-q35|12.5% = 1/8, so multiply by 9/8 twice. 64 is 8 × 8, so the answer is 9 × 9 = 81.
+2026-08-03-s3-q36|In 1 hour: 1/4 + 1/8 + 1/8 = 1/2. Half the tank is asked, so 1 hour.
+2026-08-03-s3-q37|(a + b)² − (a − b)² = 4ab = 4 × 2 × 3 = 24xy. Add 12xy: 36xy. Or put x = y = 1: 25 − 1 + 12 = 36.
+2026-08-03-s3-q38|30° down gives 40/√3. 60° up gives 40√3, three times as much. Total 4 × 40/√3 = 160/√3.
+2026-08-03-s3-q39|Last digit. Income rises by 5780, spending (32,130) by 3213. 0 − 3 ends in 7 and it is a rise: only 2,567.
+2026-08-03-s3-q40|12 × 20 = 240 man-days. 240 ÷ 30 = 8.
+2026-08-03-s3-q41|Equal gaps (4, 8, 12), so the average is the middle number: 8.
+2026-08-03-s3-q42|He gives 80 and charges for 100. Gain 20 on 80 = 1/4 = 25%.
+2026-08-03-s3-q43|Net change = 20 + 10 + 2 = 32%. 50,000 is half a lakh, so add 16,000: 66,000.
+2026-08-03-s3-q44|6.5 × 24 = 13 × 12 = 39 × 4. The square root is 2√39.
+2026-08-03-s3-q45|39% off twice leaves about 0.61² ≈ 0.372. 1.44 × 0.372 ≈ 0.536, so the loss is about 46%.
+2026-08-03-s3-q46|It becomes 4 times in 3 years (1600 → 6400). Go back 3 years: 1600 ÷ 4 = 400.
+2026-08-03-s3-q47|Boundary = 28 + 28 + a quarter circle (44) = 100 m. 100 × 15 × 3 = 4,500.
+2026-08-03-s3-q48|Radius +20% twice is +44%. 44 − 10 − 4.4 = +29.6%, so it is an increase.
+2026-08-03-s3-q49|Speed = stream × (sum ÷ difference of times) = 3 × 6.5/1.5 = 13.
+2026-08-03-s3-q50|For 4, check only the last two digits, A4. Try the smallest first: 04 divides by 4, so A = 0.
+2026-08-04-s1-q26|100 rises to 110 but he wants to spend 105. Cut = 5/110 = 1/22 = 4.545…%, so 4.55%.
+2026-08-04-s1-q27|7 × 20 = 140 = 4 × 35. The square root is 2√35.
+2026-08-04-s1-q28|Angles on the same side add to 180°. 180 − 70 = 110°.
+2026-08-04-s1-q29|Digit sum. 9 + 1 + 0 + 5 + 6 + 4 = 25. The next multiple of 3 is 27, so A = 2.
+2026-08-04-s1-q30|The median lies between the two and nearer the mean, one third of the gap away. Gap 1.5, so 46.6 − 0.5 = 46.1.
+2026-08-04-s1-q31|T + P is 40% in both charts (15 + 25 and 12 + 28). So men = 40% of (1,50,000 − 75,000) = 30,000.
+2026-08-04-s1-q32|Speeds are 14 and 4. Distance = 2.4 × 14 × 4 ÷ 18 = 2.4 × 28/9 ≈ 2.4 × 3.1 ≈ 7.5. Nearest is 7.47.
+2026-08-04-s1-q33|Women are double the men and are 10 below the average. So the men are 2 × 10 = 20 above it: 160.
+2026-08-04-s1-q34|Work on 1200 only: +15% − 10% = +5% = +60. Take away the ₹100 cashback: loss of 40.
+2026-08-04-s1-q35|Diagonal 5 means sides 3 and 4, and 3 × 4 = 12 matches. Perimeter = 2 × 7 = 14.
+2026-08-04-s1-q36|It doubles in 4 years (1200 → 2400). Go back 4 years: 1200 ÷ 2 = 600.
+2026-08-04-s1-q37|One year at 5% means shares of 21 : 20. 1681 ÷ 41 = 41. Mahesh waits less, so he gets the bigger share: 41 × 21 = 861.
+2026-08-04-s1-q38|2 h 55 min is just under 3 h, so the distance is just under 72 (it is 70). 70 ÷ 5 = 14.
+2026-08-04-s1-q39|Weights 2 and 3, so go 3/5 of the way from 60 to 80: 60 + 12 = 72.
+2026-08-04-s1-q40|Product of the numbers = 4 × 288. 288 ÷ 32 = 9, and 9 × 4 = 36.
+2026-08-04-s1-q41|5% × 3 = 15% = 1500. So 100% = 10,000.
+2026-08-04-s1-q42|Total surface = πr(l + r) = 9 × 24 π = 216π. The sector information is extra, ignore it.
+2026-08-04-s1-q43|The first two fractions always cancel to 0. In the last one put A = 0: 2 × 2 × 1 ÷ 2² = 1.
+2026-08-04-s1-q44|13 parts = 6890, so 1 part = 530. A = 3 × 530 = 1590.
+2026-08-04-s1-q45|In a perfect square the middle term is 2 × √x × a. So 2a = 1/4 and a = 1/8, half of the middle number.
+2026-08-04-s1-q46|sin = 5/9, so cot² = 56/25. Inside: 11.2 − 6.25 = 4.95. Times 4/9 = 2.2 = 11/5. So √(11/5).
+2026-08-04-s1-q47|Kajal works every day. Anshu does 6/24 = 1/4, so Kajal does the other 3/4: 3/4 of 28 = 21.
+2026-08-04-s1-q48|HCF × LCM = product of the numbers. 12 × 18 = 216, no need to find either.
+2026-08-04-s1-q49|Three discounts above 80% in one shop (84, 83, 82) leave almost nothing. So IV is cheapest.
+2026-08-04-s1-q50|Net change = 10 − 20 − 2 = −12%. 12% of 15,000 = 1800, so 13,200.
+2026-08-04-s2-q26|Subtract percentages first: 45 − 20 = 25%. A quarter of 700 = 175 lakh.
+2026-08-04-s2-q27|Equal gaps, so take the middle of the first and last: (2 + 8) ÷ 2 = 5.
+2026-08-04-s2-q28|Total length 910 m, total speed 126 km/h = 35 m/s. 35 × 26 = 910.
+2026-08-04-s2-q29|At 8:30 the gap is 550 − 120 = 430 km. 430 ÷ 180 = 2 h + 70/180 h. 70/180 h = 23 min 20 s: 10:53:20.
+2026-08-04-s2-q30|Net change = 20 − 10 − 2 = +8%. 8% of 500 = 40, so 540.
+2026-08-04-s2-q31|a² − b² = (272 − 128)(272 + 128) = 144 × 400. Square root = 12 × 20 = 240.
+2026-08-04-s2-q32|sin + cos = √2 only at 45°. Then sin² = cos² = 1/2, so 1/4 + 1/4 = 1/2.
+2026-08-04-s2-q33|Take a 72-unit tank: 6 + 4 − 3 = 7 units an hour. 72 ÷ 7 is just over 10: 10.3.
+2026-08-04-s2-q34|22/7 × 24.5 = 77. 1232 ÷ 77 = 16 = r², so r = 4.
+2026-08-04-s2-q35|Half of 8000 is 4000, and 5% more is 400. So 4,400.
+2026-08-04-s2-q36|CI on 6000 at 6% twice = 12.36% = 741.60. Half is 370.80, which is 9% of the sum. 4120 × 9 = 37,080.
+2026-08-04-s2-q37|Test 56: total = 165. Steps from 45: −48 − 34 + 36 + 112 = 66, and 660 ÷ 165 = 4. Mean 49, correct.
+2026-08-04-s2-q38|Pays 1625 × 40 = 65,000, so interest is 15,000 = 30% of 50,000. 40 months = 10/3 years, and 30 ÷ 10/3 = 9%.
+2026-08-04-s2-q39|Test 225 as a balance point. Above: 58 + 36 + 28 = 122. Below: 50 + 39 + 33 = 122. Equal, so 225.
+2026-08-04-s2-q40|Hexagon = 1.5 × 1.73 × 441 ≈ 1144.4. The circle is 154 (r = 7, worth remembering). 1144.4 − 154 = 990.4.
+2026-08-04-s2-q41|Test 10: mother is 40. Five years ago 5 and 35, which is 7 times. Correct.
+2026-08-04-s2-q42|Inner + outer = 180 and they differ by 120, so outer = 30°. 360 ÷ 30 = 12 sides.
+2026-08-04-s2-q43|10 is 4 times 2.5, so the answer is 4 times 4 = 16.
+2026-08-04-s2-q44|5% three times. Simple interest is 15% = 1800, compound adds about 90 (three lots of 5% of 600): 1,890.
+2026-08-04-s2-q45|360 ÷ 12 = 30 each. 5 × 30 = 150.
+2026-08-04-s2-q46|It ends in 6, so it is even. Digit sum without A is 27, already a multiple of 3, so A = 0.
+2026-08-04-s2-q47|The right side is always 1. So cos = 1 − cos² = sin². Then sin² + sin⁴ = cos + cos² = 1.
+2026-08-04-s2-q48|Take list price 100: buys at 75, marks 135, sells at 108. Gain 33 on 75 = 11/25 = 44%.
+2026-08-04-s2-q49|35/25 = 1.4. 45.2 × 1.4 = 45.2 + 18.08 = 63.28. Quick check: a bit less than 1½ times 45.
+2026-08-04-s2-q50|75% × 20% = 15% of the marked price. 15 × 1.74 = 26.1, so the discount is 100 − 26.1 = 73.9.
+2026-08-04-s3-q26|1200 + a quarter = 1500, less 10% = 1350. 40% of 1350 = 4 × 135 = 540.
+2026-08-04-s3-q27|Follow the 17: 2 + 8/13 = 34/13, so 17 stays below. The value is 6 ÷ (3 ÷ 13/17) = 2 × 13/17 = 26/17.
+2026-08-04-s3-q28|Test the options: 18 − 6 = 12 and 18 + 6 = 24. 12 is half of 24, correct.
+2026-08-04-s3-q29|Count steps of 20 from 50: −16 − 20 + 2 + 2y = 70 × (−8/20) = −28, so y = 3, x = 37. Then 74 + 12 = 86.
+2026-08-04-s3-q30|At 8:30 the gap is 250 − 80 = 170 km, closing at 90. That is just under 2 hours, so just before 10:30: only 10:23:20.
+2026-08-04-s3-q31|Growth is about 19% in 3 years, so a little over 6% a year with simple interest. Compound needs slightly less: 6%.
+2026-08-04-s3-q32|Test the options: 24 goes with 16. Take 8 away: 16 and 8, which is 2 : 1. Correct.
+2026-08-04-s3-q33|The first group (15) is the biggest. Drop before it is 15, after it is 5, so go 15/20 = 3/4 of the way into 0–5: 3.75.
+2026-08-04-s3-q34|Use only the powers: z = 2 × 75/96 = 25/16 = 1.56. It must be a bit less than 2.
+2026-08-04-s3-q35|In 1 hour: 1/4 + 1/6 + 1/12 = 1/2. Half the tank is asked, so 1 hour.
+2026-08-04-s3-q36|Saves 20% = one fifth. 25,000 ÷ 5 = 5,000.
+2026-08-04-s3-q37|The other 80% (344 g) does not change. At 50% sugar must equal it: 344 − 86 = 258.
+2026-08-04-s3-q38|Times are 3 + 3 + 2 = 8 h for 400 km. 400 ÷ 8 = 50.
+2026-08-04-s3-q39|Add percentages first: 20 + 10 = 30%. 30% of 20 lakh = 6 lakh.
+2026-08-04-s3-q40|Simple is 750 a year and the extra 60 is 8% of 750. Third year = 8% more than 810 (year 2) = 874.80. Add 1560: 2434.80.
+2026-08-04-s3-q41|0.65 ÷ 0.13 = 5, and 3.5 − 2.825 = 0.675. So 5.675.
+2026-08-04-s3-q42|3/4 cancels 4/3, leaving πr³ = 8 × 3.14 = 25.12.
+2026-08-04-s3-q43|For 30° and 60° the height is half the gap × √3: 10√3.
+2026-08-04-s3-q45|Last digit. Income rises by 23,370, spending (51,045) by 10,209. 0 − 9 ends in 1 and it is a rise: only 13,161.
+2026-08-04-s3-q46|Tangent, radius and distance make a right triangle. 5, 12, 13 is a known set, so 5.
+2026-08-04-s3-q47|98% and 86% in one shop leave almost nothing (0.02 × 0.14). So IV is cheapest.
+2026-08-04-s3-q48|32 is 4 times 8, so the answer is 4 times 17 = 68.
+2026-08-04-s3-q49|r = 3.5 gives a base of 38.5, times 10 = 385. The new base is 7 × 5 = 35. 385 ÷ 35 = 11.
+2026-08-04-s3-q50|5% of 2500 = 125 a year. 500 ÷ 125 = 4 years.
+2026-08-05-s1-q26|For 11, add alternate digits: 6 + 8 + 3 + 8 = 25 and 5 + 7 + A = 12 + A. The gap must be 11, so A = 2.
+2026-08-05-s1-q27|Take each part as 56 km: times 1 + 8 + 4 = 13 h for 168 km. 13 × 13 = 169, so just under 13: 12.9.
+2026-08-05-s1-q28|15% twice = 15 + 15 + 2.25 = 32.25%. That is just under a third. 4837 × 3 is about 14,500, so the sum is a bit more: 15,000.
+2026-08-05-s1-q29|The median is one third of the way from mean to mode. Gap 7.8, third 2.6, so 54.3 + 2.6 = 56.9.
+2026-08-05-s1-q30|Area = ½ × h/4 × h = h²/8. So h = √(8 × 169) = 13 × 2√2 = 26√2.
+2026-08-05-s1-q31|42 km in 6 h means 7 km/h slower. 54 − 7 = 47.
+2026-08-05-s1-q32|One year at 5% means shares of 21 : 20. 1681 ÷ 41 = 41. Shaan waits less, so he gets the bigger share: 41 × 21 = 861.
+2026-08-05-s1-q33|5% × 2 = 10%. 10% of 10,000 = 1,000.
+2026-08-05-s1-q34|15 × 22 = 330. 330 ÷ 12 is 27.5. Quick check: 12 × 27 = 324, and 6 more is half a day.
+2026-08-05-s1-q35|(x + y)² − (x − y)² = 4xy = 4 × 2 × 3 = 24ab. Or put a = b = 1: 25 − 1 = 24.
+2026-08-05-s1-q36|Round it: 450 + 400 + 330 + 85 ≈ 1265, and 1265 ÷ 4 ≈ 316. So 316.5.
+2026-08-05-s1-q37|IV has three discounts with 91% and 74% among them, leaving about 1%. III leaves about 5%. So IV is cheapest.
+2026-08-05-s1-q38|tan + cot = 2 only at 45°, where both are 1. So 1 + 1 = 2.
+2026-08-05-s1-q39|Loss 100 out of 500 = one fifth = 20%.
+2026-08-05-s1-q40|Drop is 8 out of 80 = one tenth = 10%.
+2026-08-05-s1-q41|πr² with r = 7 is 154. Height left = 12 − 8/3 = 28/3. 154 × 28/3 = 4312/3, a bit over 1437: 1437.33.
+2026-08-05-s1-q42|The mean 45 is the middle of 40–50, so that group is 0. Below: 41×3 + 46×2 + 28 = 243. Above is x × 1, so x = 243.
+2026-08-05-s1-q43|524 has digit sum 11, so 3 and 9 do not divide it. That removes 9, 36 and 12, leaving 4.
+2026-08-05-s1-q44|In 1 hour: 1/4 + 1/5 + 1/20 = 10/20 = 1/2. Half the tank is asked, so 1 hour.
+2026-08-05-s1-q45|5:6 is always first. Only the smallest matters: 3/8 = 0.375 and 2/5 = 0.4, so 3:8 is last. Only one option ends in 3:8.
+2026-08-05-s1-q46|sin = 3/5: (1 + 3/5)/(1 − 3/5) = 4, root 2. The other two are its flips, ½ and ½. 2 + ½ + ½ = 3.
+2026-08-05-s1-q47|B: 220 + 160 + 300 + 280 = 960. A: 340 + 300 = 640. Both divide by 320: 3 : 2.
+2026-08-05-s1-q48|Q stays half the year, so 4 counts as 2. Shares 5 : 2 : 3, total 10. Q gets 2/10 of 48,000 = 9,600.
+2026-08-05-s1-q49|Net change = 36 − 30 − 10.8 = −4.8%. 4.8% = 132, and 5% of 2750 is about 137, so 2,750.
+2026-08-05-s1-q50|The two Y angles together make one angle on a straight line, and its partner equals x (parallel lines). So 2Y + x = 180°.
+2026-08-05-s2-q26|Use only the powers: z = 6 × 51/27 = 6 × 17/9 = 34/3. Thirds end in .33 or .67, so only 11.33 fits.
+2026-08-05-s2-q27|1.2 × 0.75 = 0.9, and 0.9 × 1.1 = 0.99. So 1% less than 500 = 495.
+2026-08-05-s2-q28|960 ÷ 3 = 320 a year. 1% of 4000 is 40, and 320 ÷ 40 = 8%.
+2026-08-05-s2-q29|Take the third number as 100: 115 : 140. Divide by 5: 23 : 28.
+2026-08-05-s2-q30|Find the highest point on the graph (Wednesday, 32). The next one below it is Thursday, 31.
+2026-08-05-s2-q32|4πr² = 4/3 πr³ gives r = 3 straight away. Always 3 for a sphere.
+2026-08-05-s2-q33|Gain 70 on 350 = one fifth = 20%.
+2026-08-05-s2-q34|Saves 30% = 6000, so 10% = 2000 and 100% = 20,000.
+2026-08-05-s2-q35|Test the options: the answer must divide by 6, 8 and 12. Only 24 does.
+2026-08-05-s2-q36|Make the powers match: 16⁶ = 4¹², 27⁴ = 3¹², 5¹². So just compare 5 > 4 > 3.
+2026-08-05-s2-q37|Total f = 147, sum = 1870. 147 × 12 = 1764 and 147 × 13 = 1911, so it is 12-point-something: 12.72.
+2026-08-05-s2-q38|Area = 2772 ÷ 3 = 924 = 6πr², so r = 7. Volume = 154 × 14 = 2,156.
+2026-08-05-s2-q39|In 1 hour: 1/3 + 1/24 + 1/8 = 12/24 = 1/2. Half the tank is asked, so 1 hour.
+2026-08-05-s2-q40|93% and 84% in one shop leave about 1%, then 42% more is taken off. So IV is cheapest.
+2026-08-05-s2-q41|126 km/h = 35 m/s, so 1750 m. Add 150 = 1900. 90 km/h = 25 m/s, and 1900 ÷ 25 = 76.
+2026-08-05-s2-q42|13 parts = 78, so 1 part = 6. Vishnu has 5 parts = 30.
+2026-08-05-s2-q43|The median is one third of the way from mean to mode. Gap 7.6, third about 2.5, so 16.4 + 2.5 = 18.9.
+2026-08-05-s2-q44|cosec² = 10: sin² = 1/10, cot² = 9, so the value is 36.3 ÷ 6.07, about 6. 363 is a multiple of 11, so the top must be too: 1089 and 726 are, and 726/91 is about 8. So 1089/182.
+2026-08-05-s2-q45|Two years at 20% is 1.44, so shares are 36 : 25, total 61. 16,165 ÷ 61 = 265. Pratik: 265 × 36 = 9540.
+2026-08-05-s2-q46|Test the options: 20 km takes 120 min at 10 km/h and 100 min at 12 km/h. The gap is 20 min = 15 + 5. Correct.
+2026-08-05-s2-q47|tan = 3/4, so put sin = 3, cos = 4: 1 + 10/17 = 27/17. √27 = 3√3, so 3√(3/17).
+2026-08-05-s2-q48|21.7 is 3.1 times 7. 14.2 × 3.1 = 42.6 + 1.42 = 44.02.
+2026-08-05-s2-q49|2340 ÷ 180 = 13, add 2 = 15 sides. Diagonals = 15 × 12 ÷ 2 = 90.
+2026-08-05-s2-q50|6 × 203 + 4 × 870 = 1218 + 3480 = 4698 (in hundreds). Divide by 10 machines: 46,980.

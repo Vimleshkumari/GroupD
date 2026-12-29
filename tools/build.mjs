@@ -1,0 +1,68 @@
+// Combines every labelled paper into ../data/questions.json. Usage: node build.mjs
+// A question that appears in several papers is stored once, with all its papers listed.
+import fs from 'node:fs';
+
+const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
+const SAME_FACT_SUBJECTS = ['General Science', 'General Awareness'];
+const LEVELS = ['easy', 'medium', 'hard'];
+const papers = [], byKey = new Map(), keyOf = new Map(), problems = [];
+
+const readRows = file => fs.readFileSync(file, 'utf8').split(/\r?\n/).filter(line => line && !line.startsWith('#')).map(line => line.split('|'));
+const types = new Map(readRows('labels/types.list').map(([code, ...rest]) => [code, rest]));
+
+// Reworded repeats point to the first question of their group.
+const sameAs = new Map(readRows('labels/same.list').flatMap(([line]) => { const [first, ...rest] = line.trim().split(' '); return rest.map(id => [id, first]); }));
+
+// One pen-free hint per Maths question, and the questions whose tick in the PDF is wrong.
+const tricks = new Map(readRows('labels/tricks.list'));
+const corrections = new Map(readRows('labels/corrections.list').map(([id, letter, note]) => [id, { answer: 'ABCD'.indexOf(letter), note }]));
+
+// A label is one of: type code|difficulty, news topic|difficulty|fact, or chapter|type|difficulty|method or fact.
+function expand([a, b, c, d]) {
+  if (d !== undefined) return [a, b, c, d];
+  if (c !== undefined) return ['Current Affairs', a, b, c];
+  const [chapter, type, method] = types.get(a) || [];
+  return [chapter, type, b, method];
+}
+
+for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort()) {
+  const id = file.replace('.txt', '');
+  const paper = JSON.parse(fs.readFileSync(`work/${id}.json`));
+  const [y, m, d] = paper.date.split('-');
+  papers.push({ id, name: `${+d} ${MONTHS[m - 1]} ${y}, Shift ${paper.shift}`, cycle: paper.cycle });
+  const labels = new Map(readRows(`labels/${file}`).map(([n, ...rest]) => [+n, expand(rest)]));
+
+  paper.questions.forEach((q, i) => {
+    const [chapter, type, difficulty, note] = labels.get(i + 1) || [];
+    const image = fs.existsSync(`../images/${q.id}.webp`) ? `images/${q.id}.webp` : undefined;
+    if (!chapter || !type || !note || !LEVELS.includes(difficulty)) problems.push(`${q.id}: label missing or incomplete`);
+    if (q.answer < 0) problems.push(`${q.id}: no marked answer`);
+    if (!image && q.flags.length) problems.push(`${q.id}: needs a picture (${q.flags})`);
+    // With a picture that includes the options, the buttons only need the letters.
+    const optionsInImage = Boolean(image) && q.options.some(o => !o);
+    const key = keyOf.get(sameAs.get(q.id)) ?? (image ? q.id : [q.question, ...[...q.options].sort()].join('|').replace(/[\s,.;:!?।‘’'"“”()\u200b-\u200d]/g, '').toLowerCase());
+    keyOf.set(q.id, key);
+    if (byKey.has(key)) {
+      const first = byKey.get(key);
+      first.papers.push(id);
+      first.numbers.push(i + 1);
+      if (q.question !== first.question) (first.otherWordings ??= []).push(q.question);
+      return;
+    }
+    const fix = corrections.get(q.id), trick = tricks.get(q.id);
+    if (q.subject === 'Maths' && !trick) problems.push(`${q.id}: no quick trick in tricks.list`);
+    byKey.set(key, {
+      id: q.id, subject: q.subject, chapter, type, [SAME_FACT_SUBJECTS.includes(q.subject) ? 'fact' : 'method']: note, difficulty,
+      question: q.question, ...(image && { image }), options: optionsInImage ? ['A', 'B', 'C', 'D'] : q.options, ...(optionsInImage && { optionsInImage }),
+      ...(trick && { trick }), answer: fix?.answer ?? q.answer, ...(fix && { keyNote: fix.note }), verified: true, papers: [id], numbers: [i + 1], // numbers: its question number in each paper
+    });
+  });
+}
+for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) problems.push(`same.list: ${id} not found`);
+for (const id of [...tricks.keys(), ...corrections.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list or corrections.list: ${id} not found`);
+for (const [id, { answer, note }] of corrections) if (answer < 0 || !note) problems.push(`corrections.list: ${id} incomplete`);
+if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
+const questions = [...byKey.values()];
+const lines = list => list.map(x => '    ' + JSON.stringify(x)).join(',\n');
+fs.writeFileSync('../data/questions.json', `{\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
+console.log(`${papers.length} paper(s), ${questions.length} questions, ${questions.filter(q => q.image).length} with pictures`);

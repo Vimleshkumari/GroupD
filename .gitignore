@@ -1,0 +1,7 @@
+# Source papers may be copyrighted: keep them on this computer only
+pdfs/
+*.pdf
+
+# Tool dependencies and working files
+node_modules/
+tools/work/

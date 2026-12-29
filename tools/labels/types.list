@@ -1,0 +1,103 @@
+# code | chapter | question type | method. Used by the label files, so every paper names the same method the same way.
+P1|Percentage|Percentage of a total|Part ÷ whole × 100
+P2|Percentage|Successive change|Multiply the factors: (1 + a/100)(1 − b/100)
+P4|Percentage|Percentage increase or decrease|Change ÷ original × 100
+P5|Percentage|Income, expense and savings|Savings = income − expense; compare old and new savings
+P6|Percentage|Price and consumption|Expenditure = price × consumption
+P7|Percentage|Mixture concentration|The amount of the other part does not change
+P8|Percentage|Yearly growth|Value = P(1 + r/100)ⁿ
+PL1|Profit and Loss|Successive discount|SP = MP × (1 − d₁) × (1 − d₂); then CP = SP ÷ (1 + profit)
+PL2|Profit and Loss|Cheapest shop after discounts|Multiply the (1 − discount) factors; the smallest product is the cheapest
+PL3|Profit and Loss|Profit or loss %|Profit or loss ÷ CP × 100
+PL4|Profit and Loss|Mark-up and discount|SP = CP × (1 + mark-up) × (1 − discount)
+PL5|Profit and Loss|Dishonest shopkeeper|Gain % = weight cheated ÷ weight given × 100
+PL7|Profit and Loss|Two or more sales|Work out each cost and selling price, then compare the totals
+I1|Simple and Compound Interest|Half-yearly compounding|Halve the rate and double the time: A = P(1 + r/200)²ᵗ
+I2|Simple and Compound Interest|Simple interest|SI = P × R × T ÷ 100
+I3|Simple and Compound Interest|Compound interest|A = P(1 + r/100)ⁿ
+I4|Simple and Compound Interest|CI and SI compared|For 2 years: CI − SI = P(r/100)²
+I5|Simple and Compound Interest|Sum split for equal amounts|P₁(1 + r/100)ᵃ = P₂(1 + r/100)ᵇ
+I6|Simple and Compound Interest|Money multiplying over time|Equal time gaps multiply the amount by the same factor
+I7|Simple and Compound Interest|Monthly instalments|Instalment = (P + SI) ÷ number of months
+W2|Time and Work|Pipes and cisterns|Add the filling rates and subtract the emptying rates
+W3|Time and Work|People working together|Add the one-day work of each person
+W4|Time and Work|Men and days|M₁ × D₁ = M₂ × D₂
+ME1|Mensuration|Area of a sector|Sector area = θ/360 × πr²
+ME3|Mensuration|Rise in water level|Rise = volume ÷ base area of the vessel
+ME5|Mensuration|Cylinder|Volume = πr²h; total surface = 2πr(r + h)
+ME6|Mensuration|Cone|Curved surface = πrl; total surface = πr(l + r)
+ME7|Mensuration|Sphere|Volume = 4/3 πr³; surface = 4πr²
+ME8|Mensuration|Area of plane figures|Triangle = ½ × base × height; regular hexagon = (3√3 ÷ 2) × side²
+ME9|Mensuration|Perimeter of a sector|Perimeter = 2r + θ/360 × 2πr
+ME10|Mensuration|Rectangle|Area = l × b; diagonal² = l² + b²; perimeter = 2(l + b)
+T1|Trigonometry|Simplification with identities|sin²A + cos²A = 1; sec²A = 1 + tan²A; cosec²A = 1 + cot²A
+T2|Trigonometry|Heights and distances|tan θ = height ÷ distance; tan 30° = 1/√3, tan 45° = 1, tan 60° = √3
+T3|Trigonometry|Value from a given ratio|Draw a right triangle to find the other ratios
+G1|Geometry|Lines and angles|Interior angles on the same side of a transversal add up to 180°
+G2|Geometry|Circles|A tangent is perpendicular to the radius; a perpendicular from the centre bisects a chord
+G3|Geometry|Polygons|Sum of interior angles = (n − 2) × 180°; diagonals = n(n − 3) ÷ 2
+G4|Geometry|Congruent triangles|Tests: SSS, SAS, ASA, AAS, RHS
+A1|Algebra|Sum and difference of squares|(a + b)² − (a − b)² = 4ab
+A2|Algebra|Perfect square|x² + 2ax + a² = (x + a)²
+A3|Algebra|Difference of squares|a² − b² = (a + b)(a − b)
+S1|Statistics|Mean, median and mode|Mode = 3 × median − 2 × mean
+S2|Statistics|Median of grouped data|Median = l + ((n/2 − cf) ÷ f) × h
+S3|Statistics|Mode of grouped data|Mode = l + (f₁ − f₀) ÷ (2f₁ − f₀ − f₂) × h
+S4|Statistics|Mean of a distribution|Mean = Σfx ÷ Σf
+S5|Statistics|Average|Average = sum ÷ number of items
+S6|Statistics|Weighted average|Weighted average = Σwx ÷ Σw
+D1|Data Interpretation|Pie chart|Add the percentages, then take that % of the total
+D2|Data Interpretation|Bar graph|Read the values, then add, average or compare them
+D3|Data Interpretation|Line graph|Read the values, then add, average or compare them
+RP1|Ratio and Proportion|Fourth proportional|a : b = c : d, so d = bc ÷ a
+RP2|Ratio and Proportion|Mixture price|Average price = total cost ÷ total quantity
+RP3|Ratio and Proportion|Mean proportional|Mean proportional of a and b = √(ab)
+RP4|Ratio and Proportion|Dividing in a ratio|Share = own part ÷ total parts × amount
+RP5|Ratio and Proportion|Partnership|Profit is shared in the ratio of capital × time
+RP6|Ratio and Proportion|Finding and comparing ratios|Write the ratios as fractions, then simplify or compare
+RP7|Ratio and Proportion|Numbers in a ratio|Take the numbers as ax and bx, then form an equation
+RP8|Ratio and Proportion|Unitary method|Find the value of one, then multiply
+SP1|Speed, Time and Distance|Average speed|Average speed = total distance ÷ total time, stops included
+SP2|Speed, Time and Distance|Same distance, new speed|Speed₁ × time₁ = speed₂ × time₂
+SP3|Speed, Time and Distance|Trains crossing|Time = total length to cross ÷ relative speed
+SP4|Speed, Time and Distance|Boats and streams|Downstream speed = boat + stream; upstream speed = boat − stream
+SP5|Speed, Time and Distance|Relative speed|Opposite directions: add the speeds; same direction: subtract them
+SP6|Speed, Time and Distance|Early and late arrival|Difference in times = D/S₁ − D/S₂
+N1|Number System|Powers and indices|Write both sides with the same base, then compare the powers
+N2|Number System|Simplification (BODMAS)|Order: brackets, of, ÷ and ×, + and −
+N3|Number System|Divisibility|By 3: digit sum; by 4: last two digits; by 11: difference of alternate digit sums
+L1|LCM and HCF|Events repeating together|Time until together again = LCM of the intervals
+L2|LCM and HCF|Product of HCF and LCM|HCF × LCM = product of the two numbers
+L3|LCM and HCF|Finding the HCF|Take the common prime factors with the lowest powers
+AG|Age Problems|Present ages|Write each person's age at the given time, then form an equation
+NA|Analogy|Number analogy|Find the rule (× and +) in the given pairs, then apply it
+NP|Analogy|Matching number sets|Find the rule linking the numbers in each set, then test the options
+LA|Analogy|Letter-group analogy|Compare letter positions (A = 1 … Z = 26)
+LB|Analogy|Rearranged letters|Track how the letter positions are swapped
+LN|Analogy|Letter-number analogy|Find the shift of the letters and of the number separately
+NS|Series|Number series|Find the pattern in the differences
+LS|Series|Letter series|Find the shift of each letter separately
+OD|Classification|Odd letter group|Compare letter positions (A = 1 … Z = 26)
+RW|Seating and Arrangement|Row arrangement|Fix the definite clues first, then fill the gaps
+BX|Seating and Arrangement|Boxes in a stack|Fix the definite clues first, then fill the gaps
+FL|Seating and Arrangement|Floors of a building|Fix the definite clues first, then fill the gaps
+CT|Seating and Arrangement|Circular table|Facing the centre: right is anticlockwise, left is clockwise
+WD|Seating and Arrangement|Days of the week|Fix the definite clues first, then fill the gaps
+SY|Syllogism|Two statements, two conclusions|Draw a Venn diagram of the statements, then test each conclusion
+CL|Coding and Decoding|Common letters in two codes|Cancel the letters and digits common to both codes
+CW|Coding and Decoding|Common words in two codes|The common word matches the common code
+BR|Blood Relations|Family statements|Draw a family tree
+BC|Blood Relations|Coded relations|Decode each symbol, then draw a family tree
+VC|Alphabet and Word Test|Replace vowels and consonants|Shift vowels and consonants as told, then count
+AO|Alphabet and Word Test|Letters in alphabetical order|Write the sorted word below the original and compare positions
+DN|Alphabet and Word Test|Change the digits of a number|Apply the change to each digit, then read off the answer
+CS|Alphabet and Word Test|Count in a letter or symbol series|Check the neighbours of each item, left to right
+RS|Alphabet and Word Test|Position in a letter or symbol series|Remove or skip items as told, then count from the given end
+TN|Alphabet and Word Test|Five three-digit numbers|Find the largest and smallest numbers first, then use their digits
+WF|Alphabet and Word Test|Word formation|Try common beginnings and endings with the given letters
+MO|Mathematical Operations|Interchanged signs|Swap the signs, then use BODMAS
+MS|Mathematical Operations|Symbols with new meanings|Replace each symbol, then use BODMAS
+DS|Direction Sense|Shortest distance|Draw the path, then compare horizontal and vertical totals
+DF|Direction Sense|Final direction|Track the facing direction at each turn
+RK|Ranking and Order|Position in a row or class|Total = rank from one end + rank from the other end − 1
+SU|Data Sufficiency|Question with two statements|Test each statement alone first, then both together

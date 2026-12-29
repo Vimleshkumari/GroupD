@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Carbon Compounds|Making ethanol|easy|Molasses is fermented to make ethanol
+2|Chemical Reactions|Oxidation and reduction|easy|Gaining oxygen is oxidation; losing oxygen is reduction
+3|Reproduction|Vegetative propagation|easy|Vegetative propagation grows new plants without seeds
+4|Acids, Bases and Salts|Reactions of acids|medium|Copper oxide + hydrochloric acid gives blue-green copper(II) chloride
+5|Work and Energy|Power|easy|Work = power × time
+6|Control and Coordination|Plant movements|easy|Touch-me-not (Mimosa) leaves fold and droop when touched
+7|Carbon Compounds|Hydrocarbons|medium|Bromine water loses its colour with unsaturated carbon compounds
+8|Force and Motion|Motion graphs|medium|Speeding up gives a distance-time curve with increasing slope
+9|Atoms and Molecules|Atomic mass|easy|Atomic mass comes from the protons and neutrons in the nucleus
+10|Light|Images by lenses and mirrors|easy|A convex mirror always gives a virtual, smaller image
+11|Work and Energy|Work done|medium|Work is positive when force and displacement have the same direction, negative when opposite
+12|Our Environment|Climate change|easy|Climate change makes it hard for endemic species to survive
+13|Atoms and Molecules|Mass ratio in compounds|easy|Mass ratios: H₂O 1 : 8, CO₂ 3 : 8, NH₃ 14 : 3, SO₂ 1 : 1
+14|Light|Scattering of light|easy|The sky is blue because shorter (blue) wavelengths scatter more
+15|Electricity|Resistance and resistivity|medium|Resistivity = RA ÷ l, so measure the resistance of each wire
+16|Matter and Solutions|Properties of solutions|easy|A solution's parts cannot be separated by filtering
+17|Chemical Reactions|Oxidation and reduction|easy|Heated copper forms black copper(II) oxide
+18|Sound|Uses of ultrasound|easy|Medical ultrasound makes images from waves reflected by tissues
+19|Force and Motion|Motion graphs|easy|Uniform acceleration gives a straight sloping velocity-time graph
+20|Life Processes|Nutrition in simple organisms|medium|Paramecium takes in food using cilia
+21|Life Processes|Nutrition in simple organisms|medium|Paramecium takes in food at one fixed spot, not all over its surface
+22|Natural Resources|Air pressure and winds|hard|Rising air near 60° latitude forms the sub-polar low pressure belt
+23|Control and Coordination|Neuron structure|easy|A nerve impulse is the signal carried by nerve fibres
+24|Magnetism|Force on a conductor|easy|Force on a conductor = BIl: double the current, double the force
+25|Tissues|Plant organs|easy|Roots absorb water and minerals from the soil
+26|N3|medium
+27|SP1|medium
+28|I3|medium
+29|S1|easy
+30|ME8|easy
+31|SP5|easy
+32|I5|hard
+33|I2|easy
+34|W4|easy
+35|A1|easy
+36|S5|easy
+37|PL2|medium
+38|T1|medium
+39|PL3|easy
+40|P4|easy
+41|ME5|medium
+42|S4|medium
+43|L3|easy
+44|W2|easy
+45|RP6|easy
+46|T3|hard
+47|D3|medium
+48|RP5|medium
+49|P2|medium
+50|G1|medium
+51|MO|easy
+52|DS|easy
+53|NP|medium
+54|SU|medium
+55|TN|easy
+56|NP|easy
+57|OD|medium
+58|VC|easy
+59|LA|medium
+60|SY|easy
+61|MO|easy
+62|LA|medium
+63|NS|medium
+64|RS|easy
+65|SY|medium
+66|RK|easy
+67|TN|easy
+68|BC|medium
+69|LA|medium
+70|CS|easy
+71|BC|medium
+72|FL|medium
+73|AO|easy
+74|RS|easy
+75|DN|easy
+76|CT|medium
+77|OD|medium
+78|RK|medium
+79|LS|easy
+80|CT|medium
+81|Laws and governance|medium|The Special Intensive Revision (SIR) of voter lists was held in Bihar
+82|Sports|medium|Australia hosted the AFC Women's Asian Cup 2026
+83|Important days|hard|Women's Day 2026 theme: Rights. Justice. Action. For ALL Women and Girls
+84|International agreements|hard|The RBI and the European Securities and Markets Authority signed an agreement (January 2026)
+85|Reports and indices|medium|India ranked 23rd in the Climate Change Performance Index 2026
+86|Politics and elections|medium|C. Joseph Vijay became Chief Minister of Tamil Nadu (May 2026)
+87|Defence|medium|DRDO and the IAF tested the air-to-surface missile RudraM-II (June 2026)
+88|States|medium|Assam became the third state to pass a Uniform Civil Code bill (May 2026)
+89|International events|easy|India hosted the BRICS foreign ministers' meeting (May 2026)
+90|Budget and schemes|medium|The Labour Ministry started yearly health check-ups for workers aged 40 and above (May 2026)
+91|Sports|medium|Esha Singh won 25 m pistol gold with a world record in Munich (May 2026)
+92|Environment|medium|Aquatic life protection under Namami Gange supports SDG 14, life below water
+93|Obituaries|medium|Singer Asha Bhosle died in April 2026
+94|Science and technology|medium|ISRO's IMEx-2026 offers experiments in microgravity
+95|Sports|medium|Gurindervir Singh set the men's 100 m national record of 10.09 s at the Federation Cup 2026
+96|Laws and governance|hard|The CAPF Bill 2026 fills Special DG and DG posts by deputation
+97|Awards|medium|K. T. Thomas received the Padma Vibhushan 2026 for public affairs
+98|Politics and elections|medium|Suvendu Adhikari became Chief Minister of West Bengal (May 2026)
+99|Reports and indices|medium|The Economic Survey 2025-26 named obesity a major public health challenge
+100|Sports|medium|India was the first team to hit 100 sixes in one T20 World Cup (2026)

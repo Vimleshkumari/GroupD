@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Chemical Reactions|Balancing equations|medium|Balanced: Zn + 2HNO₃ → Zn(NO₃)₂ + H₂, so the coefficients add up to 5
+2|Chemical Reactions|Physical and chemical changes|easy|A chemical change makes a new substance; a physical change does not
+3|Natural Resources|Fossil fuels|medium|Petroleum forms from marine remains under high pressure and heat without oxygen
+4|Diversity of Living Organisms|Fungi|medium|Wild mushrooms are valued for their bioactive compounds
+5|Diversity of Living Organisms|Fungi|medium|Warm, moist conditions help fungal spores germinate and grow
+6|Atoms and Molecules|Valency|easy|Valency is the combining capacity of an atom
+7|Force and Motion|Levers|medium|A lever multiplies force when the effort arm is longer than the load arm
+8|Electricity|Heating effect of current|easy|A bulb filament's resistance changes electrical energy into heat and light
+9|Electricity|Conductors and circuits|medium|A variable resistor is drawn as a zigzag line with an arrow
+10|Carbon Compounds|Soaps and detergents|medium|Soap molecules form micelles that trap oily dirt
+11|Metals and Non-metals|Ores and reactivity series|easy|Zinc displaces iron because it is more reactive
+12|Light|Images by lenses and mirrors|medium|A concave mirror gives an enlarged, upright image when the object is between the pole and F
+13|Reproduction|Reproductive organs|medium|Menstrual bleeding is the shedding of the uterus lining (endometrium)
+14|Atoms and Molecules|Atomic number and electrons|easy|An X²⁺ ion has two electrons fewer than the neutral atom
+15|Work and Energy|Kinetic and potential energy|easy|A swing has the most kinetic energy at its lowest point
+16|Force and Motion|Distance and displacement|easy|Path length (distance) can never be negative
+17|Light|Refraction|medium|A prism's two faces are inclined, so the ray is deviated overall
+18|Life Processes|Respiration|easy|Anaerobic respiration in animals produces lactic acid
+19|Sound|Uses of ultrasound|easy|Ultrasound finds cracks in metal by reflecting from them
+20|Life Processes|Digestion|easy|Pepsin digests protein in the stomach
+21|Life Processes|Digestion|easy|Pepsin needs the acidic pH of the stomach to work
+22|Force and Motion|Newton's laws|medium|Action and reaction are equal, opposite and act on different bodies
+23|Our Environment|Biological magnification|easy|Harmful chemicals reach the highest level at the top of the food chain
+24|Control and Coordination|Plant movements|easy|Growth-related plant movement is directional (tropism)
+25|Tissues|Plant tissues|easy|Meristematic tissue is the dividing tissue that makes plants grow
+26|D1|hard
+27|S5|easy
+28|SP3|easy
+29|SP5|medium
+30|P2|easy
+31|A3|easy
+32|T1|medium
+33|W2|medium
+34|ME5|easy
+35|P1|easy
+36|I4|hard
+37|S4|medium
+38|I2|medium
+39|S5|easy
+40|ME8|medium
+41|AG|medium
+42|G3|medium
+43|RP1|easy
+44|I1|medium
+45|RP8|easy
+46|N3|medium
+47|T1|hard
+48|PL4|medium
+49|RP1|easy
+50|PL1|hard
+51|LA|medium
+52|CL|easy
+53|NA|easy
+54|DS|easy
+55|CS|easy
+56|MS|easy
+57|CT|medium
+58|RS|medium
+59|CL|easy
+60|WF|medium
+61|OD|medium
+62|WD|medium
+63|OD|medium
+64|RK|easy
+65|AO|easy
+66|NS|medium
+67|VC|easy
+68|RK|easy
+69|CL|easy
+70|LA|medium
+71|LS|easy
+72|MS|easy
+73|MS|easy
+74|VC|easy
+75|BC|medium
+76|BR|medium
+77|NP|medium
+78|CS|easy
+79|RW|medium
+80|LN|easy
+81|Sports|medium|Vaibhav Suryavanshi hit the most sixes by an Indian in one IPL season (2026)
+82|Defence|medium|ULPGM-V3 is a DRDO missile that completed its final trials in May 2026
+83|Sports|easy|India and Sri Lanka co-hosted the men's T20 World Cup 2026
+84|Awards|hard|Xi Jinping made his 14th appearance in the TIME100 list (2026)
+85|Laws and governance|medium|The Jan Vishwas Bill 2026 replaces criminal charges with civil penalties
+86|Budget and schemes|medium|PM-RAHAT is the road safety welfare scheme started in February 2026
+87|Economy and banking|easy|The Economic Survey is presented before the Union Budget
+88|Reports and indices|medium|The Ministry of Statistics (MoSPI) released the SDG bulletin 'Planet in Focus' (March 2026)
+89|Awards|medium|Para-athlete Praveen Kumar received the Padma Shri 2026
+90|Defence|medium|TARA is India's own glide weapon system, tested by DRDO and the IAF (May 2026)
+91|International events|medium|Thailand hosted the 13th Asia-Pacific Forum on Sustainable Development (February 2026)
+92|Science and technology|easy|The May 2026 minority welfare conference focused on using AI
+93|Laws and governance|medium|The National Dental Commission replaced the Dental Council of India (March 2026)
+94|Sports|hard|Chandrika Pujari won 51 kg gold at the World Boxing Futures Cup 2026
+95|International agreements|medium|India and Japan adopted Joint Crediting Mechanism rules under the Paris Agreement (June 2026)
+96|States|medium|Kerala started 'Project Zero' against bribery (May 2026)
+97|Science and technology|medium|Indian Railways opened the CHIRAG Centre in Hyderabad (May 2026)
+98|Awards|medium|PM Modi received the FAO's Agricola Medal in Rome (May 2026)
+99|Budget and schemes|hard|India Semiconductor Mission 2.0 focuses on industry-led research and training centres
+100|Books and authors|medium|Sudha Murty wrote 'Tides of Time', on the murals in Parliament (April 2026)

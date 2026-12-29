@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Control and Coordination|Brain|easy|The cerebellum controls balance
+2|Chemical Reactions|Conservation of mass|easy|Total mass is the same before and after a reaction
+3|Force and Motion|Levers|medium|With a bottle opener, the resistance of the cap is the load
+4|Acids, Bases and Salts|pH|easy|More H⁺ ions means a lower pH
+5|Sound|Speed of sound|easy|Sound travels better through solids than through air
+6|Natural Resources|Water cycle|easy|Water cycle: evaporation → condensation → precipitation → collection
+7|Life Processes|Heart and blood|easy|Ventricles have thicker walls because they pump blood to the organs
+8|Force and Motion|Newton's laws|easy|A net force accelerates a body in the direction of the force (F = ma)
+9|Carbon Compounds|Combustion|easy|A blue flame means complete combustion with enough oxygen
+10|Light|Lens calculations|medium|Lens formula: 1/v − 1/u = 1/f; magnification = v/u
+11|Metals and Non-metals|Properties of non-metals|easy|Non-metals generally do not conduct electricity (graphite is an exception)
+12|Electricity|Heating effect of current|medium|At constant voltage, heat = V²t/R: half the resistance gives double the heat
+13|Force and Motion|Motion graphs|easy|Speed = slope of the distance-time graph
+14|Magnetism|Magnetic field lines|easy|Closer field lines mean a stronger magnetic field
+15|Life Processes|Need for transport systems|medium|Multicellular organisms need special systems because inner cells do not touch the environment
+16|Matter and Solutions|Mixtures|easy|Sand and water form a heterogeneous mixture
+17|Diversity of Living Organisms|Five kingdoms|easy|Monera: single-celled prokaryotes without a membrane-bound nucleus
+18|Tissues|Plant tissues|medium|Intercalary meristem is at the base of leaves or internodes
+19|Carbon Compounds|Hydrocarbons|hard|C₆H₁₄ (hexane) is a saturated open chain, not a ring
+20|Work and Energy|Kinetic and potential energy|easy|Kinetic energy is the energy a body has because of its motion
+21|Control and Coordination|Plant movements|easy|Plants respond to touch without any nervous tissue
+22|Atoms and Molecules|Atomic number and electrons|easy|In a neutral atom, electrons = protons = atomic number
+23|Metals and Non-metals|Corrosion|easy|Rusting needs both water (or moisture) and oxygen
+24|Light|Images by lenses and mirrors|medium|Convex lens: object beyond 2F gives a real, inverted, smaller image between F and 2F
+25|Reproduction|Pregnancy|easy|Nine weeks of pregnancy is in the first trimester
+26|T2|easy
+27|PL2|medium
+28|P2|medium
+29|SP3|medium
+30|P5|medium
+31|S4|medium
+32|N1|medium
+33|S4|medium
+34|L2|easy
+35|ME6|easy
+36|P4|easy
+37|RP4|easy
+38|N1|medium
+39|D2|easy
+40|W3|easy
+41|RP2|easy
+42|SP6|hard
+43|ME6|medium
+44|I1|medium
+45|G2|hard
+46|RP5|medium
+47|I4|easy
+48|T2|medium
+49|AG|medium
+50|I2|easy
+51|CS|easy
+52|LA|medium
+53|DN|easy
+54|SY|easy
+55|OD|medium
+56|DF|easy
+57|LB|easy
+58|NS|medium
+59|LS|easy
+60|BX|medium
+61|LA|medium
+62|SY|easy
+63|BC|medium
+64|OD|medium
+65|VC|easy
+66|TN|easy
+67|WD|medium
+68|BC|medium
+69|VC|easy
+70|CT|medium
+71|TN|easy
+72|NP|medium
+73|CS|easy
+74|MS|easy
+75|RW|hard
+76|SU|medium
+77|FL|medium
+78|MO|easy
+79|RS|easy
+80|NA|easy
+81|Appointments|medium|Justice Sujoy Paul became Chief Justice of the Calcutta High Court (January 2026)
+82|Science and technology|medium|The 3.1-petaflop supercomputer 'Param Shakti' was launched at IIT Madras (January 2026)
+83|Economy and banking|medium|The 16th Finance Commission suggested adding heatwaves and lightning to notified disasters
+84|States|medium|Punjab Police's Operation Prahar targets gangster networks (January 2026)
+85|Science and technology|medium|'Kar Saathi' is the Income Tax Department's AI help platform (April 2026)
+86|International events|medium|Cameroon hosted the WTO's 14th Ministerial Conference, MC14 (March 2026)
+87|Economy and banking|easy|The services sector has the largest share of India's GVA (Economic Survey 2025-26)
+88|International events|hard|The 4th 'Arbitrating Indo-UK Commercial Disputes' conference was held in London (June 2026)
+89|States|medium|West Bengal's Annapurna Yojana gives women ₹3,000 a month (June 2026)
+90|Obituaries|medium|US civil rights leader Jesse Jackson died in February 2026
+91|Defence|medium|ULPGM-V3 is a DRDO missile that completed its final trials in May 2026
+92|Sports|medium|Morocco hosted the 2025 Africa Cup of Nations
+93|Books and authors|medium|Shivraj Singh Chouhan wrote 'Apnapan', about his experiences with PM Modi (May 2026)
+94|Important days|easy|Ambedkar Jayanti is on 14 April
+95|Sports|medium|Aryna Sabalenka won Laureus World Sportswoman of the Year 2026
+96|Sports|medium|Chhattisgarh hosted the first Khelo India Tribal Games (2026)
+97|Sports|medium|Gurindervir Singh set the men's 100 m national record of 10.09 s at the Federation Cup 2026
+98|Reports and indices|medium|The sixth National Family Health Survey (NFHS-6) was released in May 2026
+99|States|hard|The April 2026 Manipur earthquake was centred at Kamjong
+100|Science and technology|medium|PSLV-C62 carrying EOS-N1 was launched from Sriharikota

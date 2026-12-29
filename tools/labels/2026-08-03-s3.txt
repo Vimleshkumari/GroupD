@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Tissues|Plant tissues|easy|Lateral meristem increases the girth of a stem
+2|Force and Motion|Circular motion|easy|Uniform circular motion: constant speed, but the direction of velocity keeps changing
+3|Reproduction|Reproductive organs|easy|The fallopian tube is part of the female reproductive system
+4|Matter and Solutions|Mixtures|easy|Oil and water form a heterogeneous mixture
+5|Light|Refraction|easy|A pool looks shallower because of refraction at the water-air surface
+6|Life Processes|Photosynthesis|easy|Splitting of water in photosynthesis gives hydrogen and oxygen
+7|Work and Energy|Kinetic and potential energy|easy|Gravitational potential energy = mgh
+8|Life Processes|Heart and blood|medium|Blood pumped to the body is rich in oxygen
+9|Diversity of Living Organisms|Adaptations|medium|Mountain birds have strong chest muscles and large wings to fly in thin air
+10|Carbon Compounds|Ethanoic acid|easy|Ethanoic acid turns blue litmus red and gives CO₂ with carbonates
+11|Acids, Bases and Salts|Common salts|medium|Baking soda is used in fire extinguishers because it releases CO₂ easily with acid
+12|Electricity|Electric power|easy|Energy = power × time (in watts and seconds)
+13|Metals and Non-metals|Extraction of metals|medium|Iron is extracted by reducing its ore with carbon (coke)
+14|Life Processes|Respiration|easy|ATP stores the energy released in cell respiration
+15|Chemical Reactions|Oxidation and reduction|medium|Gaining oxygen is oxidation; losing oxygen is reduction
+16|Atoms and Molecules|Subatomic particles|easy|Neutrons have no charge and are in the nucleus
+17|Light|Images by lenses and mirrors|medium|Concave mirror: as the object moves towards F, the image gets larger and farther away
+18|Diversity of Living Organisms|Animal groups|medium|A crab's hard outer covering prevents water loss and gives protection
+19|Atoms and Molecules|Molecular mass|easy|Molecular mass: CO₂ = 44 u, H₂O = 18 u
+20|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+21|Work and Energy|Work done|medium|Work = horizontal part of the force × horizontal displacement
+22|Light|Refraction|medium|Refraction makes objects in water look shifted from their real position
+23|Acids, Bases and Salts|Neutralisation|medium|Acid + base → salt + water
+24|Electricity|Conductors and circuits|easy|Aluminium is used for electric transmission lines
+25|Our Environment|Waste|easy|Non-biodegradable waste collects and causes pollution
+26|N1|medium
+27|T2|hard
+28|I7|medium
+29|D1|medium
+30|SP1|medium
+31|S6|easy
+32|G4|medium
+33|N1|medium
+34|S2|medium
+35|P8|easy
+36|W2|easy
+37|A1|easy
+38|T2|medium
+39|P5|medium
+40|W4|easy
+41|S5|easy
+42|PL5|medium
+43|P2|easy
+44|RP3|easy
+45|PL4|medium
+46|I6|medium
+47|ME9|medium
+48|ME5|medium
+49|SP4|medium
+50|N3|easy
+51|MO|easy
+52|LS|easy
+53|LA|medium
+54|TN|easy
+55|NP|easy
+56|DN|easy
+57|LA|easy
+58|DS|easy
+59|OD|medium
+60|VC|easy
+61|DN|easy
+62|CS|easy
+63|WD|medium
+64|CS|easy
+65|CS|easy
+66|AO|easy
+67|FL|medium
+68|WD|hard
+69|NP|medium
+70|OD|medium
+71|SU|medium
+72|SU|medium
+73|LA|medium
+74|CT|medium
+75|VC|easy
+76|CT|medium
+77|NS|medium
+78|BR|easy
+79|BC|medium
+80|DS|easy
+81|Budget and schemes|medium|Union Budget 2026-27 gave ₹20,000 crore over five years for carbon capture (CCUS)
+82|Sports|easy|The Australian Open is a Grand Slam tennis tournament
+83|Economy and banking|medium|Mundra Port shipped a record 6,008 cars on one ship (April 2026)
+84|Awards|hard|The Sudanese Journalists Syndicate won the 2026 UNESCO/Guillermo Cano Press Freedom Prize
+85|Awards|medium|Dr N. Rajam, Padma Vibhushan 2026, is a violinist
+86|Sports|medium|Norway topped the 2026 Winter Olympics with a record 41 medals
+87|Science and technology|medium|India's 3D-printed automatic weather stations are part of Mission Mausam
+88|Budget and schemes|medium|NIMHANS-2, announced in Budget 2026-27, is for mental health and neuroscience
+89|Defence|medium|The anti-submarine ship 'Mahe' was built at the Kochi shipyard (October 2025)
+90|Laws and governance|hard|The National Sports Board has a chairperson and two members (2026 rules)
+91|States|medium|Tamil Nadu held 'Ithu Namma Aattam', the CM Youth Festival (2026)
+92|Reports and indices|medium|Afghanistan ranked last in the Women, Peace and Security Index 2025/26
+93|Science and technology|medium|The India-AI Impact Summit 2026 was held at Bharat Mandapam, New Delhi
+94|Environment|medium|Solid waste must be separated into four streams at source (2026 rules)
+95|Budget and schemes|medium|The credit guarantee scheme ECLGS 5.0 started in May 2026
+96|Defence|medium|DRDO tested the long-range land attack cruise missile (LRLACM) in June 2026
+97|Budget and schemes|hard|The gender budget is 9.37% of the Union Budget 2026-27
+98|Appointments|hard|Anugraha Narayan Das became Controller General of Defence Accounts (May 2026)
+99|Important days|medium|Rabindranath Tagore's 165th birth anniversary was marked on 7 May 2026
+100|Defence|medium|DRDO and the Indian Navy tested the anti-ship missile NASM-SR (April 2026)

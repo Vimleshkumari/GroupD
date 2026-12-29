@@ -1,0 +1,101 @@
+# number | chapter | question type | difficulty | method (Maths, Reasoning) or fact (Science, GK)
+1|Force and Motion|Newton's laws|easy|A net force accelerates a body in the direction of the force (F = ma)
+2|Carbon Compounds|Properties of ethanol|easy|Ethanol mixes with water in all proportions
+3|Work and Energy|Work-energy theorem|easy|Net work done = change in kinetic energy
+4|Metals and Non-metals|Ores and reactivity series|medium|Metals in the middle of the reactivity series occur mainly as sulphides, oxides or carbonates
+5|Force and Motion|Motion graphs|easy|A position-time graph parallel to the time axis means the object is at rest
+6|Light|Refractive index|easy|Refractive index = speed of light in air ÷ speed in the medium
+7|Control and Coordination|Neuron structure|easy|Dendrites receive impulses from other neurons
+8|Life Processes|Signs of life|medium|A dormant seed is alive if it shows internal metabolic activity
+9|Matter and Solutions|Concentration of solutions|easy|Mass % = mass of solute ÷ mass of solution × 100
+10|Atoms and Molecules|Isotopes|easy|Isotopes have the same chemical properties
+11|Sound|Uses of ultrasound|easy|Ultrasound cleans delicate parts without physical damage
+12|Acids, Bases and Salts|Neutralisation|easy|Acid + base → salt + water
+13|Chemical Reactions|Types of reactions|medium|Decomposition: one compound breaks down using heat, light or electricity
+14|Electricity|Heating effect of current|easy|Heating elements use alloys: high resistivity and slow to oxidise when hot
+15|Tissues|Plant tissues|easy|Parenchyma cells are loosely packed with intercellular spaces
+16|Light|Scattering of light|easy|The sky is blue because shorter (blue) wavelengths scatter more
+17|Electricity|Electric power|easy|Current = power ÷ voltage
+18|Our Environment|Food chain|easy|Every food chain starts with producers
+19|Our Environment|Climate and oceans|medium|Warmer oceans absorb less CO₂, which stresses marine life
+20|Light|Electromagnetic spectrum|easy|Ultraviolet light kills germs in water purifiers
+21|Our Environment|Biological magnification|easy|Non-biodegradable substances build up because they stay in living bodies
+22|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in the formula
+23|Life Processes|Respiration|easy|Respiration releases energy by breaking down glucose
+24|Work and Energy|Kinetic and potential energy|easy|Kinetic energy is the energy a body has because of its motion
+25|Carbon Compounds|Properties of ethanol|easy|Ethanol is used in medicines because it is a good solvent
+26|Profit and Loss|Successive discount|hard|SP = MP × (1 − d₁) × (1 − d₂); then CP = SP ÷ (1 + profit)
+27|Simple and Compound Interest|Half-yearly compounding|medium|Halve the rate and double the time: A = P(1 + r/200)²ᵗ
+28|Time and Work|Pipes and cisterns: leak|easy|Leak rate = filling rate alone − filling rate with the leak
+29|Percentage|Percentage of a total|easy|Part ÷ whole × 100
+30|Mensuration|Area of a sector|medium|Sector area = θ/360 × πr²
+31|T1|medium
+32|Percentage|Successive change|easy|Multiply the factors: (1 + a/100)(1 − b/100)
+33|Percentage|Depreciation|easy|Value = P(1 − r/100)ⁿ
+34|Profit and Loss|Change in selling price|easy|Extra profit % × CP = increase in SP
+35|Data Interpretation|Pie chart|easy|Add the percentages, then take that % of the total
+36|Mensuration|Surface area of a cube|easy|Total surface area of a cube = 6a²
+37|Mensuration|Rise in water level|medium|Rise = volume of solid ÷ base area of vessel
+38|Statistics|Mean, median and mode|medium|Mode = 3 × median − 2 × mean
+39|Number System|Simplification (BODMAS)|medium|Order: brackets, of, ÷ and ×, + and −
+40|Ratio and Proportion|Fourth proportional|easy|a : b = c : d, so d = bc ÷ a
+41|LCM and HCF|Events repeating together|easy|Time until together again = LCM of the intervals
+42|Ratio and Proportion|Mixture price|easy|Average price = total cost ÷ total quantity
+43|Mensuration|Melting and recasting|medium|Volumes are equal: πr²h = 4/3 πR³
+44|Statistics|Median of grouped data|medium|Median = l + ((n/2 − cf) ÷ f) × h
+45|T1|medium
+46|Speed, Time and Distance|Average speed|medium|Average speed = total distance ÷ total time, stops included
+47|Simple and Compound Interest|Half-yearly compounding|medium|Halve the rate and double the time: A = P(1 + r/200)²ᵗ
+48|Ratio and Proportion|Mean proportional|easy|Mean proportional of a and b = √(ab)
+49|Speed, Time and Distance|Same distance, new speed|easy|Speed₁ × time₁ = speed₂ × time₂
+50|Number System|Powers and indices|medium|Write both sides with the same base, then compare the powers
+51|Analogy|Number analogy|easy|Find the rule (× and +) in the given pairs, then apply it
+52|Seating and Arrangement|Row arrangement|medium|Fix the definite clues first, then fill the gaps
+53|Seating and Arrangement|Boxes in a stack|medium|Fix the definite clues first, then fill the gaps
+54|Alphabet and Word Test|Replace vowels and consonants|easy|Shift vowels and consonants as told, then count
+55|Alphabet and Word Test|Letters in alphabetical order|easy|Write the sorted word below the original and compare positions
+56|LB|easy
+57|Analogy|Letter-group analogy|medium|Compare letter positions (A = 1 … Z = 26)
+58|Series|Number series|medium|Find the pattern in the differences
+59|OD|medium
+60|Seating and Arrangement|Row arrangement|medium|Fix the definite clues first, then fill the gaps
+61|Analogy|Letter-group analogy|medium|Compare letter positions (A = 1 … Z = 26)
+62|Syllogism|Two statements, two conclusions|easy|Draw a Venn diagram of the statements, then test each conclusion
+63|OD|medium
+64|Coding and Decoding|Common letters in two codes|easy|Cancel the letters and digits common to both codes
+65|Seating and Arrangement|Floors of a building|medium|Fix the definite clues first, then fill the gaps
+66|Blood Relations|Family statements|easy|Draw a family tree
+67|Analogy|Number analogy|easy|Find the rule (× and +) in the given pairs, then apply it
+68|Syllogism|Two statements, two conclusions|easy|Draw a Venn diagram of the statements, then test each conclusion
+69|Seating and Arrangement|Boxes in a stack|medium|Fix the definite clues first, then fill the gaps
+70|Alphabet and Word Test|Change the digits of a number|easy|Apply the change to each digit, then read off the answer
+71|Series|Letter series|easy|Find the shift of each letter separately
+72|Alphabet and Word Test|Replace vowels and consonants|easy|Shift vowels and consonants as told, then count
+73|Direction Sense|Shortest distance|easy|Draw the path, then compare horizontal and vertical totals
+74|Alphabet and Word Test|Replace vowels and consonants|easy|Shift vowels and consonants as told, then count
+75|Alphabet and Word Test|Count in a letter or symbol series|easy|Check the neighbours of each item, left to right
+76|Alphabet and Word Test|Count in a letter or symbol series|easy|Check the neighbours of each item, left to right
+77|Blood Relations|Coded relations|medium|Decode each symbol, then draw a family tree
+78|Alphabet and Word Test|Count in a letter or symbol series|easy|Check the neighbours of each item, left to right
+79|Mathematical Operations|Interchanged signs|easy|Swap the signs, then use BODMAS
+80|Mathematical Operations|Interchanged signs|easy|Swap the signs, then use BODMAS
+81|Current Affairs|Economy and banking|hard|The 60th RBI Monetary Policy Committee meeting was held on 6-8 April 2026
+82|Current Affairs|Reports and indices|medium|NITI Aayog published the 'Ease of Doing Research and Development' report (April 2026)
+83|Current Affairs|Science and technology|medium|C-DOT developed the SACHET integrated alert system
+84|Current Affairs|International events|easy|Iran closed the Strait of Hormuz (March 2026)
+85|Current Affairs|International agreements|easy|India signed a free trade agreement with the European Union (January 2026)
+86|Current Affairs|Sports|medium|The 2026 Ballon d'Or ceremony is set for London
+87|Current Affairs|States|medium|Madhya Pradesh held the 'Aaroh 2026' summer sports camp
+88|Current Affairs|Politics and elections|medium|Tamilaga Vettri Kazhagam became the largest party in the 2026 Tamil Nadu election
+89|Current Affairs|States|hard|Strong winds and heavy rain hit 26 districts of Uttar Pradesh (May 2026)
+90|Current Affairs|International events|medium|PM Modi met the President of France in Mumbai (February 2026)
+91|Current Affairs|Sports|medium|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+92|Current Affairs|Environment|medium|The Commission for Air Quality Management lifted GRAP stage 1 in NCR (March 2026)
+93|Current Affairs|Science and technology|medium|CMS-03 is India's heaviest communication satellite launched by ISRO (November 2025)
+94|Current Affairs|Sports|medium|Murali Sreeshankar won the long jump with 8.15 m, Indian Athletics Series 2026
+95|Current Affairs|Awards|medium|Homebound was shortlisted for Best International Feature at the 98th Academy Awards
+96|Current Affairs|International events|medium|CBI exposed a 'cyber slavery' trafficking network centred on Southeast Asia (2026)
+97|Current Affairs|Economy and banking|easy|The RBI kept the repo rate at 5.25% (April 2026)
+98|Current Affairs|Defence|medium|TARA is India's own glide weapon system, tested by DRDO and the IAF (May 2026)
+99|Current Affairs|Economy and banking|hard|India's extreme poverty rate for 2022-23 was estimated at 5.3% (Economic Survey 2025-26)
+100|Current Affairs|Awards|medium|Dr N. Rajam, Padma Vibhushan 2026, is a violinist

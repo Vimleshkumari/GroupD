@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Carbon Compounds|Allotropes of carbon|easy|Diamond has a tetrahedral structure
+2|Carbon Compounds|Ethanoic acid|easy|Vinegar is 5-8% acetic acid in water and is used to preserve pickles
+3|Life Processes|Heart and blood|medium|Arteries have thick walls, veins have a large lumen, and capillaries are the smallest vessels
+4|Light|Dispersion|easy|A prism splits white light into seven colours
+5|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv²
+6|Atoms and Molecules|Molecules and compounds|easy|A compound has different elements combined in a fixed ratio
+7|Acids, Bases and Salts|Neutralisation|easy|H⁺ from the acid and OH⁻ from the base form water
+8|Our Environment|Waste|easy|Non-biodegradable waste collects and causes pollution
+9|Metals and Non-metals|Properties of metals|medium|Wrought iron is the purest form of iron
+10|Diversity of Living Organisms|Animal groups|hard|Cnidarians have tentacles and tissues; sponges have pores and no tissues
+11|Force and Motion|Circular motion|easy|Uniform circular motion: constant speed, but the direction of velocity keeps changing
+12|Light|Eye defects|easy|Presbyopia: the eye lens loses flexibility and near objects look blurred
+13|Life Processes|Respiration|easy|Aerobic respiration needs oxygen
+14|Atoms and Molecules|Mass ratio in compounds|medium|Mass ratios: H₂O 1 : 8, CO₂ 3 : 8, NH₃ 14 : 3, SO₂ 1 : 1
+15|Electricity|Conductors and circuits|medium|A fuse cartridge safely holds the melted fuse wire
+16|Diversity of Living Organisms|Plant groups|medium|Needle-like leaves help gymnosperms survive drought
+17|Light|Refractive index|easy|Refractive index = speed of light in air ÷ speed in the medium
+18|Electricity|Conductors and circuits|easy|A dot where wires cross in a circuit diagram means a wire joint
+19|Matter and Solutions|Concentration of solutions|easy|Mass % = mass of solute ÷ mass of solution × 100
+20|Life Processes|Photosynthesis|easy|Plants make their own food by photosynthesis, so they need no stomach
+21|Work and Energy|Work-energy theorem|easy|Net work done = change in kinetic energy
+22|Chemical Reactions|Rancidity|easy|Airtight containers slow down rancidity
+23|Tissues|Plant tissues|easy|Xylem carries water; phloem carries food
+24|Life Processes|Heart and blood|easy|Haemoglobin carries oxygen in human blood
+25|Force and Motion|Speed and acceleration|easy|Acceleration is the rate of change of velocity
+26|PL7|medium
+27|N2|medium
+28|AG|easy
+29|S4|medium
+30|SP5|medium
+31|I3|medium
+32|RP7|easy
+33|S3|medium
+34|N1|medium
+35|W2|easy
+36|P1|easy
+37|P7|medium
+38|SP1|easy
+39|D1|easy
+40|I4|medium
+41|N2|easy
+42|ME7|easy
+43|T2|medium
+44|T2|easy
+45|P5|medium
+46|G2|easy
+47|PL2|medium
+48|RP1|easy
+49|ME3|medium
+50|I2|easy
+51|LN|easy
+52|LS|easy
+53|BR|easy
+54|MO|easy
+55|VC|easy
+56|SU|medium
+57|SU|medium
+58|OD|medium
+59|RK|easy
+60|MS|easy
+61|NA|easy
+62|OD|medium
+63|TN|easy
+64|CW|easy
+65|CS|easy
+66|LA|easy
+67|RW|medium
+68|RS|easy
+69|DN|easy
+70|CS|easy
+71|BC|medium
+72|BX|medium
+73|CT|medium
+74|TN|easy
+75|AO|medium
+76|LA|medium
+77|NP|medium
+78|NS|medium
+79|FL|medium
+80|SY|easy
+81|Science and technology|medium|The SACHET alert system is for disaster management and emergency warnings
+82|Sports|hard|Garrett Kaalund set the collegiate 200 m indoor record of 19.95 s (2026)
+83|Reports and indices|medium|India ranked 91st in the Corruption Perceptions Index 2025
+84|Awards|hard|Jinder won the Sahitya Akademi Award 2025 for 'Safety Kit'
+85|Science and technology|medium|'Birsa 101' is India's first CRISPR gene therapy for sickle cell disease
+86|International agreements|medium|Nepal signed an environment and biodiversity agreement with India (February 2026)
+87|Laws and governance|easy|NDMA leads India's disaster response planning
+88|Sports|medium|Navneet Kaur was Hockey India's Women's Player of the Year (March 2026)
+89|Economy and banking|medium|The fiscal deficit target for 2026-27 is 4.3% of GDP
+90|International events|medium|Cameroon hosted the WTO's 14th Ministerial Conference, MC14 (March 2026)
+91|Reports and indices|hard|India had 27 top-50 entries in the QS subject rankings 2026
+92|Laws and governance|hard|The Corporate Laws (Amendment) Bill 2026 was sent to a joint committee
+93|Art and culture|medium|The Tribes Art Fest was held in New Delhi (March 2026)
+94|Sports|medium|India's women archers beat China for World Cup gold in Shanghai (May 2026)
+95|Science and technology|medium|RAMBHA-LP on Chandrayaan-3 studied the Moon's plasma
+96|Budget and schemes|medium|One Stop Centres for women are paid for by the Nirbhaya Fund
+97|Budget and schemes|medium|The AJAY app tracks SC welfare schemes (May 2026)
+98|Sports|medium|The Dakar Rally 2026 was held in Saudi Arabia
+99|Politics and elections|medium|Tamilaga Vettri Kazhagam became the largest party in the 2026 Tamil Nadu election
+100|International agreements|hard|A UN event in Abu Dhabi promoted signing the Convention against Cybercrime (April 2026)

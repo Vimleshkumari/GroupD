@@ -24,3 +24,28 @@ current official RRB notification.
 1. Open a subject folder and pick a topic from its checklist.
 2. Add notes as a new file in that folder, for example `maths/percentage.md`.
 3. Change `- [ ]` to `- [x]` when a topic is finished.
+
+## The app
+
+A small offline-ready web app (PWA) with no build step. To run it on this computer:
+
+```
+npx http-server -p 8000 -c-1
+```
+
+Then open <http://localhost:8000>.
+
+## Adding papers
+
+Needs Node.js, `pdftotext` (included with Git for Windows) and Google Chrome.
+Put the PDFs in `pdf/`, run `npm install` once inside `tools/`, then from `tools/`:
+
+1. `node extract.mjs ../pdf/<paper>.pdf` reads the questions and marked answers.
+2. `node crop.mjs <paper id>` saves pictures of formula and chart questions.
+   Add question numbers at the end for tables, for example `node crop.mjs 2026-08-03-s1 44`.
+3. Write `labels/<paper id>.txt`, one line per question. Maths and Reasoning lines use the
+   codes in `labels/types.list`, so the same method always has the same name.
+   List reworded repeats in `labels/same.list`.
+   Write one pen-free hint for every Maths question in `labels/tricks.list`. Check the answer while
+   writing it: if the tick in the PDF is wrong, add the question to `labels/corrections.list`.
+4. `node build.mjs` updates `data/questions.json`.

@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Force and Motion|Distance and displacement|easy|Displacement needs both magnitude and direction
+2|Sound|Nature of sound|easy|Sound needs a medium whose particles carry the vibrations
+3|Carbon Compounds|Combustion|medium|Unsaturated hydrocarbons burn with a yellow, sooty flame
+4|Control and Coordination|Neuron structure|easy|The axon carries impulses away from the cell body
+5|Our Environment|Ozone layer|easy|Chlorofluorocarbons (CFCs) damage the ozone layer
+6|Control and Coordination|Nervous system|medium|The vertebral column protects the spinal cord
+7|Light|Dispersion|easy|A second inverted prism recombines the colours into white light
+8|Life Processes|Heart and blood|medium|Low haemoglobin reduces the oxygen carried by blood
+9|Magnetism|Electromagnetic induction|medium|A conductor moving across a magnetic field gets an induced voltage
+10|Metals and Non-metals|Ions|easy|Non-metals gain electrons and form anions
+11|Work and Energy|Work done|medium|Work needs a force and a displacement; stored energy is not a condition
+12|Chemical Reactions|Types of reactions|medium|Double displacement: two salt solutions exchange ions and may form a precipitate
+13|Light|Lens calculations|medium|Lens formula: 1/v − 1/u = 1/f; magnification = v/u
+14|Our Environment|Food chain|easy|Food webs are more stable because they offer several food options
+15|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal carbonate → salt + water + CO₂
+16|Atoms and Molecules|Models of the atom|easy|Rutherford: the nucleus is small, dense and positively charged
+17|Magnetism|Electric motor|easy|An electric motor changes electrical energy into mechanical energy
+18|Life Processes|Heart and blood|easy|Platelets help blood clot; white blood cells fight infection
+19|Life Processes|Heart and blood|easy|Valves stop blood flowing backwards in the heart
+20|Work and Energy|Kinetic and potential energy|easy|Gravitational potential energy = mgh
+21|Matter and Solutions|Mixtures|easy|Sand in water is a suspension
+22|Carbon Compounds|Combustion|medium|One mole of ethanol gives two moles of CO₂ when fully burnt
+23|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and act on different bodies
+24|Our Environment|Climate and oceans|easy|More CO₂ makes sea water acidic
+25|Metals and Non-metals|Corrosion|easy|Galvanisation protects iron with a coating of zinc
+26|P6|medium
+27|RP3|easy
+28|G1|easy
+29|N3|easy
+30|S1|easy
+31|D1|hard
+32|SP4|medium
+33|S6|medium
+34|PL7|medium
+35|ME10|easy
+36|I6|easy
+37|I5|hard
+38|SP2|easy
+39|S6|easy
+40|L2|easy
+41|I2|easy
+42|ME6|medium
+43|T1|hard
+44|RP4|easy
+45|A2|medium
+46|T3|hard
+47|W3|medium
+48|L2|easy
+49|PL2|medium
+50|P2|easy
+51|BC|medium
+52|SU|medium
+53|VC|easy
+54|MS|easy
+55|OD|medium
+56|WD|medium
+57|LA|medium
+58|NS|medium
+59|OD|medium
+60|BX|medium
+61|VC|easy
+62|AO|easy
+63|CS|easy
+64|CL|easy
+65|NA|easy
+66|VC|easy
+67|CT|medium
+68|WD|medium
+69|DN|easy
+70|LS|easy
+71|CS|easy
+72|DS|easy
+73|CW|easy
+74|NP|easy
+75|BC|medium
+76|LA|medium
+77|CS|easy
+78|CT|hard
+79|MS|easy
+80|LA|easy
+81|Defence|medium|VSHORADS was tested at the Integrated Test Range, Chandipur (February 2026)
+82|Budget and schemes|easy|PM Surya Ghar supports SDG 7, affordable and clean energy
+83|Sports|medium|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+84|States|easy|Telangana marked its 12th formation day on 2 June 2026
+85|Defence|medium|Military exercise PRAGATI 2026 was held in Meghalaya (May 2026)
+86|Laws and governance|hard|Sports bodies must update their by-laws within six months (National Sports Governance rules)
+87|Science and technology|medium|The Antariksh Venture Capital Fund supports space start-ups (April 2026)
+88|Awards|medium|Sweden gave PM Modi the Royal Order of the Polar Star (May 2026)
+89|Budget and schemes|medium|PMEGP is the MSME Ministry's employment generation scheme
+90|Defence|medium|Rajnath Singh opened a private defence manufacturing complex in Shirdi (May 2026)
+91|Books and authors|medium|Rajnath Singh released a commemorative book on Operation Sindoor (May 2026)
+92|Science and technology|medium|GSLV-F16 launched the NISAR satellite (2025)
+93|Laws and governance|easy|The Registrar General and Census Commissioner conducts the Census 2027
+94|Environment|medium|Shekha Jheel bird sanctuary in Uttar Pradesh became a Ramsar site (April 2026)
+95|Budget and schemes|hard|Biopharma SHAKTI: Strategy for Healthcare Advancement through Knowledge, Technology and Innovation
+96|Sports|medium|Sumit Antil won javelin gold at the World Para Athletics Grand Prix 2026, New Delhi
+97|Reports and indices|easy|Norway ranked first in the World Press Freedom Index 2026
+98|States|medium|South Coast Railway is India's 18th railway zone (June 2026)
+99|Budget and schemes|medium|The Khelo India Mission got ₹924.35 crore in Budget 2026-27
+100|Budget and schemes|medium|The government launched Bharat-VISTAAR in February 2026

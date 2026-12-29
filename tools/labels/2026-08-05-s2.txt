@@ -1,0 +1,101 @@
+# number | type code | difficulty      or  number | news topic | difficulty | fact      or  number | chapter | type | difficulty | fact
+1|Life Processes|Heart and blood|easy|The right ventricle pumps blood to the lungs
+2|Matter and Solutions|Mixtures|easy|Particles in a suspension are larger than those in a solution
+3|Acids, Bases and Salts|Indicators|easy|Phenolphthalein turns from colourless to pink in a base
+4|Diversity of Living Organisms|Adaptations|medium|Tree-living mammals have claws suited to climbing
+5|Natural Resources|Oxygen cycle|easy|Photosynthesis releases oxygen; breathing, burning and rusting use it
+6|Carbon Compounds|Allotropes of carbon|easy|Diamond does not conduct electricity because it has no free electrons
+7|Light|Dispersion|medium|In a prism, violet light bends the most and red the least
+8|Force and Motion|Speed and acceleration|easy|Acceleration = change in velocity ÷ time
+9|Work and Energy|Power|easy|Power = work ÷ time
+10|Control and Coordination|Brain|medium|The forebrain receives sensory impulses
+11|Light|Images by lenses and mirrors|medium|Convex lens: the image grows as the object moves from infinity towards F
+12|Carbon Compounds|Homologous series|medium|Members of a homologous series share a general formula and differ by –CH₂–
+13|Metals and Non-metals|Reactions of metals|medium|Magnesium reacts with hot water to give magnesium hydroxide and hydrogen
+14|Atoms and Molecules|Chemical formulas|easy|Potassium chloride is KCl: one potassium to one chlorine
+15|Force and Motion|Units|easy|The SI unit of velocity is metre per second (m/s)
+16|Magnetism|Electromagnetic induction|medium|Moving a loop quickly in a strong magnetic field gives the most induced current
+17|Tissues|Plant tissues|easy|Meristematic tissue is the dividing tissue that makes plants grow
+18|Atoms and Molecules|Isotopes|easy|Average atomic mass of chlorine is 35.5 u (isotopes 35 and 37)
+19|Work and Energy|Power|easy|Power = work ÷ time
+20|Light|Scattering of light|medium|The sky is blue because shorter (blue) wavelengths scatter more
+21|Our Environment|Ozone layer|easy|CFCs were widely used in refrigerators
+22|Chemical Reactions|Oxidation and reduction|medium|MnO₂ loses oxygen and is reduced when it reacts with HCl
+23|Our Environment|Biological magnification|easy|Harmful chemicals reach the highest level at the top of the food chain
+24|Tissues|Plant tissues|easy|Sclerenchyma has dead, thick-walled cells that give strength
+25|Magnetism|Electromagnetic induction|hard|Fleming's right-hand rule gives the direction of induced current
+26|N1|medium
+27|PL4|easy
+28|I2|easy
+29|RP6|easy
+30|D3|easy
+31|I4|medium
+32|ME7|easy
+33|PL3|easy
+34|P1|easy
+35|L1|easy
+36|N1|medium
+37|S4|medium
+38|ME5|hard
+39|W2|easy
+40|PL2|medium
+41|SP3|hard
+42|AG|easy
+43|S1|easy
+44|T3|hard
+45|I5|hard
+46|SP6|medium
+47|T3|hard
+48|RP1|easy
+49|G3|medium
+50|S6|easy
+51|LA|medium
+52|LA|medium
+53|CS|easy
+54|DS|easy
+55|RS|easy
+56|MO|easy
+57|FL|medium
+58|CT|medium
+59|NP|easy
+60|VC|easy
+61|RK|easy
+62|NS|medium
+63|DS|easy
+64|LS|easy
+65|BR|easy
+66|NP|medium
+67|MO|easy
+68|MS|easy
+69|LA|medium
+70|DS|easy
+71|FL|medium
+72|SY|easy
+73|CS|easy
+74|OD|medium
+75|CT|hard
+76|BC|medium
+77|TN|easy
+78|VC|easy
+79|TN|easy
+80|OD|medium
+81|International events|medium|India was partner country at Gulfood 2026 in Dubai
+82|Laws and governance|medium|The Supreme Court linked trauma care to the right to life, Article 21
+83|Sports|medium|Aryna Sabalenka won Laureus World Sportswoman of the Year 2026
+84|Reports and indices|hard|India ranked 16th in the Responsible Nations Index 2026
+85|Defence|medium|Exercise EKUVERIN is held between India and the Maldives
+86|States|medium|'Nirbhaya Nisha' is a Kerala Police project for safe night travel (March 2026)
+87|Budget and schemes|hard|A ₹500 crore national project strengthens disaster risk reduction in panchayats
+88|Defence|easy|The Ministry of Defence released the draft Defence Acquisition Procedure 2026
+89|Reports and indices|medium|India ranked third in Stanford's Global AI Vibrancy Tool 2025
+90|Defence|medium|DRDO tested Solid Fuel Ducted Ramjet technology at Chandipur (February 2026)
+91|International events|medium|Donald Trump chairs the 'Board of Peace' set up in January 2026
+92|Budget and schemes|hard|The UMEED portal added survey and Waqf property lease modules (January 2026)
+93|Sports|medium|Paris Saint-Germain was Laureus World Team of the Year 2026
+94|Awards|medium|Actor Dharmendra received the Padma Vibhushan 2026 after his death
+95|Sports|medium|Gurindervir Singh won 60 m gold at the National Indoor Athletics Championships 2026
+96|Economy and banking|hard|Private final consumption expenditure grew 7.0% in 2025-26
+97|Sports|medium|IIT Madras introduced Omegaball, football with three teams, in India (April 2026)
+98|Important days|hard|National Science Day 2026 theme: Women in Science: Catalysing Viksit Bharat
+99|Science and technology|medium|AIIMS Jammu is the first AIIMS with a Gen Z Post Office (2026)
+100|Environment|medium|Kumbhalgarh Wildlife Sanctuary was declared an Eco-Sensitive Zone (2026)
