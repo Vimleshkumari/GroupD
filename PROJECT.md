@@ -14,16 +14,16 @@ Reading 100 PDFs one by one does not show what matters most. This app answers:
 
 ## What it is
 
-An offline web app (PWA) that can be installed on a phone. Questions are in Hindi; buttons and labels are in simple English.
+An offline web app (PWA) that can be installed on a phone. Questions are in Hindi; a हिंदी/English switch at the top changes the titles, buttons and messages. Methods, facts and tricks are in English only.
 
 | Screen | What it does |
 |---|---|
-| Home | Progress, accuracy and the top chapters to study first |
-| Topics | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
+| Home | How many questions are done, and a priority tree: subject → chapter → question type, each with Priority A, B or C |
+| Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
 | Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
-| Mistakes | Questions answered wrongly in practice. One leaves the list when answered correctly |
+| Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
 
-Every question shows its difficulty, the papers it was asked in, its answer, and the method or fact behind it.
+Every question shows how many times it came and in which papers, the similar questions of its type, its difficulty, its answer, and the method or fact behind it.
 Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, testing the options, and so on.
 
 ### Where it stands
@@ -43,11 +43,15 @@ Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, test
 | Scripts read the PDFs, not Claude | Claude only writes the labels, which saves a lot of tokens |
 | Labels use short codes from `types.list` | The same method always has the same name, so counts are correct. It also saves tokens |
 | The Repeated tab shows full questions | Asked for by the owner, instead of only topic names |
+| Labels stay in English, Hindi titles come from `hindi.list` | Links and counts do not change when a title is reworded |
+| Only the owner marks a question Done or Revisit; practice never changes the mark. No mark means Pending | A lucky guess should not count as done |
+| Both languages of a label are written together, `L('English', 'Hindi')` in `app.js` | A label cannot be missing in one language |
 | Quick trick is separate from "Show answer" | You can take a hint and still try the question |
 | PDFs are not in git, and the repository is private | The papers and pictures are Adda247's content |
 
 **Priority A, B, C:** a chapter's score is the papers it appears in × the sum of (times asked × ease) for its questions.
 Ease is 1 for easy, 0.7 for medium and 0.4 for hard. Chapters covering the first 50% of a subject's score are A, up to 80% are B, the rest are C.
+Question types follow the same rule inside their chapter. Equal scores get the same priority.
 With fewer than 20 papers the app warns that counts and priorities are not reliable yet.
 
 ## How it works
@@ -72,6 +76,7 @@ A paper id looks like `2026-08-03-s1` (date and shift). A question id adds the n
 | `tools/labels/<paper id>.txt` | One label per question |
 | `tools/labels/types.list` | Codes for Maths and Reasoning: chapter, type and method |
 | `tools/labels/same.list` | The same question asked in different words |
+| `tools/labels/hindi.list` | Hindi title of every subject, chapter and type |
 | `tools/labels/tricks.list` | Quick tricks for Maths |
 | `tools/labels/corrections.list` | Answers that are wrong in the PDF |
 | `maths/`, `reasoning/`, `general-science/`, `general-awareness/` | Syllabus checklists |

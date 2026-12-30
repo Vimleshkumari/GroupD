@@ -48,6 +48,7 @@ Put the PDFs in `pdf/`, run `npm install` once inside `tools/`, then from `tools
 3. Write `labels/<paper id>.txt`, one line per question. Maths and Reasoning lines use the
    codes in `labels/types.list`, so the same method always has the same name.
    List reworded repeats in `labels/same.list`.
+   Give every new subject, chapter or type a Hindi title in `labels/hindi.list`.
    Write one pen-free hint for every Maths question in `labels/tricks.list`. Check the answer while
    writing it: if the tick in the PDF is wrong, add the question to `labels/corrections.list`.
 4. `node build.mjs` updates `data/questions.json`.

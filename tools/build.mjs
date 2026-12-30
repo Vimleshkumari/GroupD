@@ -17,6 +17,8 @@ const sameAs = new Map(readRows('labels/same.list').flatMap(([line]) => { const 
 const tricks = new Map(readRows('labels/tricks.list'));
 const corrections = new Map(readRows('labels/corrections.list').map(([id, letter, note]) => [id, { answer: 'ABCD'.indexOf(letter), note }]));
 
+const names = Object.fromEntries(readRows('labels/hindi.list')); // Hindi titles, shown instead of the English names
+
 // A label is one of: type code|difficulty, news topic|difficulty|fact, or chapter|type|difficulty|method or fact.
 function expand([a, b, c, d]) {
   if (d !== undefined) return [a, b, c, d];
@@ -61,8 +63,9 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
 for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) problems.push(`same.list: ${id} not found`);
 for (const id of [...tricks.keys(), ...corrections.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list or corrections.list: ${id} not found`);
 for (const [id, { answer, note }] of corrections) if (answer < 0 || !note) problems.push(`corrections.list: ${id} incomplete`);
+for (const name of new Set([...byKey.values()].flatMap(q => [q.subject, q.chapter, q.type]))) if (name && !names[name]) problems.push(`hindi.list: no Hindi title for "${name}"`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const questions = [...byKey.values()];
 const lines = list => list.map(x => '    ' + JSON.stringify(x)).join(',\n');
-fs.writeFileSync('../data/questions.json', `{\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
+fs.writeFileSync('../data/questions.json', `{\n  "names": ${JSON.stringify(names)},\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
 console.log(`${papers.length} paper(s), ${questions.length} questions, ${questions.filter(q => q.image).length} with pictures`);
