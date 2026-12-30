@@ -28,10 +28,11 @@ Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, test
 
 ### Where it stands
 
-- 8 papers done: 3 August 2026 (shifts 1, 2, 3), 4 August 2026 (shifts 1, 2, 3), 5 August 2026 (shifts 1, 2).
-- 800 questions asked, 789 after joining repeats: Reasoning 240, Maths 198, General Science 198, General Awareness 153.
-- 70 questions use a picture, because they contain a formula, chart or table.
-- All 198 Maths questions have a quick trick, and all their answers were worked out by hand.
+- 44 papers done, 3 to 25 August 2026. The file names in `tools/labels/` show which ones.
+- 4,400 questions asked, 4,264 after joining repeats: Reasoning 1,315, Maths 1,096, General Science 1,073, General Awareness 780.
+- 396 questions use a picture, because they contain a formula, chart or table.
+- Every Maths question has a quick trick, and every Maths answer was worked out.
+- 11 August shift 1 is not included: that PDF is in Marathi. Get the Hindi version.
 
 ## Decisions, and the reasons
 
@@ -109,7 +110,7 @@ That is enough to use the app or change how it looks. **To add papers or run `bu
    node build.mjs
    ```
 
-   It should print `8 paper(s), 789 questions, 70 with pictures`. The pictures are already in git, so `crop.mjs` is not needed for these 8 papers.
+   It should print `44 paper(s), 4264 questions, 396 with pictures`. The pictures are already in git, so `crop.mjs` is not needed for these 44 papers. Remove the Marathi paper (11 August shift 1) from `pdf/` first.
 
 Run `git pull` before starting work and `git push` after it, so the two computers do not get different versions.
 
@@ -119,7 +120,8 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 - The PDF name must contain the date and shift, like `03-08-2026-S1`. The tools are made for Adda247's Hindi papers, where a tick icon marks the answer. Other layouts will need changes in `extract.mjs`.
 - `extract.mjs` prints or flags questions that need a picture. Tables must be named by hand when running `crop.mjs`.
-- Look at every new picture. It must be complete and must not show the answer.
+- Look at every new picture. It must be complete and must not show the answer, also not by colour: in two pictures only the right option was coloured, so they were saved in grey.
+- Some questions have no text at all, only a picture. Read the picture before labelling them, or they get a wrong label or are joined as repeats of each other.
 - A label line starts with the question number, then has one of these forms:
 
   ```
@@ -133,14 +135,15 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 ## Known problems
 
-- **Two PDF answers are wrong** and are corrected in the app with a note: 3 August shift 3 Q.38 (D, not C) and 5 August shift 2 Q.47 (D, not A).
+- **Three PDF answers are wrong** and are corrected in the app with a note: 3 August shift 3 Q.38 (D, not C), 5 August shift 2 Q.47 (D, not A) and 12 August shift 2 Q.88 (A, not B).
+- **Two questions cannot be solved**, because their text is damaged in the PDF: 11 August shift 2 Q.58 and 12 August shift 3 Q.31. Other misprints are noted in `corrections.list`, and the note shows with the answer.
 - **Only Maths answers were worked out.** Reasoning, Science and General Awareness answers are the PDF's ticks, so a few could be wrong.
-- **All 8 papers are from one exam cycle**, within three days. Year-by-year trends need older papers.
+- **All 44 papers are from one exam cycle**, within one month. Year-by-year trends need older papers.
 - Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `extract.mjs`; add new ones there.
 - Python and the GitHub command-line tool were not installed on the first computer, so nothing here depends on them.
 
 ## Next steps
 
 1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
-2. Add more papers, with older years included. Reaching 20 makes the priorities useful.
-3. Ask the owner for the exam date, to plan the order of study.
+2. Add more papers, with older years included, to see what changes from year to year.
+3. Study features the owner wants after the papers: a daily plan (needs the exam date and minutes per day), smart revision, a revision sheet, a speed check, weak topics, a progress backup, fact cards, and steps for Reasoning questions.

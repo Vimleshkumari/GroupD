@@ -34,7 +34,7 @@
 33|Percentage|Depreciation|easy|Value = P(1 − r/100)ⁿ
 34|Profit and Loss|Change in selling price|easy|Extra profit % × CP = increase in SP
 35|Data Interpretation|Pie chart|easy|Add the percentages, then take that % of the total
-36|Mensuration|Surface area of a cube|easy|Total surface area of a cube = 6a²
+36|ME11|easy
 37|Mensuration|Rise in water level|medium|Rise = volume of solid ÷ base area of vessel
 38|Statistics|Mean, median and mode|medium|Mode = 3 × median − 2 × mean
 39|Number System|Simplification (BODMAS)|medium|Order: brackets, of, ÷ and ×, + and −

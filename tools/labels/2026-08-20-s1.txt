@@ -1,0 +1,101 @@
+# 2026-08-20-s1
+1|Metals and Non-metals|Corrosion|medium|Anodising makes a thick aluminium oxide layer at the anode
+2|Carbon Compounds|Combustion|easy|Unsaturated hydrocarbons have more carbon, so they burn with a sooty flame
+3|Diversity of Living Organisms|Five kingdoms|medium|Protists differ in body structure and way of feeding
+4|Life Processes|Kidneys and excretion|easy|The ureter joins the kidney to the bladder
+5|Acids, Bases and Salts|Neutralisation|easy|Acid + base → salt + water
+6|Sound|Uses of ultrasound|easy|Human hearing range is 20 Hz to 20,000 Hz
+7|Life Processes|Respiration|easy|CO₂ is a product of aerobic respiration, not a reactant
+8|The Cell|Cell structure|medium|The endoplasmic reticulum is joined to the nuclear membrane
+9|Matter and Solutions|Colloids and suspensions|easy|Colloid particles scatter light but do not settle
+10|Light|Images by lenses and mirrors|easy|A concave lens always gives a smaller, virtual image
+11|Acids, Bases and Salts|Reactions of acids|easy|Metal + acid → salt + hydrogen
+12|Carbon Compounds|Hydrocarbons|medium|Alkanes have no double bond; substitution replaces a hydrogen atom
+13|Life Processes|Nutrition in simple organisms|easy|Paramecium moves food to its mouth with cilia
+14|Diversity of Living Organisms|Classification|medium|Same order but different family: they are the same only up to order
+15|Force and Motion|Levers|easy|Effort is the force applied by a person
+16|Atoms and Molecules|Models of the atom|easy|Rutherford: the nucleus is small, dense and positive
+17|Our Environment|Food chain|easy|Producers are not consumers
+18|Electricity|Heating effect of current|easy|Nitrogen and argon in a bulb make the filament last longer
+19|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+20|Work and Energy|Kinetic and potential energy|easy|½ × 2 × 36 = 36 J is more than ½ × 4 × 9 = 18 J
+21|Force and Motion|Units|medium|The newton is chosen so that k = 1 in F = kma
+22|Light|Eye defects|easy|Myopia: far objects look blurred; use a concave lens
+23|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+24|The Cell|Cell structure|medium|A normal cell dies by programmed cell death when it is not needed
+25|Electricity|Series and parallel|easy|In parallel one device can be removed without stopping the others
+26|AG|medium
+27|S5|easy
+28|PL2|medium
+29|S4|medium
+30|P5|easy
+31|I4|easy
+32|W3|easy
+33|I2|easy
+34|PL9|easy
+35|T3|easy
+36|RP7|easy
+37|T1|hard
+38|RP2|easy
+39|I6|medium
+40|A2|easy
+41|G2|medium
+42|SP2|easy
+43|ME7|medium
+44|SP5|hard
+45|D1|medium
+46|PL5|easy
+47|N3|easy
+48|RP4|easy
+49|ME10|easy
+50|N5|medium
+51|NS|medium
+52|WD|medium
+53|NP|medium
+54|CL|easy
+55|BX|medium
+56|MS|easy
+57|LA|medium
+58|LA|medium
+59|OD|medium
+60|WG|easy
+61|OD|medium
+62|VC|easy
+63|BR|easy
+64|SY|easy
+65|RW|medium
+66|CS|easy
+67|MO|easy
+68|CS|easy
+69|VC|easy
+70|LA|medium
+71|NA|easy
+72|SU|medium
+73|RW|medium
+74|WD|medium
+75|AO|easy
+76|MO|easy
+77|LS|easy
+78|CS|easy
+79|SY|easy
+80|BC|medium
+81|Laws and governance|medium|The Supreme Court used Article 14 in the Assam contract workers case (May 2026)
+82|International agreements|medium|India and the USA signed the Pax Silica Declaration at the India AI Impact Summit 2026
+83|Important days|easy|World Earth Day 2026 (22 April) theme: 'Our Power, Our Planet'
+84|Sports|easy|India beat England in the men's Under-19 World Cup 2026 final
+85|Defence|medium|DRDO did a long ground test of an actively cooled scramjet combustor (May 2026)
+86|Defence|medium|The Indian Air Force took part in INIOCHOS-25 in Greece
+87|Awards|medium|Parveen Shaikh won the Whitley Award 2026 for saving the Indian Skimmer
+88|Laws and governance|medium|A Governor cannot hold back State Bills for ever (Tamil Nadu case, Supreme Court)
+89|International events|easy|The India AI Impact Summit 2026 had three pillars: People, Planet and Progress
+90|Awards|hard|RPF officer Chandana Sinha won the Ati Vishisht Rail Seva Puraskar (January 2026)
+91|Sports|medium|Harare hosted the men's Under-19 World Cup final on 6 February 2026
+92|Reports and indices|medium|MoSPI released the SDG bulletin 'Planet in Focus' in March 2026
+93|Awards|hard|Robert Aramayo won the BAFTA 2026 best actor award for 'I Swear'
+94|Economy and banking|medium|RBI started the Unified Markets Interface for tokenised finance (October 2025)
+95|Science and technology|medium|JNCASR and CRISPRBITS set up a Centre of Excellence for CRISPR in Bengaluru (December 2025)
+96|Important days|medium|National Voters' Day 2026 theme: 'My India, My Vote'
+97|Laws and governance|easy|RPF rescues children under Operation Nanhe Farishte
+98|Sports|easy|Leh hosted the ice sports of the Khelo India Winter Games 2026
+99|Sports|easy|Jammu and Kashmir beat Karnataka to win its first Ranji Trophy (2025-26)
+100|Defence|medium|INS Anjadip, an anti-submarine ship, was commissioned at Chennai in February 2026

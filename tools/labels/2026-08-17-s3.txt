@@ -1,0 +1,101 @@
+# 2026-08-17-s3
+1|The Cell|Cell structure|easy|Mitochondria have their own DNA
+2|Electricity|Series and parallel|easy|In parallel every resistor gets the same voltage
+3|Carbon Compounds|Hydrocarbons|easy|Alkene + H₂ with a catalyst gives an alkane
+4|The Cell|Cell structure|hard|The Greek word leukos means white (leucoplast)
+5|Electricity|Conductors and circuits|easy|Many long and short lines are the symbol of a battery
+6|Acids, Bases and Salts|Common salts|easy|Baking soda gives CO₂ when heated and puts out fire
+7|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv² (½ × 0.5 × 64 = 16 J)
+8|Force and Motion|Speed and acceleration|easy|Speed = distance ÷ time (120 ÷ 4 = 30 m/s)
+9|Light|Lens calculations|easy|In lenses, distances are measured from the optical centre
+10|Carbon Compounds|Bonds in carbon compounds|easy|Covalent carbon compounds do not conduct electricity
+11|Force and Motion|Circular motion|easy|Uniform circular motion: constant speed on a circle
+12|Carbon Compounds|Ethanoic acid|easy|Ethanoic acid + ethanol with an acid catalyst gives an ester (esterification)
+13|Our Environment|Waste|easy|Paper is biodegradable; plastic is not
+14|Light|Electromagnetic spectrum|medium|Sunlight at a low angle is less intense, so solar panels give less in the morning
+15|Light|Images by lenses and mirrors|easy|Convex lens: object between F and 2F gives a real, enlarged image
+16|Diversity of Living Organisms|Plant groups|medium|Thallophyta have a simple body; pteridophytes have true roots, stems and leaves
+17|Atoms and Molecules|Models of the atom|easy|Raisins in Thomson's plum pudding model are the electrons
+18|Work and Energy|Conservation of energy|easy|Food stores chemical energy
+19|Matter and Solutions|Separating mixtures|easy|A separating funnel is for liquids that do not mix
+20|Our Environment|Food chain|easy|Food webs give other food choices, so the ecosystem is stable
+21|Chemical Reactions|Types of reactions|medium|HCl + NaOH is a double displacement reaction
+22|Our Environment|Biological magnification|easy|Top consumers collect the most poison
+23|Life Processes|Heart and blood|easy|Capillaries exchange gases and nutrients with tissues
+24|Light|Images by lenses and mirrors|easy|A convex mirror always gives a small, virtual image
+25|Metals and Non-metals|Reactions of metals|easy|Calcium + water gives hydrogen gas
+26|S1|easy
+27|T2|medium
+28|RP1|easy
+29|W2|easy
+30|PL4|easy
+31|I2|easy
+32|SP5|medium
+33|ME11|hard
+34|SP3|medium
+35|T2|medium
+36|W4|easy
+37|PL2|medium
+38|A2|easy
+39|P5|easy
+40|I1|easy
+41|L1|easy
+42|G6|easy
+43|I4|easy
+44|N3|easy
+45|RP5|easy
+46|S1|easy
+47|S5|easy
+48|ME1|easy
+49|D3|easy
+50|P1|easy
+51|WG|easy
+52|RS|easy
+53|OD|medium
+54|CT|medium
+55|LA|medium
+56|BR|easy
+57|RS|easy
+58|NP|medium
+59|CS|easy
+60|FL|medium
+61|NA|easy
+62|MS|easy
+63|RK|easy
+64|AO|easy
+65|VC|easy
+66|SU|medium
+67|SY|easy
+68|LA|medium
+69|RK|easy
+70|OD|medium
+71|VC|easy
+72|MO|easy
+73|LA|medium
+74|MO|easy
+75|CW|easy
+76|BC|medium
+77|CT|medium
+78|NS|medium
+79|LS|easy
+80|CL|easy
+81|Sports|hard|Amar Singh Devanda won gold at the 24-Hour Asia and Oceania ultra running championship in Japan (May 2026)
+82|Science and technology|medium|IIT Bombay developed India's first quantum diamond microscope (November 2025)
+83|Sports|hard|Kuldeep Kumar set the 5.41 m pole vault national record at Bhubaneswar
+84|Sports|hard|The first FIFA Women's Champions Cup winner gets $2.3 million (2026)
+85|Awards|medium|'Homebound' by Neeraj Ghaywan won best film at the 8th Critics' Choice Awards 2026
+86|Environment|medium|India's 2035 climate target: cut emission intensity of GDP by 47% from the 2005 level
+87|Defence|hard|DRDO and the Navy tested the air-droppable container ADC-150 (2026)
+88|Politics and elections|medium|Anutin Charnvirakul is the Prime Minister of Thailand
+89|Science and technology|hard|The India Semiconductor Mission launched the Investors Support portal (May 2026)
+90|Awards|easy|Padma Awards are announced on Republic Day
+91|Awards|medium|Michael B. Jordan won the Best Actor Oscar 2026 for 'Sinners'
+92|Sports|hard|Gurindervir Singh ran the indoor 60 m in 6.60 seconds, a national best (March 2026)
+93|Laws and governance|easy|Emergency medical care is part of the right to life, Article 21 (Supreme Court, May 2026)
+94|Important days|easy|National Youth Day marks the birthday of Swami Vivekananda
+95|Environment|easy|Energy production, including coal power plants, gives India's largest greenhouse gas emissions
+96|International events|medium|New Delhi hosted the 2nd SCO Young Authors' Conference (September 2025)
+97|Economy and banking|hard|PLFS 2025: youth unemployment (15-29 years) was 9.9% by usual status
+98|Appointments|medium|Rajesh Kumar Singh was the DRDO chairman in May 2026
+99|States|medium|The Mahanadi water dispute is between Odisha and Chhattisgarh
+100|Budget and schemes|easy|Budget 2025-26: 50,000 Atal Tinkering Labs in government schools in 5 years

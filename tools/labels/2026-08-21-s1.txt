@@ -1,0 +1,101 @@
+# 2026-08-21-s1
+1|Electricity|Ohm's law and charge|easy|At the same voltage, less resistance draws more current
+2|Matter and Solutions|Colloids and suspensions|medium|Vinegar coagulates milk to make paneer
+3|Life Processes|Heart and blood|easy|Veins have thin walls because they carry blood at low pressure
+4|Life Processes|Respiration|medium|Carbon monoxide joins haemoglobin and reduces oxygen supply
+5|Metals and Non-metals|Ores and reactivity series|medium|Zn > Y > Fe > X > Cu: a more reactive metal displaces a less reactive one
+6|Atoms and Molecules|Mass ratio in compounds|easy|Law of constant proportions: water is always H : O = 1 : 8 by mass
+7|Chemical Reactions|Types of reactions|easy|Zn + CuSO₄ → ZnSO₄ + Cu is a displacement reaction
+8|Diversity of Living Organisms|Plant groups|easy|Gymnosperms have naked seeds
+9|Our Environment|Biological magnification|easy|Chemicals do not break down, so they collect at each food level
+10|Work and Energy|Work done|easy|Work = force × displacement
+11|Light|Mirror calculations|medium|m = f ÷ (f − u) = −20 ÷ (−20 + 5) = 1.33
+12|Force and Motion|Newton's laws|medium|Action and reaction act on two different bodies
+13|Acids, Bases and Salts|pH|easy|pH above 7 is basic; higher pH is more basic
+14|Electricity|Resistance and resistivity|medium|Alloys like manganin have more resistivity than pure metals
+15|Carbon Compounds|Homologous series|easy|Members of a homologous series have similar chemical properties
+16|Carbon Compounds|Hydrocarbons|medium|Addition adds atoms to a molecule; substitution replaces atoms
+17|Light|Images by lenses and mirrors|easy|A ray parallel to the axis passes through the focus after reflection
+18|Force and Motion|Newton's laws|easy|a = 8 ÷ 2 = 4; v = at = 20 m/s
+19|Work and Energy|Power|easy|Half the time gives double the power
+20|Tissues|Animal tissues|easy|Epithelial cells are tightly packed on a basement membrane
+21|Work and Energy|Sources of energy|medium|The solar constant is the Sun's energy before loss in the atmosphere
+22|Carbon Compounds|Bonds in carbon compounds|easy|Covalent bonds share electron pairs, usually between non-metals
+23|Life Processes|Photosynthesis|easy|Chlorophyll absorbs light
+24|Tissues|Plant tissues|easy|Parenchyma cells are living and loosely packed
+25|Light|Lens calculations|medium|1/v = −1/12 − 1/18 gives v = −7.2 cm
+26|AG|medium
+27|RP1|medium
+28|N1|medium
+29|D2|medium
+30|T1|easy
+31|G6|medium
+32|I4|medium
+33|PL8|medium
+34|ME6|medium
+35|W2|medium
+36|S1|easy
+37|SP4|medium
+38|T1|medium
+39|L2|easy
+40|P5|easy
+41|N5|hard
+42|W4|easy
+43|PL1|easy
+44|ME15|easy
+45|I2|easy
+46|S5|easy
+47|SP2|medium
+48|I1|medium
+49|P5|easy
+50|S1|easy
+51|LA|medium
+52|SU|medium
+53|DN|easy
+54|VC|easy
+55|NS|medium
+56|SU|medium
+57|RS|easy
+58|RK|easy
+59|OD|medium
+60|CS|easy
+61|NA|easy
+62|BC|medium
+63|TN|easy
+64|CS|easy
+65|LS|easy
+66|CT|medium
+67|WD|medium
+68|AO|easy
+69|OD|medium
+70|LA|medium
+71|LA|medium
+72|BC|medium
+73|DS|easy
+74|TN|easy
+75|RK|easy
+76|DN|easy
+77|SU|medium
+78|MS|easy
+79|RW|medium
+80|NA|easy
+81|Science and technology|medium|e-SafeHER gives cyber safety training to one million rural women (April 2026)
+82|Defence|hard|DRDL is the DRDO laboratory that tested the scramjet combustor (May 2026)
+83|Reports and indices|medium|IIT Delhi is India's best in the QS World Rankings 2026 (123rd)
+84|Politics and elections|hard|Akshay Kardile won the Rahuri by-election in Maharashtra (2026)
+85|Economy and banking|medium|The RBI board approved Utkarsh 3.0 in Patna (March 2026)
+86|Sports|hard|India played the Unity Cup football in England in May 2026
+87|Awards|medium|Hardik Singh was the men's Player of the Year at Hockey India's 8th awards
+88|International events|hard|New Delhi hosted the APDIM disaster data session in November 2025
+89|Science and technology|medium|IISc's Moonshot project is making a brain co-processor (March 2026)
+90|Science and technology|easy|The Kaynes Semicon plant is in Gujarat (opened in March 2026)
+91|Awards|medium|'Taiwan Travelogue' by Yang Shuangzi won the International Booker Prize 2026
+92|Important days|easy|National Youth Day marks the birthday of Swami Vivekananda
+93|Budget and schemes|easy|PMAY-G builds pucca houses for rural families
+94|Environment|medium|NCAP aims to cut PM10 by up to 40% in target cities by 2025-26
+95|States|medium|Gujarat signed a letter of intent with Starlink for satellite internet (February 2026)
+96|Sports|medium|The 29th National Federation Senior Athletics was in Ranchi (May 2026)
+97|Appointments|hard|Medha Vishram Kulkarni became head of the Parliament committee on science and environment (May 2026)
+98|Sports|easy|Elena Rybakina beat Aryna Sabalenka in the Australian Open 2026 final
+99|Laws and governance|medium|The 131st Amendment Bill proposes up to 850 Lok Sabha members
+100|Environment|hard|A CBI court in Lucknow punished six people for trading tiger and leopard parts (March 2026)

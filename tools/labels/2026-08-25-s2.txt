@@ -1,0 +1,101 @@
+# 2026-08-25-s2
+1|Force and Motion|Speed and acceleration|easy|Velocity is speed with direction
+2|Metals and Non-metals|Extraction of metals|easy|Carbon reduces zinc oxide to zinc
+3|Carbon Compounds|Combustion|easy|Complete burning of methane gives a blue flame
+4|Metals and Non-metals|Corrosion|easy|Silver turns black because silver sulphide forms
+5|Natural Resources|Fossil fuels|easy|Coal and petroleum form by slow changes over millions of years
+6|Force and Motion|Newton's laws|easy|F = m(v − u) ÷ t (5 × 8 ÷ 4 = 10 N)
+7|Magnetism|Magnetic field lines|medium|Magnetic field lines are closed curves, so single poles do not exist
+8|Tissues|Animal tissues|easy|Epithelial cells are packed tightly to make a barrier
+9|Matter and Solutions|Colloids and suspensions|easy|Sugar solution is a true solution, not a colloid
+10|The Cell|Cell structure|easy|A true nucleus separates eukaryotes from prokaryotes
+11|Our Environment|Ecosystem|easy|An ecosystem is living and non-living parts working together
+12|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxides are acidic and neutralise bases
+13|Light|Refraction|medium|A mirage forms because hot air refracts light
+14|Metals and Non-metals|Ions|easy|Sodium loses one electron and becomes Na⁺
+15|Life Processes|Heart and blood|medium|Systolic pressure is during contraction of the ventricles
+16|Work and Energy|Power|easy|Work = power × time, so double power gives double work
+17|Work and Energy|Power|easy|Power = work ÷ time (1875 ÷ 3 = 625 W)
+18|Light|Mirror calculations|medium|1/v = −1/6 + 1/18 gives v = −9 cm: real image
+19|Atoms and Molecules|Chemical formulas|easy|Al is the symbol of aluminium
+20|Natural Resources|Air pressure and winds|medium|Unequal heating of slopes makes the valley breeze blow up in the day
+21|Tissues|Plant tissues|easy|Aerenchyma has air spaces that help water plants float
+22|Sound|Nature of sound|easy|Sound is made by vibrating objects
+23|Life Processes|Heart and blood|medium|Lymph has less protein than plasma
+24|Magnetism|Magnetic field lines|easy|The magnetic field gets weaker away from the wire
+25|Our Environment|Ecosystem|easy|A crop field is an artificial ecosystem
+26|SP2|medium
+27|N3|medium
+28|S5|easy
+29|ME4|easy
+30|RP8|easy
+31|PL2|medium
+32|T1|easy
+33|I3|easy
+34|P1|easy
+35|W3|medium
+36|G3|easy
+37|D1|easy
+38|S1|easy
+39|I2|easy
+40|SP3|easy
+41|ME5|medium
+42|RP4|easy
+43|RP8|easy
+44|P4|easy
+45|N3|easy
+46|T3|hard
+47|PL9|medium
+48|I1|medium
+49|AG|medium
+50|S4|medium
+51|WG|easy
+52|CW|easy
+53|LA|medium
+54|DS|easy
+55|TN|easy
+56|BC|medium
+57|FL|medium
+58|CS|easy
+59|RW|medium
+60|NA|easy
+61|MO|easy
+62|CS|easy
+63|CS|easy
+64|BC|medium
+65|SY|easy
+66|AO|easy
+67|SY|easy
+68|RW|medium
+69|RK|easy
+70|MO|easy
+71|NS|medium
+72|LA|medium
+73|DN|easy
+74|NA|easy
+75|OD|medium
+76|FL|medium
+77|LS|easy
+78|AO|easy
+79|OD|medium
+80|LA|medium
+81|Economy and banking|medium|Bank of Baroda gives overdraft on UPI to women's self-help groups (March 2026)
+82|Sports|easy|The Cabinet approved a bigger Khelo India scheme in July 2026 for youth development
+83|Defence|medium|Meghalaya hosted the first multinational military exercise PRAGATI (May 2026)
+84|Environment|medium|India is the 4th largest wind energy producer in the world (March 2026)
+85|International agreements|medium|The Paris Agreement is under the UNFCCC; the USA said in January 2026 that it will leave
+86|Awards|easy|BAFTA awards are for films
+87|Appointments|hard|Thanya Nathan C. came first in the disability merit list of Kerala's judicial exam (January 2026)
+88|Reports and indices|medium|NITI Aayog releases the Fiscal Health Index of States (2nd edition, March 2026)
+89|Defence|medium|The Andaman and Nicobar Command held Exercise Dweep Shakti 2026
+90|Awards|medium|Vijay Amritraj received the Padma Bhushan 2026 for sports
+91|Science and technology|easy|The Semiconductor Investors Support Portal helps investment in chip making (May 2026)
+92|States|medium|Dhar, chosen for the Safe Cities project, is in Madhya Pradesh
+93|Awards|hard|Para swimmer Gabriel Araújo won the Laureus award 2026
+94|Science and technology|easy|iMEx-2026, the microgravity experiment, is an ISRO project
+95|Awards|easy|Mammootty received the Padma Bhushan 2026 for cinema
+96|Important days|easy|National Technology Day is on 11 May
+97|Sports|hard|Josh Hoey broke the indoor 800 m world record in Boston (January 2026)
+98|Laws and governance|medium|NHRC discussed cyber-bullying and data misuse of children on social media (March 2026)
+99|Awards|medium|Navtej Sarna (English) and Mamta Kalia (Hindi) won the Sahitya Akademi Award 2025
+100|Environment|medium|Heavy rain and a cloudburst flooded Nanded, Maharashtra, in August 2025

@@ -1,0 +1,101 @@
+# 2026-08-11-s2
+1|Magnetism|Electromagnetic induction|easy|More turns in a coil give more induced current
+2|Carbon Compounds|Hydrocarbons|easy|Butane is a straight chain; isobutane is a branched isomer
+3|Force and Motion|Speed and acceleration|easy|Acceleration is the rate of change of velocity
+4|Chemical Reactions|Physical and chemical changes|easy|Formation of a precipitate shows a chemical change
+5|Life Processes|Respiration|easy|Alveoli are tiny air sacs at the ends of the airways
+6|Our Environment|Food chain|medium|Fewer insects means fewer frogs, because frogs eat insects
+7|Work and Energy|Kinetic and potential energy|medium|KE depends on v²: 9 times KE means 3 times velocity
+8|Force and Motion|Newton's laws|easy|With no outside force a moving ball keeps the same velocity
+9|Atoms and Molecules|Models of the atom|medium|Thomson's model could not explain Rutherford's scattering result
+10|Electricity|Electric power|medium|P = V²/R for each wire: 14.4 + 14.4 = 28.8 W
+11|Light|Dispersion|easy|Angle of deviation is between the incident and emergent rays
+12|Light|Lens calculations|hard|v = 90 cm, u = −30 cm gives f = 22.5 cm; power = 100 ÷ 22.5 = +4.44 D
+13|Metals and Non-metals|Corrosion|easy|Aluminium makes its own protective oxide layer
+14|Acids, Bases and Salts|Acids and bases in water|easy|All acids give H⁺ ions in water
+15|Natural Resources|Air pressure and winds|medium|Mountain breeze: cold air flows down the slope at night
+16|Sound|Nature of sound|easy|Higher frequency means higher pitch
+17|Carbon Compounds|Soaps and detergents|medium|Detergents clean best in an alkaline medium
+18|Atoms and Molecules|Valency|easy|Atoms react to complete 8 electrons in the outer shell
+19|Our Environment|Food chain|easy|Energy flows in one direction in an ecosystem
+20|Reproduction|Pregnancy|medium|Pregnancy starts when the embryo is implanted in the uterus
+21|Force and Motion|Simple machines|easy|Mechanical advantage tells how many times a machine multiplies force
+22|Metals and Non-metals|Corrosion|easy|Rust is a red-brown layer on iron
+23|Reproduction|Reproductive organs|easy|The sperm has a tail for swimming to the egg
+24|Control and Coordination|Plant movements|easy|Plant cells change shape by changing their water content
+25|Diversity of Living Organisms|Five kingdoms|medium|Amoeba is one-celled, moves and eats food, so two kingdoms did not suit it
+26|P4|easy
+27|N3|easy
+28|S6|easy
+29|S1|easy
+30|SP6|medium
+31|G5|easy
+32|PL2|medium
+33|ME7|easy
+34|RP1|easy
+35|I4|medium
+36|I5|medium
+37|RP4|easy
+38|S4|medium
+39|I2|easy
+40|P5|medium
+41|SP1|easy
+42|PL7|easy
+43|AG|medium
+44|T1|hard
+45|W3|easy
+46|ME11|easy
+47|T1|easy
+48|D1|medium
+49|N2|easy
+50|N3|medium
+51|TN|easy
+52|LA|medium
+53|MS|easy
+54|BC|medium
+55|LA|medium
+56|CS|easy
+57|WD|medium
+58|CT|medium
+59|NP|easy
+60|LA|medium
+61|DS|easy
+62|DN|easy
+63|AO|easy
+64|OD|medium
+65|MS|easy
+66|LS|easy
+67|BX|medium
+68|BX|medium
+69|NA|easy
+70|BC|medium
+71|NS|medium
+72|SU|medium
+73|TN|easy
+74|RS|easy
+75|DS|easy
+76|VC|easy
+77|OD|medium
+78|CT|medium
+79|CS|easy
+80|SY|easy
+81|Science and technology|medium|NDMA tested the Cell Broadcast alert system across India in May 2026
+82|Environment|medium|Patna Bird Sanctuary became a Ramsar site in 2026
+83|Reports and indices|easy|India ranked 91st in the Corruption Perceptions Index 2025
+84|Defence|medium|An Agni missile with MIRV was tested from Dr APJ Abdul Kalam Island, Odisha (8 May 2026)
+85|Economy and banking|easy|UPI has the largest share of payments by number in India
+86|Sports|hard|India's U-15 girls won 7 gold medals at the Asian Boxing Championship 2026
+87|Sports|hard|Malaysia's men set a team world record (1864) at the Barebow Asia Championship 2026
+88|Reports and indices|easy|The World Economic Forum publishes the Global Risks Report
+89|Budget and schemes|easy|The Ministry of Ayush held the National Arogya Fair at Shegaon, Maharashtra
+90|Sports|medium|Gurindervir Singh became the fastest Indian in the 100 m (Ranchi, May 2026)
+91|Environment|easy|E-waste rules use Extended Producer Responsibility: the maker must recycle
+92|Sports|medium|Harmanpreet Kaur has played the most women's international cricket matches (February 2026)
+93|Budget and schemes|hard|The minority welfare conference (May 2026) had the vision 'Bhagidari se Bhagyodaya'
+94|States|hard|APEDA will set up a basmati and organic farming training centre in Uttar Pradesh
+95|Budget and schemes|easy|Biopharma SHAKTI will make India a global biopharma hub (Budget 2026-27)
+96|Economy and banking|hard|The Logistics Port Performance Index was launched on JNPA's 37th foundation day (May 2026)
+97|Science and technology|medium|The Bio-AI initiative uses data tools to develop new biological products
+98|Science and technology|hard|DRDO's semiconductor work was shown at the ESTIC 2025 conclave
+99|Politics and elections|easy|Joseph Vijay became Chief Minister for the first time in 2026 with a new regional party
+100|Books and authors|medium|'On Earth As It Is Beneath' is written by Ana Paula Maia

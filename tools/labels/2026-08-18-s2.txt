@@ -1,0 +1,101 @@
+# 2026-08-18-s2
+1|The Cell|Osmosis|easy|Water enters root hairs by osmosis
+2|Metals and Non-metals|Extraction of metals|easy|Very reactive metals (sodium) are extracted by electrolysis
+3|Chemical Reactions|Conservation of mass|easy|In a closed system the mass of products equals the mass of reactants
+4|The Cell|Cell structure|medium|Uncontrolled cell division makes tumours
+5|Matter and Solutions|Separating mixtures|medium|Centrifugation separates parts by density with fast spinning
+6|Light|Lens calculations|medium|Lenses in contact: 1/f = 1/12 − 1/18 = 1/36, so f = 36 cm
+7|Our Environment|Food chain|easy|A food chain is one path; a food web is many joined paths
+8|Tissues|Animal tissues|easy|Epithelial tissue covers surfaces; it is not inside bone
+9|Carbon Compounds|Bonds in carbon compounds|easy|Methane has only single bonds; ethene has one double bond
+10|Light|Lens calculations|medium|1/f = 1/v − 1/u = −1/15 + 1/10 gives f = +30 cm
+11|Force and Motion|Newton's laws|easy|Passengers move sideways on a sharp turn because of inertia (first law)
+12|Light|Images by lenses and mirrors|easy|Convex lens: object between F and 2F gives a real, enlarged image
+13|Control and Coordination|Nervous system|medium|Thinking uses many neurons and takes time, so reflex action is faster
+14|Light|Electromagnetic spectrum|medium|Solar panels get most energy from visible light
+15|Metals and Non-metals|Corrosion|easy|Corrosion makes metals weak
+16|Acids, Bases and Salts|Indicators|easy|Phenolphthalein loses its pink colour when acid makes the base neutral
+17|Magnetism|Solenoid|easy|Field lines inside a solenoid are parallel, so the field is uniform
+18|Diversity of Living Organisms|Classification|easy|Species is the last and smallest rank
+19|Carbon Compounds|Hydrocarbons|easy|Ethene turns orange bromine water colourless
+20|Atoms and Molecules|Isotopes|easy|Two more neutrons add 2 u (20 → 22 u)
+21|Magnetism|Magnetic field lines|hard|Vertical wire, current up: field at a point to the east is towards north
+22|Life Processes|Respiration|easy|Anaerobic respiration in muscles makes lactic acid
+23|Work and Energy|Work done|easy|Lifting up: gravity does negative work
+24|Work and Energy|Power|easy|Half the time gives double the power
+25|Force and Motion|Speed and acceleration|easy|Average speed = distance ÷ time (150 ÷ 3 = 50 km/h)
+26|T2|easy
+27|P8|easy
+28|PL10|easy
+29|ME11|medium
+30|I2|easy
+31|L3|medium
+32|S6|easy
+33|D2|easy
+34|SP3|easy
+35|I1|easy
+36|N1|medium
+37|RP9|medium
+38|AG|easy
+39|S6|easy
+40|G1|easy
+41|RP7|medium
+42|P2|easy
+43|P5|easy
+44|T3|medium
+45|W3|medium
+46|PL2|medium
+47|L1|easy
+48|S4|medium
+49|SP8|easy
+50|G6|hard
+51|MS|easy
+52|RW|medium
+53|MO|easy
+54|WD|medium
+55|AO|easy
+56|CL|easy
+57|LA|medium
+58|VC|easy
+59|RK|easy
+60|RW|medium
+61|SU|medium
+62|NP|easy
+63|BR|easy
+64|LA|medium
+65|CL|easy
+66|BC|medium
+67|NA|easy
+68|LS|easy
+69|OD|medium
+70|AO|easy
+71|SY|easy
+72|OD|medium
+73|MS|easy
+74|CS|easy
+75|NS|medium
+76|BX|medium
+77|CS|easy
+78|LA|medium
+79|AO|easy
+80|CS|easy
+81|Sports|medium|"IT's Your Vibe" was the motto of the 2026 Winter Olympics
+82|Reports and indices|easy|India ranked 91st with a score of 39 in the Corruption Perceptions Index 2025
+83|Defence|medium|India tested an advanced Agni missile with MIRV technology in May 2026
+84|Environment|easy|Cyclone Montha hit the Andhra Pradesh coast in October 2025
+85|International events|hard|World Sustainable Development Summit 2026 theme: 'Parivartan: vision, voice and values'
+86|Awards|hard|Sandeep Kumar Agrawal of C-DOT won the IEEE SA Standards Medallion 2025
+87|Laws and governance|medium|Parliament passed the Jan Vishwas (Amendment of Provisions) Bill in the 2026 Budget session
+88|Economy and banking|medium|RBI's January 2026 complaint drive was under the Integrated Ombudsman Scheme
+89|Books and authors|hard|Katrina Manson wrote 'Project Maven' on AI in warfare (March 2026)
+90|Awards|hard|K. Pajanivel of Puducherry received the Padma Shri 2026 for sports
+91|States|medium|The 594 km Ganga Expressway was opened at Hardoi, Uttar Pradesh (April 2026)
+92|Defence|hard|The February 2026 conference at Western Air Command was on All Domain Joint Operations
+93|Budget and schemes|medium|The Haj Suvidha smart wristband was launched for Haj pilgrims (February 2026)
+94|Sports|easy|India beat New Zealand in Ahmedabad to win a third men's T20 World Cup (2026)
+95|Awards|easy|Harmanpreet Kaur led India to its first women's ODI World Cup and got the Padma Shri 2026
+96|Important days|medium|National Voters' Day 2026 theme: 'My India, My Vote'
+97|Defence|medium|VL-Shtil is an air defence missile system for the Indian Navy
+98|International agreements|medium|HAL and GE Aerospace signed a jet engine technology deal in April 2026
+99|Books and authors|medium|Kailash Satyarthi wrote 'Karuna: The Power of Compassion'
+100|International agreements|hard|IFAD started an eight-year rural programme with India, COSOP 2026-2033

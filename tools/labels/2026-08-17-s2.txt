@@ -1,0 +1,101 @@
+# 2026-08-17-s2
+1|Life Processes|Transport in plants|easy|Root hairs increase the surface area for taking in water
+2|Our Environment|Climate change|easy|Infrared radiation heats the Earth in the greenhouse effect
+3|Sound|Nature of sound|easy|Sound in air is a longitudinal wave with compressions and rarefactions
+4|Tissues|Animal tissues|easy|Plasma is the liquid part of blood
+5|Force and Motion|Newton's laws|easy|F = ma: more mass needs more force
+6|Electricity|Resistance and resistivity|medium|Resistivity = resistance of a wire of unit length and unit area
+7|Force and Motion|Momentum|easy|Change in momentum = force × time
+8|Control and Coordination|Plant movements|easy|Roots grow down towards gravity (gravitropism)
+9|Magnetism|Magnetic field lines|medium|A compass needle near a wire points along the tangent of the field circle
+10|Carbon Compounds|Naming carbon compounds|medium|Five-carbon chain with two methyl groups on carbon 3: 3,3-dimethylpentane
+11|Metals and Non-metals|Ions|easy|A metal and a non-metal make an ionic bond (Mg and Cl)
+12|Life Processes|Transport in plants|easy|Xylem carries water and minerals
+13|Life Processes|Heart and blood|medium|The lymphatic system returns extra tissue fluid to the blood
+14|Work and Energy|Kinetic and potential energy|easy|A raised body has potential energy
+15|Light|Mirror calculations|medium|m = f ÷ (f − u) = −3 with f = −10 gives u = −13.3 cm
+16|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives heat
+17|Atoms and Molecules|Valency|easy|Phosphorus has valency 3 or 5
+18|Tissues|Animal tissues|hard|Collagen makes bone strong; faulty type I collagen makes bones break
+19|Work and Energy|Work done|easy|Force opposite to the motion does negative work
+20|Acids, Bases and Salts|Reactions of acids|medium|Acid + base gives no bubbles; bubbles of CO₂ mean a carbonate is present
+21|Carbon Compounds|Homologous series|medium|A longer carbon chain has a higher boiling point
+22|Diversity of Living Organisms|Five kingdoms|medium|Cyanobacteria are one-celled, have a cell wall and make oxygen
+23|Matter and Solutions|Colloids and suspensions|easy|A colloid has a dispersed phase and a dispersion medium
+24|Metals and Non-metals|Extraction of metals|medium|Electrolytic refining: pure cathode, impure anode, waste is anode mud
+25|Sound|Echo and reverberation|easy|An echo is heard only if it comes at least 0.1 s later
+26|G2|easy
+27|RP2|easy
+28|T1|medium
+29|I3|medium
+30|RP6|medium
+31|ME8|medium
+32|I2|easy
+33|PL2|hard
+34|S5|easy
+35|SP8|medium
+36|P5|easy
+37|ME11|easy
+38|N2|easy
+39|S1|medium
+40|W3|easy
+41|L5|easy
+42|D2|easy
+43|RP5|easy
+44|PL9|easy
+45|SP1|easy
+46|P9|medium
+47|A5|easy
+48|N5|easy
+49|T1|easy
+50|I1|medium
+51|VC|easy
+52|MS|easy
+53|DO|easy
+54|NS|medium
+55|SY|easy
+56|RW|medium
+57|NA|easy
+58|CL|easy
+59|SU|medium
+60|LA|medium
+61|LA|medium
+62|CT|medium
+63|BC|medium
+64|DN|easy
+65|LS|easy
+66|CS|easy
+67|BC|medium
+68|OD|medium
+69|FL|medium
+70|WD|medium
+71|VC|easy
+72|RS|easy
+73|CL|easy
+74|LA|medium
+75|TN|easy
+76|OD|medium
+77|AO|easy
+78|WD|medium
+79|NA|easy
+80|CS|easy
+81|International agreements|hard|ILO adopted Convention 193 on decent work in the platform economy (June 2026)
+82|Economy and banking|easy|RBI cut the repo rate to 5.25% in December 2025
+83|Budget and schemes|medium|NITI Aayog held the first meeting of the Education to Employment and Enterprise committee (2026)
+84|Science and technology|medium|ISRO held Mission MITRA in Leh (2-9 April 2026)
+85|Reports and indices|medium|The Ministry of Statistics publishes 'Women and Men in India'
+86|Awards|medium|Uday Kotak received the Padma Bhushan 2026 in Trade and Industry
+87|Awards|easy|Harmanpreet Kaur received the Padma Shri 2026
+88|Environment|medium|NITI Aayog released decarbonisation roadmaps for aluminium, cement and MSMEs (January 2026)
+89|Laws and governance|hard|The 131st Amendment Bill (2026) aims to start the 106th Amendment before 2029
+90|Defence|medium|DRDO launched Agni-Prime from a rail-based mobile launcher (September 2025)
+91|Sports|medium|India lost 0-3 to France in the Thomas Cup 2026 semi-final
+92|Science and technology|medium|ISRO's LVM3-M6 launched the BlueBird Block-2 communication satellite (December 2025)
+93|Reports and indices|medium|India ranked 45th in the Network Readiness Index 2025
+94|Awards|medium|Vladimir Mestvirishvili received the Padma Shri 2026 for wrestling coaching, after his death
+95|International agreements|hard|Guatemala, Bangladesh and Costa Rica took the New Delhi AI Declaration to 91 signatories
+96|International events|hard|Asia's first UNESCO Chair on gender inclusion and skills is at Symbiosis Skills University, Pune
+97|Environment|easy|The Asiatic lion event before the IBCA summit 2026 was at Gir, Gujarat
+98|Important days|hard|National Maritime Day 2026 theme: 'Maritime India - Empowering Progress'
+99|Sports|hard|Cameron McEvoy set the 50 m freestyle world record of 20.88 seconds (March 2026)
+100|Reports and indices|medium|MoSPI released the 27th edition of 'Women and Men in India 2025'

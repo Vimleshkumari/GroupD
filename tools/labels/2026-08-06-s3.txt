@@ -1,0 +1,101 @@
+# 2026-08-06-s3
+1|Reproduction|Reproductive organs|easy|Testes make sperm; ovaries make eggs
+2|The Cell|Cell structure|medium|Plant cells have a rigid wall; animal cells are flexible
+3|Metals and Non-metals|Extraction of metals|easy|Aluminium is extracted by electrolytic reduction
+4|Atoms and Molecules|Chemical formulas|medium|The symbol of seaborgium is Sg; Sb is antimony
+5|Diversity of Living Organisms|Animal groups|medium|A gut with two openings moves food one way
+6|Sound|Nature of sound|easy|Pitch depends on frequency
+7|Life Processes|Respiration|easy|Yeast without oxygen gives ethanol and CO₂
+8|Atoms and Molecules|Atomic mass|easy|N₂ has mass 28, so one N atom has 14
+9|Electricity|Series and parallel|easy|Series: add resistances, then I = V ÷ R (9 ÷ 6 = 1.5 A)
+10|Acids, Bases and Salts|pH|easy|Higher pH means fewer hydrogen ions
+11|Matter and Solutions|Mixtures|easy|A homogeneous mixture looks like one phase
+12|Light|Dispersion|easy|The angle between the two side faces is the angle of the prism
+13|Control and Coordination|Plant movements|easy|A tendril coils by a tropic movement (touch)
+14|Force and Motion|Motion graphs|easy|Uniform speed: distance-time graph is a straight line with constant slope
+15|Life Processes|Photosynthesis|easy|Autotrophs make food by photosynthesis
+16|Metals and Non-metals|Corrosion|easy|Paint or a coating stops corrosion by keeping out air and moisture
+17|Force and Motion|Circular motion|easy|In uniform circular motion the direction of velocity keeps changing
+18|Reproduction|Reproductive organs|easy|Ovaries make the hormones of the menstrual cycle
+19|Work and Energy|Work done|easy|No displacement means no work is done
+20|Carbon Compounds|Combustion|easy|Burning carbon compounds gives heat and light
+21|Electricity|Resistance and resistivity|easy|Copper is a better conductor than iron, so its resistance is lower
+22|Carbon Compounds|Bonds in carbon compounds|medium|Ethene has 6 bonds: 4 C-H and 2 between the carbons
+23|Light|Images by lenses and mirrors|easy|A convex lens focuses parallel rays at one point
+24|Diversity of Living Organisms|Naming organisms|easy|Genus starts with a capital letter; species is in small letters
+25|Force and Motion|Levers|easy|A lever has effort, load and fulcrum
+26|PL3|medium
+27|T1|medium
+28|S5|easy
+29|I2|easy
+30|W2|easy
+31|SP1|medium
+32|PL2|medium
+33|ME6|hard
+34|A5|easy
+35|AG|easy
+36|N3|easy
+37|I4|hard
+38|N3|easy
+39|RP8|easy
+40|ME8|easy
+41|S1|easy
+42|ME5|hard
+43|P1|medium
+44|P5|medium
+45|I3|hard
+46|S1|easy
+47|SP2|easy
+48|D3|easy
+49|N1|easy
+50|T3|easy
+51|LN|easy
+52|CS|easy
+53|RW|medium
+54|WD|medium
+55|MO|easy
+56|CS|easy
+57|LA|medium
+58|FL|medium
+59|NP|easy
+60|OD|medium
+61|OD|medium
+62|NP|easy
+63|RW|medium
+64|NS|medium
+65|DN|easy
+66|BR|easy
+67|CS|easy
+68|LS|easy
+69|SU|medium
+70|SU|medium
+71|BC|medium
+72|MO|easy
+73|BX|medium
+74|CL|easy
+75|VC|easy
+76|DS|easy
+77|WG|easy
+78|LA|medium
+79|VC|easy
+80|AO|easy
+81|Budget and schemes|easy|PM Surya Ghar: Muft Bijli Yojana gives free rooftop solar electricity
+82|Defence|medium|The 16th India-Singapore defence dialogue added cyber security, AI, maritime security and drones
+83|Laws and governance|medium|SHe-Box is for complaints under the 2013 Act on sexual harassment of women at work
+84|Defence|easy|India's defence exports reached a record ₹38,424 crore in 2025-26
+85|Awards|medium|Ramchandra and Sunita Godbole won Padma Shri 2026 for health care in tribal areas
+86|Science and technology|hard|SOAR phase 2 (March 2026) moves from basic AI awareness to industry skill certificates
+87|Sports|medium|Punjab FC won the AIFF Elite Youth League 2025-26
+88|Economy and banking|easy|RBI's Monetary Policy Committee cut the repo rate to 5.25% in December 2025
+89|Sports|easy|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+90|International events|easy|South Africa hosted the G20 summit in November 2025
+91|Science and technology|medium|Nafithromycin is India's first home-made antibiotic for drug-resistant lung infections
+92|Science and technology|easy|Shubhanshu Shukla went to the space station on the Axiom-4 mission (June 2025)
+93|Important days|medium|World Health Day 2026 (7 April) theme: 'Together for health. Stand with science'
+94|Sports|easy|Elena Rybakina beat Aryna Sabalenka to win the Australian Open 2026 women's singles
+95|Sports|medium|India's women recurve archers beat China for gold at World Cup Stage 2 (May 2026)
+96|Environment|easy|The Solid Waste Management Rules 2026 use the 'polluter pays' principle
+97|Awards|easy|Group Captain Shubhanshu Shukla received the Ashoka Chakra in January 2026
+98|Laws and governance|easy|The government's target to end Left Wing Extremism was 31 March 2026
+99|Defence|medium|'Suryastra' is India's first 300-km universal rocket system (Shirdi, May 2026)
+100|Economy and banking|easy|IRDAI regulates insurance in India, including claim settlement reforms

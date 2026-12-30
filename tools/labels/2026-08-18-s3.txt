@@ -1,0 +1,101 @@
+# 2026-08-18-s3
+1|Force and Motion|Simple machines|medium|Effort rose from 250 N to 375 N, which is 50% more, for the same load
+2|Our Environment|Ozone layer|easy|CFCs thin the ozone layer and let UV rays in
+3|Carbon Compounds|Hydrocarbons|medium|C₄H₁₀ has two isomers: butane and isobutane
+4|Life Processes|Digestion|easy|Digestion of carbohydrates ends in the small intestine
+5|The Cell|Cell structure|easy|Chromatin forms chromosomes before cell division
+6|Diversity of Living Organisms|Plant groups|medium|Pteridophytes need water for reproduction
+7|Acids, Bases and Salts|Neutralisation|medium|Non-metal oxides are acidic and reduce the strength of a base
+8|Life Processes|Respiration|easy|Pyruvate is the three-carbon molecule made from glucose
+9|Sound|Nature of sound|easy|Vibrations carry energy and make ripples in water
+10|Atoms and Molecules|Molecules and compounds|easy|Elements and compounds are pure substances
+11|Work and Energy|Sources of energy|medium|Anna Mani measured solar radiation in India
+12|Electricity|Ohm's law and charge|easy|Test Ohm's law: measure current at many voltages and draw the graph
+13|Sound|Echo and reverberation|easy|Echo time = 2 × distance ÷ speed (440 ÷ 330 = 1.33 s)
+14|Electricity|Electric power|easy|1 kW used for 1 hour = 1 kWh
+15|Light|Eye defects|easy|Presbyopia: old age makes near objects hard to see
+16|Metals and Non-metals|Extraction of metals|easy|Metal from ore: concentrate, extract, refine
+17|Metals and Non-metals|Ores and reactivity series|easy|Lead is less reactive than iron and cannot displace it
+18|Carbon Compounds|Allotropes of carbon|easy|Diamond and graphite burn to give CO₂, heat and light
+19|Atoms and Molecules|Models of the atom|easy|The shell nearest the nucleus is the K shell
+20|Force and Motion|Speed and acceleration|easy|Different distances in equal times is non-uniform motion
+21|Our Environment|Ozone layer|easy|A thin ozone layer lets more UV reach the Earth
+22|Force and Motion|Circular motion|easy|In uniform circular motion only the direction changes
+23|Work and Energy|Conservation of energy|easy|A torch changes chemical energy into light energy
+24|Atoms and Molecules|Subatomic particles|easy|Equal protons and electrons make an atom neutral
+25|Tissues|Animal tissues|easy|A tendon joins muscle to bone; a ligament joins bone to bone
+26|RP1|easy
+27|I3|medium
+28|S4|hard
+29|N2|medium
+30|G6|medium
+31|S6|easy
+32|PL1|easy
+33|P5|easy
+34|G6|medium
+35|PL9|easy
+36|P5|easy
+37|N5|easy
+38|RP4|medium
+39|D1|easy
+40|S2|medium
+41|I2|easy
+42|T3|hard
+43|ME4|medium
+44|SP3|medium
+45|AG|medium
+46|W2|medium
+47|T1|medium
+48|N2|easy
+49|SP1|hard
+50|I6|medium
+51|CT|medium
+52|AO|easy
+53|LS|easy
+54|WG|easy
+55|BC|medium
+56|OD|medium
+57|RK|easy
+58|BC|medium
+59|NP|easy
+60|SU|medium
+61|CS|easy
+62|OD|medium
+63|BX|medium
+64|MS|easy
+65|RK|easy
+66|DN|easy
+67|NA|easy
+68|RS|easy
+69|SY|easy
+70|DS|easy
+71|MS|easy
+72|NS|medium
+73|CW|easy
+74|VC|easy
+75|AO|easy
+76|CS|easy
+77|CT|medium
+78|LB|easy
+79|LA|medium
+80|LA|medium
+81|Environment|easy|The Ministry of New and Renewable Energy runs the National Hydrogen Mission
+82|Sports|hard|Animesh Kujur ran 100 m in 10.15 seconds at the Federation Cup, a national record (May 2026)
+83|Sports|easy|Norway topped the medal table at the 2026 Winter Olympics
+84|Defence|medium|Samudra Pratap is the Coast Guard's first Indian-built pollution control ship (Goa, January 2026)
+85|Budget and schemes|easy|The VB-G RAM G Act 2025 replaced MGNREGA for rural jobs
+86|Sports|medium|Karnataka topped the first Khelo India Tribal Games (2026)
+87|Laws and governance|medium|Public safety and the right to life (Article 21) come first in stray dog cases (Supreme Court, 2026)
+88|Reports and indices|hard|The National Commission for Minorities released the report on Jain work in education (May 2026)
+89|Books and authors|hard|George Saunders wrote 'Vigil' (January 2026)
+90|Economy and banking|easy|Nirmala Sitharaman presented the Economic Survey 2025-26 on 29 January 2026
+91|Environment|medium|Biodiversity work in village plans supports SDG 15, life on land
+92|Budget and schemes|easy|The G RAM G scheme guarantees 125 days of paid work to a rural family
+93|Important days|medium|World Wildlife Day 2026 theme: medicinal and aromatic plants
+94|Science and technology|medium|The Cell Broadcast System sends disaster alerts to phones without SMS or internet
+95|Defence|medium|DRDO showed a long range anti-ship hypersonic missile at the 2026 Republic Day parade
+96|Laws and governance|easy|The Supreme Court told ECI to accept Aadhaar for Bihar's voter list (2025)
+97|Books and authors|hard|Gopalkrishna Gandhi wrote 'India and Her Futures' (March 2026)
+98|Sports|hard|Hobbs Kessler broke Bekele's indoor 2,000 m world record in Boston (2026)
+99|Awards|medium|Singer Alka Yagnik received the Padma Bhushan 2026
+100|Science and technology|hard|Birbal Sahni Institute used old pollen from Kaziranga to study rhino habitat (February 2026)

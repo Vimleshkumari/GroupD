@@ -1,0 +1,101 @@
+# 2026-08-10-s3
+1|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+2|Force and Motion|Levers|easy|A seesaw is a first class lever: fulcrum in the middle
+3|Light|Images by lenses and mirrors|easy|Concave mirror, object between F and C: real, inverted, enlarged image
+4|Carbon Compounds|Bonds in carbon compounds|medium|Strong C-C bonds let carbon make a very large number of compounds
+5|Our Environment|Food chain|easy|Most energy is lost as heat at each food chain level
+6|Reproduction|Pregnancy|medium|IVF helps when the fallopian tubes are blocked
+7|Sound|Nature of sound|easy|Sound cannot travel in a vacuum
+8|Force and Motion|Newton's laws|easy|m = F ÷ a (60 ÷ 3 = 20 kg)
+9|Magnetism|Magnetic field lines|easy|Reversing the current reverses the magnetic field
+10|Chemical Reactions|Types of reactions|easy|Na₂SO₄ + BaCl₂ is double displacement and gives a precipitate
+11|Natural Resources|Nitrogen cycle|medium|Pseudomonas does denitrification, not nitrification
+12|Force and Motion|Units|easy|Work and energy are both measured in joules
+13|Life Processes|Transport in plants|easy|Phloem carries food and amino acids
+14|Reproduction|Cell division and genes|medium|Meiosis makes the children of the same parents different
+15|Atoms and Molecules|Molecules and compounds|medium|Matter with only one kind of atom is an element
+16|Life Processes|Heart and blood|easy|A sphygmomanometer measures blood pressure
+17|Natural Resources|Air pressure and winds|hard|Cold heavy air sinks at the poles and makes high pressure
+18|Chemical Reactions|Conservation of mass|medium|2Mg + O₂ → MgO is unbalanced; the right product is 2MgO
+19|Carbon Compounds|Hydrocarbons|medium|Nickel and palladium are catalysts for hydrogenation
+20|Metals and Non-metals|Extraction of metals|medium|In electrolytic refining the impure metal is the anode
+21|Magnetism|Electromagnetic induction|medium|Switching off current in one coil induces a brief current in the next coil
+22|Sound|Nature of sound|easy|A tight drum skin vibrates faster and gives higher pitch
+23|Acids, Bases and Salts|Indicators|easy|Phenolphthalein turns pink in a base
+24|Life Processes|Respiration|medium|Low oxygen in muscles turns pyruvate into lactic acid
+25|Force and Motion|Distance and displacement|medium|Position vector locates a point; displacement vector joins two points
+26|A4|medium
+27|N1|medium
+28|S4|medium
+29|D2|easy
+30|T2|medium
+31|N4|medium
+32|I3|easy
+33|W3|easy
+34|RP3|medium
+35|PL8|medium
+36|PL2|medium
+37|SP3|medium
+38|ME4|easy
+39|N1|easy
+40|I3|medium
+41|P5|medium
+42|RP10|medium
+43|G2|medium
+44|SP7|medium
+45|I2|easy
+46|P2|easy
+47|T1|easy
+48|ME5|hard
+49|S1|easy
+50|AG|easy
+51|CS|easy
+52|WD|medium
+53|LA|easy
+54|CS|easy
+55|LA|medium
+56|BR|easy
+57|OD|medium
+58|VC|easy
+59|NS|medium
+60|LA|medium
+61|VC|easy
+62|DN|easy
+63|NA|easy
+64|MO|easy
+65|DN|easy
+66|LS|easy
+67|NA|easy
+68|CS|easy
+69|RW|medium
+70|CW|easy
+71|RK|easy
+72|DS|easy
+73|CT|medium
+74|CL|easy
+75|AO|easy
+76|FL|medium
+77|CW|easy
+78|OD|medium
+79|BC|medium
+80|VC|easy
+81|Budget and schemes|easy|Budget 2025-26 raised the FDI limit in insurance from 74% to 100%
+82|Awards|medium|Zafar Iqbal got the Major Dhyan Chand Lifetime Achievement Award (Hockey India, March 2026)
+83|Budget and schemes|hard|The BHAVYA industrial scheme is run by the National Industrial Corridor Development Corporation
+84|Laws and governance|medium|Harish Rana case (2026): passive euthanasia was allowed under Article 21
+85|International events|easy|US Secretary of State Marco Rubio met PM Modi in May 2026
+86|Awards|easy|Actor Mammootty received the Padma Bhushan 2026
+87|Defence|medium|RELOS lets India and Russia use each other's military bases
+88|Budget and schemes|hard|The JEEVAN app for senior citizens was launched in May 2026
+89|International events|hard|India hosted the 12th steering meeting of the GlobE anti-corruption network (March 2026)
+90|Sports|medium|Esha Singh won 25 m pistol gold with a world record 43 at the Munich World Cup (May 2026)
+91|Awards|easy|Actor Mammootty received the Padma Bhushan 2026
+92|Defence|medium|The Garud commandos' Maroon Beret Parade 2026 was at Chandinagar, Uttar Pradesh
+93|Laws and governance|hard|The Transgender Persons Amendment Bill 2026 removed self-perceived gender identity
+94|Awards|hard|Anand R.K. and Suparna Sharma won a Pulitzer Prize 2026 for a report on cyber crime
+95|Budget and schemes|hard|SHAKTI = Strategy for Healthcare Advancement through Knowledge, Technology and Innovation
+96|Laws and governance|medium|The 131st Amendment Bill 2026 was to start women's reservation through delimitation
+97|Awards|medium|Baldev Singh won the Padma Shri 2026 for sports
+98|Budget and schemes|easy|Jal Jeevan Mission 2.0 is in line with Viksit Bharat @2047
+99|Sports|hard|Yemi Mary John ran the 400 m in under 50 seconds in Tokyo (May 2026)
+100|Budget and schemes|easy|The defence budget for 2025-26 was a record ₹6.81 lakh crore

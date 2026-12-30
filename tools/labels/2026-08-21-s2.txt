@@ -1,0 +1,101 @@
+# 2026-08-21-s2
+1|Acids, Bases and Salts|Neutralisation|easy|NaHCO₃ + HCl gives bubbles of CO₂
+2|Sound|Uses of ultrasound|easy|Below 20 Hz is infrasound
+3|Atoms and Molecules|Subatomic particles|easy|Ordinary hydrogen has no neutron
+4|Diversity of Living Organisms|Five kingdoms|easy|Monera have no true nucleus; Protista have one
+5|Force and Motion|Units|easy|Pascal is the unit of pressure, not of work
+6|Force and Motion|Motion graphs|easy|Slope of a velocity-time graph = acceleration
+7|Diversity of Living Organisms|Five kingdoms|easy|Many cells, no cell wall, eats others: kingdom Animalia
+8|Control and Coordination|Nervous system|easy|Reflex arcs form in the spinal cord
+9|Life Processes|Heart and blood|easy|Haemoglobin carries oxygen in blood
+10|Light|Images by lenses and mirrors|medium|Inverted and smaller image: magnification is negative and less than one
+11|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in the formula
+12|Life Processes|Signs of life|easy|Biochemistry studies reactions in living cells
+13|Control and Coordination|Plant movements|easy|Roots grow down towards gravity (gravitropism)
+14|The Cell|Cell structure|medium|Cell culture is growing cells outside the body
+15|Light|Refraction|easy|The Sun looks flat at sunrise because of atmospheric refraction
+16|Life Processes|Heart and blood|easy|Pulmonary veins bring oxygen-rich blood to the heart
+17|Magnetism|Magnetic field lines|easy|The magnetic field gets weaker away from the wire
+18|The Cell|Cell structure|medium|Cancer cells divide without control
+19|Metals and Non-metals|Corrosion|easy|Anodising is done on aluminium
+20|Matter and Solutions|Separating mixtures|medium|Distillation separates a mixture of liquids by boiling point
+21|Magnetism|Solenoid|easy|A solenoid with current behaves like a bar magnet
+22|Force and Motion|Simple machines|medium|Effort = load × height ÷ length = load × 4 ÷ 20 = one-fifth
+23|Force and Motion|Circular motion|easy|Velocity in circular motion is along the tangent
+24|Acids, Bases and Salts|Neutralisation|medium|CO₂ + 2NaOH → Na₂CO₃ + H₂O
+25|Matter and Solutions|Colloids and suspensions|easy|Suspension particles settle down when left still
+26|N3|easy
+27|T3|medium
+28|N4|medium
+29|AG|easy
+30|G3|easy
+31|D1|medium
+32|SP4|easy
+33|PL8|easy
+34|W3|easy
+35|S6|easy
+36|ME10|easy
+37|I6|easy
+38|SP2|easy
+39|AG|medium
+40|S4|medium
+41|G2|medium
+42|S4|medium
+43|I2|easy
+44|T1|medium
+45|P2|easy
+46|RP5|medium
+47|L2|easy
+48|RP7|easy
+49|PL2|medium
+50|I3|medium
+51|CS|easy
+52|NS|medium
+53|NA|easy
+54|LA|medium
+55|BR|easy
+56|OD|medium
+57|DN|easy
+58|LS|easy
+59|LA|medium
+60|NP|medium
+61|BX|medium
+62|CS|easy
+63|RK|easy
+64|SU|medium
+65|AO|easy
+66|SY|easy
+67|VC|easy
+68|BC|medium
+69|OD|medium
+70|MO|easy
+71|VC|easy
+72|AO|easy
+73|FL|medium
+74|LB|easy
+75|RW|medium
+76|RW|medium
+77|SU|medium
+78|CS|easy
+79|SY|easy
+80|MO|easy
+81|Defence|medium|DRDO and the Strategic Forces Command launched Agni-Prime in September 2025
+82|Environment|medium|The 7th National Board for Wildlife meeting was at Gir (March 2025)
+83|Books and authors|hard|Douglas Stuart wrote 'John of John' (May 2026)
+84|Sports|medium|Vidarbha won the Vijay Hazare Trophy 2025-26
+85|Environment|easy|India reached 20% ethanol in petrol in 2025, for clean energy
+86|Sports|medium|Jharkhand (Ranchi) hosted the 60th National Cross Country Championship in January 2026
+87|Budget and schemes|easy|The NMBA 2.0 app is for the Nasha Mukt Bharat Abhiyaan (April 2026)
+88|Sports|medium|Clutch the Bald Eagle is the US mascot of the FIFA World Cup 2026
+89|Politics and elections|hard|Kapil Mishra won Karawal Nagar in the Delhi election 2025
+90|Appointments|medium|Ashok Kumar Lahiri became Vice Chairman of NITI Aayog in April 2026
+91|Sports|hard|Bhavikkumar Bharwad won the 400 m T46/T47 at the World Para Athletics Grand Prix 2026
+92|Economy and banking|medium|RBI kept the repo rate at 5.50% in October 2025
+93|Politics and elections|easy|C. Joseph Vijay became Chief Minister of Tamil Nadu in May 2026
+94|Defence|medium|MPATGM is India's third generation fire-and-forget anti-tank missile (test in January 2026)
+95|Books and authors|hard|P.P. Sathyan wrote 'The Library Man of India' on P.N. Panicker
+96|International agreements|hard|IFAD started an eight-year rural programme with India, COSOP 2026-2033
+97|Politics and elections|easy|The BJP won the Delhi Assembly election in 2025
+98|Budget and schemes|medium|JANANI is the digital platform for mother and child health records (May 2026)
+99|Books and authors|hard|John Green wrote 'Hollywood, Ending' (September 2026)
+100|Defence|medium|DRDO's TARA is a kit that turns unguided bombs into precision guided weapons (May 2026)

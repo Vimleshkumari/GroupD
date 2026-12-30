@@ -1,0 +1,101 @@
+# 2026-08-20-s3
+1|Matter and Solutions|Colloids and suspensions|easy|A colloid is a heterogeneous mixture
+2|Diversity of Living Organisms|Biodiversity|medium|Broken forests reduce endemic species such as the lion-tailed macaque
+3|Electricity|Heating effect of current|easy|H = I²Rt: double resistance gives double heat
+4|Sound|Speed of sound|easy|Wavelength = speed ÷ frequency (340 ÷ 500 = 0.68 m)
+5|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = 37 − 20 = 17, which is chlorine
+6|Our Environment|Waste|easy|Biodegradable waste is broken down by living things
+7|Carbon Compounds|Properties of ethanol|medium|Alcohol reduces KMnO₄, so the purple colour disappears
+8|Diversity of Living Organisms|Five kingdoms|easy|One cell, true nucleus and cilia: kingdom Protista
+9|Force and Motion|Newton's laws|easy|F = m(v − u) ÷ t (6 × 18 ÷ 3 = 36 N)
+10|Life Processes|Respiration|easy|Aerobic respiration releases more energy than anaerobic
+11|Atoms and Molecules|Models of the atom|easy|J.J. Thomson discovered the electron
+12|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh (12.5 × 10 × 8 = 1000 J)
+13|Work and Energy|Kinetic and potential energy|easy|½ × 3 × 16 = 24 J is more than ½ × 6 × 4 = 12 J
+14|Sound|Echo and reverberation|easy|An echo is sound reflected from a wall after a short delay
+15|Carbon Compounds|Soaps and detergents|medium|Soap solution looks cloudy because micelles scatter light
+16|Reproduction|Cell division and genes|easy|Meiosis makes gametes: sperm and egg
+17|Chemical Reactions|Types of reactions|easy|Zn + dilute HCl is a displacement reaction
+18|Electricity|Conductors and circuits|easy|Circuit breakers and wiring checks prevent electric fires
+19|Reproduction|Cell division and genes|easy|Mitosis gives 2 cells; meiosis gives 4 cells
+20|Acids, Bases and Salts|Common salts|easy|Plaster of Paris takes in water and becomes hard gypsum
+21|Sound|Nature of sound|easy|Higher frequency means higher pitch
+22|Control and Coordination|Plant movements|easy|Roots grow away from light
+23|Chemical Reactions|Rancidity|easy|Airtight packets with nitrogen slow rancidity
+24|Force and Motion|Newton's laws|easy|A body stays at rest until a force acts on it (first law)
+25|Life Processes|Respiration|easy|Tobacco smoke first harms the lungs and airway
+26|P2|easy
+27|AG|medium
+28|ME5|medium
+29|I3|medium
+30|W3|easy
+31|RP4|easy
+32|PL8|medium
+33|S6|easy
+34|N3|easy
+35|RP6|easy
+36|SP3|easy
+37|D2|easy
+38|PL2|medium
+39|T1|easy
+40|T1|hard
+41|ME11|medium
+42|I2|easy
+43|S1|easy
+44|N4|medium
+45|G3|easy
+46|P4|easy
+47|I1|medium
+48|SP5|easy
+49|N2|easy
+50|S4|easy
+51|SY|easy
+52|NA|easy
+53|NP|medium
+54|WD|medium
+55|LA|medium
+56|BR|easy
+57|CS|easy
+58|DS|easy
+59|VC|easy
+60|LS|easy
+61|LA|medium
+62|VC|easy
+63|DO|easy
+64|LS|easy
+65|CS|easy
+66|OD|medium
+67|DN|easy
+68|BX|medium
+69|BC|medium
+70|RK|easy
+71|SY|easy
+72|MS|easy
+73|RS|easy
+74|AO|easy
+75|RW|medium
+76|CT|medium
+77|OD|medium
+78|LA|medium
+79|CL|easy
+80|AO|easy
+81|Reports and indices|easy|The Ministry of Health and Family Welfare releases the NFHS (NFHS-6 in May 2026)
+82|Defence|easy|Exercise INDRA is between India and Russia
+83|Defence|hard|The Army took in ULPGM and AGNIKAA VTOL-1 drone systems in May 2026
+84|Environment|medium|The National Biodiversity Authority made the 2025 access and benefit sharing rules
+85|Science and technology|medium|LVM3 launched BlueBird Block-2 on 24 December 2025
+86|Budget and schemes|easy|PM Janjatiya Unnat Gram Abhiyan improves life in tribal villages
+87|Sports|hard|The Monte-Carlo Masters final is played in France
+88|Economy and banking|easy|State Bank of India crossed the 100 billion dollar mark in 2025
+89|Science and technology|medium|PSLV-C61 EOS-09 (18 May 2025) was ISRO's 101st mission
+90|Sports|hard|Simranpreet Kaur Brar won 25 m pistol gold at the ISSF World Cup Final 2025 in Doha
+91|Budget and schemes|easy|West Bengal joined Ayushman Bharat PM-JAY in 2026 as the 36th State/UT
+92|Appointments|easy|Nitin Nabin became the BJP President in 2026
+93|Sports|easy|Neeraj Chopra's national record is 90.23 m (Doha Diamond League 2025)
+94|Important days|easy|International Women's Day 2026 theme: 'Rights. Justice. Action. For ALL Women and Girls'
+95|Environment|medium|CAQM gave orders to stop wheat stubble burning in 2026
+96|Environment|medium|The big cat event in Gangtok, Sikkim (2026) was about the snow leopard
+97|International events|easy|The USA captured Venezuela's president Nicolás Maduro in January 2026
+98|Sports|medium|Karnataka topped the first Khelo India Tribal Games (2026)
+99|Appointments|hard|Raghav Chadha became chairman of the Rajya Sabha Petitions Committee (May 2026)
+100|Important days|hard|Fire Service Day (14 April) 2026 theme: safe schools, safe hospitals, fire-aware society

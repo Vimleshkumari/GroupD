@@ -1,0 +1,101 @@
+# 2026-08-13-s2
+1|Atoms and Molecules|Chemical formulas|easy|K is the symbol of potassium
+2|Carbon Compounds|Hydrocarbons|medium|In substitution, chlorine replaces hydrogen at different places
+3|Metals and Non-metals|Corrosion|medium|Anodising makes a thick aluminium oxide layer at the anode
+4|Life Processes|Transport in plants|easy|Xylem carries water; phloem carries food
+5|Matter and Solutions|Mixtures|easy|Sand and iron filings make a heterogeneous mixture
+6|Work and Energy|Conservation of energy|hard|Energy left = ½ × 500 × 400 − 30,000 = 70,000 J, so v = √280
+7|Tissues|Plant tissues|medium|Meristem cells: active, thin walls, dense cytoplasm, clear nucleus
+8|Work and Energy|Kinetic and potential energy|easy|Lifting a body increases its potential energy
+9|Tissues|Plant tissues|medium|Sclerenchyma has no spaces between cells
+10|Chemical Reactions|Oxidation and reduction|easy|Oxidation is gain of oxygen or loss of hydrogen
+11|Force and Motion|Motion graphs|easy|A steeper distance-time graph means higher speed
+12|Diversity of Living Organisms|Classification|medium|Organisms are regrouped when DNA shows new similarities
+13|Our Environment|Food chain|easy|Decomposers break down dead organic matter
+14|Acids, Bases and Salts|Common salts|easy|Bleaching powder works by releasing chlorine
+15|Light|Refraction|easy|Stars twinkle because air layers refract their light
+16|Force and Motion|Motion graphs|easy|Accelerated motion: distance-time graph is a curve
+17|Life Processes|Nutrition in simple organisms|easy|Amoeba catches food with pseudopodia
+18|Carbon Compounds|Naming carbon compounds|medium|The ester group is –COO–
+19|Life Processes|Digestion|easy|Mucus protects the stomach lining from acid
+20|Light|Mirror calculations|medium|1/f = 1/v + 1/u: −1/30 − 1/15 gives f = −10 cm
+21|Diversity of Living Organisms|Five kingdoms|medium|Euglena can make its own food and also eat
+22|Electricity|Electric power|easy|1 kWh = 3.6 × 10⁶ J
+23|Chemical Reactions|Conservation of mass|easy|A closed flask stops loss of matter
+24|Electricity|Series and parallel|easy|In parallel one device can be removed without stopping the others
+25|Light|Mirror calculations|medium|1/f = 1/90 + 1/45 gives f = 30 cm
+26|PL4|easy
+27|S4|hard
+28|T1|medium
+29|RP7|easy
+30|ME1|easy
+31|RP2|easy
+32|W2|easy
+33|L2|easy
+34|T1|medium
+35|I1|hard
+36|P4|easy
+37|ME11|easy
+38|I2|easy
+39|SP3|medium
+40|I3|medium
+41|ME5|easy
+42|S3|medium
+43|SP2|easy
+44|N3|easy
+45|AG|easy
+46|RP3|easy
+47|D2|medium
+48|P9|medium
+49|PL2|medium
+50|L5|easy
+51|LA|medium
+52|RK|easy
+53|RS|easy
+54|CL|easy
+55|NP|easy
+56|LA|medium
+57|VC|easy
+58|SY|easy
+59|CT|medium
+60|DO|easy
+61|BC|medium
+62|OD|medium
+63|DN|easy
+64|CS|easy
+65|DO|easy
+66|LS|easy
+67|OD|medium
+68|SY|easy
+69|RW|medium
+70|VC|easy
+71|VC|easy
+72|DM|medium
+73|NA|easy
+74|FL|medium
+75|NS|medium
+76|BC|medium
+77|AO|easy
+78|BX|medium
+79|CS|easy
+80|LA|medium
+81|Politics and elections|hard|Rathindra Basu became Speaker of the West Bengal Assembly in 2026
+82|Environment|easy|India's cheetah cubs are born at Kuno National Park, Madhya Pradesh
+83|States|medium|Gujarat started the Mukhyamantri Gramotthan Yojana in January 2026
+84|Appointments|medium|A. Rajarajan became Director of the Vikram Sarabhai Space Centre in August 2025
+85|Budget and schemes|hard|The SMILE-Beggary Survey app was launched at Chandigarh (April 2026)
+86|International events|hard|Gulfood 2026 was held at Dubai World Trade Centre and Expo City Dubai
+87|Budget and schemes|easy|The Viksit Bharat G RAM G Act guarantees 125 days of rural work a year
+88|Defence|hard|India and Algeria held their first joint defence commission meeting in New Delhi (May 2026)
+89|Science and technology|medium|SAHI is India's strategy for AI in health care (17 February 2026)
+90|Sports|easy|Vaibhav Suryavanshi scored over 500 runs in one IPL season at the age of 15
+91|Sports|easy|Carlos Alcaraz beat Novak Djokovic in the Australian Open 2026 final
+92|Defence|medium|The armed forces' quantum policy brings quantum technology to all three services
+93|Environment|easy|The 'Lion' spotlight programme was held at Gir National Park (2026)
+94|International agreements|medium|NITI Aayog and Japan's JICA work together on the SDGs (phase II, March 2026)
+95|Environment|medium|Amrabad Tiger Reserve is in Telangana
+96|Sports|medium|Botswana hosted the World Athletics Relays 2026 in Gaborone
+97|Sports|medium|Gurindervir Singh is the first Indian to run 100 m in under 10.1 seconds (Ranchi, 2026)
+98|International events|medium|The Bharat Electricity Summit (March 2026) was in New Delhi
+99|Awards|hard|Haricharan Saikia of Assam won the Padma Shri 2026 for Sattriya dance
+100|Budget and schemes|hard|ICMR and ICAR started SEHAT to join farming, nutrition and health (May 2026)

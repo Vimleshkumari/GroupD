@@ -1,0 +1,101 @@
+# 2026-08-10-s2
+1|Tissues|Animal tissues|medium|Cuboidal epithelium lines the kidney tubules
+2|Force and Motion|Motion graphs|medium|A distance-time curve that becomes flatter shows slowing down
+3|Chemical Reactions|Balancing equations|medium|Balance oxygen first: 3Fe + 4H₂O → Fe₃O₄ + 4H₂
+4|Electricity|Series and parallel|easy|Series connection increases resistance and limits the current
+5|Work and Energy|Kinetic and potential energy|medium|A body at ground level has zero potential energy
+6|Life Processes|Photosynthesis|easy|Plants store food as starch
+7|Matter and Solutions|Mixtures|easy|Sugar in water is a homogeneous mixture
+8|Control and Coordination|Nervous system|easy|Nerves join the brain to the muscles
+9|Acids, Bases and Salts|Common salts|medium|Baking soda is made from salt solution, ammonia, water and CO₂
+10|Atoms and Molecules|Models of the atom|easy|Thomson's model: electrons set in a positive sphere
+11|Work and Energy|Work done|easy|Work needs a force and a displacement
+12|Carbon Compounds|Hydrocarbons|medium|Cyclopropane C₃H₆ is a saturated ring
+13|Our Environment|Ozone layer|easy|The ozone hole lets harmful UV rays in
+14|Atoms and Molecules|Isotopes|easy|Isobars have the same mass number
+15|Light|Dispersion|easy|Dispersion: a prism splits white light into colours
+16|Diversity of Living Organisms|Plant groups|medium|Pteridophytes have xylem and phloem but no seeds
+17|Tissues|Plant tissues|easy|Collenchyma makes stems flexible
+18|Electricity|Conductors and circuits|easy|A dot where two lines cross shows a wire joint
+19|Natural Resources|Fossil fuels|medium|Coal stages: peat → lignite → bituminous → anthracite
+20|Metals and Non-metals|Properties of metals|easy|Metals are shiny, malleable and conduct electricity
+21|Control and Coordination|Brain|easy|The forebrain is the main thinking part
+22|Light|Eye defects|easy|Myopia: far objects look blurred; use a concave lens
+23|Diversity of Living Organisms|Fungi|hard|Fungi grow through dead matter with mycelium and absorb nutrients
+24|Force and Motion|Newton's laws|easy|F = m(v − u) ÷ t (1000 × 10 ÷ 5 = 2000 N)
+25|Light|Refractive index|easy|Refractive index 1.33 means light is 1.33 times slower in water than in air
+26|RP4|easy
+27|T1|medium
+28|RP6|easy
+29|PL2|medium
+30|W2|easy
+31|S5|medium
+32|P9|medium
+33|S4|hard
+34|D1|easy
+35|SP2|easy
+36|A4|hard
+37|ME1|easy
+38|PL7|medium
+39|I2|easy
+40|I3|medium
+41|N2|easy
+42|A1|easy
+43|N1|medium
+44|SP1|medium
+45|G2|easy
+46|ME12|hard
+47|S2|easy
+48|T3|easy
+49|P10|easy
+50|I3|easy
+51|FL|medium
+52|MO|easy
+53|NS|medium
+54|MO|easy
+55|CW|easy
+56|BX|medium
+57|BR|easy
+58|DS|easy
+59|LS|easy
+60|LA|medium
+61|VC|easy
+62|RS|easy
+63|SY|easy
+64|BC|medium
+65|OD|medium
+66|RS|easy
+67|BX|medium
+68|LA|medium
+69|SY|easy
+70|NP|easy
+71|AO|easy
+72|VC|easy
+73|DN|easy
+74|CS|easy
+75|AO|medium
+76|CT|medium
+77|CT|medium
+78|OD|medium
+79|NP|easy
+80|LA|medium
+81|Laws and governance|hard|Foreigners on visas up to 180 days must register before expiry if they want to stay longer (2026 rules)
+82|International agreements|hard|The India-UK Connectivity and Innovation Centre was announced in 2025 for new telecom technology
+83|Awards|medium|Lt Col Sita Ashok Shelke won the Subhas Chandra Bose Aapda Prabandhan Puraskar 2026
+84|Budget and schemes|medium|Girls aged 14 get the free Gardasil-4 (HPV) vaccine from February 2026
+85|Economy and banking|hard|NABARD's State Focus Papers help plan priority sector credit
+86|Politics and elections|easy|C. Joseph Vijay of Tamilaga Vettri Kazhagam became Tamil Nadu Chief Minister on 10 May 2026
+87|Laws and governance|medium|The Online Gaming Rules 2026 came into force on 1 May 2026
+88|Budget and schemes|medium|The PM Internship Scheme was opened to final-year UG and PG students in April 2026
+89|Sports|hard|TOPS became the single nodal point for 27 sports in May 2026
+90|Environment|medium|Him-CONNECT links Himalayan researchers with industry and policy makers (2026)
+91|Economy and banking|hard|NITI Aayog's goal is a 10% share of the world services market by 2047
+92|Sports|medium|Paris Saint-Germain won the Laureus World Team of the Year Award 2026
+93|Awards|medium|Dr Budhri Tati of Chhattisgarh won the Padma Shri 2026 for social work
+94|Books and authors|medium|'Taiwan Travelogue' by Yang Shuang-zi won the International Booker Prize 2026
+95|Defence|medium|The ULPGM-V3 missile completed its final development trials in May 2026
+96|International agreements|medium|India and Sweden signed a Statement of Intent on AI at the AI Impact Summit 2026
+97|Sports|hard|The Elite National Physical Disability Cricket Championship final was in Bengaluru (May 2026)
+98|Reports and indices|hard|Hnahthial (Mizoram) scored highest in the North Eastern Region District SDG Index 2023-24
+99|Sports|easy|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+100|Laws and governance|easy|The National Sports Board Rules 2026 come under the National Sports Governance Act 2025

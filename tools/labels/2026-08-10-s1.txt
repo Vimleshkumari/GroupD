@@ -1,0 +1,101 @@
+# 2026-08-10-s1
+1|Carbon Compounds|Hydrocarbons|easy|Unsaturated hydrocarbons add hydrogen
+2|Sound|Echo and reverberation|medium|Reverberation is measured by how long sound stays after the source stops
+3|Work and Energy|Sources of energy|easy|Solar power is renewable and clean
+4|Electricity|Electric power|easy|Energy in kWh = kW × hours (1 × 2 = 2 kWh)
+5|Force and Motion|Simple machines|easy|Mechanical advantage = load ÷ effort (600 ÷ 150 = 4)
+6|Tissues|Plant tissues|medium|Meristem cells: dense cytoplasm, clear nucleus, no vacuole, always dividing
+7|Light|Refraction|easy|A ray through the optical centre goes straight
+8|Chemical Reactions|Conservation of mass|medium|12 g C + 32 g O₂ must give 44 g CO₂; less means gas escaped
+9|Our Environment|Sustainable development|easy|Renewable energy and tree planting support sustainable development
+10|Chemical Reactions|Types of reactions|easy|A combination reaction gives only one product
+11|Carbon Compounds|Naming carbon compounds|easy|CH₃Cl is organic; CO₂ and carbonates are not
+12|Acids, Bases and Salts|Reactions of acids|easy|Metal oxide + acid → salt + water
+13|Reproduction|Reproductive organs|easy|Ovary makes eggs, fallopian tube is for fertilisation, uterus is for growth
+14|Light|Images by lenses and mirrors|medium|A half-covered mirror gives the full image, but dimmer
+15|Electricity|Resistance and resistivity|easy|Copper wires have low resistance
+16|Natural Resources|Layers of the atmosphere|medium|Stratosphere gets warmer with height because ozone absorbs UV
+17|Life Processes|Respiration|easy|Smoking can cause lung cancer
+18|Matter and Solutions|Colloids and suspensions|easy|Suspension particles settle down after stirring
+19|Atoms and Molecules|Isotopes|medium|Isobars: same mass number, different atomic number
+20|Metals and Non-metals|Extraction of metals|easy|Roasting: heating a sulphide ore in air to make oxide
+21|Control and Coordination|Plant movements|easy|A shoot bends towards light (phototropism)
+22|Force and Motion|Motion graphs|easy|A flat velocity-time line means constant velocity
+23|Life Processes|Respiration|easy|Anaerobic respiration works without oxygen and gives little energy
+24|Force and Motion|Newton's laws|easy|Same force: the lighter body accelerates more (a = F ÷ m)
+25|Life Processes|Transport in plants|medium|Phloem carries sugar to the growing buds
+26|SP3|easy
+27|RP7|medium
+28|I2|easy
+29|AG|easy
+30|RP9|hard
+31|P1|easy
+32|RP4|easy
+33|G2|medium
+34|N3|easy
+35|ME15|easy
+36|I4|easy
+37|W2|easy
+38|D3|medium
+39|S4|medium
+40|PL9|medium
+41|N2|easy
+42|SP1|medium
+43|N1|easy
+44|S4|medium
+45|T1|easy
+46|P2|easy
+47|ME6|hard
+48|I1|medium
+49|T1|medium
+50|PL2|medium
+51|CS|easy
+52|LN|easy
+53|LA|medium
+54|SY|easy
+55|RS|easy
+56|OD|medium
+57|MO|easy
+58|NA|easy
+59|CT|medium
+60|BC|medium
+61|SY|easy
+62|AO|easy
+63|VC|easy
+64|WD|medium
+65|VC|easy
+66|RW|medium
+67|LS|easy
+68|NP|medium
+69|WG|easy
+70|DN|easy
+71|CS|easy
+72|FL|medium
+73|FL|medium
+74|SY|easy
+75|MO|easy
+76|DS|easy
+77|OD|medium
+78|NS|medium
+79|BC|medium
+80|LA|medium
+81|Reports and indices|medium|India ranked 115th in the Global Peace Index 2025
+82|Economy and banking|hard|RBI's Basel III credit risk rules (Standardised Approach) start on 1 April 2027
+83|Awards|medium|Tripti Mukherjee won the Padma Shri 2026 for West Bengal's embroidery craft
+84|Sports|hard|The Bholath Hockey Cup (March 2026) was held in Punjab
+85|Awards|easy|Vijay Amritraj received the Padma Bhushan 2026 for tennis
+86|Environment|medium|Patna Bird Sanctuary became a Ramsar site in January 2026
+87|International events|medium|The UN General Assembly backed the ICJ opinion that countries must cut greenhouse gases (May 2026)
+88|Science and technology|medium|The LVM3-M5 rocket launched the CMS-03 satellite in November 2025
+89|Sports|easy|Carlos Alcaraz is the youngest man to complete the career Grand Slam (Australian Open 2026)
+90|Budget and schemes|medium|Budget 2026-27 announced three new All India Institutes of Ayurveda
+91|Sports|easy|Canada, Mexico and the USA host the FIFA World Cup 2026
+92|Awards|medium|The police service got most of the 101 President's Medals on Republic Day 2026
+93|Books and authors|hard|Dr Dheeraj Kakadia wrote 'Mahatma: A Great Communicator'
+94|Science and technology|medium|ISRO started the MITRA mission in Leh, Ladakh (April 2026)
+95|Economy and banking|medium|Nagaland had the highest GST growth in 2025-26 (28.4%)
+96|Laws and governance|medium|SHe-Box is for complaints under the 2013 Act on sexual harassment of women at work
+97|Defence|medium|DRDO tested Solid Fuel Ducted Ramjet technology at Chandipur, Odisha (February 2026)
+98|Books and authors|medium|Prosenjit Nath wrote 'Zubeen Garg: The Voice that Bridged Worlds'
+99|Science and technology|easy|The India AI Impact Summit 2026 was held at Bharat Mandapam, New Delhi
+100|Budget and schemes|medium|A KISS seminar (January 2026) linked local SDG work to Viksit Bharat

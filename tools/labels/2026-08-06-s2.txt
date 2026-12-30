@@ -1,0 +1,101 @@
+# 2026-08-06-s2
+1|Metals and Non-metals|Properties of non-metals|medium|Sulphur, diamond and bromine do not conduct electricity
+2|Force and Motion|Momentum|easy|Greater force for the same time gives greater change in momentum
+3|Work and Energy|Kinetic and potential energy|easy|Gravitational potential energy (mgh) depends on mass and height
+4|Acids, Bases and Salts|Acids and bases in water|easy|Acids give H⁺ ions only in water
+5|Our Environment|Food chain|easy|Decomposers break down dead organic matter
+6|Diversity of Living Organisms|Plant groups|medium|Thallophyta (algae) have no true roots, stems or leaves
+7|Life Processes|Signs of life|easy|Life processes give energy and keep the body in balance
+8|Carbon Compounds|Combustion|medium|Ethanol burns with a clean, non-luminous flame
+9|Electricity|Resistance and resistivity|easy|A long, thin wire has more resistance
+10|Tissues|Animal tissues|medium|Smooth muscles are involuntary; lifting a bucket uses skeletal muscles
+11|Light|Images by lenses and mirrors|medium|Convex lens, object beyond 2F: small, real, inverted image between F and 2F
+12|Control and Coordination|Neuron structure|easy|Dendrites receive the signal first
+13|Control and Coordination|Neuron structure|easy|A synapse passes the impulse from one neuron to the next
+14|Chemical Reactions|Conservation of mass|easy|Mass of reactants = mass of products (16 g + 2 g = 18 g)
+15|Light|Mirror calculations|medium|m = f ÷ (f − u): here −10 ÷ (−10 + 15) = −2
+16|Tissues|Animal tissues|easy|Muscle cells are called muscle fibres
+17|Atoms and Molecules|Atomic number and electrons|medium|Mass number = protons + neutrons, so it is not less than the atomic number
+18|Diversity of Living Organisms|Classification|medium|DNA differences can move organisms into separate groups
+19|Force and Motion|Speed and acceleration|easy|Distance = speed × time (20 × 5 = 100 m)
+20|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv² (½ × 60 × 25 = 750 J)
+21|Acids, Bases and Salts|Indicators|medium|Clove oil keeps its smell in acid and loses it in base
+22|Electricity|Heating effect of current|easy|A fuse breaks the circuit when the current is too high
+23|Light|Scattering of light|medium|Small particles scatter shorter wavelengths more
+24|Metals and Non-metals|Reactions of metals|medium|Metals below hydrogen do not give hydrogen gas with dilute acids
+25|Matter and Solutions|Colloids and suspensions|easy|Colloid particles do not settle when left still
+26|P2|easy
+27|ME5|medium
+28|SP3|medium
+29|T1|easy
+30|SP1|medium
+31|PL2|medium
+32|S1|easy
+33|RP7|medium
+34|PL8|medium
+35|N1|medium
+36|A3|easy
+37|ME7|medium
+38|D1|easy
+39|I2|easy
+40|S4|medium
+41|P1|easy
+42|S5|easy
+43|RP3|easy
+44|A5|medium
+45|I5|medium
+46|W4|easy
+47|T1|medium
+48|G1|easy
+49|W3|easy
+50|P8|easy
+51|FL|medium
+52|RK|easy
+53|LA|medium
+54|RS|easy
+55|RS|easy
+56|DO|easy
+57|CW|easy
+58|CT|medium
+59|AO|easy
+60|VC|easy
+61|CW|easy
+62|LS|easy
+63|NP|easy
+64|BC|medium
+65|OD|medium
+66|DS|easy
+67|VC|easy
+68|LA|medium
+69|BC|medium
+70|VC|easy
+71|CT|medium
+72|WD|medium
+73|OD|medium
+74|MO|easy
+75|NP|easy
+76|DS|easy
+77|CS|easy
+78|NS|medium
+79|LA|medium
+80|DO|easy
+81|Sports|medium|India won 10 medals at the Asian Weightlifting Championship 2026 in Gujarat
+82|Environment|hard|The AiDRR guidelines (April 2026) protect livelihoods by including animals in disaster planning
+83|Reports and indices|easy|India was 102nd in the Global Hunger Index 2025, in the 'serious' category
+84|Laws and governance|hard|The Supreme Court ordered 30% women's representation in all bar associations (2026)
+85|Sports|easy|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+86|Important days|easy|World Earth Day 2026 (22 April) theme: 'Our Power, Our Planet'
+87|Politics and elections|easy|Actor C. Joseph Vijay became Chief Minister of Tamil Nadu in May 2026
+88|Sports|medium|Dev Kumar Meena and Kuldeep Kumar share the men's pole vault national record (May 2026)
+89|Budget and schemes|easy|Budget 2026-27 announced the Khelo India Mission for ten years of sports growth
+90|States|medium|'Project Zero' against corruption was started by Kerala's vigilance bureau (May 2026)
+91|Science and technology|medium|The Param Shakti facility at IIT Madras runs on the Indian-made PARAM RUDRA system
+92|International agreements|easy|India and Canada signed a $2.6 billion uranium deal for nuclear energy (March 2026)
+93|Budget and schemes|medium|PMAY-G houses are given in the woman's name or jointly with her husband
+94|Economy and banking|easy|RBI kept the repo rate at 5.25% in April 2026
+95|Laws and governance|medium|The Waqf (Amendment) Act 2025 made Muslim women members compulsory in Waqf boards
+96|Awards|easy|'One Battle After Another' won Best Picture and Best Director at the 98th Oscars
+97|States|medium|Andhra Pradesh got ₹2,432 crore for broadband under the Amended BharatNet Program (May 2026)
+98|Laws and governance|medium|NHRC named the poor, outdoor workers and the homeless as most at risk in heat waves (April 2026)
+99|Environment|medium|The National Biodiversity Authority formed a panel on invasive alien species (March 2026)
+100|Science and technology|medium|'Yuva AI for All' is IndiaAI's national AI literacy programme

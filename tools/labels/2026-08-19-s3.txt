@@ -1,0 +1,101 @@
+# 2026-08-19-s3
+1|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+2|Force and Motion|Speed and acceleration|easy|Acceleration = change in velocity ÷ time
+3|Atoms and Molecules|Valency|easy|XCl₃ and X₂O₃ mean X has valency 3
+4|Light|Eye defects|easy|Ciliary muscles contract: the lens gets thicker and focal length shorter
+5|Light|Images by lenses and mirrors|easy|Convex lens, object beyond 2F: small, real, inverted image
+6|Life Processes|Heart and blood|easy|Exercise raises heart rate and blood pressure for a short time
+7|Electricity|Electric power|easy|I = P ÷ V = 4 A; R = V ÷ I = 62.5 Ω
+8|Sound|Nature of sound|easy|Greater amplitude is louder; greater frequency is higher in pitch
+9|Work and Energy|Kinetic and potential energy|easy|KE depends on v²: double velocity gives 4 times KE
+10|Our Environment|Waste|easy|Separate and recycle non-biodegradable waste
+11|The Cell|Cell structure|medium|Eukaryotic cells have membrane-bound organelles such as the ER
+12|Force and Motion|Simple machines|medium|Higher mechanical advantage: less effort, but over a longer distance
+13|Chemical Reactions|Oxidation and reduction|medium|A metal gives electrons, so it is a reducing agent
+14|Atoms and Molecules|Valency|medium|The second shell can hold only 8 electrons, so 2, 10, 9 is impossible
+15|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxides are acidic and neutralise bases
+16|Reproduction|Cell division and genes|easy|DNA is deoxyribonucleic acid, the genetic material
+17|Life Processes|Need for transport systems|easy|One-celled organisms exchange food and gases through the body surface
+18|Control and Coordination|Plant movements|easy|The touch-me-not plant folds leaves by changing water in its cells
+19|Diversity of Living Organisms|Plant groups|medium|Pteridophytes have xylem and phloem but need water to reproduce
+20|Chemical Reactions|Oxidation and reduction|easy|Reduction is loss of oxygen or gain of hydrogen
+21|Natural Resources|Fossil fuels|easy|Coal formed from plants over millions of years
+22|Carbon Compounds|Hydrocarbons|easy|Unsaturated hydrocarbons give addition reactions
+23|Magnetism|Force on a conductor|hard|Electron force is opposite to the left-hand rule result: here downward
+24|Matter and Solutions|Colloids and suspensions|easy|Muddy water is a suspension
+25|Natural Resources|Air pressure and winds|hard|Upwelling brings nutrients from deep water to the surface
+26|SP6|medium
+27|N1|medium
+28|SP8|medium
+29|P10|medium
+30|S1|medium
+31|S5|easy
+32|I1|medium
+33|G4|easy
+34|S6|medium
+35|I2|easy
+36|RP5|easy
+37|N3|easy
+38|RP5|medium
+39|ME4|easy
+40|T2|medium
+41|RP7|easy
+42|PL8|medium
+43|ME11|easy
+44|P1|easy
+45|N3|easy
+46|D1|medium
+47|I6|easy
+48|T2|easy
+49|PL2|medium
+50|W3|easy
+51|VC|easy
+52|LA|medium
+53|OD|medium
+54|NP|easy
+55|CS|easy
+56|CT|medium
+57|NA|easy
+58|CS|easy
+59|DS|easy
+60|MS|easy
+61|LA|medium
+62|LS|easy
+63|RS|easy
+64|BC|medium
+65|MS|easy
+66|BX|medium
+67|OD|medium
+68|LB|easy
+69|DS|easy
+70|AO|easy
+71|CT|medium
+72|NS|medium
+73|SY|easy
+74|TN|easy
+75|VC|easy
+76|BC|medium
+77|DN|easy
+78|WD|medium
+79|BX|medium
+80|SU|medium
+81|Awards|medium|Sweden gave PM Modi the Royal Order of the Polar Star (2026)
+82|Sports|medium|Saudi Arabia hosted the Dakar Rally 2026
+83|Science and technology|medium|A Centre of Excellence for CRISPR gene editing was announced in Bengaluru (December 2025)
+84|International agreements|hard|I4C signed an MoU with Reserve Bank Innovation Hub to find mule accounts with AI (May 2026)
+85|Books and authors|medium|Vijay Goel wrote 'Atal Bihari Vajpayee: The Eternal Statesman'
+86|Sports|medium|Sumit Antil won javelin gold at the World Para Athletics Grand Prix 2026 in New Delhi
+87|International events|medium|The 3rd International AYUSH Conference was in Dubai (February 2026)
+88|Defence|medium|DFP-2026 gives DRDO more financial powers so that projects finish faster (June 2026)
+89|Reports and indices|medium|The World Bank Group publishes 'Women, Business and the Law'
+90|Environment|medium|Delhi-NCR had its best average AQI in eight years by November 2025
+91|Environment|medium|The Commission for Air Quality Management (CAQM) applies GRAP in Delhi-NCR
+92|Economy and banking|hard|The Department of Financial Services launched a portal for unclaimed financial assets (May 2026)
+93|Awards|hard|Bharat Gite was honoured in the British Parliament for aluminium manufacturing (2026)
+94|Environment|medium|Veerangana Durgavati Tiger Reserve will be Madhya Pradesh's third cheetah home
+95|Sports|medium|Mitchell Starc was the ICC men's Player of the Month for December 2025
+96|Budget and schemes|hard|Poshan Pakhwada 2026 theme: brain development in the first six years of life
+97|Defence|easy|LAMITIYE is a military exercise of India and Seychelles
+98|Defence|medium|DRDO did a long ground test of an actively cooled scramjet combustor (May 2026)
+99|Sports|easy|Khelo India Beach and Tribal Games support sport in every region and group
+100|Defence|medium|MPATGM is India's third generation fire-and-forget anti-tank missile (test in January 2026)

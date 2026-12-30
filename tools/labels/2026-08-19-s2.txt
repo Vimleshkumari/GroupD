@@ -1,0 +1,101 @@
+# 2026-08-19-s2
+1|Natural Resources|Sunlight and seasons|medium|The Earth's tilt gives long days and nights at the poles
+2|Chemical Reactions|Oxidation and reduction|medium|In MnO₂ + 4HCl, HCl loses hydrogen, so it is oxidised
+3|Life Processes|Heart and blood|easy|A four-chambered heart keeps oxygen-rich and oxygen-poor blood apart
+4|Life Processes|Nutrition in simple organisms|easy|Amoeba eats ready-made food (heterotrophic)
+5|Sound|Nature of sound|easy|Less air makes the sound of a bell weaker
+6|Matter and Solutions|Concentration of solutions|easy|A saturated solution cannot dissolve more salt
+7|Carbon Compounds|Soaps and detergents|medium|In a micelle the water-hating tails trap oil
+8|Carbon Compounds|Properties of ethanol|easy|Ethanol + hot concentrated H₂SO₄ (443 K) gives ethene: dehydration
+9|Electricity|Resistance and resistivity|easy|A thicker wire has less resistance, so more current
+10|Force and Motion|Simple machines|easy|Less effort for the same load means more mechanical advantage
+11|Magnetism|Solenoid|easy|A solenoid with current behaves like a bar magnet
+12|Atoms and Molecules|Models of the atom|medium|A shell holds 2n² electrons: third shell holds 18
+13|Light|Images by lenses and mirrors|easy|Convex lens, object beyond 2F: small, real, inverted image
+14|Life Processes|Heart and blood|easy|Valves in veins stop blood from flowing back
+15|Force and Motion|Simple machines|easy|A simple machine changes the size or direction of a force
+16|Light|Refraction|easy|Stars twinkle because air layers refract their light
+17|The Cell|Cell structure|easy|Robert Hooke saw cells in a slice of cork
+18|Acids, Bases and Salts|Common salts|medium|Brine electrolysis: hydrogen at the cathode, chlorine at the anode
+19|The Cell|Cell structure|medium|Totipotency: one plant cell can grow into a whole plant
+20|Atoms and Molecules|Chemical formulas|easy|Aluminium oxide is Al₂O₃
+21|Natural Resources|Air pressure and winds|medium|The Earth's rotation turns ocean currents (Coriolis effect)
+22|Force and Motion|Motion graphs|easy|Slope of a position-time graph = velocity
+23|Force and Motion|Units|easy|1 newton = 1 kg m/s²
+24|Metals and Non-metals|Ions|easy|An atom that loses an electron becomes a positive ion
+25|Our Environment|Ozone layer|easy|UV rays can cause skin cancer
+26|S5|hard
+27|W3|easy
+28|I1|easy
+29|I2|easy
+30|PL4|easy
+31|P5|easy
+32|AG|medium
+33|P5|easy
+34|T1|medium
+35|SP2|easy
+36|T1|easy
+37|ME10|easy
+38|ME11|easy
+39|D1|medium
+40|RP8|easy
+41|S4|easy
+42|G3|easy
+43|I1|medium
+44|PL9|medium
+45|N3|easy
+46|S5|easy
+47|N1|medium
+48|SP1|easy
+49|RP6|easy
+50|RP6|easy
+51|LA|medium
+52|MS|easy
+53|OD|medium
+54|SY|easy
+55|NS|medium
+56|CL|easy
+57|DN|easy
+58|RS|easy
+59|BC|medium
+60|WG|easy
+61|OD|medium
+62|NA|easy
+63|CL|easy
+64|CT|medium
+65|TN|easy
+66|WD|medium
+67|RS|easy
+68|LS|easy
+69|WD|medium
+70|WD|medium
+71|NA|easy
+72|CT|medium
+73|DN|easy
+74|LA|medium
+75|CS|easy
+76|AO|easy
+77|SY|easy
+78|BC|medium
+79|LA|medium
+80|AO|easy
+81|Important days|hard|World Teachers' Day 2025 theme: 'Recasting teaching as a collaborative profession'
+82|International events|medium|The WTO's 14th ministerial conference was in Yaoundé, Cameroon (March 2026)
+83|Environment|medium|Gujarat was recognised again as a tiger state in the 2026 count
+84|International events|hard|Swamini Shuddhananda Ghiri told the PM in Rome that Italy recognised Sanatana Dharma Sangha (2026)
+85|Sports|hard|Tejaswin Shankar won heptathlon gold at the Asian Indoor Athletics 2026 in Tianjin
+86|Sports|hard|Franjo von Allmen won three alpine skiing golds at the 2026 Winter Olympics
+87|Sports|medium|Karnataka won the Khelo India Beach Games 2026 in Diu
+88|Important days|easy|GST Day is on 1 July
+89|International agreements|easy|The India-EU Free Trade Agreement was announced at the 16th summit (January 2026)
+90|Science and technology|medium|SARAL AI by ANRF turns research papers into simple content in many languages
+91|Science and technology|medium|C-DOT developed India's Cell Broadcast System for disaster alerts (2 May 2026)
+92|Defence|hard|The TARA glide weapon was tested from a Jaguar aircraft (May 2026)
+93|Budget and schemes|hard|Agriculture Insurance Company of India started the Krishi Sakhi initiative (March 2026)
+94|Laws and governance|hard|The 131st Amendment Bill (April 2026) deals with Lok Sabha seats by population
+95|Budget and schemes|easy|The Khelo India Mission of Budget 2026-27 aims to change Indian sports in ten years
+96|International agreements|hard|India and South Korea started carbon market work under Article 6.2 of the Paris Agreement (April 2026)
+97|Budget and schemes|medium|The BHAVYA scheme will build 100 industrial parks for ₹33,660 crore (June 2026)
+98|Politics and elections|easy|The BJP won the most seats in West Bengal in 2026
+99|Budget and schemes|medium|JANANI is the digital platform for mother and child health records (May 2026)
+100|Budget and schemes|hard|The SMILE-Beggary Survey app was launched at Chandigarh (April 2026)

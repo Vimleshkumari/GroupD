@@ -1,0 +1,101 @@
+# 2026-08-14-s1
+1|Atoms and Molecules|Models of the atom|medium|Bohr's model explains the line spectrum of hydrogen
+2|Carbon Compounds|Bonds in carbon compounds|easy|Carbon makes four strong covalent bonds
+3|Atoms and Molecules|Chemical formulas|easy|Pb is the symbol of lead
+4|Electricity|Ohm's law and charge|easy|Ohm's law graph (V and I) is a straight line through the origin
+5|Work and Energy|Conservation of energy|easy|In a fall, loss of potential energy = gain of kinetic energy
+6|Sound|Echo and reverberation|easy|Thick curtains absorb sound and reduce echo
+7|Work and Energy|Conservation of energy|easy|A glowing bulb gives light energy
+8|Diversity of Living Organisms|Classification|medium|More than one criterion lets us see animals in several ways
+9|Sound|Uses of ultrasound|easy|Humans cannot hear above 20,000 Hz; bats use ultrasound
+10|Life Processes|Respiration|easy|Smoking harms the lungs most
+11|Light|Images by lenses and mirrors|easy|Convex lens: object at 2F₁ gives an image at 2F₂
+12|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal carbonate → salt + water + CO₂
+13|Carbon Compounds|Homologous series|easy|Methane, ethane, propane: the carbon chain grows by one each time
+14|Life Processes|Transport in plants|medium|Sugar in phloem raises osmotic pressure and pulls water in
+15|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+16|Control and Coordination|Plant movements|medium|Movement away from the touch point shows that plants pass signals
+17|Magnetism|Force on a conductor|easy|Reversing the current reverses the force on the conductor
+18|The Cell|Cell structure|hard|Resolution is clearness; contrast is difference in brightness
+19|The Cell|Cell structure|medium|An electron microscope uses a beam of electrons
+20|Atoms and Molecules|Molecules and compounds|medium|Robert Boyle first used the word element
+21|Force and Motion|Motion graphs|easy|A flat velocity-time line means constant velocity
+22|Our Environment|Food chain|easy|Decomposers break down dead organic matter
+23|Acids, Bases and Salts|Reactions of acids|easy|Metal + dilute acid → salt + hydrogen
+24|Diversity of Living Organisms|Plant groups|medium|Bryophytes have rhizoids but no true roots
+25|Acids, Bases and Salts|Neutralisation|easy|NaHCO₃ neutralises acid and gives salt, water and CO₂
+26|G2|easy
+27|I3|medium
+28|P10|medium
+29|T3|medium
+30|RP1|easy
+31|SP5|easy
+32|D1|medium
+33|N1|medium
+34|S1|easy
+35|T1|easy
+36|I2|easy
+37|S4|medium
+38|W2|easy
+39|N4|easy
+40|PL2|medium
+41|RP9|medium
+42|P9|medium
+43|I3|medium
+44|ME7|easy
+45|ME11|medium
+46|SP1|easy
+47|AG|easy
+48|RP4|medium
+49|PL8|medium
+50|N2|easy
+51|VC|easy
+52|CL|easy
+53|VC|easy
+54|VC|easy
+55|LS|easy
+56|MO|easy
+57|BC|medium
+58|NA|easy
+59|CS|easy
+60|NS|medium
+61|CL|easy
+62|WD|medium
+63|SY|medium
+64|OD|medium
+65|CT|medium
+66|FL|medium
+67|MO|easy
+68|OD|medium
+69|WD|medium
+70|LA|medium
+71|DS|easy
+72|LA|medium
+73|CT|medium
+74|NP|medium
+75|CS|easy
+76|LA|medium
+77|BR|easy
+78|VC|easy
+79|CS|easy
+80|MS|easy
+81|Books and authors|medium|Sudha Murty wrote 'Tides of Time' on the murals in Parliament
+82|Awards|medium|Sikkim's disaster authority won the Subhas Chandra Bose award 2026 (institution)
+83|Sports|hard|Sunil Singh won 65 kg gold at the Commonwealth Youth Weightlifting in Samoa (April 2026)
+84|Science and technology|hard|CERT-In and SatCom Industry Association made the space cyber security guidelines (2026)
+85|Budget and schemes|easy|Budget 2025-26 announced greenfield airports in Bihar
+86|Sports|hard|Shriyanshi Valishetty won silver at the Baoji China Masters (May 2026)
+87|Economy and banking|medium|The Market Access Support scheme helps exports and MSME exporters (December 2025)
+88|Reports and indices|easy|India ranked 91st in the Corruption Perceptions Index 2025
+89|International events|medium|World Governments Summit 2026 theme: 'Shaping Future Governments'
+90|Science and technology|medium|Chandrayaan-2 saw the effect of solar mass ejections on the Moon's thin atmosphere (2025)
+91|Science and technology|easy|ISRO tested recovery of the Gaganyaan crew module in the Bay of Bengal (2026)
+92|Laws and governance|easy|The VB-G RAM G Act replaced MGNREGA (2005) from 1 July 2026
+93|Defence|medium|Vayushakti-26 was held at the Pokhran range, Jaisalmer (February 2026)
+94|Sports|medium|Jharkhand beat Haryana to win its first Syed Mushtaq Ali Trophy (2025)
+95|Reports and indices|medium|Pakistan ranked first in the Global Terrorism Index 2026
+96|Defence|hard|DRDO did a long ground test of an actively cooled scramjet combustor (May 2026)
+97|Books and authors|hard|Probal DasGupta wrote 'General Brasstacks: The Sundarji Story'
+98|International agreements|medium|India and Finland renewed their environment MoU in March 2026
+99|Sports|hard|The 24th National Junior Athletics Federation Competition was held in Karnataka (April 2026)
+100|International events|easy|The Pahalgam terror attack caused the 2025 India-Pakistan crisis

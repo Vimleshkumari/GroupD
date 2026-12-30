@@ -1,0 +1,101 @@
+# 2026-08-20-s2
+1|Force and Motion|Speed and acceleration|easy|Distance = speed × time (10 × 5 = 50 m)
+2|Atoms and Molecules|Molecules and compounds|easy|A molecule of an element has atoms of the same element
+3|Light|Mirror calculations|easy|Concave mirror, object at C (2f): image also at C, 20 cm in front
+4|Matter and Solutions|Colloids and suspensions|medium|A suspension scatters light and its particles settle
+5|Acids, Bases and Salts|Neutralisation|easy|Acid + base → salt + water
+6|Our Environment|Food chain|easy|Decomposers break down dead organic matter
+7|Control and Coordination|Brain|easy|The brain sends messages for voluntary actions
+8|Magnetism|Magnetic field lines|easy|Field round a wire grows with more current
+9|Chemical Reactions|Types of reactions|easy|CaCO₃ → CaO + CO₂ on heating is decomposition
+10|Diversity of Living Organisms|Adaptations|hard|A sponge loses water on land because it cannot hold it
+11|Control and Coordination|Hormones|easy|Hormones such as adrenaline go directly into the blood
+12|Our Environment|Pollution|medium|Less vehicle smoke helps the atmosphere and the biosphere
+13|Atoms and Molecules|Atomic number and electrons|easy|Calcium: atomic number 20, mass number 40
+14|Force and Motion|Simple machines|easy|Mechanical advantage = load ÷ effort
+15|Our Environment|Food chain|medium|A peacock eats plants and animals, so it is at more than one level
+16|Light|Dispersion|easy|A narrow white beam through a prism gives a spectrum on a screen
+17|Chemical Reactions|Types of reactions|easy|BaSO₄ does not dissolve, so it is a precipitation reaction
+18|The Cell|Cell structure|easy|The nucleus controls the cell and holds genetic material
+19|Force and Motion|Motion graphs|easy|Uniform velocity: slope of the velocity-time graph is zero
+20|Light|Images by lenses and mirrors|easy|A convex mirror shows a wide area, so shops use it
+21|Metals and Non-metals|Ions|easy|A metal and a non-metal make an ionic bond
+22|The Cell|Cell structure|easy|Chloroplasts make food
+23|Carbon Compounds|Properties of ethanol|easy|Alcohol in petrol makes the fuel cleaner
+24|Force and Motion|Levers|easy|The fulcrum is the fixed point of a lever
+25|Electricity|Series and parallel|easy|In parallel every appliance gets the same voltage
+26|P10|hard
+27|T1|medium
+28|G3|easy
+29|N4|easy
+30|S1|easy
+31|I2|easy
+32|RP5|easy
+33|RP6|easy
+34|SP1|easy
+35|N3|medium
+36|D2|easy
+37|ME3|easy
+38|PL2|medium
+39|N1|easy
+40|AG|easy
+41|S4|hard
+42|G4|medium
+43|P2|easy
+44|I6|medium
+45|RP2|easy
+46|W3|easy
+47|PL9|easy
+48|SP4|hard
+49|T1|easy
+50|P5|easy
+51|LA|medium
+52|DO|easy
+53|RK|easy
+54|NP|medium
+55|SU|medium
+56|MS|easy
+57|NS|medium
+58|SU|medium
+59|VC|easy
+60|CT|medium
+61|NA|easy
+62|BR|easy
+63|SU|medium
+64|OD|medium
+65|AO|easy
+66|FL|medium
+67|BX|medium
+68|CS|easy
+69|LA|medium
+70|CS|easy
+71|BC|medium
+72|WG|easy
+73|CS|easy
+74|DS|easy
+75|LA|medium
+76|RW|medium
+77|LS|easy
+78|AO|easy
+79|MS|easy
+80|OD|medium
+81|Sports|medium|An Se-young won a third straight Malaysia Open in 2026
+82|Books and authors|medium|Sudha Murty wrote 'Tides of Time' on the murals in Parliament
+83|Environment|medium|India's 2035 climate target: 60% of power capacity from non-fossil sources
+84|Politics and elections|easy|C. Joseph Vijay became Chief Minister of Tamil Nadu in May 2026
+85|Environment|easy|Gir in Gujarat is the only wild home of Asiatic lions
+86|Economy and banking|hard|India's labour force participation rate was 55.0% in April 2026
+87|Appointments|medium|Veer Vikram Yadav became the head of DGCA in 2026
+88|International events|medium|The UAE said in April 2026 that it will leave OPEC, which it joined in 1967
+89|Sports|easy|Mirabai Chanu broke three national records in the 48 kg class (February 2026)
+90|Defence|medium|The Dhanush gun system got DAC approval in March 2026
+91|Economy and banking|medium|From 1 October 2025 manufacturers who use gold can get working capital loans (RBI)
+92|Sports|medium|France won the men's Six Nations rugby 2026
+93|International agreements|medium|AYUSHEXCIL signed an MoU with the Spices Board (May 2026)
+94|International events|easy|The India AI Impact Summit was in New Delhi, 16-20 February 2026
+95|States|hard|Karnataka's 2026-27 budget gave money for the Jain, Buddhist and Sikh communities
+96|Sports|medium|Murali Sreeshankar won long jump gold at Indian Athletics Series 1 (April 2026)
+97|Defence|medium|DRDO first tested the Integrated Air Defence Weapon System in August 2025
+98|Books and authors|medium|C.P. Radhakrishnan released 'Atal Bihari Vajpayee: The Eternal Statesman' (February 2026)
+99|Awards|medium|FAO gave PM Modi the Agricola Medal in 2026
+100|Science and technology|medium|J.P. Nadda launched SAHI and BODH for AI in health care (February 2026)

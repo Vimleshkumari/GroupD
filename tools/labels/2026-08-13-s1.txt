@@ -1,0 +1,101 @@
+# 2026-08-13-s1
+1|Chemical Reactions|Balancing equations|easy|Never change a formula when you balance an equation
+2|Metals and Non-metals|Ores and reactivity series|easy|Middle reactive metals occur as oxides, sulphides or carbonates
+3|Light|Eye defects|easy|The iris controls the light that enters the eye
+4|Matter and Solutions|Mixtures|easy|Oil and water is not a homogeneous mixture
+5|Life Processes|Digestion|easy|The small intestine fits because it is highly coiled
+6|Carbon Compounds|Hydrocarbons|easy|Alkenes and alkynes give addition reactions with one product
+7|Work and Energy|Kinetic and potential energy|easy|Potential energy gained depends on height, not on the path
+8|Diversity of Living Organisms|Plant groups|medium|Angiosperms have flowers and fruits, which help reproduction
+9|Force and Motion|Motion graphs|easy|Uniform speed: distance-time graph is a straight line with constant slope
+10|Life Processes|Digestion|easy|The stomach makes hydrochloric acid, pH 1.5 to 3.5
+11|Work and Energy|Work-energy theorem|easy|Work done = change in kinetic energy (98 − 50 = 48 J)
+12|Force and Motion|Motion graphs|easy|A flat velocity-time line means constant velocity
+13|Tissues|Plant tissues|easy|Collenchyma has thick corners and gives flexibility
+14|Electricity|Electric power|easy|R = V² ÷ P (120 × 120 ÷ 60 = 240 Ω)
+15|Diversity of Living Organisms|Classification|medium|Same order means all higher levels are also the same
+16|Electricity|Series and parallel|easy|Series: I = V ÷ (R₁ + R₂) (12 ÷ 10 = 1.2 A)
+17|Carbon Compounds|Combustion|easy|Carbon burns in oxygen to give CO₂, heat and light
+18|Tissues|Animal tissues|easy|Nervous tissue is made of neurons
+19|Atoms and Molecules|Isotopes|easy|Isotopes have the same chemical properties
+20|Control and Coordination|Nervous system|easy|Seeing food makes salivary glands release saliva
+21|Tissues|Plant tissues|easy|Permanent tissue cells have lost the power to divide
+22|Light|Images by lenses and mirrors|easy|Convex lens, object inside F: virtual, erect, enlarged image
+23|Light|Images by lenses and mirrors|easy|Concave mirror, object at C (2f): image also at C, v = −20 cm
+24|Control and Coordination|Plant movements|medium|In gravitropism gravity acts as a directional stimulus
+25|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed circular orbits
+26|PL4|easy
+27|ME6|medium
+28|SP5|medium
+29|P9|medium
+30|D1|easy
+31|G3|easy
+32|S6|easy
+33|SP1|medium
+34|P8|easy
+35|N1|medium
+36|ME6|hard
+37|T1|medium
+38|PL2|medium
+39|RP4|easy
+40|T3|easy
+41|W4|easy
+42|W3|easy
+43|RP7|medium
+44|P2|medium
+45|I2|easy
+46|N5|easy
+47|RP10|easy
+48|S4|medium
+49|A1|easy
+50|I3|medium
+51|VC|easy
+52|SU|medium
+53|OD|medium
+54|VC|easy
+55|LA|medium
+56|LS|easy
+57|CT|medium
+58|SU|medium
+59|CS|easy
+60|VC|easy
+61|WD|medium
+62|NP|medium
+63|DO|easy
+64|WG|easy
+65|CS|easy
+66|BC|medium
+67|CW|easy
+68|OD|medium
+69|CS|easy
+70|MO|easy
+71|SU|medium
+72|LA|medium
+73|BC|medium
+74|RW|medium
+75|DO|easy
+76|FL|medium
+77|NS|medium
+78|LA|medium
+79|WD|medium
+80|NP|easy
+81|Budget and schemes|easy|Budget 2026-27 turned the Khelo India programme into the Khelo India Mission
+82|Sports|medium|Eileen Gu has the most Olympic medals by a woman in freestyle skiing (2026)
+83|Laws and governance|medium|RPF's Operation Matrishakti helps pregnant women on trains
+84|Sports|hard|SAI NCoE Gandhinagar is the nodal centre for para sports (May 2026)
+85|Defence|medium|DRDO tested Solid Fuel Ducted Ramjet technology for long-range missiles (February 2026)
+86|Science and technology|hard|The ICNDA 2026 conference was held at Sikkim Manipal Institute of Technology
+87|Budget and schemes|medium|Budget 2026 strengthened holistic health care
+88|Laws and governance|hard|Fuel pumps can be checked by centres approved under the Legal Metrology (GATC) Rules 2013
+89|Environment|easy|Heat waves relate to SDG 13, Climate Action
+90|Sports|easy|The National Anti-Doping Agency (NADA) enforces anti-doping rules in India
+91|Sports|hard|India won 2 gold, 2 silver and 1 bronze in men's freestyle at the Asian U-23 Wrestling 2026
+92|Awards|medium|Kallipatti Ramasamy Palaniswamy received the Padma Bhushan 2026 in Medicine
+93|Environment|medium|Cheetah cubs were first born in the open wild at Kuno National Park (April 2026)
+94|Appointments|medium|Ashok Kumar Lahiri became Vice Chairman of NITI Aayog in April 2026
+95|Politics and elections|easy|Tamil Nadu Chief Minister C. Joseph Vijay was a film actor
+96|Laws and governance|easy|The Supreme Court linked safe highway travel to the right to life, Article 21 (2026)
+97|International events|medium|India Pharma 2026 was held in New Delhi
+98|Science and technology|medium|The Param Shakti supercomputer was launched at IIT Madras in January 2026
+99|Reports and indices|easy|India ranked 38th in the Global Innovation Index 2025
+100|International events|medium|Mia Mottley won a third straight election in Barbados (February 2026)

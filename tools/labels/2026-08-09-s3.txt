@@ -1,0 +1,101 @@
+# 2026-08-09-s3
+1|Natural Resources|Air pressure and winds|medium|Unequal heating of the Earth makes the global winds
+2|Metals and Non-metals|Ores and reactivity series|medium|A metal displaces less reactive metals: P > Q > R > S
+3|Work and Energy|Kinetic and potential energy|easy|Same height gives the same potential energy
+4|Life Processes|Respiration|easy|In the lungs oxygen enters blood and CO₂ leaves it
+5|Force and Motion|Motion graphs|easy|Uniform speed: distance-time graph is a straight line with constant slope
+6|Carbon Compounds|Properties of ethanol|easy|Ethanol + hot concentrated H₂SO₄ (170°C) gives ethene
+7|Light|Eye defects|easy|The eye lens changes shape to focus light
+8|Light|Dispersion|easy|Light bends towards the base of a prism
+9|Metals and Non-metals|Extraction of metals|medium|Low reactive metals: roast the sulphide ore, then heat
+10|Electricity|Resistance and resistivity|easy|A smaller cross-section gives more resistance
+11|Force and Motion|Speed and acceleration|easy|From rest: s = ½at² (½ × 2 × 25 = 25 m)
+12|Tissues|Plant tissues|medium|Plants need less energy than animals
+13|Electricity|Ohm's law and charge|easy|Charge = current × time (0.5 × 600 = 300 C)
+14|Work and Energy|Kinetic and potential energy|easy|A body at rest has zero kinetic energy
+15|Atoms and Molecules|Atomic number and electrons|easy|Neutrons = mass number − atomic number (31 − 15 = 16)
+16|Our Environment|Food chain|easy|Food chain order: grass → deer → tiger
+17|Life Processes|Kidneys and excretion|easy|The ureter joins the kidney to the bladder
+18|Carbon Compounds|Hydrocarbons|medium|Saturated hydrocarbons react less because of strong single bonds
+19|Our Environment|Biological magnification|easy|Non-biodegradable pollutants cause biological magnification
+20|Reproduction|Pollination|medium|Many light pollen grains belong to wind-pollinated flowers, not insect-pollinated
+21|Light|Mirror calculations|easy|Object distance in front of a mirror is negative
+22|Diversity of Living Organisms|Biodiversity|hard|Sangam Tinai regions and sacred groves protected local habitats
+23|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal carbonate → salt + water + CO₂
+24|Chemical Reactions|Physical and chemical changes|easy|A chemical change makes a new substance
+25|Atoms and Molecules|Chemical formulas|medium|Aluminium sulphate is Al₂(SO₄)₃
+26|PL2|medium
+27|G2|medium
+28|RP1|easy
+29|T3|easy
+30|ME6|medium
+31|S5|easy
+32|A4|medium
+33|W2|easy
+34|ME5|medium
+35|P5|medium
+36|N1|medium
+37|P2|medium
+38|S1|easy
+39|S1|medium
+40|PL7|easy
+41|SP3|easy
+42|N4|easy
+43|RP4|easy
+44|T2|medium
+45|I2|easy
+46|SP4|medium
+47|D1|medium
+48|I5|medium
+49|I3|easy
+50|N3|easy
+51|RS|easy
+52|OD|medium
+53|LA|easy
+54|DS|easy
+55|LA|medium
+56|WD|medium
+57|LS|easy
+58|SU|medium
+59|LA|medium
+60|DN|easy
+61|BC|medium
+62|CT|medium
+63|NA|easy
+64|NS|medium
+65|WG|easy
+66|MS|easy
+67|WG|easy
+68|CT|medium
+69|CS|easy
+70|AO|easy
+71|NA|easy
+72|OD|medium
+73|RK|easy
+74|SY|easy
+75|CL|easy
+76|BC|medium
+77|DO|easy
+78|BX|medium
+79|AO|easy
+80|RS|easy
+81|Important days|easy|World Consumer Rights Day is on 15 March
+82|Politics and elections|medium|Himanta Biswa Sarma won from Jalukbari and became Assam's Chief Minister again (May 2026)
+83|Science and technology|hard|SIDBI Venture Capital Limited manages IN-SPACe's venture fund for space start-ups
+84|Budget and schemes|easy|Ayushman Bharat PM-JAY covers all citizens aged 70 and above, whatever their income
+85|Defence|medium|The Border Roads Organisation (BRO) did the rescue at Chattergala Pass (January 2026)
+86|Sports|medium|Gymnast Nadia Comăneci won the Laureus Lifetime Achievement Award 2026
+87|States|medium|UP Health Tech Conclave 1.0 (January 2026) aimed to build a medtech ecosystem
+88|Sports|medium|The 9th Elite National Boxing Championship was held in Greater Noida (January 2026)
+89|Reports and indices|easy|NITI Aayog releases the Fiscal Health Index of the states
+90|International agreements|medium|The India-EFTA trade deal (TEPA) promises $100 billion investment in 15 years
+91|Important days|medium|The Geological Survey of India marked its 176th foundation day on 4 March 2026
+92|Budget and schemes|medium|'Biopharma Shakti' (₹10,000 crore) will make India a hub for biologics and biosimilars
+93|Economy and banking|easy|The 16th Finance Commission gives states 41% of the central taxes for 2026-31
+94|International events|medium|UNESCO's 43rd General Conference was held in Samarkand, Uzbekistan
+95|Sports|medium|ASMITA League encourages women and girls in grassroots sports
+96|Budget and schemes|easy|Under the new regime no income tax is due up to ₹12 lakh (Budget 2025-26)
+97|Sports|medium|Golfer Rory McIlroy won the Laureus Comeback of the Year Award 2026
+98|Environment|hard|15 companies were chosen to make 3,000 MW of electrolysers under the Green Hydrogen Mission
+99|Laws and governance|medium|The Supreme Court ordered a tribunal for the Pennaiyar river dispute (Karnataka-Tamil Nadu)
+100|Important days|easy|India celebrated its 77th Republic Day on 26 January 2026

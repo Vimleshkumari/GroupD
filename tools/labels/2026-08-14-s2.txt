@@ -1,0 +1,101 @@
+# 2026-08-14-s2
+1|Life Processes|Heart and blood|medium|Capillary walls are one cell thick, so substances pass easily
+2|Atoms and Molecules|Models of the atom|medium|Few α-particles were deflected, so the atom is mostly empty
+3|Life Processes|Respiration|easy|Rings of cartilage stop the windpipe from collapsing
+4|Atoms and Molecules|Molecular mass|easy|CO₂ = 12 + 2 × 16 = 44 u
+5|Carbon Compounds|Hydrocarbons|medium|Butane and isobutane are isomers: same formula, different structure
+6|Acids, Bases and Salts|Common salts|easy|CO₂ turns lime water milky because CaCO₃ forms
+7|Life Processes|Digestion|easy|Saliva breaks starch into simple sugar
+8|Our Environment|Food chain|easy|Food chains join to make a food web
+9|Work and Energy|Work done|easy|1 joule = 1 newton × 1 metre
+10|Electricity|Conductors and circuits|easy|Too many appliances on one line cause overloading
+11|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+12|Light|Eye defects|easy|Accommodation: the eye lens changes its focal length
+13|Magnetism|Magnetic field lines|easy|A wire with current has a magnetic field around it
+14|Light|Mirror calculations|medium|Convex mirror: f = 1 m, 1/v = 1 + 1/3 gives v = 0.75 m behind
+15|Metals and Non-metals|Extraction of metals|medium|In electrolytic refining the impure metal is the anode and the pure metal is the cathode
+16|Our Environment|Sustainable development|easy|More use of fossil fuels does not help nature recover
+17|Carbon Compounds|Naming carbon compounds|medium|Longest chain has 4 carbons with two methyl groups: 2,2-dimethylbutane
+18|The Cell|Cell structure|medium|The nucleoid holds the genetic material of bacteria
+19|The Cell|Osmosis|medium|In an isotonic solution a cell neither swells nor shrinks
+20|Work and Energy|Work done|easy|Distance = work ÷ force (240 ÷ 40 = 6 m)
+21|Light|Images by lenses and mirrors|easy|A ray through the focus goes parallel to the axis after reflection
+22|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+23|Matter and Solutions|Mixtures|easy|Sand and water is a heterogeneous mixture
+24|Diversity of Living Organisms|Biodiversity|medium|Nilgiri tahr is endemic to the Western Ghats
+25|Metals and Non-metals|Ores and reactivity series|easy|A more reactive element displaces a less reactive one
+26|N2|easy
+27|P5|medium
+28|PL2|medium
+29|ME11|easy
+30|N5|medium
+31|PL8|medium
+32|I2|easy
+33|S6|easy
+34|N1|medium
+35|G2|easy
+36|S6|easy
+37|SP8|easy
+38|I1|hard
+39|W2|easy
+40|ME5|medium
+41|T3|medium
+42|D1|easy
+43|S4|hard
+44|SP1|easy
+45|A1|medium
+46|T1|easy
+47|RP4|easy
+48|RP3|medium
+49|P4|easy
+50|I4|easy
+51|OD|medium
+52|CS|easy
+53|CW|easy
+54|BX|medium
+55|BC|medium
+56|LA|medium
+57|CS|easy
+58|MS|easy
+59|SU|medium
+60|WG|easy
+61|VC|easy
+62|NA|easy
+63|LS|easy
+64|DN|easy
+65|OD|medium
+66|LA|medium
+67|DO|easy
+68|NS|medium
+69|FL|medium
+70|BC|medium
+71|AO|easy
+72|SU|medium
+73|LB|easy
+74|RK|easy
+75|RW|medium
+76|CT|medium
+77|SU|medium
+78|WG|easy
+79|NA|easy
+80|CS|easy
+81|Awards|medium|Shibu Soren received the Padma Bhushan 2026 after his death
+82|Science and technology|easy|ISRO runs YUVIKA, the young scientist programme
+83|International events|hard|The National Productivity Council hosted the 68th Asian Productivity Organization meeting (May 2026)
+84|Science and technology|hard|SAMEER signed an MoU with ISRO's ISTRAC for deep space systems (May 2026)
+85|Sports|medium|The Asian Weightlifting Championship 2026 was held in Gandhinagar; India won 10 medals
+86|Budget and schemes|medium|200 day care cancer centres were planned for district hospitals in 2025-26
+87|Environment|hard|PRAKRITI 2026 was about carbon finance to reach the climate targets (NDCs)
+88|Laws and governance|hard|Sadhana Saptah 2026 marked five years of Mission Karmayogi
+89|Laws and governance|medium|The Jan Vishwas Bill 2026 decriminalises small offences to make business easier
+90|Defence|medium|The Navy hosted Exercise MILAN off Visakhapatnam in February 2026
+91|Sports|hard|Siddhant Banthia won a doubles tennis title with Alexander Donski (May 2026)
+92|International events|medium|US Operation Resolve captured Venezuela's president on 3 January 2026
+93|Sports|medium|Gurindervir Singh is the first Indian to run 100 m under 10.10 seconds (Ranchi, 2026)
+94|Sports|hard|Simon Ehammer broke the indoor heptathlon world record at Toruń (2026)
+95|Budget and schemes|hard|The NIGRANI app is for the PM Jan Vikas Karyakram (PMJVK)
+96|Science and technology|medium|The SMOPS-2026 spacecraft operations conference was in Bengaluru
+97|Politics and elections|easy|The BJP formed its first West Bengal government after the 2026 election
+98|Science and technology|hard|A single-tube multiplex RT-PCR test finds dengue, chikungunya and Zika together
+99|Budget and schemes|easy|Budget 2025 raised the Kisan Credit Card loan limit to ₹5 lakh
+100|Environment|easy|Nine cheetahs from Botswana came to Kuno National Park, Madhya Pradesh (2026)

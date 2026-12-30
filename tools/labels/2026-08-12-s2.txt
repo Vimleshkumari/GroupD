@@ -1,0 +1,101 @@
+# 2026-08-12-s2
+1|Metals and Non-metals|Reactions of metals|medium|Some metals react with bases to give hydrogen gas
+2|Matter and Solutions|Mixtures|easy|Salt in water is a homogeneous mixture
+3|Atoms and Molecules|Chemical formulas|easy|Only the first letter of a chemical symbol is a capital
+4|Control and Coordination|Hormones|easy|Iodine is needed to make thyroxine
+5|Our Environment|Biological magnification|easy|Top carnivores have the most non-biodegradable poison
+6|Sound|Speed of sound|easy|Time period = 1 ÷ frequency (1 ÷ 400 = 0.0025 s)
+7|Reproduction|Reproductive organs|easy|Women usually release one mature egg every month
+8|Atoms and Molecules|Molecules and compounds|easy|Water has no carbon
+9|Carbon Compounds|Naming carbon compounds|medium|-one at the end of a name means a ketone (butan-2-one)
+10|Work and Energy|Work done|easy|Lifting a box on to a table is work: force and displacement
+11|Magnetism|Magnetic field lines|medium|Field round a wire grows with more current and less distance
+12|Carbon Compounds|Naming carbon compounds|medium|Glycine has both amine and carboxyl groups
+13|Force and Motion|Newton's laws|easy|Same force: the lighter body accelerates more (a = F ÷ m)
+14|Atoms and Molecules|Isotopes|easy|The three isotopes of hydrogen have the same number of protons
+15|Force and Motion|Speed and acceleration|easy|Uniform motion: equal distances in equal times
+16|Life Processes|Respiration|medium|During breathing in, blood takes up oxygen; it does not release it
+17|Light|Images by lenses and mirrors|easy|Convex lens, object inside F: virtual, erect, enlarged image
+18|Reproduction|Reproductive organs|medium|Early periods are irregular because hormone control is not mature
+19|Sound|Echo and reverberation|easy|An echo is reflected sound heard after the original sound
+20|Electricity|Ohm's law and charge|medium|I = 220 ÷ 10 = 22 A; charge = 22 × 300 = 6600 C
+21|Diversity of Living Organisms|Animal groups|easy|A backbone supports a large body
+22|Force and Motion|Simple machines|medium|In a fixed pulley effort and load move in opposite directions
+23|Our Environment|Food chain|easy|Herbivores are primary consumers
+24|Metals and Non-metals|Ions|easy|Strong attraction between ions makes NaCl solid
+25|Chemical Reactions|Oxidation and reduction|easy|Oxidation is gain of oxygen or loss of hydrogen
+26|T1|easy
+27|I3|medium
+28|S4|medium
+29|RP8|easy
+30|PL2|medium
+31|N1|medium
+32|AG|medium
+33|P5|medium
+34|RP10|medium
+35|ME15|easy
+36|D1|easy
+37|P10|easy
+38|W3|easy
+39|PL4|easy
+40|T1|medium
+41|SP1|medium
+42|SP2|easy
+43|ME3|medium
+44|G3|medium
+45|L2|easy
+46|S1|easy
+47|I3|medium
+48|SP8|easy
+49|I2|easy
+50|RP7|medium
+51|NS|medium
+52|FL|medium
+53|AO|easy
+54|CS|easy
+55|OD|medium
+56|MO|easy
+57|MO|easy
+58|DS|easy
+59|NA|easy
+60|RW|medium
+61|DS|easy
+62|OD|medium
+63|MS|easy
+64|LA|medium
+65|LA|medium
+66|AO|easy
+67|DS|easy
+68|VC|easy
+69|SY|easy
+70|BC|medium
+71|BX|medium
+72|RW|medium
+73|BC|medium
+74|RK|easy
+75|NA|easy
+76|RS|easy
+77|LA|medium
+78|CS|easy
+79|VC|easy
+80|LS|easy
+81|Science and technology|easy|DPI = Digital Public Infrastructure (NITI Aayog's DPI@2047)
+82|States|medium|Kerala brought cyber safety rules for school children in March 2026
+83|Economy and banking|medium|RBI kept the repo rate at 5.50% in October 2025
+84|Sports|medium|Sumit Antil threw 74.82 m, a new F64 javelin world record (May 2026)
+85|Awards|easy|Cricketer Rohit Sharma received the Padma Shri 2026
+86|Reports and indices|easy|The World Bank Group publishes 'Women, Business and the Law'
+87|Budget and schemes|hard|The NIGRANI app was launched for the PMJVK scheme (February 2026)
+88|Reports and indices|hard|About 32.4% of people in lower-middle-income countries had at least one social protection benefit in 2023 (ILO)
+89|Budget and schemes|hard|DPIIT issued the guidelines of the BHAVYA industrial park scheme (May 2026)
+90|Defence|medium|DRDO and the Air Force first tested TARA (Tactical Advanced Range Augmentation) in May 2026
+91|Sports|medium|The Khelo India Tribal Games 2026 were held in Chhattisgarh
+92|Science and technology|medium|The Cell Broadcast System for emergency alerts was launched on 2 May 2026
+93|Laws and governance|hard|The Indian Pharmacopoeia Commission's Nagaland MoUs are for the safety of medicines and devices
+94|Science and technology|medium|EOS-N1, carried by PSLV-C62 (January 2026), was made by DRDO
+95|Economy and banking|hard|Oil India opened a new gas zone at the Dandewala field in Rajasthan (2026)
+96|International events|easy|The Bharat Tex 2026 textile fair is in New Delhi
+97|Awards|hard|Dr Iroro Tanshi of Nigeria won the Goldman Environmental Prize 2026 for saving bats
+98|Sports|medium|Golfer Rory McIlroy won the Laureus Comeback of the Year Award 2026
+99|Laws and governance|medium|Scheduled Caste status is only for Hindus, Sikhs and Buddhists (1950 Order)
+100|Awards|easy|Dharmendra received the Padma Vibhushan 2026 after his death

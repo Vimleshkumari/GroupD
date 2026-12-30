@@ -1,0 +1,101 @@
+# 2026-08-12-s1
+1|Sound|Nature of sound|easy|Same amplitude gives same loudness; different frequency gives different pitch
+2|Atoms and Molecules|Isotopes|easy|Isotopes: same protons, different neutrons
+3|Electricity|Electric power|medium|P = I²R: with the same current, less resistance means less power
+4|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+5|Sound|Speed of sound|easy|Sound is fastest in solids and slowest in gases
+6|Atoms and Molecules|Formula unit mass|easy|CaCl₂ = 40 + 2 × 35.5 = 111 u
+7|Life Processes|Respiration|medium|Smoking damages the cilia of the upper airway
+8|Carbon Compounds|Bonds in carbon compounds|easy|Covalent compounds melt easily because forces between molecules are weak
+9|Life Processes|Signs of life|hard|A transport fault holds oxygen and waste, so respiration and excretion suffer
+10|Force and Motion|Distance and displacement|easy|Displacement = final position − starting position
+11|Matter and Solutions|Colloids and suspensions|easy|Particle size: suspension > colloid > solution
+12|Reproduction|Reproductive organs|easy|Vas deferens is a male organ
+13|Acids, Bases and Salts|Acids and bases in water|easy|Diluting acid gives much heat and can splash, so do it with care
+14|Work and Energy|Kinetic and potential energy|easy|Potential energy is highest at the greatest height
+15|Reproduction|Reproductive organs|easy|The sperm head carries the genetic material
+16|Diversity of Living Organisms|Evolution|medium|Small differences over generations make new kinds of organisms
+17|Life Processes|Heart and blood|easy|Arteries have thick elastic walls
+18|Natural Resources|Fossil fuels|easy|Coal and petroleum formed from old plants and animals
+19|Force and Motion|Newton's laws|easy|Constant speed in the same direction means balanced forces
+20|Chemical Reactions|Oxidation and reduction|easy|Loss of oxygen is reduction: ZnO becomes Zn
+21|Magnetism|Electromagnetic induction|easy|A coil that enters the field faster gives more induced current
+22|Light|Images by lenses and mirrors|easy|A ray parallel to the axis passes through the focus after reflection
+23|Control and Coordination|Neuron structure|easy|Neurons are shaped to pass signals
+24|Work and Energy|Work done|easy|Braking work is negative: force is opposite to motion
+25|Diversity of Living Organisms|Five kingdoms|easy|One-celled organisms without a nucleus belong to Monera
+26|ME4|easy
+27|I1|medium
+28|G5|hard
+29|PL8|medium
+30|T1|easy
+31|RP7|easy
+32|I2|easy
+33|N5|easy
+34|N1|medium
+35|PL2|medium
+36|P5|medium
+37|A3|easy
+38|W3|easy
+39|ME13|medium
+40|S1|easy
+41|P5|medium
+42|SP1|easy
+43|S6|easy
+44|N2|easy
+45|D4|medium
+46|S6|easy
+47|T1|easy
+48|RP5|medium
+49|I3|easy
+50|SP4|medium
+51|VC|easy
+52|NP|medium
+53|CW|easy
+54|MS|easy
+55|VC|easy
+56|CL|easy
+57|LA|medium
+58|OD|medium
+59|CS|easy
+60|MO|easy
+61|RK|easy
+62|BC|medium
+63|CS|easy
+64|VC|easy
+65|LN|easy
+66|VC|easy
+67|CW|easy
+68|WD|medium
+69|NS|medium
+70|SU|medium
+71|BX|medium
+72|OD|medium
+73|CT|medium
+74|MS|easy
+75|NP|easy
+76|CS|easy
+77|RW|medium
+78|LA|medium
+79|BR|easy
+80|LS|easy
+81|Defence|hard|The Western Air Command hosted the Joint Operations Conclave in February 2026
+82|Laws and governance|hard|Amit Shah launched the State Cyber Crime Coordination Centre (S4C) dashboard (February 2026)
+83|Sports|hard|Sports federations now get ₹2 crore to host an international tournament (May 2026)
+84|Awards|medium|Justice K.T. Thomas of Kerala received the Padma Vibhushan 2026 in Public Affairs
+85|Budget and schemes|medium|About ₹8,000 crore was given to 75 lakh Scheduled Caste beneficiaries (April 2026)
+86|Defence|medium|INS Mahendragiri is the sixth Nilgiri-class stealth frigate given to the Navy (April 2026)
+87|Books and authors|hard|IGNCA published 'Janjati Gaurav' on India's tribal communities (March 2026)
+88|Politics and elections|easy|Suvendu Adhikari became Chief Minister of West Bengal in May 2026
+89|Environment|medium|Patna Bird Sanctuary in Uttar Pradesh became a Ramsar site in 2026
+90|Economy and banking|hard|RBI held Financial Literacy Week from 9 to 13 February 2026
+91|Budget and schemes|medium|Budget 2025-26 promised 10,000 PM Research Fellowships in five years
+92|Defence|medium|DRDO and the Air Force first tested TARA (Tactical Advanced Range Augmentation) on 7 May 2026
+93|Defence|medium|Project Kusha is India's own long-range surface-to-air missile system
+94|Sports|easy|Carlos Alcaraz won Laureus World Sportsman of the Year 2026
+95|International events|medium|The December 2025 mass shooting in Australia was at Bondi Beach, Sydney
+96|Sports|hard|Habtom Samuel broke the NCAA 5000 m record in May 2026
+97|Sports|hard|The 75th 'Fit India Sundays on Cycle' was held at IIT Guwahati (May 2026)
+98|Environment|hard|The Bureau of Energy Efficiency (BEE) organised the PRAKRITI 2026 conference
+99|Science and technology|hard|SAMEER works under the Ministry of Electronics and IT; ISTRAC signed an MoU with it (May 2026)
+100|Science and technology|easy|NASA took four astronauts around the far side of the Moon in 2026

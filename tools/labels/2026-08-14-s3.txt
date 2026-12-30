@@ -1,0 +1,101 @@
+# 2026-08-14-s3
+1|Carbon Compounds|Bonds in carbon compounds|easy|Covalent compounds melt easily because forces between molecules are weak
+2|Chemical Reactions|Types of reactions|easy|Double displacement is an exchange of ions
+3|Atoms and Molecules|Isotopes|easy|Isotopes: same chemical properties, different physical properties
+4|The Cell|Osmosis|easy|Hypotonic: cell swells; hypertonic: cell shrinks
+5|Our Environment|Biological magnification|medium|Pesticides collect inside tissues, so washing does not remove all
+6|Electricity|Series and parallel|easy|4 Ω and 12 Ω in parallel give 3 Ω; I = 6 ÷ 3 = 2 A
+7|The Cell|Osmosis|easy|Roots take in water by osmosis
+8|Force and Motion|Newton's laws|easy|F = ma (5 × 2 = 10 N)
+9|Force and Motion|Levers|easy|Keep the fulcrum near the load to use less effort
+10|Light|Dispersion|medium|A prism's sides are not parallel, so the colours stay apart
+11|Control and Coordination|Neuron structure|easy|Dendrites receive the signal first
+12|Our Environment|Waste|easy|Composting turns organic waste into manure
+13|Diversity of Living Organisms|Animal groups|hard|Vertebrates have complex organ systems that work together
+14|Force and Motion|Motion graphs|easy|A flat velocity-time line means constant velocity
+15|Work and Energy|Power|easy|Power tells how fast work is done
+16|Sound|Nature of sound|easy|Loudness depends on amplitude
+17|Light|Images by lenses and mirrors|medium|The bright spot of the Sun on paper is a real image
+18|Carbon Compounds|Homologous series|easy|Members of a homologous series differ by –CH₂–
+19|Diversity of Living Organisms|Plant groups|easy|Gymnosperms have seeds in cones; angiosperms have seeds in fruits
+20|Matter and Solutions|Properties of solutions|medium|Solution particles are too small to see
+21|Acids, Bases and Salts|Indicators|easy|Methyl orange turns red in acid
+22|Atoms and Molecules|Subatomic particles|easy|A proton has a positive charge
+23|Electricity|Heating effect of current|easy|Heat H = I²Rt grows with time
+24|Metals and Non-metals|Reactions of metals|easy|Sodium and potassium catch fire in air
+25|Life Processes|Respiration|easy|Aerobic respiration takes place in mitochondria
+26|SP1|easy
+27|ME11|easy
+28|PL2|medium
+29|T1|medium
+30|L3|easy
+31|I2|easy
+32|G5|medium
+33|RP10|easy
+34|W4|medium
+35|RP5|medium
+36|PL9|easy
+37|P9|medium
+38|T1|hard
+39|S1|easy
+40|W3|easy
+41|N1|easy
+42|I6|medium
+43|AG|easy
+44|SP2|easy
+45|S2|medium
+46|D2|easy
+47|I3|easy
+48|P10|easy
+49|ME11|medium
+50|N3|easy
+51|MS|easy
+52|AO|easy
+53|NA|easy
+54|OD|medium
+55|BC|medium
+56|FL|medium
+57|VC|easy
+58|OD|medium
+59|WG|easy
+60|DS|easy
+61|BC|medium
+62|BX|medium
+63|MS|easy
+64|NS|medium
+65|DM|medium
+66|LA|medium
+67|CS|easy
+68|CT|medium
+69|RS|easy
+70|FL|medium
+71|SY|easy
+72|DO|easy
+73|NA|easy
+74|WG|easy
+75|LS|easy
+76|RS|easy
+77|CL|easy
+78|LA|medium
+79|CT|medium
+80|LA|medium
+81|Important days|easy|National Girl Child Day is on 24 January
+82|International events|medium|56 Indian school students went to Japan under the Sakura Science Programme (May 2026)
+83|Awards|medium|'Crimson Spring' won the Sahitya Akademi Award 2025 for English
+84|Sports|medium|Marta Kostyuk beat Mirra Andreeva to win the Madrid Open 2026
+85|Sports|medium|India returned to the AFC U-17 Women's Asian Cup after 21 years (2026)
+86|Science and technology|medium|IIT Kanpur developed BODH, the platform that tests health AI models
+87|States|easy|A 2026 Bill made Amaravati the only permanent capital of Andhra Pradesh
+88|Sports|hard|Gurpreet Singh won silver in 25 m centre fire pistol at the World Championship 2025 in Cairo
+89|Economy and banking|medium|SEBI launched the SWAGAT-FI portal for foreign investors (2025)
+90|Awards|medium|C-DOT won two IEEE SA Corporate Awards 2025
+91|States|hard|Uttar Pradesh's Safe Mobility Programme trains SHG women as e-rickshaw pilots (2026)
+92|International agreements|medium|Gati Shakti Vishwavidyalaya signed an MoU with DRDO on 17 November 2025
+93|Laws and governance|medium|Only Hindus, Sikhs and Buddhists can be Scheduled Caste members (Supreme Court, March 2026)
+94|Appointments|medium|Dinesh Trivedi became India's High Commissioner to Bangladesh in April 2026
+95|Reports and indices|hard|MoSPI's 'Planet in Focus' 2026 covers five SDGs
+96|Environment|medium|Chhari-Dhand, a Ramsar site of 2026, is in Kutch district, Gujarat
+97|Sports|hard|IIT Madras started OmegaBall, football with three teams, in India
+98|States|medium|Adani Group is building a 48 MW AI green data centre in Telangana
+99|Science and technology|hard|The third pillar of the MANAV AI framework is about national sovereignty over data
+100|Awards|hard|Gafruddin Mewati Jogi is the Rajasthan folk artist honoured in 2026

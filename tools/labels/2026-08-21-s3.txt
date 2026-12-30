@@ -1,0 +1,101 @@
+# 2026-08-21-s3
+1|Life Processes|Respiration|easy|Yeast without oxygen gives ethanol and CO₂
+2|Atoms and Molecules|Atomic number and electrons|easy|Sodium (11) has electrons 2, 8, 1
+3|Life Processes|Respiration|medium|Alveoli: gas exchange; diaphragm: breathing; epiglottis: closes the windpipe
+4|Sound|Echo and reverberation|medium|A stethoscope works by many reflections of sound
+5|Light|Lens calculations|medium|Magnification = image height ÷ object height
+6|Magnetism|Magnetic field lines|medium|Right-hand thumb rule gives the field of a circular loop
+7|Work and Energy|Kinetic and potential energy|easy|Kinetic energy needs motion
+8|Metals and Non-metals|Ions|easy|Ionic compounds have high melting and boiling points
+9|Our Environment|Food chain|easy|Without snakes the number of frogs rises
+10|Acids, Bases and Salts|Common salts|medium|Washing soda removes hardness of water, not bleaching powder
+11|Atoms and Molecules|Isotopes|easy|Different neutrons make different isotopes
+12|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv² (½ × 0.5 × 4 = 1 J)
+13|Acids, Bases and Salts|Neutralisation|easy|Acid + base → salt + water
+14|Light|Mirror calculations|medium|1/f = −1/30 − 1/60 gives f = −20 cm
+15|Natural Resources|Carbon cycle|medium|Respiration returns carbon as CO₂ to the air
+16|Life Processes|Heart and blood|medium|Red blood cells have no nucleus, so there is more room for haemoglobin
+17|The Cell|Cell structure|medium|Programmed cell death separates the fingers of an embryo
+18|Carbon Compounds|Soaps and detergents|easy|Micelles trap oil and carry it into water
+19|Matter and Solutions|Separating mixtures|easy|A suspension can be separated by filtering
+20|Diversity of Living Organisms|Adaptations|medium|Fish in low oxygen water have larger gill surface
+21|Life Processes|Kidneys and excretion|medium|Urea: kidney; CO₂: lungs; salts: skin; bile salts: liver
+22|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time (20 ÷ 20 = 1 m/s)
+23|Diversity of Living Organisms|Five kingdoms|easy|One cell, true nucleus and eats bacteria: kingdom Protista
+24|Force and Motion|Newton's laws|easy|Seat belts protect from inertia of motion
+25|Magnetism|Magnetic field lines|easy|Less current gives a weaker magnetic field
+26|SP2|easy
+27|N5|easy
+28|G6|easy
+29|S4|hard
+30|RP6|easy
+31|I6|easy
+32|ME5|medium
+33|P4|easy
+34|PL4|medium
+35|N1|easy
+36|T1|medium
+37|D1|medium
+38|SP4|medium
+39|T1|medium
+40|N3|easy
+41|G2|medium
+42|S5|easy
+43|PL2|medium
+44|I4|easy
+45|I2|easy
+46|P2|easy
+47|S5|medium
+48|AG|medium
+49|RP6|easy
+50|W3|easy
+51|NA|easy
+52|SU|medium
+53|AO|easy
+54|RW|medium
+55|NP|medium
+56|MS|easy
+57|LA|medium
+58|RW|medium
+59|AO|easy
+60|LA|medium
+61|SU|medium
+62|VC|easy
+63|WD|medium
+64|NS|medium
+65|RK|easy
+66|OD|medium
+67|BR|easy
+68|BC|medium
+69|OD|medium
+70|CS|easy
+71|CS|easy
+72|MS|easy
+73|LA|medium
+74|CS|easy
+75|SU|medium
+76|SY|easy
+77|MS|easy
+78|LS|easy
+79|BX|medium
+80|VC|easy
+81|Economy and banking|medium|RBI kept the repo rate at 5.50% in October 2025
+82|Politics and elections|easy|The BJP won the most seats in the Bihar election 2025
+83|Politics and elections|medium|Rob Jetten became the youngest Prime Minister of the Netherlands in February 2026
+84|Sports|hard|Samardeep Singh Gill won the shot put at the Federation Cup 2026
+85|International events|medium|The Montreal Protocol meeting MOP37 was in Nairobi, Kenya (November 2025)
+86|Budget and schemes|easy|The Viksit Bharat G RAM G Act replaced MGNREGA
+87|Budget and schemes|easy|VB-G RAM G raised guaranteed rural work from 100 to 125 days
+88|Politics and elections|easy|V.D. Satheesan became Chief Minister of Kerala in 2026
+89|Sports|easy|India beat New Zealand in Ahmedabad to win a third men's T20 World Cup (2026)
+90|Science and technology|medium|IIT Roorkee made a nano method that removes plastic pollution from water (January 2026)
+91|Sports|medium|Aishwary Pratap Singh Tomar set the 50 m rifle 3 positions world record (February 2026)
+92|Important days|medium|National Voters' Day 2026 tagline: 'Citizen at the heart of Indian democracy'
+93|International events|medium|The Janjati Sanskritik Samagam (May 2026) marked Birsa Munda's 150th birth year
+94|Important days|medium|National Voters' Day 2026 theme: 'My India, My Vote'
+95|International events|easy|Bulgaria took the euro on 1 January 2026, the 21st eurozone member
+96|Books and authors|medium|Shivraj Singh Chouhan wrote 'Apnapan' on his years with Narendra Modi (May 2026)
+97|Science and technology|medium|UMMID is the programme for rare genetic disorders
+98|Defence|hard|DRDO's full-scale scramjet engine ran for more than 12 minutes in Hyderabad (January 2026)
+99|International events|easy|New Delhi hosted the Quad foreign ministers on 26 May 2026
+100|Sports|easy|India beat England in the men's Under-19 World Cup 2026 final

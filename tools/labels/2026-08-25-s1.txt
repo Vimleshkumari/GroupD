@@ -1,0 +1,101 @@
+# 2026-08-25-s1
+1|Light|Scattering of light|easy|A little milk in water scatters torch light like the sky
+2|Atoms and Molecules|Models of the atom|easy|Dalton: atoms of different elements have different mass and properties
+3|Atoms and Molecules|Molecules and compounds|easy|Sulphur has 8 atoms in a molecule (S₈)
+4|Acids, Bases and Salts|Common salts|medium|Salt of a strong base and a weak acid has pH above 7
+5|Sound|Nature of sound|easy|A whistle has a high pitch
+6|Natural Resources|Air pressure and winds|medium|Unequal heating of the Earth makes the global winds
+7|Carbon Compounds|Allotropes of carbon|easy|Diamond has no free electrons; graphite has
+8|Our Environment|Waste|easy|Reuse and recycle to reduce non-biodegradable waste
+9|Magnetism|Force on a conductor|easy|Reversing the current reverses the force on the conductor
+10|Tissues|Animal tissues|easy|Neurons have one axon and many dendrites
+11|Natural Resources|Sunlight and seasons|medium|Direct sunlight makes the equator hotter
+12|Acids, Bases and Salts|Neutralisation|easy|Baking soda neutralises the methanoic acid of a bee sting
+13|Life Processes|Respiration|medium|Smoking damages the cilia of the upper airway
+14|Electricity|Conductors and circuits|easy|Chemical energy of a cell keeps up the potential difference
+15|Metals and Non-metals|Properties of non-metals|medium|Not all non-metals are dull brittle solids: iodine shines and graphite conducts
+16|Natural Resources|Fossil fuels|medium|Petroleum needs high pressure and no air for a long time
+17|Life Processes|Transport in plants|easy|Xylem carries water and minerals
+18|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+19|Sound|Speed of sound|easy|At constant speed, higher frequency gives shorter wavelength
+20|Work and Energy|Work done|easy|Force opposite to displacement: work = −20 × 5 = −100 J
+21|Work and Energy|Kinetic and potential energy|easy|Same KE: the lighter body moves faster
+22|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+23|Life Processes|Photosynthesis|easy|Autotrophs make food by photosynthesis
+24|Tissues|Plant tissues|medium|Plants grow only at fixed regions with dividing tissue
+25|Matter and Solutions|Properties of solutions|easy|In a true solution solute particles are spread evenly
+26|L5|easy
+27|P10|hard
+28|ME6|medium
+29|AG|medium
+30|S5|easy
+31|T1|medium
+32|RP3|easy
+33|I2|easy
+34|N1|easy
+35|P5|easy
+36|I4|easy
+37|T1|easy
+38|P4|easy
+39|SP6|easy
+40|PL4|medium
+41|SP5|easy
+42|PL9|medium
+43|D1|easy
+44|RP2|easy
+45|W2|medium
+46|N1|easy
+47|ME15|medium
+48|RP6|medium
+49|S1|easy
+50|G3|medium
+51|NS|medium
+52|CT|medium
+53|MO|easy
+54|OD|medium
+55|LS|easy
+56|CS|easy
+57|WG|easy
+58|NA|easy
+59|RK|easy
+60|AO|easy
+61|VC|easy
+62|SU|medium
+63|DN|easy
+64|BC|medium
+65|LA|medium
+66|LA|medium
+67|CS|easy
+68|OD|medium
+69|NP|easy
+70|WD|medium
+71|CL|easy
+72|BC|medium
+73|CS|easy
+74|CL|easy
+75|LA|medium
+76|SY|easy
+77|WD|medium
+78|MS|easy
+79|CT|medium
+80|TN|easy
+81|Environment|easy|The third group of cheetahs came from Botswana to Kuno in February 2026
+82|Awards|hard|N. Prabhakaran won the Sahitya Akademi Award 2025 for Malayalam
+83|Sports|medium|Aronyak Ghosh is India's 95th chess Grandmaster (2026)
+84|Defence|medium|The North Tech Symposium 2026 was in Prayagraj
+85|Environment|medium|Azerbaijan is the host of World Environment Day 2026
+86|Reports and indices|medium|Delhi was the 5th busiest airport in Asia Pacific in 2025
+87|International agreements|hard|IIT Patna trains minority youth under PM VIKAS (April 2026)
+88|Defence|easy|Dharma Guardian is an army exercise of India and Japan
+89|Politics and elections|easy|The Congress was the main winner in Kerala in 2026
+90|Defence|medium|ULPGM-V3 works in air-to-ground and air-to-air modes (May 2026)
+91|Sports|hard|Devika Sihag won the Thailand Masters 2026 women's badminton
+92|Sports|easy|Harmanpreet Kaur is the first to play 200 women's T20 internationals (June 2026)
+93|Art and culture|easy|Kumbhalgarh Fort, with the second longest wall, is in Rajasthan
+94|Sports|easy|Birsa Munda Stadium is in Ranchi
+95|Budget and schemes|medium|Budget 2026 created a ₹10,000 crore SME Growth Fund
+96|Laws and governance|medium|A ₹500 crore project brings disaster safety into Panchayats (December 2025)
+97|Books and authors|hard|Karan Mahajan wrote 'The Complex' (2026)
+98|Laws and governance|hard|CAPF Bill 2026: Director General and Special DG posts go to IPS officers
+99|Books and authors|medium|William Dalrymple's 'The Golden Road' won the Mark Lynton History Prize 2026
+100|Awards|medium|Brij Lal Bhat of Jammu and Kashmir got the Padma Shri 2026 for social work

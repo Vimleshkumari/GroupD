@@ -1,0 +1,101 @@
+# 2026-08-19-s1
+1|Atoms and Molecules|Formula unit mass|easy|(NH₄)₂SO₄ = 28 + 8 + 32 + 64 = 132 u
+2|Life Processes|Kidneys and excretion|easy|Nephrons belong to the kidney, not to muscles and bones
+3|Force and Motion|Simple machines|medium|A less steep ramp needs less force for the same height
+4|Life Processes|Heart and blood|hard|Platelets stop bleeding; the lymph system drains tissue fluid
+5|Life Processes|Kidneys and excretion|easy|Kidneys filter nitrogen waste from blood
+6|Electricity|Ohm's law and charge|medium|Water needs a pressure difference to flow; current needs a potential difference
+7|Force and Motion|Newton's laws|easy|Same force: the lighter body accelerates more (a = F ÷ m)
+8|Carbon Compounds|Bonds in carbon compounds|easy|Carbon has valency 4 and strong bonds, so it makes millions of compounds
+9|Sound|Echo and reverberation|easy|Soft walls, tiles and seats reduce reverberation
+10|Work and Energy|Conservation of energy|easy|Rolling down: potential energy falls and kinetic energy rises
+11|Sound|Speed of sound|easy|Wave speed = frequency × wavelength
+12|Metals and Non-metals|Reactions of metals|easy|Ca + 2H₂O → Ca(OH)₂ + H₂
+13|Life Processes|Photosynthesis|medium|Desert plants take in CO₂ at night and store it for the day
+14|Carbon Compounds|Homologous series|easy|Alkanes have the formula CₙH₂ₙ₊₂
+15|Reproduction|Vegetative propagation|easy|Cutting, grafting and tissue culture give plants with the same genes
+16|Control and Coordination|Nervous system|medium|Cranial nerves come from the brain; spinal nerves from the spinal cord
+17|Natural Resources|Oxygen cycle|easy|Air has oxygen as free O₂ and combined in CO₂
+18|Chemical Reactions|Types of reactions|medium|BaSO₄ and AgCl are precipitates
+19|Light|Electromagnetic spectrum|medium|The upper atmosphere absorbs gamma rays
+20|Electricity|Resistance and resistivity|easy|Iron has more resistance than copper
+21|Light|Dispersion|easy|Each colour bends by a different angle
+22|Force and Motion|Motion graphs|easy|A flat velocity-time line means zero acceleration
+23|Matter and Solutions|Colloids and suspensions|easy|Suspension particles can be seen with the eye
+24|Acids, Bases and Salts|pH|easy|Most plants grow best at soil pH 6 to 7.5
+25|Metals and Non-metals|Ions|easy|A non-metal gains electrons and makes an anion
+26|G3|medium
+27|RP2|easy
+28|SP4|hard
+29|I1|medium
+30|T2|medium
+31|L3|easy
+32|I4|hard
+33|S2|easy
+34|S4|medium
+35|N1|medium
+36|ME5|medium
+37|SP2|easy
+38|AG|easy
+39|T1|medium
+40|P2|easy
+41|W2|easy
+42|D1|easy
+43|G2|medium
+44|RP4|easy
+45|A1|easy
+46|PL8|medium
+47|PL1|medium
+48|L3|easy
+49|P1|easy
+50|I2|easy
+51|CS|easy
+52|BC|medium
+53|WD|medium
+54|LA|medium
+55|DO|easy
+56|LA|medium
+57|OD|medium
+58|MS|easy
+59|CS|easy
+60|NA|easy
+61|OD|medium
+62|LS|easy
+63|NP|medium
+64|SU|medium
+65|NS|medium
+66|RS|easy
+67|CT|medium
+68|WD|medium
+69|BC|medium
+70|DS|easy
+71|FL|medium
+72|VC|easy
+73|WG|easy
+74|DN|easy
+75|CL|easy
+76|LB|easy
+77|TN|easy
+78|CT|medium
+79|VC|easy
+80|SY|easy
+81|Sports|easy|'Sundays on Cycle' supports the Fit India Movement
+82|Politics and elections|medium|Péter Magyar of the Tisza Party became Prime Minister of Hungary in May 2026
+83|Budget and schemes|easy|NITI Aayog launched the Central Prabhari Officer portal for aspirational districts (May 2026)
+84|International events|hard|'Resourcing Viksit Bharat' was the theme of the SKOCH Summit 2026
+85|Budget and schemes|easy|Budget 2026-27 removed customs duty on some cancer medicines
+86|Politics and elections|easy|Suvendu Adhikari became Chief Minister of West Bengal on 9 May 2026
+87|International agreements|medium|India and Italy became Special Strategic Partners in May 2026
+88|States|medium|Delhi started the Saheli Pink Smart Card for women (March 2026)
+89|Science and technology|medium|SAHI and BODH are the two health AI projects launched on 17 February 2026
+90|Science and technology|medium|IIT Madras launched the Bharat Cancer Genome Atlas
+91|Economy and banking|easy|RBI makes the rules for digital lending
+92|Books and authors|medium|Shashi Tharoor wrote 'The Sage Who Reimagined Hinduism' on Sree Narayana Guru
+93|Sports|medium|Gurindervir Singh ran 100 m in 10.09 seconds at Ranchi, the fastest Indian (2026)
+94|Environment|medium|India had 53 cheetahs in March 2026 after five cubs were born at Kuno
+95|International events|medium|The May 2026 Ebola (Bundibugyo) outbreak was in DR Congo and Uganda
+96|Economy and banking|medium|Canara Bank opened its 10,000th branch in November 2025
+97|Sports|medium|Samoa hosted the Commonwealth Youth and Junior Weightlifting 2026
+98|Budget and schemes|easy|One Nation One Subscription gives access to international research journals
+99|Sports|medium|Jacob Kiplimo of Uganda broke the half marathon world record in Lisbon (March 2026)
+100|Budget and schemes|medium|Biopharma SHAKTI (Budget 2026-27) is for making biologics and biosimilars

@@ -73,7 +73,7 @@
 72|FL|medium
 73|AO|easy
 74|RS|easy
-75|DN|easy
+75|DO|easy
 76|CT|medium
 77|OD|medium
 78|RK|medium

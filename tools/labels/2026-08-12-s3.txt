@@ -1,0 +1,101 @@
+# 2026-08-12-s3
+1|Reproduction|Birth control|easy|Surgical birth control does not stop sexually transmitted infections
+2|Light|Dispersion|easy|Colours separate because each has a different speed in glass
+3|Work and Energy|Conservation of energy|easy|Energy cannot be made or destroyed; it only changes form
+4|Sound|Speed of sound|easy|Sound travels faster in water than in air
+5|Atoms and Molecules|Subatomic particles|easy|Protons are in the nucleus
+6|Metals and Non-metals|Extraction of metals|hard|Copper oxide can be reduced with carbon; heating alone is for its sulphide ore
+7|Sound|Echo and reverberation|medium|Speed = 2 × distance ÷ time (2 × 176 = 352 m/s)
+8|Tissues|Plant tissues|easy|Collenchyma gives support and flexibility
+9|Diversity of Living Organisms|Classification|medium|Grouping by food and habitat shows how organisms work together
+10|Carbon Compounds|Hydrocarbons|easy|Saturated compounds have only single C-C bonds
+11|Chemical Reactions|Rancidity|easy|Oxidation of fats and oils makes food rancid
+12|Carbon Compounds|Properties of ethanol|medium|Purple KMnO₄ fades when ethanol becomes ethanoic acid
+13|Diversity of Living Organisms|Plant groups|medium|Pteridophytes have xylem and phloem but no seeds
+14|Force and Motion|Levers|medium|A longer effort arm and shorter load arm need less effort
+15|Life Processes|Respiration|easy|Aerobic breakdown of pyruvate gives CO₂ and water
+16|Life Processes|Health and disease|easy|Chewing tobacco can cause mouth cancer
+17|Atoms and Molecules|Models of the atom|medium|Bohr: electrons gain or lose energy only when they jump between levels
+18|Electricity|Ohm's law and charge|medium|R = V ÷ I does not change when both rise by the same factor
+19|Acids, Bases and Salts|Common salts|easy|Washing soda is used in the glass, soap and paper industries
+20|Control and Coordination|Plant movements|easy|Plants have no muscles; they move by signals and water
+21|Chemical Reactions|Physical and chemical changes|easy|Rusting is a chemical change
+22|Magnetism|Solenoid|easy|A solenoid has a strong uniform field inside
+23|Force and Motion|Motion graphs|easy|A flat position-time line means zero velocity
+24|Control and Coordination|Nervous system|easy|Plants have no special tissue to carry information
+25|Force and Motion|Newton's laws|easy|Newton's first law is about inertia
+26|SP4|easy
+27|N4|easy
+28|P5|medium
+29|I2|easy
+30|A4|hard
+31|N2|easy
+32|T1|medium
+33|SP2|easy
+34|I3|easy
+35|G1|easy
+36|PL8|medium
+37|D4|easy
+38|S4|hard
+39|PL2|medium
+40|S6|easy
+41|I1|hard
+42|L3|easy
+43|ME4|medium
+44|T3|medium
+45|S1|easy
+46|RP5|easy
+47|P10|easy
+48|W3|easy
+49|N1|medium
+50|RP7|easy
+51|OD|medium
+52|CL|easy
+53|CS|easy
+54|RK|easy
+55|RW|medium
+56|AO|medium
+57|BR|easy
+58|CS|easy
+59|VC|easy
+60|DM|medium
+61|BC|medium
+62|MS|easy
+63|LA|medium
+64|NP|easy
+65|VC|easy
+66|AO|medium
+67|OD|medium
+68|LS|easy
+69|CS|easy
+70|SY|medium
+71|SY|easy
+72|RK|easy
+73|NA|easy
+74|CT|medium
+75|MS|easy
+76|BX|medium
+77|LN|easy
+78|MS|easy
+79|NS|medium
+80|LA|medium
+81|Environment|medium|A cheetah had four cubs in the wild at Kuno National Park (April 2026)
+82|Sports|hard|Ishank Singh swam the 29 km Palk Strait in 2026, the youngest and fastest of his age group
+83|Important days|medium|National Science Day 2026 theme: 'Women in Science: Catalyzing Viksit Bharat'
+84|Science and technology|medium|A brain-computer interface (BCI) links the human brain directly to a device
+85|International agreements|easy|The India-EU Free Trade Agreement was announced at the 16th summit (January 2026)
+86|Science and technology|medium|Geo-targeted broadcasting sends a cell broadcast alert to everyone in one area
+87|Books and authors|medium|'Angel Down' by Daniel Kraus won the Pulitzer Prize for Fiction 2026
+88|Budget and schemes|medium|The PANKHUDI portal for women and children was launched in January 2026
+89|Awards|medium|Sadhvi Satish Sail (Goa) is Femina Miss India World 2026
+90|Defence|medium|DRDO tested the ULPGM-V3 missile near Kurnool, Andhra Pradesh (May 2026)
+91|Economy and banking|hard|RBI eased joining rules for TReDS, the platform that helps MSMEs get paid (April 2026)
+92|Books and authors|hard|Sujata Massey wrote 'The Star from Calcutta'
+93|Sports|easy|India won the ICC Men's T20 World Cup 2026 in Ahmedabad
+94|Economy and banking|hard|PLFS January-March 2026: rural unemployment rose, urban unemployment fell slightly
+95|Laws and governance|hard|The Jan Vishwas Bill 2026 amends 79 central Acts to decriminalise small offences
+96|Science and technology|hard|PathGennie simulates how a drug leaves its target without using artificial forces
+97|Sports|hard|Jharkhand won women's gold at the Para Throwball Federation Cup 2026
+98|Sports|easy|India topped the men's T20I rankings with 275 points (May 2026)
+99|International events|easy|The USA and Israel attacked Iran's nuclear and missile sites on 28 February 2026
+100|Laws and governance|hard|Harsh Malhotra moved the Insolvency and Bankruptcy Code (Amendment) Bill 2026 in the Lok Sabha

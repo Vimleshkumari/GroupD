@@ -1,0 +1,101 @@
+# 2026-08-17-s1
+1|Chemical Reactions|Types of reactions|easy|Iron in CuSO₄ solution gets a red-brown copper coat
+2|Life Processes|Heart and blood|easy|Haemoglobin carries oxygen in blood
+3|Force and Motion|Distance and displacement|easy|Opposite directions: subtract (12 − 5 = 7 m)
+4|Electricity|Ohm's law and charge|easy|1 volt = 1 joule ÷ 1 coulomb
+5|Work and Energy|Work done|easy|Work = force × distance, so 3 times distance gives 3 times work
+6|Atoms and Molecules|Atomic number and electrons|easy|Two extra neutrons raise the mass number by 2 (24 → 26)
+7|Sound|Echo and reverberation|easy|Curtains and carpets reduce reverberation
+8|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+9|Light|Refraction|medium|A higher refractive index bends light more
+10|Tissues|Plant tissues|easy|Xylem cells are dead but carry water and minerals
+11|Acids, Bases and Salts|pH|medium|Gastric juice has a pH of about 1.2
+12|Matter and Solutions|Separating mixtures|medium|Sublimation separates iodine from sand
+13|Magnetism|Force on a conductor|easy|Fleming's left hand: forefinger = field, middle finger = current, thumb = force
+14|Our Environment|Food chain|easy|Producers use sunlight to make food for others
+15|Tissues|Plant tissues|easy|Parenchyma stores food and does photosynthesis
+16|Metals and Non-metals|Properties of metals|easy|Inorganic chemistry studies metals
+17|Metals and Non-metals|Corrosion|easy|Oil on machine parts prevents rusting
+18|Our Environment|Food chain|easy|Food chains join to make a food web
+19|Sound|Nature of sound|easy|Sound cannot travel in a vacuum
+20|Work and Energy|Work done|easy|Work = force × distance (45 × 3 = 135 J)
+21|Force and Motion|Newton's laws|easy|F = ma: at the same acceleration more mass needs more force
+22|Carbon Compounds|Bonds in carbon compounds|medium|Wöhler made urea from ammonium cyanate
+23|Control and Coordination|Nervous system|easy|Salivation is an involuntary action
+24|Natural Resources|Oxygen cycle|medium|A long drought kills plants and disturbs the oxygen balance
+25|Our Environment|Pollution|medium|Too much nitrogen fertiliser causes algal bloom and lowers oxygen in water
+26|A1|easy
+27|P5|medium
+28|SP1|easy
+29|ME5|easy
+30|T1|easy
+31|N1|medium
+32|I2|easy
+33|G4|easy
+34|P8|easy
+35|W4|hard
+36|S1|easy
+37|RP4|easy
+38|G6|easy
+39|T3|easy
+40|N3|easy
+41|PL2|medium
+42|RP7|easy
+43|D4|easy
+44|L3|easy
+45|S5|medium
+46|PL8|medium
+47|P1|easy
+48|SP1|medium
+49|S6|easy
+50|I3|easy
+51|CW|easy
+52|VC|easy
+53|CS|easy
+54|BC|medium
+55|MS|easy
+56|LA|medium
+57|CS|easy
+58|SU|medium
+59|OD|medium
+60|RW|medium
+61|RK|easy
+62|NA|easy
+63|RW|medium
+64|VC|easy
+65|LS|easy
+66|MS|easy
+67|OD|medium
+68|DS|easy
+69|BX|medium
+70|AO|easy
+71|MO|easy
+72|LA|medium
+73|NP|easy
+74|SU|medium
+75|CS|easy
+76|FL|medium
+77|VC|easy
+78|NS|medium
+79|BC|medium
+80|LA|medium
+81|Books and authors|medium|'Angel Down' by Daniel Kraus won the Pulitzer Prize for Fiction 2026
+82|Politics and elections|easy|The Congress-led UDF returned to power in Kerala in 2026
+83|Laws and governance|hard|Child traffickers can be tried under POCSO, the BNS and the Immoral Traffic (Prevention) Act (2026)
+84|Sports|easy|Carlos Alcaraz won the Australian Open 2026 and became the youngest man with a career Grand Slam
+85|States|medium|An integrated indoor sports complex opened in Shillong in May 2026
+86|International agreements|medium|The UK and Mauritius signed the 2025 Chagos Islands agreement
+87|Budget and schemes|easy|NITI Aayog launched the Central Prabhari Officer portal for aspirational districts (May 2026)
+88|Important days|hard|World AIDS Day 2025 theme: 'Overcoming disruption, transforming the AIDS response'
+89|Defence|medium|ITBP's first all-women team climbed Mount Everest in 2026
+90|Science and technology|medium|India's first AI screening programme is for diabetic retinopathy (December 2025)
+91|Important days|easy|The 63rd National Maritime Day finale was in April 2026
+92|International events|easy|India is the chair of BRICS for 2026
+93|Laws and governance|medium|SHe-Box is the platform for women's safety at work
+94|Reports and indices|medium|India ranked 9th in the Climate Risk Index 2026 (1995-2024)
+95|Science and technology|medium|C-DOT developed India's Cell Broadcast System for disaster alerts (2 May 2026)
+96|Sports|medium|Arjun Erigaisi won bronze at the World Blitz Chess Championship 2025 in Doha
+97|Economy and banking|medium|RBI became banker and debt manager of the Delhi government (January 2026)
+98|Sports|medium|The 60th National Cross Country Championship was in Ranchi (24 January 2026)
+99|Environment|easy|SDG 6 is about clean water and sanitation
+100|Laws and governance|medium|Parliament passed the Transgender Persons (Protection of Rights) Amendment Bill in 2026

@@ -101,3 +101,29 @@ DS|Direction Sense|Shortest distance|Draw the path, then compare horizontal and 
 DF|Direction Sense|Final direction|Track the facing direction at each turn
 RK|Ranking and Order|Position in a row or class|Total = rank from one end + rank from the other end − 1
 SU|Data Sufficiency|Question with two statements|Test each statement alone first, then both together
+WG|Alphabet and Word Test|Letters between words|Find both letters, then count the letters between them (A = 1 … Z = 26)
+DO|Alphabet and Word Test|Digits in order|Write the sorted number below the original and compare positions
+DM|Direction Sense|Positions of places|Draw a map and add one place at a time
+P9|Percentage|Price change of two items|Take easy prices, find the old total and the new total, then the % change
+P10|Percentage|Election votes|Winner % − loser % of the valid votes = the winning gap
+PL8|Profit and Loss|Item sold two or three times|Work back from the last price: undo each profit, cost and loss
+PL9|Profit and Loss|Number of items bought and sold|Profit on one item, or number sold = number bought ÷ (1 + profit)
+PL10|Profit and Loss|Profit equal to the price of some items|Profit = price of some items, so compare the number of items
+ME4|Mensuration|Melting and recasting|Volumes stay equal when a solid is melted
+ME11|Mensuration|Cube and cuboid|Volume = l × b × h; surface = 2(lb + bh + hl); cube: a³ and 6a²
+ME12|Mensuration|Painted cubes|Two painted faces: cubes along the edges, without the corners
+ME13|Mensuration|Path around a field|Path area = 2 × width × (l + b + 2 × width)
+ME15|Mensuration|Change in size|Lengths k times: area k² times, volume k³ times
+G5|Geometry|Similar triangles|Areas of similar triangles go as the squares of the sides
+G6|Geometry|Area and sides of a triangle|Area = √(s(s − a)(s − b)(s − c)), or ½ × base × height
+A4|Algebra|Sum and difference of cubes|a³ ± b³ = (a ± b)³ ∓ 3ab(a ± b)
+A5|Algebra|Value of an expression|Expand or put the value, then cancel equal terms
+D4|Data Interpretation|Table|Take only the rows and columns that the question asks for
+RP9|Ratio and Proportion|Replacing part of a mixture|The part left = new share of the liquid not added ÷ its old share
+RP10|Ratio and Proportion|Ratio from averages|Ratio = distances of the two averages from the total average, crossed
+SP7|Speed, Time and Distance|Races|In the same time, distances go as the speeds
+SP8|Speed, Time and Distance|Distance, speed and time|Distance = speed × time
+N4|Number System|Prime and co-prime numbers|Co-prime numbers have no common factor except 1
+N5|Number System|Square roots|Find the perfect squares inside the number
+L4|LCM and HCF|Divisible by several numbers|Find the LCM, then the number that it divides
+L5|LCM and HCF|LCM, HCF and ratio|LCM = HCF × LCM of the ratio parts

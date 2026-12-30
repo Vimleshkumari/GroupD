@@ -132,7 +132,7 @@ function home() {
       ${bar(done / bank.questions.length)}</a>
     <h2>${L('What to study first', 'पहले क्या पढ़ें')}</h2>
     <p class="muted">${L('Open a subject, start with a Priority A chapter, then its Priority A types.', 'विषय खोलें, प्राथमिकता A वाले अध्याय से शुरू करें, फिर उसके प्राथमिकता A वाले प्रकार पढ़ें।')}</p>
-    ${mostAskedGroups(bank.questions, LEVELS[0]).map(([subject, questions]) => branch([subject], title(subject), rankTopics([subject], questions).map(chapter =>
+    ${mostAskedGroups(bank.questions, LEVELS[0]).map(([subject, questions]) => branch([subject], subjectRow(subject, questions), rankTopics([subject], questions).map(chapter =>
       branch([subject, chapter.name], topicRow(chapter), rankTopics([subject, chapter.name], chapter.list).map(type =>
         `<a class="leaf" href="${esc(url('topics', [subject, chapter.name, type.name]))}">${topicRow(type)}</a>`).join(''))).join(''))).join('')}`;
 }
@@ -140,6 +140,11 @@ function home() {
 // One part of the priority tree. The parts left open stay open when you come back to Home.
 const openBranches = new Set();
 const topicRow = r => `<span class="row"><span>${title(r.name)} <span class="muted">(${timesAsked(r.list)})</span></span>${badge(r.priority)}</span>`;
+// The total is the sum of the chapter counts below it.
+function subjectRow(name, list) {
+  const chapters = groupBy(list, LEVELS[1]).size;
+  return `<span><b>${title(name)}</b><br><span class="muted">${plural(timesAsked(list), 'question')} · ${L(chapters === 1 ? '1 topic' : `${chapters} topics`, `${chapters} अध्याय`)}</span></span>`;
+}
 function branch(path, heading, inside) {
   const key = JSON.stringify(path);
   return `<details class="${path.length === 1 ? 'card ' : ''}branch" data-branch="${esc(key)}" ${openBranches.has(key) ? 'open' : ''}>

@@ -1,0 +1,101 @@
+# 2026-08-09-s1
+1|Atoms and Molecules|Models of the atom|medium|In Bohr's fixed orbits electrons do not radiate energy
+2|Light|Refractive index|medium|Speed in medium = 3 × 10⁸ ÷ refractive index (÷ 2.42 = 1.24 × 10⁸ m/s)
+3|Work and Energy|Kinetic and potential energy|easy|Double the mass gives double the potential energy
+4|Carbon Compounds|Soaps and detergents|easy|Soap makes insoluble scum in hard water
+5|Metals and Non-metals|Properties of metals|easy|Metals shine and conduct electricity
+6|Diversity of Living Organisms|Five kingdoms|medium|In the three kingdom system bacteria were in Protista
+7|Tissues|Animal tissues|medium|Cells of nervous tissue are neurons; nephrons are in the kidney
+8|Force and Motion|Newton's laws|easy|F = ma: double mass needs double force
+9|Our Environment|Biological magnification|easy|Using fewer chemical pesticides reduces biological magnification
+10|Atoms and Molecules|Models of the atom|easy|J.J. Thomson discovered the electron
+11|Life Processes|Transport in plants|medium|Sucrose enters phloem by active transport using ATP
+12|Sound|Nature of sound|easy|Sound makes compressions and rarefactions in air
+13|Life Processes|Heart and blood|easy|Heart chambers stop oxygen-rich and CO₂-rich blood from mixing
+14|Acids, Bases and Salts|Acids and bases in water|medium|Acids and bases both give ions in water, so both conduct electricity
+15|Electricity|Heating effect of current|medium|With a fixed battery, low resistance gives most heat (H = V²t ÷ R)
+16|Force and Motion|Units|easy|The SI unit of energy is the joule
+17|Our Environment|Biological magnification|easy|DDT is highest at the top of the food chain
+18|Atoms and Molecules|Molecules and compounds|easy|Atomicity is the number of atoms in one molecule
+19|Chemical Reactions|Types of reactions|easy|Decomposition: one compound breaks into simpler substances
+20|Diversity of Living Organisms|Biodiversity|medium|India's many habitats support many endemic species
+21|Tissues|Animal tissues|easy|Epithelial tissue covers and protects the body
+22|Light|Lens calculations|medium|1/f = 1/v − 1/u: 1/30 + 1/20 gives f = +12 cm
+23|Force and Motion|Distance and displacement|easy|Displacement is the change in position from start to finish
+24|Electricity|Series and parallel|easy|Parallel resistance is less than the smallest resistor
+25|Carbon Compounds|Naming carbon compounds|medium|CH₃-CH₂-CHO is propanal; -CHO is an aldehyde
+26|SP2|easy
+27|G1|easy
+28|I1|medium
+29|N1|medium
+30|ME11|medium
+31|PL8|medium
+32|T2|medium
+33|RP1|easy
+34|L2|easy
+35|RP1|easy
+36|T3|medium
+37|PL2|medium
+38|RP9|easy
+39|P2|easy
+40|AG|medium
+41|D2|easy
+42|L3|easy
+43|I2|easy
+44|ME4|hard
+45|SP3|easy
+46|P4|easy
+47|S4|medium
+48|S4|hard
+49|W2|easy
+50|I5|medium
+51|BC|medium
+52|CS|easy
+53|MS|easy
+54|DS|easy
+55|CL|easy
+56|LN|easy
+57|NA|easy
+58|NS|medium
+59|OD|medium
+60|SY|easy
+61|LA|medium
+62|FL|medium
+63|NP|easy
+64|VC|easy
+65|MS|easy
+66|AO|easy
+67|BC|medium
+68|VC|easy
+69|BX|medium
+70|CS|easy
+71|RW|medium
+72|OD|medium
+73|VC|easy
+74|FL|medium
+75|CT|medium
+76|SU|medium
+77|LS|easy
+78|CS|easy
+79|LA|medium
+80|MS|easy
+81|Science and technology|easy|The India AI Impact Summit 2026 aimed to spread digital skills and make every citizen AI-ready
+82|Budget and schemes|hard|Budget 2026-27 announced a Container Manufacturing Scheme for globally competitive industry
+83|Budget and schemes|easy|The Khelo India Mission will run for the next ten years
+84|Budget and schemes|medium|PMRC = Prime Minister Research Chair, to bring Indian-origin researchers home (June 2026)
+85|Laws and governance|medium|The Central Armed Police Forces (General Administration) Bill 2026 was introduced in the Rajya Sabha
+86|Sports|medium|The Asian Beach Games 2026 were held in Sanya, China
+87|Defence|medium|The 4th edition of AUSTRAHIND (India-Australia) was held in Perth in October 2025
+88|Budget and schemes|medium|'Bal Vivah Mukt Bharat' was a 100-day drive against child marriage (to 8 March 2026)
+89|Science and technology|medium|SCORP, a legged robot by xTerra Robotics, was developed at IIT Kanpur
+90|Sports|easy|Norway topped the medal table at the 2026 Winter Olympics in Italy
+91|Economy and banking|easy|Arvind Panagariya headed the 16th Finance Commission
+92|Sports|medium|India hosted the World Para Athletics Grand Prix in March 2026
+93|Sports|medium|Satwik and Chirag beat an Indonesian pair to win the Singapore Open 2026 men's doubles
+94|Awards|medium|Violinist N. Rajam received the Padma Vibhushan 2026 in Art
+95|Defence|medium|DEF-TECH Bharat 2026 was held in Bengaluru
+96|Environment|medium|Shekha Jheel Bird Sanctuary became a Ramsar site in April 2026
+97|Reports and indices|easy|Finland topped the World Happiness Report 2026
+98|Budget and schemes|hard|PM VIKAS trains minority youth of Bihar in AI with IIT Patna (April 2026)
+99|Awards|easy|Actor Mammootty received the Padma Bhushan 2026
+100|Environment|easy|India's target year for net zero emissions is 2070

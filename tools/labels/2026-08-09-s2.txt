@@ -1,0 +1,101 @@
+# 2026-08-09-s2
+1|Light|Lens calculations|easy|An erect image 3 times larger has m = +3
+2|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb = current, fingers = magnetic field
+3|Sound|Speed of sound|easy|Frequency = speed ÷ wavelength (250 ÷ 0.5 = 500 Hz)
+4|Work and Energy|Kinetic and potential energy|easy|At equal velocity the heavier body has more kinetic energy
+5|Matter and Solutions|Separating mixtures|medium|Filtering cannot separate a true solution
+6|Natural Resources|Water cycle|easy|Water cycle: evaporation → condensation → precipitation
+7|Chemical Reactions|Rancidity|easy|Nitrogen in chips packets stops oxidation of oil and fat
+8|Carbon Compounds|Combustion|medium|Unsaturated hydrocarbons have more carbon, so they burn with a sooty flame
+9|Our Environment|Climate and oceans|easy|Phytoplankton use CO₂ from sea water for photosynthesis
+10|Atoms and Molecules|Molecules and compounds|medium|Sulphur is S₈, not a diatomic molecule
+11|Acids, Bases and Salts|Common salts|easy|Salt of a strong acid and a strong base is neutral
+12|Metals and Non-metals|Corrosion|easy|Moist air with salts or acids speeds up corrosion
+13|Force and Motion|Speed and acceleration|easy|Velocity is the rate of change of position
+14|Atoms and Molecules|Formula unit mass|easy|First find the elements in the formula, then add their masses
+15|Electricity|Electric power|medium|Half the voltage gives one-fourth the power (1000 W → 250 W)
+16|Life Processes|Kidneys and excretion|easy|Nephrons are the filtering units of the kidney
+17|Tissues|Animal tissues|medium|A basement membrane separates epithelial tissue from the tissue below
+18|Force and Motion|Distance and displacement|easy|Path length is equal to or more than displacement
+19|Force and Motion|Simple machines|medium|Simple machines make work easier but do not break energy conservation
+20|Life Processes|Respiration|easy|Aerobic respiration takes place in mitochondria
+21|Control and Coordination|Hormones|easy|Insulin controls blood sugar
+22|Life Processes|Signs of life|easy|A plant can be alive without visible movement
+23|Light|Mirror calculations|easy|Focal length = radius ÷ 2 (50 ÷ 2 = 25 cm)
+24|Carbon Compounds|Properties of ethanol|medium|Alkaline KMnO₄ oxidises ethanol to ethanoic acid
+25|Tissues|Animal tissues|medium|Cartilage cells are called chondrocytes
+26|S1|easy
+27|P1|easy
+28|RP7|easy
+29|P8|easy
+30|SP2|medium
+31|P5|medium
+32|ME11|medium
+33|PL2|medium
+34|PL8|medium
+35|I2|easy
+36|N3|easy
+37|RP5|hard
+38|L2|medium
+39|W3|medium
+40|I1|hard
+41|S4|hard
+42|N3|easy
+43|D1|easy
+44|G5|easy
+45|SP2|easy
+46|T3|easy
+47|A3|easy
+48|S5|medium
+49|ME11|medium
+50|T2|medium
+51|VC|easy
+52|CW|easy
+53|LA|medium
+54|SU|medium
+55|BC|medium
+56|RW|medium
+57|OD|medium
+58|NS|medium
+59|RW|medium
+60|OD|medium
+61|RS|easy
+62|AO|easy
+63|MS|easy
+64|DS|easy
+65|FL|medium
+66|RS|easy
+67|WD|medium
+68|LA|medium
+69|BR|easy
+70|RK|easy
+71|LS|easy
+72|LA|medium
+73|CS|easy
+74|NP|easy
+75|NP|easy
+76|MO|easy
+77|WG|easy
+78|CL|easy
+79|VC|easy
+80|MS|easy
+81|International agreements|medium|Thailand and Cambodia signed the Kuala Lumpur Peace Accord on 26 October 2025
+82|International agreements|medium|India and Nepal signed an MoU on forests and wildlife in February 2026
+83|Defence|hard|DRDO held a technology exhibition in Motihari in April 2026
+84|Sports|easy|The 6th Khelo India Winter Games 2026 were held in Ladakh
+85|Budget and schemes|easy|Budget 2026-27 launched the Khelo India Mission for long-term sports growth
+86|Budget and schemes|medium|The Ayush Grants Portal (May 2026) is part of the Ayush Grid initiative
+87|States|medium|Karnataka's 2026-27 budget announced a social media ban for children under 16
+88|Politics and elections|easy|Suvendu Adhikari became Chief Minister of West Bengal after the 2026 elections
+89|Budget and schemes|easy|CCUS = Carbon Capture, Utilisation and Storage; Budget 2026-27 gave ₹20,000 crore
+90|Defence|medium|The MPATGM missile tracks targets day and night with an imaging infrared seeker
+91|Awards|easy|Dharmendra received the Padma Vibhushan after his death (May 2026)
+92|Laws and governance|easy|The National Testing Agency (NTA) conducts NEET-UG
+93|Sports|hard|Egypt was named host of the BWF World Junior Championships, first in Africa in 24 years
+94|Budget and schemes|medium|Mission Shakti uses a holistic, victim-centred approach for women's safety
+95|Books and authors|hard|'Uttarkashi: Saumya Kashi' was released on National Panchayati Raj Day 2026
+96|Sports|easy|India beat England in Harare to win its sixth U-19 World Cup title (2026)
+97|Awards|medium|Smiljan Radić Clarke won the Pritzker Architecture Prize 2026
+98|Defence|medium|DRDO tested a fighter aircraft escape system on a rocket sled in December 2025
+99|Economy and banking|easy|Two-factor authentication is compulsory for digital payments from 1 April 2026
+100|International agreements|easy|India has suspended the Indus Waters Treaty with Pakistan

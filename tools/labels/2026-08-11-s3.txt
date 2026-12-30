@@ -1,0 +1,101 @@
+# 2026-08-11-s3
+1|Life Processes|Digestion|easy|Teeth crush food into small pieces
+2|Reproduction|Reproductive organs|easy|Ovulation is the release of an egg every month
+3|Carbon Compounds|Properties of ethanol|easy|Ethanol + sodium gives hydrogen gas
+4|Sound|Nature of sound|easy|Higher frequency means higher pitch
+5|Force and Motion|Newton's laws|easy|A body at rest has balanced forces
+6|Magnetism|Magnetic field lines|easy|Reversing the current reverses the magnetic field
+7|Atoms and Molecules|Models of the atom|easy|Electrons move round the nucleus in orbits
+8|Light|Refractive index|easy|Refractive index = speed of light in air ÷ speed in the medium
+9|Force and Motion|Newton's laws|easy|Inertia resists change in the state of rest
+10|Natural Resources|Carbon cycle|easy|Solar energy reduces disturbance of the carbon cycle
+11|Our Environment|Food chain|easy|Producers (grass) are the largest in number
+12|Life Processes|Nutrition in simple organisms|easy|Amoeba catches food with pseudopodia
+13|Acids, Bases and Salts|Acids and bases in water|easy|Acids and bases both give ions in water, so both conduct electricity
+14|Carbon Compounds|Properties of ethanol|medium|Ethanol is covalent and does not give ions, so it conducts poorly
+15|Metals and Non-metals|Extraction of metals|easy|Sodium and potassium are extracted by electrolysis
+16|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv² (½ × 3 × 64 = 96 J)
+17|Chemical Reactions|Types of reactions|medium|Many combination reactions give out heat; some take in heat
+18|Diversity of Living Organisms|Classification|medium|Similar genetic code is the best proof of close relationship
+19|Sound|Nature of sound|easy|Longitudinal sound waves have compressions and rarefactions
+20|Tissues|Animal tissues|medium|Skeletal muscle cells are long, unbranched and have many nuclei
+21|Matter and Solutions|Mixtures|easy|Colloids and suspensions are heterogeneous; a solution is homogeneous
+22|Electricity|Conductors and circuits|easy|A cell or battery gives the potential difference
+23|Life Processes|Heart and blood|medium|Animals with a three-chambered heart do not use energy to keep body temperature fixed
+24|Atoms and Molecules|Molecules and compounds|easy|Molecules of compounds have different elements in a fixed ratio
+25|Work and Energy|Kinetic and potential energy|easy|Kinetic energy needs mass and velocity
+26|A4|hard
+27|ME15|medium
+28|SP3|medium
+29|I4|medium
+30|G5|medium
+31|S4|medium
+32|T1|medium
+33|PL2|medium
+34|S5|medium
+35|N2|easy
+36|I2|easy
+37|D2|easy
+38|I1|hard
+39|L4|medium
+40|T1|easy
+41|P9|medium
+42|ME7|medium
+43|N3|medium
+44|S4|hard
+45|W2|easy
+46|SP5|medium
+47|RP3|easy
+48|PL8|medium
+49|P2|easy
+50|AG|easy
+51|WD|medium
+52|NS|medium
+53|LA|medium
+54|FL|medium
+55|RK|easy
+56|RW|medium
+57|SU|medium
+58|LS|easy
+59|SY|easy
+60|CS|easy
+61|LA|medium
+62|DO|easy
+63|CT|medium
+64|LA|medium
+65|SY|easy
+66|RS|easy
+67|OD|medium
+68|NA|easy
+69|DN|easy
+70|BC|medium
+71|WG|easy
+72|AO|easy
+73|VC|easy
+74|DS|easy
+75|DN|easy
+76|VC|easy
+77|NA|easy
+78|CS|easy
+79|BC|medium
+80|OD|medium
+81|Environment|medium|Shekha Jheel Bird Sanctuary is India's 99th Ramsar site (April 2026)
+82|Sports|easy|Italy hosted the 2026 Winter Olympics (Milano Cortina)
+83|Politics and elections|easy|The BJP's win changed West Bengal politics in the 2026 election
+84|Sports|medium|The 13th Indian Open Race Walking Competition was held in Chandigarh (February 2026)
+85|Economy and banking|hard|RBI's $10 billion buy/sell swap (December 2025) added lasting rupee cash to banks
+86|Budget and schemes|medium|Bio-Pharma SHAKTI has ₹10,000 crore over five years for biologics and biosimilars
+87|Sports|easy|Japan hosts the 20th Asian Games in 2026
+88|Politics and elections|easy|Suvendu Adhikari became the BJP's first Chief Minister of West Bengal on 9 May 2026
+89|Awards|medium|Maharashtra won Best State at the 6th National Water Awards 2024
+90|Laws and governance|medium|The Karnataka High Court called menstrual leave a fundamental right (April 2026)
+91|Appointments|medium|Justice Lisa Gill became Chief Justice of the Andhra Pradesh High Court (April 2026)
+92|Defence|medium|Exercise PRAGATI 2026 was held at Umroi, Meghalaya, with 12 friendly countries
+93|International events|medium|Ukraine got an IMF loan of about $8.1 billion in February 2026
+94|International agreements|hard|The World Bank supports the Uttar Pradesh Clean Air Management Programme (March 2026)
+95|Defence|medium|The Akash-NG missile completed user trials in December 2025
+96|Books and authors|hard|Christina Dhanuja wrote 'Dalit Women and the Fullness of Life'
+97|Important days|medium|World Health Day 2026 (7 April) theme: 'Together for health. Stand with science'
+98|Budget and schemes|medium|Budget 2026-27 announced the Divyangjan Kaushal Yojana
+99|Awards|medium|Hardik Singh and Navneet Kaur were Hockey India Players of the Year 2025
+100|States|medium|Kerala started 'Operation Toofan: The Narco Hunt' against drugs (1 June 2026)

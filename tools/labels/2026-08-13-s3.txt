@@ -1,0 +1,101 @@
+# 2026-08-13-s3
+1|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+2|Matter and Solutions|Mixtures|easy|Alcohol and water is a homogeneous mixture
+3|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb = current, fingers = magnetic field
+4|Life Processes|Nutrition in simple organisms|easy|Paramecium moves food to its mouth with cilia
+5|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+6|Acids, Bases and Salts|Neutralisation|medium|Neutralisation gives salt and water, not hydrogen gas
+7|Carbon Compounds|Properties of ethanol|easy|Ethanol burns with a clean blue flame to give CO₂ and water
+8|Natural Resources|Fossil fuels|easy|Coal formed from old plants under rock layers
+9|Magnetism|Magnetic field lines|easy|The magnetic field gets weaker away from the wire
+10|Natural Resources|Air pressure and winds|medium|Valley breeze by day and mountain breeze by night
+11|Atoms and Molecules|Valency|easy|Oxygen has valency 2
+12|Life Processes|Respiration|easy|Anaerobic respiration in animals makes lactic acid
+13|Chemical Reactions|Types of reactions|medium|Na₂CO₃ + CaCl₂ gives white CaCO₃
+14|Tissues|Plant tissues|easy|Apical meristem increases the length of roots and shoots
+15|Work and Energy|Power|easy|Power = work ÷ time
+16|Diversity of Living Organisms|Classification|medium|Similar DNA suggests a common ancestor
+17|Our Environment|Biological magnification|easy|Harmful chemicals increase at each food level: biological magnification
+18|Force and Motion|Simple machines|medium|Simple machines reduce effort, not the total work
+19|Light|Lens calculations|hard|1/v = −1/6 − 1/9 gives v = −3.6 cm, m = 0.4, height 1.2 cm, erect
+20|Tissues|Animal tissues|easy|Muscle cells are called muscle fibres
+21|Metals and Non-metals|Ores and reactivity series|easy|Very reactive metals are not found free in nature
+22|Our Environment|Food chain|easy|Decomposers break down dead organic matter
+23|Force and Motion|Motion graphs|easy|Slope of a velocity-time graph = acceleration
+24|Light|Lens calculations|easy|1/f = 1/60 + 1/30 gives f = 20 cm
+25|Light|Refractive index|easy|n₂₁ = speed in medium 1 ÷ speed in medium 2
+26|T1|medium
+27|RP9|medium
+28|PL8|medium
+29|P5|easy
+30|S2|medium
+31|N3|easy
+32|RP3|easy
+33|S1|easy
+34|RP5|easy
+35|G3|medium
+36|I2|easy
+37|I1|hard
+38|N5|easy
+39|PL2|medium
+40|D2|easy
+41|N1|easy
+42|P5|medium
+43|I4|easy
+44|SP3|easy
+45|W2|easy
+46|T3|easy
+47|SP3|easy
+48|G6|medium
+49|AG|easy
+50|ME15|easy
+51|OD|medium
+52|AO|easy
+53|NA|easy
+54|NA|easy
+55|CS|easy
+56|AO|medium
+57|CW|easy
+58|DS|easy
+59|SU|medium
+60|LS|easy
+61|LA|medium
+62|CT|medium
+63|NS|medium
+64|DS|easy
+65|BC|medium
+66|CS|easy
+67|VC|easy
+68|LA|medium
+69|CT|medium
+70|WD|medium
+71|LA|medium
+72|CS|easy
+73|RK|easy
+74|VC|easy
+75|BC|medium
+76|OD|medium
+77|DN|easy
+78|BX|medium
+79|MO|easy
+80|MO|easy
+81|Reports and indices|easy|The World Economic Forum publishes the Global Risks Report
+82|Budget and schemes|easy|Nasha Mukt Bharat Abhiyaan fights drug abuse among the young
+83|Budget and schemes|medium|NITI Aayog launched the Central Prabhari Officer portal for aspirational districts (May 2026)
+84|Appointments|medium|Rohit Jain became RBI Deputy Governor in May 2026
+85|States|medium|Gujarat's Mukhyamantri Gramotthan Yojana gives city-like facilities to villages
+86|Sports|medium|Mayank Chakraborty is India's 94th chess Grandmaster (March 2026)
+87|Budget and schemes|easy|VB-G RAM G raised guaranteed rural work from 100 to 125 days
+88|Defence|medium|Vajra Prahar is a special forces exercise of India and the USA
+89|Science and technology|medium|India completed 1,000 km of secure quantum communication in 2026
+90|Sports|hard|The World Athletics Indoor Championships 2026 were in Toruń, Poland
+91|Environment|easy|Producers must use recycled plastic in plastic packaging (2026 rules)
+92|Sports|easy|Elena Rybakina won the Australian Open 2026, her second Grand Slam
+93|Sports|medium|The Khelo India Tribal Games 2026 were held in Chhattisgarh
+94|Politics and elections|easy|Suvendu Adhikari became the BJP's first Chief Minister of West Bengal on 9 May 2026
+95|Awards|hard|Carnatic musician Garimella Balakrishna Prasad received the Padma Shri 2026 after his death
+96|Defence|medium|DRDO tested a fighter aircraft escape system in December 2025
+97|Science and technology|medium|NITI Aayog launched the DPI@2047 roadmap in April 2026
+98|Books and authors|medium|'Bharat 2026' is the yearly reference book of the Publications Division
+99|Awards|medium|Sikkim's disaster authority won the Subhas Chandra Bose award 2026 (institution)
+100|Important days|easy|World Earth Day 2026 (22 April) theme: 'Our Power, Our Planet'
