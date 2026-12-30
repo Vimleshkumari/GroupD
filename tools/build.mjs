@@ -2,6 +2,7 @@
 // A question that appears in several papers is stored once, with all its papers listed.
 import fs from 'node:fs';
 import { sketchKinds } from '../js/sketch.js';
+import { lessons, memoryList } from '../js/learn.js';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const SAME_FACT_SUBJECTS = ['General Science', 'General Awareness'];
@@ -76,6 +77,12 @@ for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) pro
 for (const id of [...tricks.keys(), ...corrections.keys(), ...diagrams.keys(), ...sketches.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list, corrections.list, diagrams.list or sketches.list: ${id} not found`);
 for (const [id, { answer, note }] of corrections) if (answer < 0 || !note) problems.push(`corrections.list: ${id} incomplete`);
 for (const name of new Set([...byKey.values()].flatMap(q => [q.subject, q.chapter, q.type]))) if (name && !names[name]) problems.push(`hindi.list: no Hindi title for "${name}"`);
+// Every Reasoning question type needs its steps and a solved example in js/learn.js.
+const steps = new Map(lessons.flatMap(l => Object.entries(l.types).map(([type, t]) => [`${l.chapter}|${type}`, t])));
+const reasoning = [...byKey.values()].filter(q => q.subject === 'Reasoning');
+for (const key of new Set(reasoning.map(q => `${q.chapter}|${q.type}`))) if (!steps.has(key)) problems.push(`js/learn.js: no steps for "${key}"`);
+for (const [key, { example }] of steps) if (!reasoning.some(q => q.id === example && `${q.chapter}|${q.type}` === key)) problems.push(`js/learn.js: the example of "${key}" is not a question of that type`);
+for (const [, , chapter] of memoryList) if (!lessons.some(l => l.chapter === chapter)) problems.push(`js/learn.js: no lesson "${chapter}"`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const questions = [...byKey.values()];
 const lines = list => list.map(x => '    ' + JSON.stringify(x)).join(',\n');

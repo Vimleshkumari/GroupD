@@ -1,4 +1,5 @@
 import { sketch } from './sketch.js';
+import { lessons, howToLearn, memoryList } from './learn.js';
 
 const app = document.getElementById('app');
 const STORE = 'groupd-progress';
@@ -22,7 +23,7 @@ function saveProgress() {
 // ---------- language ----------
 // Every label is written in both languages side by side. Questions stay in the paper's Hindi.
 const L = (en, hi) => lang === 'hi' ? hi : en;
-const WORDS = { question: 'प्रश्न', 'similar question': 'मिलते-जुलते प्रश्न', paper: 'पेपर', time: 'बार' };
+const WORDS = { question: 'प्रश्न', 'similar question': 'मिलते-जुलते प्रश्न', paper: 'पेपर', time: 'बार', type: 'प्रकार' };
 const plural = (n, word) => L(`${n} ${word}${n === 1 ? '' : 's'}`, `${n} ${WORDS[word]}`);
 const HINDI_LEVELS = { easy: 'आसान', medium: 'मध्यम', hard: 'कठिन' };
 const levelOf = d => L(d[0].toUpperCase() + d.slice(1), HINDI_LEVELS[d]);
@@ -134,6 +135,8 @@ function home() {
     <a class="card" href="#report"><span class="row"><b>${L('Your progress', 'आपकी प्रगति')}</b><span>${doneOf(done, bank.questions.length)}</span></span>
       ${bar(done / bank.questions.length)}</a>
     <a class="card" href="#papers"><span class="row"><b>${L('Papers added', 'जोड़े गए पेपर')}</b><span>${bank.papers.length} ›</span></span></a>
+    <a class="card" href="#learn"><span class="row"><b>${L('Learn Reasoning', 'रीजनिंग सीखें')}</b><span>${L(`${lessons.length} lessons`, `${lessons.length} पाठ`)} ›</span></span>
+      <span class="muted">${L('What to remember and how to think, chapter by chapter', 'क्या याद रखें और कैसे सोचें, हर अध्याय के लिए')}</span></a>
     <h2>${L('What to study first', 'पहले क्या पढ़ें')}</h2>
     <p class="muted">${L('Open a subject, start with a Priority A chapter, then its Priority A types.', 'विषय खोलें, प्राथमिकता A वाले अध्याय से शुरू करें, फिर उसके प्राथमिकता A वाले प्रकार पढ़ें।')}</p>
     ${mostAskedGroups(bank.questions, LEVELS[0]).map(([subject, questions]) => branch([subject], subjectRow(subject, questions), rankTopics([subject], questions).map(chapter =>
@@ -168,6 +171,7 @@ function topics(...path) {
     <p>${ranked ? badge(ranked.priority) : ''} ${cameIn(list)}</p>
     <p class="muted">${EASE_ORDER.map(d => `${levelOf(d)} ${list.filter(q => q.difficulty === d).length}`).join(' · ')}</p>
     ${actions}
+    ${learnLink(path)}
     ${path.length === 2 ? cycles(list) : ''}
     ${path.length < LEVELS.length ? children(path, list) : ''}`;
 }
@@ -326,6 +330,71 @@ app.addEventListener('click', e => {
     dialog.showModal();
   } else if (e.target === dialog || e.target.closest('[data-close]')) dialog.close(); // a tap outside the window lands on the dialog itself
 });
+
+// ---------- learn: how to think in each Reasoning chapter ----------
+const say = pair => esc(L(...pair));
+const numbered = steps => `<ol class="steps">${steps.map(s => `<li>${say(s)}</li>`).join('')}</ol>`;
+const lessonOf = chapter => lessons.find(l => l.chapter === chapter);
+const inChapter = chapter => inTopic(['Reasoning', chapter]);
+const perPaper = list => L(`about ${(timesAsked(list) / bank.papers.length).toFixed(1)} per paper`, `हर पेपर में लगभग ${(timesAsked(list) / bank.papers.length).toFixed(1)}`);
+const learnLink = ([subject, chapter]) => subject !== 'Reasoning' || (chapter && !lessonOf(chapter)) ? ''
+  : `<p><a class="part" href="${esc(url('learn', chapter ? [chapter] : []))}">📖 ${chapter ? L('How to think in this chapter', 'इस अध्याय में कैसे सोचें') : L('Learn Reasoning', 'रीजनिंग सीखें')} ›</a></p>`;
+
+const CHARTS = {
+  alphabet: () => `<div class="letters" lang="en">${Array.from({ length: 26 }, (_, i) => String.fromCharCode(65 + i)).map((c, i) =>
+    `<span class="${'AEIOU'.includes(c) ? 'vowel' : ''}${i % 5 === 4 ? ' stop' : ''}"><b>${c}</b>${i + 1}</span>`).join('')}</div>
+    <p class="muted">${L('Green = vowel. Thick border = the stops E, J, O, T, Y.', 'हरा = स्वर। मोटी रेखा = पड़ाव E, J, O, T, Y।')}</p>`,
+  powers: () => [[2, 20, L('Squares', 'वर्ग')], [3, 10, L('Cubes', 'घन')]].map(([power, last, name]) => `<p><b>${name}</b></p><div class="letters powers">${
+    Array.from({ length: last }, (_, i) => `<span>${i + 1}<sup>${power}</sup><b>${(i + 1) ** power}</b></span>`).join('')}</div>`).join(''),
+  compass: () => {
+    const names = [[130, 20, L('North', 'उत्तर')], [215, 110, L('East', 'पूर्व')], [130, 202, L('South', 'दक्षिण')], [45, 110, L('West', 'पश्चिम')]];
+    const corners = [[196, 46, L('North-east', 'उत्तर-पूर्व')], [196, 176, L('South-east', 'दक्षिण-पूर्व')], [64, 176, L('South-west', 'दक्षिण-पश्चिम')], [64, 46, L('North-west', 'उत्तर-पश्चिम')]];
+    return `<figure class="diagram pen"><svg viewBox="0 0 260 222" role="img" aria-label="${L('Compass: north up, east right, south down, west left', 'दिशाएँ: उत्तर ऊपर, पूर्व दाएँ, दक्षिण नीचे, पश्चिम बाएँ')}">
+      <path d="M130 184V38M124 48L130 37L136 48M72 110H188M178 104L189 110L178 116M82 104L71 110L82 116M124 173L130 184L136 173"/>
+      <path class="red" d="M150 78Q164 84 166 98M160 93L166 99L171 92"/>
+      ${names.map(([x, y, t]) => `<text x="${x}" y="${y}">${t}</text>`).join('')}${corners.map(([x, y, t]) => `<text class="small red" x="${x}" y="${y}">${t}</text>`).join('')}</svg>
+      <figcaption class="muted">${L('Red arrow = a right turn (clockwise)', 'लाल तीर = दाएँ मुड़ना (घड़ी की दिशा)')}</figcaption></figure>`;
+  },
+};
+function rememberItem(item) {
+  if (item.chart) return CHARTS[item.chart]();
+  if (!item.table) return `<p>• ${say(item)}</p>`;
+  const [heads, ...rows] = item.table;
+  return `<table><thead><tr>${heads.map(h => `<th scope="col">${say(h)}</th>`).join('')}</tr></thead><tbody>${rows.map(r => `<tr>${r.map(c => `<td>${say(c)}</td>`).join('')}</tr>`).join('')}</tbody></table>`;
+}
+
+function learn(chapter) {
+  const lesson = lessonOf(chapter);
+  if (lesson) return lessonScreen(lesson);
+  const priority = new Map(rankTopics(['Reasoning']).map(r => [r.name, r.priority]));
+  const types = sum(lessons, l => Object.keys(l.types).length);
+  return `<h1>${L('Learn Reasoning', 'रीजनिंग सीखें')}</h1>
+    <p>${L(`Reasoning has only ${lessons.length} chapters and ${types} question types. Learn the way to think for each type, and new questions will feel familiar.`, `रीजनिंग में केवल ${lessons.length} अध्याय और ${types} प्रकार के प्रश्न हैं। हर प्रकार में सोचने का तरीका सीख लें, तो नए प्रश्न भी जाने-पहचाने लगेंगे।`)}</p>
+    <h2>${L('How to learn any chapter', 'कोई भी अध्याय कैसे सीखें')}</h2><div class="card">${numbered(howToLearn)}</div>
+    <h2>${L(`Only ${memoryList.length} things to memorise`, `याद करने की केवल ${memoryList.length} चीज़ें`)}</h2>
+    <div class="card lines">${memoryList.map(([en, hi, at]) => `<a class="leaf" href="${esc(url('learn', [at]))}"><span class="row"><span>${say([en, hi])}</span><span class="muted">›</span></span></a>`).join('')}</div>
+    <h2>${L('Lessons, in the order to learn them', 'पाठ, सीखने के क्रम में')}</h2>
+    <p class="muted">${L('The first four use the same alphabet skill, so learn them together.', 'पहले चार में वर्णमाला की वही समझ लगती है, इसलिए उन्हें साथ में सीखें।')}</p>
+    ${lessons.map((l, i) => `<a class="card" href="${esc(url('learn', [l.chapter]))}"><span class="row"><b>${i + 1}. ${title(l.chapter)}</b>${badge(priority.get(l.chapter))}</span>
+      <span class="muted">${plural(Object.keys(l.types).length, 'type')} · ${perPaper(inChapter(l.chapter))}</span></a>`).join('')}`;
+}
+
+function lessonScreen(l) {
+  const list = inChapter(l.chapter), at = lessons.indexOf(l), next = lessons[at + 1];
+  const byType = mostAskedGroups(list, LEVELS[2]);
+  return `<p class="crumbs"><a href="#learn">${L('All lessons', 'सभी पाठ')}</a></p><h1>${at + 1}. ${title(l.chapter)}</h1>
+    <p class="muted">${plural(byType.length, 'type')} · ${perPaper(list)}</p>
+    <div class="card think"><b>💭 ${L('Think first', 'पहले यह सोचें')}</b><p>${say(l.mind)}</p></div>
+    <h2>${L('Remember this', 'यह याद रखें')}</h2><div class="card remember">${l.remember.map(rememberItem).join('')}</div>
+    <h2>${L('Question types and the steps for each', 'प्रश्नों के प्रकार और हर एक के चरण')}</h2>
+    ${byType.map(([type, items]) => `<div class="card"><p class="row"><b>${title(type)}</b><span class="muted count">${plural(timesAsked(items), 'question')}</span></p>
+      ${numbered(l.types[type].steps)}
+      <details data-example="${esc(l.types[type].example)}"><summary>${L('See a solved example', 'हल किया हुआ उदाहरण देखें')}</summary></details>
+      <p><a class="part" href="${esc(url('list', ['Reasoning', l.chapter, type]))}">${L('Questions of this type', 'इस प्रकार के प्रश्न')} ›</a></p></div>`).join('')}
+    <h2>${L('Common mistakes', 'आम गलतियाँ')}</h2><div class="card remember">${l.mistakes.map(m => `<p>✗ ${say(m)}</p>`).join('')}</div>
+    <div class="card think"><b>✓ ${L('You have learnt it when', 'आपने इसे सीख लिया, जब')}</b><p>${say(l.ready)}</p></div>
+    <div class="actions">${button(url('quiz', ['topics', 'Reasoning', l.chapter]), L('Practise this chapter', 'इस अध्याय का अभ्यास करें'))}${next ? button(url('learn', [next.chapter]), `${L('Next lesson', 'अगला पाठ')}: ${title(next.chapter)}`, 'plain') : ''}</div>`;
+}
 
 // ---------- repeated: groups of questions that keep coming back ----------
 const came = times => L(`This question came ${plural(times, 'time')}`, `यह प्रश्न ${plural(times, 'time')} आया`);
@@ -576,7 +645,7 @@ function questionView() {
 }
 
 // ---------- routing and events ----------
-const screens = { home, topics, list, quiz, repeated: repeatedScreen, report, status: statusScreen, search: searchScreen, papers: papersScreen, paper: paperScreen };
+const screens = { home, topics, list, quiz, repeated: repeatedScreen, report, status: statusScreen, search: searchScreen, papers: papersScreen, paper: paperScreen, learn };
 
 function show(html) {
   app.innerHTML = (bank.papers.length < FEW ? `<div class="notice">${L(`Only ${plural(bank.papers.length, 'paper')} loaded so far, so counts and priorities are not reliable yet.`, `अभी केवल ${plural(bank.papers.length, 'paper')} जोड़े गए हैं, इसलिए गिनती और प्राथमिकता पर अभी पूरा भरोसा न करें।`)}</div>` : '') + html;
@@ -589,7 +658,7 @@ function route() {
   try { args = rest.map(decodeURIComponent); } catch { /* broken link: show the top of the screen */ }
   session = listing = null;
   show(screens[screen](...args));
-  const tab = screen === 'list' || (screen === 'quiz' && args[0] === 'topics') ? 'topics' : ['quiz', 'status'].includes(screen) ? 'report' : screen;
+  const tab = screen === 'list' || screen === 'learn' || (screen === 'quiz' && args[0] === 'topics') ? 'topics' : ['quiz', 'status'].includes(screen) ? 'report' : screen;
   document.querySelectorAll('nav a').forEach(a =>
     a.hash === `#${tab}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, 0);
@@ -638,6 +707,12 @@ app.addEventListener('change', e => {
 app.addEventListener('toggle', e => {
   const { group, similar, branch: key } = e.target.dataset;
   if (key) return e.target.open ? openBranches.add(key) : openBranches.delete(key);
+  if (e.target.dataset.example && e.target.open && !e.target.querySelector('.example')) {
+    const q = bank.questions.find(x => x.id === e.target.dataset.example);
+    e.target.insertAdjacentHTML('beforeend', `<div class="example"><div class="question"><b>${body(q)}</b></div>${optionList(q)}${answerBox(q)}</div>`);
+    e.target.querySelector('.trick').open = true;
+    return;
+  }
   if (!e.target.open || (!group && !similar) || e.target.querySelector('article')) return;
   const others = group ? listing.shown[group].items.slice(1)
     : similarTo(bank.questions.find(q => q.id === similar)).sort((a, b) => asked(b) - asked(a));

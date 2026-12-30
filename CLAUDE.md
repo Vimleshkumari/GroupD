@@ -19,6 +19,7 @@ Read [PROJECT.md](PROJECT.md) before starting: it has the purpose, decisions, st
 - Every Maths and Reasoning question needs a pen-free trick using its own numbers. If there is no real shortcut, give the fastest route; do not invent one.
 - Every Seating and Arrangement question needs its final order in `tools/labels/diagrams.list`, using the same seat numbers as its trick. Check the order against every clue.
 - Every other Reasoning question needs a pen sketch in `tools/labels/sketches.list` (kinds in `js/sketch.js`). It must end at the same answer as the trick.
+- Every Reasoning question type needs its steps and a solved example in `js/learn.js`. If new papers add a type, or break a claim such as "all 38 questions", update the lesson.
 - If a PDF answer is wrong, add it to `tools/labels/corrections.list` and tell the owner.
 - After changing the app or adding papers, check it at phone width (390px), in both languages and offline.
 - Keep PROJECT.md up to date when a decision, count or next step changes.

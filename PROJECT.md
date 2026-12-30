@@ -22,6 +22,7 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 | Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
 | Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
+| Learn Reasoning (from Home and each Reasoning chapter) | One lesson per chapter: the first thought, what to remember, the steps and a solved example for each question type, common mistakes, and how to know it is learnt. The text is in `js/learn.js`, in both languages |
 | Search (🔍 on every screen) | Finds topics and questions by words in the topic, question, options or fact, in Hindi or English. Can be filtered by subject and difficulty |
 | Papers (from Home) | The papers added, by exam date. Tapping one opens a window with its date, shift, question counts and PDF name, and a link to its questions in paper order. The PDFs do not give the exam time |
 
@@ -85,6 +86,7 @@ A paper id looks like `2026-08-03-s1` (date and shift). A question id adds the n
 | `tools/labels/tricks.list` | Quick tricks for Maths and Reasoning |
 | `tools/labels/diagrams.list` | The final order for each seating picture; the app draws it (`diagramBox` in `js/app.js`) |
 | `tools/labels/sketches.list` | The data of each pen sketch for the other Reasoning questions |
+| `js/learn.js` | The Reasoning lessons, in the order to learn them. `build.mjs` checks that every question type has steps and an example |
 | `js/sketch.js` | Draws the pen sketches; a comment above each kind explains its data |
 | `fonts/` | Kalam, a free handwriting font for Hindi and English, with its licence |
 | `tools/labels/corrections.list` | Answers that are wrong in the PDF |
@@ -155,4 +157,4 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
 2. Add more papers, with older years included, to see what changes from year to year.
-3. Study features the owner wants after the papers: a daily plan (needs the exam date and minutes per day), smart revision, a revision sheet, a speed check, weak topics, a progress backup, and fact cards.
+3. Lessons like Learn Reasoning for other subjects, if the owner asks. The owner prefers learning content (how to think, what to remember) to planner features such as a daily plan, timed revision or fact cards; do not build those unless asked.
