@@ -27,7 +27,7 @@
 27|W2|easy
 28|S1|easy
 29|RP5|easy
-30|RP4|easy
+30|RP6|easy
 31|L3|easy
 32|S5|easy
 33|P5|medium

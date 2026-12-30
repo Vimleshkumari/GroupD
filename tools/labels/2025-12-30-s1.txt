@@ -28,7 +28,7 @@
 28|AG|medium
 29|P1|easy
 30|P2|easy
-31|PL4|easy
+31|PL1|easy
 32|P6|medium
 33|W2|easy
 34|A6|medium

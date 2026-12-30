@@ -2413,3 +2413,651 @@
 2026-08-25-s2-q79|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like Y→C) but +5 in FKN (F→K).
 2026-08-25-s2-q80|Check only the 3rd letters: V→Y and M→P are +3. So P→S, and only WTSV has it. Full pattern: +3, +3, +3, +3.
 2025-12-01-s1-q74|Numbers: 38, 42, 46 = +4, so 50: only A and C are left. 1st letter: Q, S, U = +2, so W: option C.
+# 2025 Maths, Priority A types
+2025-11-27-s1-q26|The average rises by 1, so teacher = number of students + new average = 26 + 27 = 53.
+2025-11-27-s1-q27|B alone takes double the time of both, so the two are equal. A alone = 12. Double work = 24.
+2025-11-27-s1-q29|Make B the same: 20 × 11 = 220. Then A = 99, C = 100, a gap of 1 part = 10 cm. Total 419 parts = 4190.
+2025-11-27-s1-q41|"Add 20% and get the same number" means 90 is the other 80%. They ask for 80%, so 90 itself.
+2025-11-27-s1-q44|Net % = 40 − 5 − (40 × 5 ÷ 100) = 33. The price ₹8,900 is not needed.
+2025-11-27-s1-q46|Flip and multiply: 1/20 × 40/10 = 4/20 = 20%.
+2025-11-27-s1-q47|The 9 minutes do not matter; only the speeds do. 120/40 : 120/20 : 120/30 = 3 : 6 : 4. Q has 6 of 13 parts: 6/13.
+2025-11-27-s2-q32|B runs all 16 hours and fills 16/24 = 2/3. A fills only 1/3 of the tank: 18 ÷ 3 = 6.
+2025-11-27-s2-q33|730 × 5 = 3650, so you pay 1/5 = 20%. The discount is 80%.
+2025-11-27-s2-q35|CP = 5670 × 72 ÷ 126, and 72/126 = 4/7. 5670 ÷ 7 = 810, and 810 × 4 = 3240.
+2025-11-27-s2-q39|A alone = product ÷ difference = 6 × 15 ÷ 9 = 10. Double work = 20.
+2025-11-27-s2-q45|Add only the unit digits: 48, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 52.
+2025-11-27-s3-q27|Take the work as 24. In a day they do 8 + 3 + 1 = 12, so one work takes 2 days. Three times = 6.
+2025-11-27-s3-q29|J, I and L are in both groups. Only K is replaced by M, and the total grows by 4 × 3 = 12. M = 5 + 12 = 17.
+2025-11-27-s3-q32|Mark-up = (discount + profit) ÷ (100 − discount) = 33/71. 1/71 is about 1.41%, so 33 × 1.41 ≈ 46.5.
+2025-11-27-s3-q33|Average of the first n even numbers is n + 1: 50 + 1 = 51.
+2025-11-27-s3-q34|The average rises by 1, so teacher = number of students + new average = 51 + 25 = 76.
+2025-11-27-s3-q43|Discount is 485 − 293 = 192. 40% of 485 = 194, so the answer is just below 40: 39.59.
+2025-11-27-s3-q50|2/60 = 1/30. How much of 1/30 is 1/20? 30/20 = 1.5 = 150%.
+2025-11-28-s1-q26|A has 10 parts, so the answer must end in 0. Only 1670 does. (C − B = 2 parts = 334.)
+2025-11-28-s1-q34|Total must be 4 × 12 = 48. The three add to 36.8, so a = 48 − 36.8 = 11.2.
+2025-11-28-s1-q35|5 : 8 and 2 : 4. Both save the same, so make the gaps equal: 10 : 16 and 6 : 12. Saving = 10 − 6 = 4 parts and income = 10 parts, which is 2.5 times the saving = 1,80,000.
+2025-11-28-s1-q39|Net % = 35 − 20 − 7 = 8 (7 is 20% of 35). The price is not needed.
+2025-11-28-s1-q42|Take 2 days as one pair: 1/40 + 1/60 = 5/120 = 1/24. So 24 pairs = 48 days.
+2025-11-28-s1-q43|A alone = product ÷ difference = 6 × 9 ÷ 3 = 18. Double work = 36.
+2025-11-28-s1-q44|Mark-up = (discount + profit) ÷ (100 − discount) = 27/75 = 36%.
+2025-11-28-s2-q29|A quarter of 594 is 148.5. He pays 155, about 1% more, so 26.1% is paid and about 73.9% is off.
+2025-11-28-s2-q30|Discount = (mark-up − profit) ÷ (100 + mark-up) = 9/122. 9/120 is 7.5%, so just below it: 7.38.
+2025-11-28-s2-q31|B alone takes double the time of both, so the two are equal. A alone = 8. Double work = 16.
+2025-11-28-s2-q34|A is 9/18 of B and C is 10/18. Gap 1 part = 48, total 37 parts = 1776. (1176 in the option is a misprint of this.)
+2025-11-28-s2-q38|Take A = 100 a day. B = 25 and C = 25 × 1.4 = 35, together 60% of A. In 30 days they do 18 of A's days: 77 − 18 = 59.
+2025-11-28-s2-q43|96 is the other 80%. So 5% = 6, and 75% = 15 × 6 = 90.
+2025-11-28-s2-q47|The average rises by 1, so teacher = number of students + new average = 35 + 47 = 82.
+2025-11-28-s3-q26|C − B = 6 parts = 294, so 1 part = 49. A = 17 × 49, which ends in 3: 833.
+2025-11-28-s3-q30|Add only the unit digits: 45, so the total ends in 5. 9 × mean must end in 5, so the mean ends in 5: 45.
+2025-11-28-s3-q33|Out of 210 parts: 14, 15, 10. Give Ryan his 3 days back: 210 + 45 − 70 (Paul's 5 days) = 185. 185 ÷ 25 = 7.4.
+2025-11-28-s3-q36|Discount = (40 − 2) ÷ 140 = 38/140 = 19/70. Division by 7 gives the digits 142857: 27.14.
+2025-11-28-s3-q38|Average of the first 9 multiples = the middle (5th) one: 4 × 5 = 20.
+2025-11-28-s3-q42|Take the work as 15. In a day they do 5 + 3 + 1 = 9. Three times the work is 45: 45 ÷ 9 = 5.
+2025-11-28-s3-q46|Make B the same: 14 × 13 = 182. A = 117, C = 140, and the gap is exactly 23. So the total is 117 + 182 + 140 = 439.
+2025-11-28-s3-q48|Take 20% and 50% together: 10%. So 2/3 of the number = 6860. Half is 3430, times 3 = 10,290.
+2025-11-28-s3-q50|2/80 = 1/40. 1/20 is double of 1/40, so 200%.
+2025-12-01-s1-q28|Add only the unit digits: 39, so the total ends in 9. 9 × mean must end in 9, so the mean ends in 1: 51.
+2025-12-01-s1-q29|The middle number has 12 parts, so it must divide by 12. Only 624 does.
+2025-12-01-s1-q30|B does 1/5 of the joint work, so A does 4/5. A alone = 4 × 5/4 = 5. Double work = 10.
+2025-12-01-s1-q31|Net % = 25 − 4 − 1 = 20 (1 is 4% of 25).
+2025-12-01-s1-q35|78 is the other 80%, and they ask for 80%. Answer 78 itself.
+2025-12-01-s1-q45|CP : MP = (100 − discount) : (100 + profit) = 27 : 156 = 9 : 52.
+2025-12-01-s2-q37|The average rises by 1, so teacher = number of students + new average = 35 + 14 = 49.
+2025-12-01-s2-q38|72 is the other 80%, and they ask for 80%. Answer 72 itself.
+2025-12-01-s2-q40|280 ÷ 40 = 7, so 7% is paid. Discount = 93%.
+2025-12-01-s2-q45|1/3 + 1/2 + 1/6 = 1, so one work takes just 1 day. Three times the work = 3.
+2025-12-01-s2-q47|Flip and multiply: 1/20 × 70/10 = 7/20 = 35%.
+2025-12-01-s2-q48|Full work: 6 × 13 = 78 and 7 × 19 = 133 days. Together 78 × 133 ÷ 211. That is a bit under 78 × 0.64 = 49.9: 49.2.
+2025-12-01-s3-q27|Add only the unit digits: 56, so the total ends in 6 and the mean ends in 4 (9 × 4 = 36). That leaves 54 and 64. The tens digits add to 43, so the total is about 480 and the mean is 54.
+2025-12-01-s3-q29|T : D : H = 1 : 3 : 6, total 10, so three times D is 9 and three times the average is 10. The gap 1/3 part = 4, so 1 part = 12 and H = 72.
+2025-12-01-s3-q30|102 is the other 80%. 60% is three quarters of 80%, so 102 × 3/4 = 76.5.
+2025-12-01-s3-q37|Total must be 12 × 14 = 168, which ends in 8. The unit digits of the 11 numbers add to 38, ending in 8. So K ends in 0: 20.
+2025-12-01-s3-q39|B does 1/7 of the joint work, so A does 6/7. A alone = 3 × 7/6 = 3.5. Double work = 7.
+2025-12-02-s1-q26|Take the work as 18. In a day they do 6 + 2 + 1 = 9, so one work takes 2 days. Three times = 6.
+2025-12-02-s1-q30|Net % = 20 − 10 − 2 = 8 (2 is 10% of 20).
+2025-12-02-s1-q33|Mark-up = (20 + 32) ÷ 80 = 52/80 = 65%.
+2025-12-02-s1-q35|10 : 9 and 7 : 4 give 70 : 63 : 36. The gap is 34 parts, so the answer must divide by 34. Only 1768 (34 × 52) does.
+2025-12-02-s1-q42|The average rises by 1, so teacher = number of students + new average = 25 + 34 = 59.
+2025-12-02-s1-q49|2/6 = 1/3 and 70% of 50% = 35%. 539 ÷ 35% = 1540, times 3 = 4620.
+2025-12-02-s2-q27|The average rises by 1, so teacher = number of students + new average = 40 + 34 = 74.
+2025-12-02-s2-q28|CP = 5360 × 92 ÷ 134. 5360 ÷ 134 = 40, and 40 × 92 = 3680.
+2025-12-02-s2-q34|84 = 80%. 5% = 84 ÷ 16 = 5.25, and 65% = 13 × 5.25. 13 × 5 is already 65, so it is a bit more: 68.25.
+2025-12-02-s2-q39|The emptying pipe takes away 1/4 of the flow, so 3/4 is left. Full tank = 3 × 4/3 = 4, and a quarter of it is 1.
+2025-12-02-s2-q50|10/100 = 1/10 = 2/20. So 1/20 is half of it: 50%.
+2025-12-02-s3-q28|If all 5 were unskilled: 250. The extra 150 comes at 50 each, so 3 are skilled.
+2025-12-02-s3-q29|Take the tank as 2160: X = 6, Y = 4, Z = 3 a minute. Y and Z fill 7 × 30 = 210. The other 1950 ÷ 13 = 150.
+2025-12-02-s3-q30|Total must be 4 × 13 = 52. The three add to 36.8, so a = 52 − 36.8 = 15.2.
+2025-12-02-s3-q32|Net % = 30 − 38 − 11.4 = −19.4. (11.4 is 38% of 30, so the answer must end in .4.)
+2025-12-02-s3-q36|B does 1/11 of the joint work, so A does 10/11. A alone = 5 × 11/10 = 5.5. Double work = 11.
+2025-12-02-s3-q43|The average rises by 1, so teacher = number of students + new average = 26 + 38 = 64.
+2025-12-02-s3-q49|10/20 = 1/2, and 1/20 is one tenth of 1/2: 10%.
+2025-12-03-s1-q26|The average rises by 1, so teacher = number of students + new average = 36 + 13 = 49.
+2025-12-03-s1-q29|Bigger : smaller = 7 : 5, so (x + 10)/x = 7/5. Cross-multiply: 5(x + 10) = 7x.
+2025-12-03-s1-q31|84 is the other 80%. 60% is three quarters of it: 63.
+2025-12-03-s1-q34|Net % = 35 − 20 − 7 = 8. The price is not needed.
+2025-12-03-s1-q40|50% off means paid = saved. So ₹251, no working needed.
+2025-12-03-s1-q41|The emptying pipe takes away 1/10 of the flow, so 9/10 is left. Full tank = 9 × 10/9 = 10, and half of it is 5.
+2025-12-03-s1-q43|The average is the middle (4th) number, 51. Go back 3 odd numbers: 51 − 6 = 45.
+2025-12-03-s1-q47|10/90 = 1/9. So 1/20 × 9 = 9/20 = 45%.
+2025-12-03-s2-q27|72 = 80%. The answer (65%) must be a bit less than 72 and is 13 × 4.5 = 58.5.
+2025-12-03-s2-q31|Take the work as 20. In a day they do 10 + 1 + 4 = 15. Three times the work is 60: 60 ÷ 15 = 4.
+2025-12-03-s2-q34|6 : 10 and 2 : 7 give 6 : 10 : 35. Yellow must divide by 35. Only 3185 does.
+2025-12-03-s2-q36|Look only at the change: −8 − 8 + 2 = −14. Spread over 35: −0.4. So 44 − 0.4 = 43.6.
+2025-12-03-s2-q41|The average rises by 1, so teacher = number of students + new average = 31 + 15 = 46.
+2025-12-03-s2-q43|Net = 93 − 59 = 34, minus about 55 (59% of 93) = about −21. 93 × 59 ends in 87, so 20.87.
+2025-12-03-s2-q45|CP = 854 × 76 ÷ 122. 854 ÷ 122 = 7, and 7 × 76 = 532.
+2025-12-03-s3-q30|A has 6 parts, so the answer must divide by 6. Only 150 does.
+2025-12-03-s3-q33|Work in parts: income 9 × 1.6 = 14.4, expense 5 × 0.9 = 4.5, so saving = 9.9 parts. 1 part = 3100, and 9.9 × 3100 = 30,690.
+2025-12-03-s3-q34|CP = 896 × 71 ÷ 112. 896 ÷ 112 = 8, and 8 × 71 = 568.
+2025-12-03-s3-q36|Take 2 days as one pair: 1/50 + 1/75 = 5/150 = 1/30. So 30 pairs = 60 days.
+2025-12-03-s3-q37|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 8, and a quarter of it is 2.
+2025-12-03-s3-q38|12% is saved and 88% is paid: 88/12 = 22/3. 747 ÷ 3 = 249, and 249 × 22 ends in 8: 5478.
+2025-12-03-s3-q43|Add only the unit digits: 34, so the total ends in 4. 9 × mean must end in 4, so the mean ends in 6: 56.
+2025-12-04-s1-q29|A third of 758 is about 253. He pays 256, just over a third, so the discount is just under 66.67%. Only 66.23 fits.
+2025-12-04-s1-q30|80 : 45 : 63, so the gap is 17 parts. The answer must divide by 17. Only 408 (17 × 24) does.
+2025-12-04-s1-q37|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 12, and a quarter of it is 3.
+2025-12-04-s1-q45|Net % = 51 − 8 − 4.08 = 38.92. (8% of 51 = 4.08.)
+2025-12-04-s1-q47|40% of 30% = 12%, and 5/9 of 12% = 1/15. So 704 × 15 = 10,560.
+2025-12-04-s1-q49|2/50 = 1/25. So 1/20 × 25 = 5/4 = 125%.
+2025-12-04-s2-q26|Discount = (33 − 13) ÷ 133 = 20/133. 15% of 133 = 19.95, so just above 15: 15.04.
+2025-12-04-s2-q27|A empties 1/10 in 6 minutes, so a full tank in 60. Then, out of 120 parts: 4 + 3 − 2 = 5 a minute, and 120 ÷ 5 = 24.
+2025-12-04-s2-q37|Net % = 76 − 54 − 41.04 = −19.04. 76 × 54 ends in 04, and only one option does.
+2025-12-04-s2-q38|B alone takes double the time of both, so the two are equal. A alone = 10. Double work = 20.
+2025-12-04-s2-q44|50% of 30% = 15%, and 2/3 of 15% = 10%. So just put a zero: 3250.
+2025-12-04-s2-q47|11 became 44, which is 4 times. So 180 × 4 = 720.
+2025-12-04-s3-q27|The emptying pipe takes away 1/8 of the flow, so 7/8 is left. Full tank = 7 × 8/7 = 8, and a quarter of it is 2.
+2025-12-04-s3-q31|Discount = (39 − 2) ÷ 139 = 37/139. A quarter of 139 is 34.75, and 2.25 more is about 1.6%: 26.6.
+2025-12-04-s3-q32|60% against 40%: the gap is 20%. 20% of 18,600 = 3720.
+2025-12-04-s3-q37|Mark-up = (50 + 30) ÷ 50 = 80/50 = 160%.
+2025-12-04-s3-q39|72 = 80%, so 10% = 9. 75% = 7.5 × 9 = 67.5. It must be less than 72, so only one option fits.
+2025-12-04-s3-q46|Add only the unit digits: 45, so the total ends in 5. 9 × mean must end in 5, so the mean ends in 5: 55.
+2025-12-04-s3-q49|10/80 = 1/8. So 1/20 × 8 = 8/20 = 40%.
+2025-12-05-s1-q27|96 is the other 80%. 60% is three quarters of it: 72.
+2025-12-05-s1-q30|Take the work as 30. In a day they do 10 + 5 + 3 = 18. Three times the work is 90: 90 ÷ 18 = 5.
+2025-12-05-s1-q31|3 one-rupee and 2 two-rupee coins make ₹7. ₹70 is 10 such sets of 5 coins: 50.
+2025-12-05-s1-q32|The average rises by 1, so teacher = number of students + new average = 20 + 30 = 50.
+2025-12-05-s1-q35|Net % = 49 − 16 − 7.84 = 25.16, so 25.2.
+2025-12-05-s1-q39|Chain the ratios: A = 96 parts of 541. The answer must divide by 96. Only 768 (96 × 8) does.
+2025-12-05-s1-q41|Waste pipe = 1/10 + 1/12 − 1/30 = 9/60 = 3/20 of the tank a minute. That is 6 gallons, so the tank = 6 × 20/3 = 40.
+2025-12-05-s2-q31|84 is the other 80%, and they ask for 80%. Answer 84 itself.
+2025-12-05-s2-q33|Add only the unit digits: 41, so the total ends in 1. 9 × mean must end in 1, so the mean ends in 9: 59.
+2025-12-05-s2-q35|Give Kevin his 5 days back (5/47 is about 0.11) and take away Nick's 2 days (0.2): 0.91 of the work. Kevin and Joe take 47 × 24 ÷ 71 = 15.9 days for it all, and 0.91 of that is about 14.4.
+2025-12-05-s2-q37|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 18, and half of it is 9.
+2025-12-05-s2-q46|8 : 5 : 15 makes 28 parts, and the gap is 7. That is a quarter of the total: 2316 ÷ 4 = 579.
+2025-12-05-s3-q29|Add only the unit digits: 41, so the total ends in 1. 9 × mean must end in 1, so the mean ends in 9: 49.
+2025-12-05-s3-q31|Mark-up = (44 + 12) ÷ 56 = 56/56 = 100%.
+2025-12-05-s3-q34|The emptying pipe takes away 1/4 of the flow, so 3/4 is left. Full tank = 9 × 4/3 = 12, and half of it is 6.
+2025-12-05-s3-q36|96 = 80%, so 10% = 12. 70% = 7 × 12 = 84. It must be less than 96.
+2025-12-05-s3-q39|Sarita gets 15 parts of 18 = 5/6. The answer must divide by 5 and be under 8118: 6765.
+2025-12-05-s3-q43|B = 25% and C = 25 × 1.8 = 45% of A, together 70%. In 30 days they do 21 of A's days: 90 − 21 = 69.
+2025-12-05-s3-q49|2/90 = 1/45. So 1/20 × 45 = 9/4 = 225%.
+2025-12-08-s1-q26|Average of the first n odd numbers is n itself: 7.
+2025-12-08-s1-q29|Mark-up = (37 + 50) ÷ 63 = 87/63 = 29/21. 1/21 is 4.76%, so 138.1.
+2025-12-08-s1-q31|6 : 10 : 13 makes 29 parts. The total is 58 × 3 = 29 × 6, so 1 part = 6. Mother = 10 × 6 = 60.
+2025-12-08-s1-q37|Water stays 220 L. 5 parts = 220, so acid must be 8 × 44 = 352. It was 110, so add 242.
+2025-12-08-s1-q38|The average rises by 1, so teacher = number of students + new average = 44 + 35 = 79.
+2025-12-08-s1-q40|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 20, and half of it is 10.
+2025-12-08-s1-q45|Full tank: P 35 h, Q 63 h. Out of 315 parts: P = 9, Q = 5. R empties in 14 h what they fill in 7 h, so R = 14 ÷ 2 = 7. Left 7 an hour: 315 ÷ 7 = 45.
+2025-12-08-s2-q26|The average rises by 1, so teacher = number of students + new average = 50 + 30 = 80.
+2025-12-08-s2-q31|All three are equal, so together one work takes 3 ÷ 3 days. Three times the work = 3.
+2025-12-08-s2-q35|Average of the first n odd numbers is n itself: 5.
+2025-12-08-s2-q38|20% saved, 80% paid: paid = 4 times saved. 4 × 664 ends in 6, so 2656.
+2025-12-08-s2-q44|Leak time = product ÷ difference = 12 × 14 ÷ 2 = 84.
+2025-12-08-s2-q47|Read it as 11/40: 1/20 × 40/11 = 2/11. Multiples of 1/11 (9.09%): 2 × 9.09 = 18.18.
+2025-12-08-s3-q31|X = (40 + 62) ÷ 60 = 102/60 = 170%.
+2025-12-08-s3-q34|If it were 2%, x = 2964. It is 2.08%, which is 4% more, so x is about 4% less: 2850.
+2025-12-08-s3-q35|Check the ratio 5 : 3 in the options. Only 25 and 15 gives it.
+2025-12-08-s3-q37|Take the work as 12. In a day they do 6 + 2 + 1 = 9. Three times the work is 36: 36 ÷ 9 = 4.
+2025-12-08-s3-q41|Full tank: A 30, B 20 minutes. Out of 60 parts: 2 + 3 − C = 4, so C = 1 and it empties a full tank in 60. Two thirds = 40.
+2025-12-09-s1-q27|The emptying pipe takes away 1/4 of the flow, so 3/4 is left. Full tank = 6 × 4/3 = 8, and a quarter of it is 2.
+2025-12-09-s1-q39|Net % = 80 − 5 − 4 = +71 (4 is 5% of 80).
+2025-12-09-s1-q44|CP = 273 × 85 ÷ 105. 273 ÷ 105 = 2.6, and 2.6 × 85 = 221.
+2025-12-09-s1-q50|Full work: 6 × 13 = 78 and 9 × 12 = 108 days. Ratio 13 : 18, so together 78 × 18/31. 18/31 is about 0.58: 45.3.
+2025-12-09-s2-q27|74% of MP = 140 parts, profit = 40 parts. So MP = 5698 ÷ 74 × 350 = 77 × 350 = 26,950.
+2025-12-09-s2-q28|Out of 96 parts: 6, 2, 3. Give Chris his 4 days back and take away Robert's 2 days: 96 + 8 − 12 = 92. 92 ÷ 5 = 18.4.
+2025-12-09-s2-q30|78 is the other 80%. 60% is three quarters of it: 58.5.
+2025-12-09-s2-q39|25% of 1675 is 418.75. The discount is 402, which is 16.75 (1%) less. So 24%.
+2025-12-09-s2-q44|Take the work as 12. In a day they do 6 + 1 + 2 = 9. Three times the work is 36: 36 ÷ 9 = 4.
+2025-12-09-s2-q50|1/20 × 80/11 = 4/11. Multiples of 9.09%: 4 × 9.09 = 36.36.
+2025-12-09-s3-q30|5 : 8 and 2 : 4. Both save the same, so make the gaps equal: 10 : 16 and 6 : 12. Saving = 10 − 6 = 4 parts and income = 10 parts, which is 2.5 times the saving = 1,95,000.
+2025-12-09-s3-q31|7 : 21 : 12 makes 40 parts. 8360 ÷ 40 = 209, and 209 × 12 ends in 8 (9 × 2 = 18): 2508.
+2025-12-09-s3-q32|B does 1/9 of the joint work, so A does 8/9. A alone = 4 × 9/8 = 4.5. Double work = 9.
+2025-12-09-s3-q37|The middle number has 17 parts. 7752 ÷ 38 = 204, and 204 × 17 ends in 8: 3468.
+2025-12-09-s3-q40|89% of the price is a whole number of rupees, so the price must end in 00. Only 46,300 does.
+2025-12-09-s3-q42|Add only the unit digits: 51, so the total ends in 1. 9 × mean must end in 1, so the mean ends in 9: 49.
+2025-12-09-s3-q43|Net % = 41 − 13 − 5.33 = 22.67, so 22.7.
+2025-12-09-s3-q47|1/20 × 90/11 = 4.5/11. 4.5 × 9.09 = 40.91.
+2025-12-10-s1-q26|Take the work as 24. In a day they do 8 + 1 + 3 = 12, so one work takes 2 days. Double = 4.
+2025-12-10-s1-q28|The average rises by 1, so teacher = number of students + new average = 57 + 20 = 77.
+2025-12-10-s1-q37|Water stays 3/7 of 532 = 228. Now acid must be double the water: 456. It was 304, so add 152.
+2025-12-10-s1-q38|59% of 2400 = 24 × 59, which ends in 6 and is a little under 1440 (60%). Only 1416 fits.
+2025-12-10-s1-q42|5 : 8 and 1 : 4 both have a gap of 3. So saving = 5 − 1 = 4 parts and income = 5 parts: the saving plus its quarter = 97,500.
+2025-12-10-s1-q49|1/20 × 100/11 = 5/11. 5 × 9.09 = 45.45.
+2025-12-10-s2-q26|Take the work as 12. In a day they do 4 + 2 + 3 = 9. Three times the work is 36: 36 ÷ 9 = 4.
+2025-12-10-s2-q32|X = (48 + 82) ÷ 52 = 130/52 = 2.5 = 250%.
+2025-12-10-s2-q37|Nisha = 6 parts + 45. Even + odd is odd. Only 303 is odd.
+2025-12-10-s2-q39|The average rises by 1, so teacher = number of students + new average = 38 + 22 = 60.
+2025-12-10-s2-q42|90% of 20% = 18%, and 5/9 of 18% = 10%. So just put a zero: 3450.
+2025-12-10-s2-q45|2/40 = 1/20. Both are the same, so 100%.
+2025-12-10-s2-q47|B needs 5 more hours to do A's work of x hours. 5 hours of B = 5/15 = 1/3 of the tank. So A's x = 17 ÷ 3 = 5⅔.
+2025-12-10-s3-q32|72 is the other 80%. 60% is three quarters of it: 54.
+2025-12-10-s3-q33|The average rises by 1, so teacher = number of students + new average = 25 + 28 = 53.
+2025-12-10-s3-q38|Take the work as 20. In a day they do 10 + 4 + 1 = 15. Three times the work is 60: 60 ÷ 15 = 4.
+2025-12-10-s3-q40|Discount = (36 − 20) ÷ 136 = 16/136 = 2/17 = 11.76%.
+2025-12-10-s3-q49|Volume 9,60,000 ÷ 2000 = 480 min to fill, 200 min to empty. Net time = 480 × 200 ÷ 280 = 2400/7 min = 40/7 h = 5 5/7.
+2025-12-11-s1-q33|The average rises by 1, so teacher = number of students + new average = 43 + 14 = 57.
+2025-12-11-s1-q38|5 : 8 and 1 : 4 both have a gap of 3. So saving = 5 − 1 = 4 parts and income = 5 parts: the saving plus its quarter = 90,000.
+2025-12-11-s1-q40|SP = 74 × 72. 72 is a multiple of 9, so the digit sum must divide by 9. Only 5328 (sum 18) fits.
+2025-12-11-s1-q49|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 22, and half of it is 11.
+2025-12-11-s2-q31|Yash has 15 parts, so the answer must divide by 15. Only 5730 does.
+2025-12-11-s2-q33|B does 1/5 of the joint work, so A does 4/5. A alone = 2 × 5/4 = 2.5. Double work = 5.
+2025-12-11-s2-q36|Out of 180 parts: M = 5, N = 4, P = 6. In 8 h: 72. The other 108 ÷ 3 = 36. Total 36 + 8 = 44. They ask the total, so 36 is the trap.
+2025-12-11-s2-q37|Mark-up = (4 + 20) ÷ 96 = 24/96 = 25%.
+2025-12-11-s2-q38|CP = 1980 × 88 ÷ 132, and 88/132 = 2/3. Two thirds of 1980 = 1320.
+2025-12-11-s2-q43|The average rises by 1, so teacher = number of students + new average = 37 + 43 = 80.
+2025-12-11-s2-q49|60% of 50% = 30%. 618 ÷ 30% = 2060. That is 2/7, so 1030 × 7 = 7210.
+2025-12-11-s3-q27|He makes 195 − 57 = 138 extra runs, shared by 11 innings: 138 ÷ 11 = 12.5, so 13.
+2025-12-11-s3-q32|CP : MP = (100 − 32) : (100 + 57) = 68 : 157. Just read it off.
+2025-12-11-s3-q33|Net % = 75 − 52 − 39 = −16, a loss. (39 is 52% of 75.)
+2025-12-11-s3-q45|Add only the unit digits: 24, so the total ends in 4 and the mean ends in 6 (9 × 6 = 54). That leaves 56 and 66. The tens digits add to 57, so the total is about 590 and the mean is 66.
+2025-12-11-s3-q46|A alone = product ÷ difference = 6 × 7 ÷ 1 = 42. Double work = 84.
+2025-12-11-s3-q47|14 : 10 : 5. Yellow has 5 parts, so the answer must end in 0 or 5. Only 1105 does.
+2025-12-11-s3-q48|1/20 × 50/11 = 2.5/11. 2.5 × 9.09 = 22.73.
+2025-12-12-s1-q27|The gap is 7 − 3 = 4 parts = 92, so 1 part = 23. The smaller has 3 parts: 69.
+2025-12-12-s1-q29|250 goes 25 times into 6250, so 1/25 = 4% is paid. Discount = 96%.
+2025-12-12-s1-q31|76% of MP = 152 parts, so MP = 200 parts. 52 parts = 6526, so 1 part = 125.5 and MP = 25,100.
+2025-12-12-s1-q33|A alone = 6 × 14 ÷ 8. Double work = 21.
+2025-12-12-s1-q42|Add only the unit digits: 40, so the total ends in 0. 9 × mean must end in 0, so the mean ends in 0: 40.
+2025-12-12-s1-q44|60% of 10% = 6%, and 2/3 of 6% = 4%. 841 × 25 ends in 25: 21,025.
+2025-12-12-s1-q47|9/90 = 1/10. 1/20 is half of it: 50%.
+2025-12-12-s1-q50|Full tank: P 105 h, Q 75 h. Out of 525 parts: P = 5, Q = 7. R empties in 12 h what they fill in 5 h, so R = 12 × 5 ÷ 12 = 5. P and R cancel, so only Q is left: 75.
+2025-12-12-s2-q27|SP = 54 × 38. 54 is a multiple of 9, so the digit sum must divide by 9. Only 2052 (sum 9) fits.
+2025-12-12-s2-q28|A alone in 60 min fills 60/32 = 15/8, which is 7/8 too much. B must empty 7/8: 48 × 7/8 = 42.
+2025-12-12-s2-q29|Sum now 54, after 4 years 62. 23 + 8 = 31 parts, so 1 part = 2. The daughter is 16 then, so 16 − 4 = 12 now.
+2025-12-12-s2-q33|1/2 + 1/6 + 1/3 = 1, so one work takes just 1 day. Three times the work = 3.
+2025-12-12-s2-q40|Add only the unit digits: 33, so the total ends in 3 and the mean ends in 7 (9 × 7 = 63). That leaves 57 and 67. The tens digits add to 57, so the total is about 600 and the mean is 67.
+2025-12-12-s2-q41|MP = 57000 × 138 ÷ 36 = 57000 × 23/6 = 9500 × 23 = 2,18,500. With such round numbers, look for the option ending in 00.
+2025-12-12-s2-q43|Chain the ratios: A = 96 parts of 541. The answer must divide by 96. Only 576 (96 × 6) does.
+2025-12-12-s2-q45|1/20 × 100/9 = 5/9. Multiples of 1/9 (11.11%): 5 × 11.11 = 55.56.
+2025-12-12-s2-q47|20% of 60% = 12%, and one third of it is 4%. 343 × 25 ends in 75: 8575.
+2025-12-12-s3-q26|78 = 80%. The answer (70%) must be less than 78 and is 78 × 7/8 = 68.25. Only one option is under 78.
+2025-12-12-s3-q27|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 4, and a quarter of it is 1.
+2025-12-12-s3-q30|Such an expression is 0 when the squares match: 8x² = 2y² = 18z², so 2x = y = 3z. Only 3 : 6 : 2 fits.
+2025-12-12-s3-q32|He makes 296 − 62 = 234 extra runs, shared by 6 innings: 234 ÷ 6 = 39.
+2025-12-12-s3-q38|X = (35 + 69) ÷ 65 = 104/65 = 1.6 = 160%.
+2025-12-12-s3-q45|4820 − 4338 = 482, which is 10% of 4820 at sight.
+2025-12-12-s3-q49|Full work: 6 × 5 = 30 and 5 × 11 = 55 days. Ratio 6 : 11, so together 30 × 11/17 = 19.4. (17 × 19 = 323, and 330 is just more.)
+2025-12-14-s1-q27|CP = 35000 × 78 ÷ 175. 35000 ÷ 175 = 200, and 200 × 78 = 15,600.
+2025-12-14-s1-q32|The average rises by 1, so teacher = number of students + new average = 42 + 15 = 57.
+2025-12-14-s1-q34|Take the work as 12. In a day they do 4 + 3 + 2 = 9. Three times the work is 36: 36 ÷ 9 = 4.
+2025-12-14-s1-q36|96 = 80%, so 5% = 6. 65% = 13 × 6 = 78.
+2025-12-14-s1-q40|One set costs 3 × 280 + 4 × 180 + 3 × 100 = 1860. 27,900 ÷ 1860 = 15 sets, and 15 × 4 = 60.
+2025-12-14-s1-q42|He makes 130 − 68 = 62 extra runs, shared by 10 innings: 62 ÷ 10 = 6.2, so 6.
+2025-12-14-s1-q43|Tiger takes double the time, so it is half as strong. Together 1.5 times Leo: 9 ÷ 1.5 = 6.
+2025-12-14-s1-q45|Water stays 450 L. 5 parts = 450, so acid must be 9 × 90 = 810. It was 90, so add 720.
+2025-12-14-s1-q49|1/20 × 30/11 = 1.5/11. 1.5 × 9.09 = 13.64.
+2025-12-14-s2-q27|Take the work as 20. In a day they do 10 + 1 + 1 = 12. Three times the work is 60: 60 ÷ 12 = 5.
+2025-12-14-s2-q30|The last three add to 696 − 275 − 248 = 173. With the 10th as x: 3x + 5 = 173, so x = 56. The 11th is 66, and the middle of 56 and 66 is 61.
+2025-12-14-s2-q31|The average rises by 1, so teacher = number of students + new average = 40 + 19 = 59.
+2025-12-14-s2-q41|Discount = (41 − 22) ÷ 141 = 19/141. 19/140 is 13.57%, so just below it: 13.48.
+2025-12-14-s2-q45|2/100 = 1/50. So 1/20 × 50 = 2.5 = 250%.
+2025-12-14-s3-q27|The average rises by 1, so teacher = number of students + new average = 51 + 22 = 73.
+2025-12-14-s3-q37|MP = 99000 × 140 ÷ 63 = 99000 × 20/9 = 11000 × 20 = 2,20,000. It is the only round option.
+2025-12-14-s3-q39|10% of 1150 is 115 and 2% is 23. 1150 − 138 = 1012.
+2025-12-14-s3-q44|90 is the other 80%. 60% is three quarters of it: 67.5.
+2025-12-14-s3-q45|1/3 + 1/6 + 1/2 = 1, so one work takes just 1 day. Three times the work = 3.
+2025-12-15-s1-q29|50% off, so MP is double. 49 × 2 = 98, so it ends in 98: 1,23,298.
+2025-12-15-s1-q30|Net % = 57 − 22 − 12.54 = 22.46. 57 × 22 ends in 54, so the answer ends in 46.
+2025-12-15-s1-q36|The average rises by 1, so teacher = number of students + new average = 31 + 22 = 53.
+2025-12-15-s1-q38|Test the options. If the second takes 56, the first takes 42, and 42 × 56 ÷ 98 = 24. Correct.
+2025-12-15-s1-q40|84 = 80%, so 10% = 10.5. 70% = 7 × 10.5 = 73.5.
+2025-12-15-s1-q41|B does 1/3 of the joint work, so A does 2/3. A alone = 3 × 3/2 = 4.5. Double work = 9.
+2025-12-15-s1-q44|1/20 × 70/11 = 3.5/11. 3.5 × 9.09 = 31.82.
+2025-12-15-s1-q48|8 became 112, which is 14 times. 67 × 14 ends in 8: 938.
+2025-12-15-s2-q29|72 = 80%, so 10% = 9. 70% = 63.
+2025-12-15-s2-q31|All three are equal, so together one work takes 2 ÷ 3 days. Three times the work = 2.
+2025-12-15-s2-q39|He makes 219 − 88 = 131 extra runs, shared by 11 innings: 131 ÷ 11 = 11.9, so 12.
+2025-12-15-s2-q42|Income 2 × 1.3 = 2.6, expense 1 × 0.9 = 0.9, so saving = 1.7 parts. 1.7 × 35,000 = 59,500.
+2025-12-15-s2-q48|Add only the unit digits: 35, so the total ends in 5. 9 × mean must end in 5, so the mean ends in 5: 65.
+2025-12-15-s3-q28|Chain the ratios: A = 96 parts of 541. The answer must divide by 96. Only 672 (96 × 7) does.
+2025-12-15-s3-q32|He makes 166 − 55 = 111 extra runs, shared by 6 innings: 111 ÷ 6 = 18.5, so 19.
+2025-12-15-s3-q37|Take the work as 8. In a day they do 4 + 1 + 1 = 6. Three times the work is 24: 24 ÷ 6 = 4.
+2025-12-15-s3-q39|The middle number has 20 parts, so it must end in 0. Only 2760 does.
+2025-12-15-s3-q47|Half, then half, leaves a quarter, and 80% of that is 20%. So 442 × 5 = 2210.
+2025-12-16-s1-q26|9 : 12 : 8. N has 12 parts, so the answer must divide by 12. Only 1488 does.
+2025-12-16-s1-q27|96 is the other 80%, and they ask for 80%. Answer 96 itself.
+2025-12-16-s1-q28|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 16, and half of it is 8.
+2025-12-16-s1-q31|Add only the unit digits: 48, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 42.
+2025-12-16-s1-q32|Half more, then 48% left: 1.5 × 48 = 72. Loss 28%.
+2025-12-16-s1-q38|75% off leaves a quarter. 3300 ÷ 4 = 825.
+2025-12-16-s1-q42|3 pipes match a leak of 1 tank an hour, so each pipe fills 1/3 an hour. To fill in 3 hours you need 1/3 an hour extra: 1 more pipe.
+2025-12-16-s2-q27|40% is paid, so MP = 2.5 times SP: twice 49,834 (99,668) plus half of it (24,917). 8 + 7 ends in 5: 1,24,585.
+2025-12-16-s2-q31|60 is the other 80%, and they ask for 80%. Answer 60 itself.
+2025-12-16-s2-q34|B = 55% and C = 55 × 1.5 = 82.5% of A, together 137.5%. In 24 days they do 33 of A's days: 66 − 33 = 33.
+2025-12-16-s2-q37|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 16, and a quarter of it is 4.
+2025-12-16-s2-q41|Add only the unit digits: 46, so the total ends in 6. 9 × mean must end in 6, so the mean ends in 4: 44.
+2025-12-16-s2-q50|10/50 = 1/5 = 4/20. So 1/20 is a quarter of it: 25%.
+2025-12-16-s3-q26|75% of MP = 150 parts, so MP = 200 parts and profit = 50 parts. MP = 4 × 1290 = 5160.
+2025-12-16-s3-q30|1696 × 2 = 3392. Half price, so 50%.
+2025-12-16-s3-q32|B alone takes double the time of both, so the two are equal. A alone = 4. Double work = 8.
+2025-12-16-s3-q33|Every number is doubled, so the average is doubled: 7 × 2 = 14.
+2025-12-16-s3-q39|2 : 6 : 9. N has 6 parts, so the answer must divide by 6. Only 378 does.
+2025-12-16-s3-q42|Full tank: P 80 h, Q 80 h, so together 40 h. R empties in 6 h what they fill in 4 h, so R takes 40 × 6/4 = 60 h. Net = 40 × 60 ÷ 20 = 120.
+2025-12-16-s3-q44|2/70 = 1/35. So 1/20 × 35 = 7/4 = 175%.
+2025-12-16-s3-q45|30% of 60% = 18%, and one third of it is 6%. 204 ÷ 6 = 34, so 3400.
+2025-12-17-s1-q27|MP = 92000 × 183 ÷ 23 = 4000 × 183 = 7,32,000. It is the only round option.
+2025-12-17-s1-q35|Add only the unit digits: 38, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 52.
+2025-12-17-s1-q37|Mahi takes double the others, so she does 1/3. Asha takes three times, so she does 1/4. Neha does the other 5/12: 20 × 12/5 = 48.
+2025-12-17-s1-q38|The emptying pipe takes away 1/5 of the flow, so 4/5 is left. Full tank = 8 × 5/4 = 10, and half of it is 5.
+2025-12-17-s1-q39|He makes 231 − 97 = 134 extra runs, shared by 7 innings: 134 ÷ 7 = 19.1, so 19.
+2025-12-17-s1-q41|84 = 80%, so 5% = 5.25. 75% = 84 − 5.25 = 78.75. Only one option is under 84.
+2025-12-17-s1-q42|Net % = 29 − 7 − 2.03 = +19.97. 29 × 7 = 203, so it ends in 97.
+2025-12-17-s1-q47|Multiply by 36: 6 : 4 : 9, which is 19 parts. 646 ÷ 19 = 34, and 34 × 6 = 204.
+2025-12-17-s1-q50|10/60 = 1/6. So 1/20 × 6 = 6/20 = 30%.
+2025-12-17-s2-q29|B does 1/4 of the joint work, so A does 3/4. A alone = 3 × 4/3 = 4. Double work = 8.
+2025-12-17-s2-q39|MP = 391 × 168 ÷ 69. 391 ÷ 23 = 17 and 69 ÷ 23 = 3, so 17 × 56 = 952.
+2025-12-17-s2-q42|P runs 30 of 37.5 minutes = 4/5. Q fills 1/5: 45 ÷ 5 = 9.
+2025-12-17-s2-q43|The average rises by 1, so teacher = number of students + new average = 30 + 20 = 50.
+2025-12-17-s2-q44|C − B = 18 parts − 20. Add 20 back to each option: it must divide by 9. Only 7018 + 20 = 7038 (digit sum 18) does.
+2025-12-17-s2-q47|10% of 20% = 2%, and 2/3 of it is 1/75. An odd number × 75 ends in 25 or 75, so 52,275.
+2025-12-17-s3-q30|Take the work as 12. In a day they do 4 + 1 + 3 = 8. Double the work is 24: 24 ÷ 8 = 3.
+2025-12-17-s3-q39|The average rises by 1, so teacher = number of students + new average = 31 + 35 = 66.
+2025-12-17-s3-q45|5 : 8 and 1 : 4 both have a gap of 3. So saving = 5 − 1 = 4 parts and income = 5 parts: the saving plus its quarter = 1,01,250.
+2025-12-17-s3-q47|1 : 2 : 2 makes 5 parts. 180 ÷ 5 = 36, and 2 parts = 72.
+2025-12-17-s3-q49|10/30 = 1/3. So 1/20 × 3 = 3/20 = 15%.
+2025-12-19-s1-q28|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2025-12-19-s1-q29|Every number is 3 times, so the average is 3 times: 7 × 3 = 21.
+2025-12-19-s1-q33|5 : 8 and 1 : 4 both have a gap of 3. So saving = 5 − 1 = 4 parts and income = 5 parts: the saving plus its quarter = 93,750.
+2025-12-19-s1-q38|Out of 270 parts: A = 18, B = 15, C = 10. 5 × 33 = 165 and 12 × 5 = 60, total 225. The other 45 ÷ 15 = 3.
+2025-12-19-s1-q40|P alone takes double the time of both, so the two are equal. Q alone = 24. A quarter = 6.
+2025-12-19-s1-q43|10,415 − 158 = 10,257, ÷ 39 = 263. Gap = 4 × 263 + 62. 3 × 4 = 12 and 2 + 2 = 4, so it ends in 4: 1114.
+2025-12-19-s1-q44|One set costs 840 + 720 + 500 = 2060. 6180 ÷ 2060 = 3 sets, and 3 × 4 = 12.
+2025-12-19-s1-q45|Discount is 131. 20% of 657 = 131.4, so just below 20: 19.94.
+2025-12-19-s2-q31|Take the work as 18. In a day they do 6 + 1 + 2 = 9, so one work takes 2 days. Double = 4.
+2025-12-19-s2-q32|Add only the unit digits: 50, so the total ends in 0 and the mean ends in 0 (9 × 0 = 0). That leaves 40 and 50. The tens digits add to 31, so the total is about 360 and the mean is 40.
+2025-12-19-s2-q38|Mark-up = (27 + 36) ÷ 73 = 63/73. The gap to 100% is 10/73 = 13.7%, so 86.3.
+2025-12-19-s2-q43|B : C : Z = 1 : 2 : 6, which is 9 parts. B does 1/9 of the work, so it takes 9 × 12 = 108.
+2025-12-19-s2-q47|1/30 × 80 = 8/3 = 2.6667, so 266.67%.
+2025-12-19-s3-q30|Speeds: 17, 51, 68 are 1, 3, 4 times 17, so pay is 12 : 4 : 3 = 19 parts. 5985 ÷ 19 = 315, and 4 × 315 = 1260.
+2025-12-19-s3-q31|Discount = (25 − 15) ÷ 125 = 10/125 = 8%.
+2025-12-19-s3-q34|Take the work as 30. In a day they do 10 + 3 + 2 = 15, so one work takes 2 days. Double = 4.
+2025-12-19-s3-q37|50% off means paid = saved. So ₹8,453.
+2025-12-19-s3-q41|The average rises by 1, so teacher = number of students + new average = 43 + 26 = 69.
+2025-12-19-s3-q42|8516 − 209 = 8307, ÷ 39 = 213. Gap = 13 × 213 − 59. 9 − 9 = 0, so it ends in 0: 2710.
+2025-12-21-s1-q27|75% off leaves a quarter: 144 ÷ 4 = 36. Loss 64%.
+2025-12-21-s1-q28|1964 − 77 = 1887, ÷ 37 = 51. Lalita = 4 × 51 + 17 = 221. Only it ends in 1.
+2025-12-21-s1-q32|Full tank = product ÷ difference = 6 × 9 ÷ 3 = 18, and half of it is 9.
+2025-12-21-s1-q39|The average rises by 1, so teacher = number of students + new average = 23 + 26 = 49.
+2025-12-21-s1-q49|10% of 40% = 4%, and one third of it is 1/75. An odd number × 75 ends in 25 or 75, so 35,775.
+2025-12-21-s1-q50|Change to hours: Mohan 30 h, Rohan 8 days × 5 h = 40 h. Together 30 × 40 ÷ 70 = 120/7 h. At 8 h a day: 15/7 = 2 1/7 days.
+2025-12-21-s2-q26|Full tank = product ÷ difference = 6 × 15 ÷ 9 = 10, and half of it is 5.
+2025-12-21-s2-q31|Net % = 37 − 16 − 5.92 = +15.08. It is positive, so it must be a profit, and only one option is.
+2025-12-21-s2-q33|5 : 9 and 1 : 3. Both save the same, so make the gaps equal: 1 : 3 = 2 : 6. Saving = 5 − 2 = 3 parts and income = 5 parts: saving × 5/3 = 65,000.
+2025-12-21-s2-q45|Full tank = product ÷ difference = 7 × 8 ÷ 1 = 56.
+2025-12-21-s2-q46|4/8 : 11/16 : 6/7. Multiply the smallest and biggest by 14: 7 and 12. The gap is 5 parts = 40, so the biggest is 12 × 8 = 96.
+2025-12-21-s2-q47|MP = 7660 × 110 ÷ 88 = 7660 × 5/4. Add a quarter: 7660 + 1915 = 9575.
+2025-12-21-s3-q26|Net % = 85 − 20 − 17 = 48 (17 is 20% of 85).
+2025-12-21-s3-q27|P alone takes double the time of both, so the two are equal. Q alone = 20. A quarter = 5.
+2025-12-21-s3-q38|A fills 4/12 = 1/3 first. Then B is half as strong, so a full tank takes 24. Two thirds of 24 = 16.
+2025-12-21-s3-q39|Add only the unit digits: 38, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 52.
+2025-12-21-s3-q50|50% of 30% = 15%. 303 ÷ 15% = 2020. That is 4/7, so 505 × 7 = 3535.
+2025-12-22-s1-q29|2 parts = 200, so 5 parts = 500.
+2025-12-22-s1-q38|5 : 8 and 2 : 4. Both save the same, so make the gaps equal: 10 : 16 and 6 : 12. Saving = 10 − 6 = 4 parts and income = 10 parts, which is 2.5 times the saving = 2,02,500.
+2025-12-22-s1-q41|4445 − 181 = 4264, ÷ 41 = 104. Gap = 17 × 104 + 38, which ends in 6: 1806.
+2025-12-22-s1-q42|The average rises by 1, so teacher = number of students + new average = 31 + 31 = 62.
+2025-12-22-s1-q44|Take the work as 12. In a day they do 4 + 1 + 1 = 6, so one work takes 2 days. Double = 4.
+2025-12-22-s1-q48|B is 5/4 as fast, so he takes 8 days. Together 10 × 8 ÷ 18 = 40/9 days, and 60% of it is 8/3 = 2⅔.
+2025-12-22-s1-q49|1/30 × 90 = 3 = 300%.
+2025-12-22-s2-q34|5 : 9 and 1 : 3. Both save the same, so make the gaps equal: 1 : 3 = 2 : 6. Saving = 5 − 2 = 3 parts and income = 5 parts: saving × 5/3 = 75,000.
+2025-12-22-s2-q37|5575 − 211 = 5364, ÷ 36 = 149. Gap = 9 × 149 − 4, which ends in 7: 1337.
+2025-12-22-s2-q43|A runs 30 of 65 minutes = 6/13. B fills 7/13: 26 × 7/13 = 14.
+2025-12-22-s2-q44|7 is taken from every number, so 7 is taken from the average: 23 − 7 = 16.
+2025-12-22-s2-q45|1/2 + 1/4 + 1/4 = 1, so one work takes just 1 day. Three times the work = 3.
+2025-12-22-s2-q48|1/20 × 60/11 = 3/11. 3 × 9.09 = 27.27.
+2025-12-22-s3-q29|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2025-12-22-s3-q30|Primes 23, 29, 31, 37 pair up around 30. Even numbers 12 to 28 have the middle 20. The gap is 10.
+2025-12-22-s3-q33|P does 1/4 of the joint work, so Q does 3/4. Q alone = 12 × 4/3 = 16. A quarter = 4.
+2025-12-22-s3-q34|5 : 9 and 2 : 4. Both save the same, so make the gaps equal: 2 : 4 = 4 : 8. Saving = 5 − 4 = 1 part, so income = 5 times the saving = 1,80,000.
+2025-12-22-s3-q37|Net % = 40 − 10 − 4 = 26.
+2025-12-22-s3-q41|91% of the price is a whole number of rupees, so the price must end in 00. Only 58,300 does.
+2025-12-22-s3-q50|Full work: A 6 × 13 = 78, B 17 days for about a third = 50, C 3 × 19 = 57, D 15 days for 3/4 = 20. D is far ahead.
+2025-12-23-s1-q26|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 10, and half of it is 5.
+2025-12-23-s1-q29|He makes 119 − 71 = 48 extra runs, shared by 12 innings: 48 ÷ 12 = 4.
+2025-12-23-s1-q32|Add only the unit digits: 58, so the total ends in 8 and the mean ends in 2 (9 × 2 = 18). That leaves 52 and 62. The tens digits add to 50, so the total is about 550 and the mean is 62.
+2025-12-23-s1-q35|80% of 8460 = 846 × 8. 6 × 8 = 48, so it ends in 8: 6768.
+2025-12-23-s1-q38|Spends 30%, so saves 70%. 70% of 500 = 350.
+2025-12-23-s1-q42|Add all three pairs: 8 + 12 + 3 = 23 out of 144, and each person is counted twice. 288 ÷ 23 is just above 12.5: 12.52.
+2025-12-23-s1-q48|Multiply by 12: 6 : 2 : 3, which is 11 parts. 649 ÷ 11 = 59, and 59 × 6 = 354.
+2025-12-23-s1-q50|30% of 10% = 3%, and 2/3 of it is 2%. 537 × 50 = 26,850.
+2025-12-23-s2-q29|Add only the unit digits: 58, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 62.
+2025-12-23-s2-q33|70% of 8460 = 846 × 7. 6 × 7 = 42, so it ends in 2: 5922.
+2025-12-23-s2-q37|Out of 72 parts: 3, 4, 2. Give B his 3 days back and take away A's 4 days: 72 + 12 − 12 = 72. 72 ÷ 6 = 12.
+2025-12-23-s2-q38|6129 − 129 = 6000, ÷ 25 = 240. Gap = 5 × 240 − 18 = 1182. Only it does not end in 0.
+2025-12-23-s2-q39|Q alone = product ÷ difference = 9 × 12 ÷ 3 = 36. A quarter = 9.
+2025-12-23-s2-q41|5 : 8 and 1 : 3. Make the gaps equal: 10 : 16 and 3 : 9. Saving = 10 − 3 = 7 parts and income = 10 parts: saving × 10/7 = 1,20,000.
+2025-12-23-s3-q26|One set costs 840 + 720 + 500 = 2060. 26,780 ÷ 2060 = 13 sets, and 13 × 4 = 52.
+2025-12-23-s3-q28|The total 8 × 121 ends in 8. The unit digits of the seven numbers add to 24, ending in 4. So the eighth ends in 4: 564.
+2025-12-23-s3-q30|Add only the unit digits: 42, so the total ends in 2. 9 × mean must end in 2, so the mean ends in 8: 58.
+2025-12-23-s3-q36|Take the work as 30. In a day they do 10 + 2 + 3 = 15, so one work takes 2 days. Double = 4.
+2025-12-23-s3-q40|70% of 6420 = 642 × 7 = 4494 (600 × 7 = 4200, 42 × 7 = 294).
+2025-12-23-s3-q45|Out of 192 parts: 2 + 3 − C = 4, so C = 1. It empties the tank in 192.
+2025-12-23-s3-q46|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2025-12-24-s1-q33|Average of the first 9 multiples = the middle (5th) one: 3 × 5 = 15.
+2025-12-24-s1-q34|Net % = 35 − 15 − 5.25 = 14.75.
+2025-12-24-s1-q36|Net % = 40 − 20 − 8 = 12. The price is not needed.
+2025-12-24-s1-q37|B alone takes double the time of both, so the two are equal. A alone = 6. Double work = 12.
+2025-12-24-s1-q44|CP : MP = (100 − 50) : (100 + 71) = 50 : 171. Just read it off.
+2025-12-24-s1-q47|The average rises by 1, so teacher = number of students + new average = 24 + 47 = 71.
+2025-12-24-s2-q27|25% off leaves three quarters. 2000 ÷ 4 × 3 = 1500.
+2025-12-24-s2-q31|P does 1/4 of the joint work, so Q does 3/4. Q alone = 6 × 4/3 = 8. A quarter = 2.
+2025-12-24-s2-q33|5 : 9 and 2 : 4. Both save the same, so make the gaps equal: 2 : 4 = 4 : 8. Saving = 5 − 4 = 1 part, so income = 5 times the saving = 2,25,000.
+2025-12-24-s2-q36|A fills 2/6 = 1/3 first. Then B is half as strong, so a full tank takes 12. Two thirds of 12 = 8.
+2025-12-24-s2-q43|Kajal = 10 parts + 41. Ten parts always end in 0, so the answer ends in 1: 551.
+2025-12-24-s2-q45|Digit sum. 3800 × 78% × 75%: 78 and 75 both divide by 3, so the answer divides by 9. Only 2223 (sum 9) does.
+2025-12-24-s3-q31|All marks are doubled, so the average is doubled: 36 × 2 = 72.
+2025-12-24-s3-q33|5 : 9 and 1 : 3. Both save the same, so make the gaps equal: 1 : 3 = 2 : 6. Saving = 5 − 2 = 3 parts and income = 5 parts: saving × 5/3 = 80,000.
+2025-12-24-s3-q34|87% off leaves 13%. 28 × 13 = 364.
+2025-12-24-s3-q41|1/3 + 1/2 + 1/6 = 1, so one work takes just 1 day. Double the work = 2.
+2025-12-24-s3-q45|8413 − 163 = 8250, ÷ 30 = 275. Gap = 3 × 275 + 11, which ends in 6: 836.
+2025-12-24-s3-q47|The average rises by 1, so teacher = number of students + new average = 30 + 13 = 43.
+2025-12-24-s3-q49|Out of 36 parts: 6 + 4 − 3 = 7. C is 3/7 = 300/7 %, so x = 300 = 2² × 3 × 5². Factors = 3 × 2 × 3 = 18. The 1.5 hours do not matter.
+2025-12-26-s1-q32|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 12, and half of it is 6.
+2025-12-26-s1-q35|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2025-12-26-s1-q36|Add only the unit digits: 37, so the total ends in 7. 9 × mean must end in 7, so the mean ends in 3: 53.
+2025-12-26-s1-q38|40% of 6370 = 637 × 4. 7 × 4 = 28, so it ends in 8: 2548.
+2025-12-26-s1-q41|10,511 − 141 = 10,370, ÷ 34 = 305. Gap = 4 × 305 + 30 = 1250.
+2025-12-26-s1-q43|A and B fill 3 × 7 = 21 of 24 parts, so 1/8 is left. B and C together take 8 × 10 ÷ 2 = 40 h for a full tank, so 5 h. 2 more than 3 = 200/3 %.
+2025-12-26-s1-q47|Half of 50% of 40% = 10%. So just put a zero: 9000.
+2025-12-26-s2-q26|The average rises by 1, so teacher = number of students + new average = 39 + 28 = 67.
+2025-12-26-s2-q29|Take the work as 24. In a day they do 12 + 1 + 3 = 16. Double the work is 48: 48 ÷ 16 = 3.
+2025-12-26-s2-q31|Out of 60 parts: AB = 5, BC = 4, CA = 3, so all three = 12 ÷ 2 = 6. C = 6 − 5 = 1 and B = 6 − 3 = 3. Days are the opposite of speed: 1 : 3.
+2025-12-26-s2-q37|CP : MP = 35 : 182. Divide both by 7: 5 : 26.
+2025-12-26-s2-q38|Total 13 × 92 = 1196. The seven add to 392. The other 804 ÷ 6 = 134.
+2025-12-26-s2-q39|SP = 24 × 84. Both divide by 3, so the answer divides by 9. Only 2016 (sum 9) does.
+2025-12-26-s2-q41|2037 − 117 = 1920, ÷ 48 = 40. Tina = 19 × 40 + 42, which ends in 2: 802.
+2025-12-26-s2-q45|10% of 20% = 2%, and 3/4 of it is 1.5%. 882 ÷ 1.5 = 588, so 58,800.
+2025-12-26-s2-q50|2/70 = 1/35. So 35/30 = 7/6 = 116.67%.
+2025-12-26-s3-q26|180 must fall to 108, a drop of 72. 72/180 = 40%.
+2025-12-26-s3-q29|He makes 183 − 52 = 131 extra runs, shared by 13 innings: 131 ÷ 13 = 10.1, so 10.
+2025-12-26-s3-q31|Q alone = product ÷ difference = 12 × 30 ÷ 18 = 20. A quarter = 5.
+2025-12-26-s3-q34|60 = 80%, so 10% = 7.5. 70% = 52.5. Only one option is under 60.
+2025-12-26-s3-q35|46% of the price is a whole number of rupees, so the price must end in 00. Only 65,100 does.
+2025-12-26-s3-q37|Add only the unit digits: 51, so the total ends in 1. 9 × mean must end in 1, so the mean ends in 9: 49.
+2025-12-26-s3-q39|Out of 60 parts: 4 + 5 + 6 = 15, so all three = 7.5. Arun = 7.5 − 5 = 2.5. 60 ÷ 2.5 = 24.
+2025-12-26-s3-q43|1/20 × 20/11 = 1/11 = 9.09%.
+2025-12-27-s1-q30|Check the gap in the options: it must be 12 and the sum 74. Only 31 and 43 fits.
+2025-12-27-s1-q33|Add only the unit digits: 54, so the total ends in 4. 9 × mean must end in 4, so the mean ends in 6: 56.
+2025-12-27-s1-q43|He makes 157 − 90 = 67 extra runs, shared by 7 innings: 67 ÷ 7 = 9.6, so 10.
+2025-12-27-s1-q44|P does 1/4 of the joint work, so Q does 3/4. Q alone = 15 × 4/3 = 20. A quarter = 5.
+2025-12-27-s1-q46|Out of 36 parts: 4 + 3 − 2 = 5 an hour, so 20 in 4 hours. The other 16 ÷ 7 = 16/7. Total 4 + 16/7 = 44/7.
+2025-12-27-s2-q26|Discount is 2560. 29% of 8810 is about 2555, so just above 29: 29.06.
+2025-12-27-s2-q29|Average of the first n even numbers is n + 1: 13 + 1 = 14.
+2025-12-27-s2-q32|Take the work as 30. In a day they do 15 + 2 + 3 = 20. Double the work is 60: 60 ÷ 20 = 3.
+2025-12-27-s2-q33|Ignore the full marks. 50 out of 80 = 5/8 = 62.5%.
+2025-12-27-s2-q39|Gap = 6 parts − 3. Even − odd is odd. Only 1317 is odd.
+2025-12-27-s2-q43|200 out of 400 is half. So 300 is half of 600.
+2025-12-27-s2-q44|SP is 3600 and it is 120%. 3600 ÷ 12 × 10 = 3000. The marked price is extra.
+2025-12-27-s2-q50|20% of 40% = 8%. 336 ÷ 8% = 4200. That is 4/7, so 1050 × 7 = 7350.
+2025-12-27-s3-q32|The emptying pipe takes away 1/4 of the flow, so 3/4 is left. Full tank = 3 × 4/3 = 4, and half of it is 2.
+2025-12-27-s3-q35|25% off leaves three quarters. 176 × 3/4 = 132, so 32%.
+2025-12-27-s3-q38|1404 − 102 = 1302, ÷ 42 = 31. Vidya = 14 × 31 + 26, which ends in 0: 460.
+2025-12-27-s3-q40|Test the options. If A takes 12, B takes 24, and 12 × 24 ÷ 36 = 8. Correct.
+2025-12-27-s3-q45|He makes 209 − 51 = 158 extra runs, shared by 15 innings: 158 ÷ 15 = 10.5, so 11.
+2025-12-29-s1-q27|He makes 111 − 94 = 17 extra runs, shared by 16 innings: 17 ÷ 16 = 1.1, so 1.
+2025-12-29-s1-q31|Net % = 85 − 49 − 41.65 = −5.65. 85 × 49 ends in 65, and only one option does.
+2025-12-29-s1-q43|8200 − 41 = 8159, ÷ 41 = 199. Gap = 9 × 199 − 4, which ends in 7: 1787.
+2025-12-29-s1-q45|All three are equal, so together one work takes 3 ÷ 3 days. Double the work = 2.
+2025-12-29-s1-q46|Out of 180 parts: B = 15 − 9 − 5 = 1. So B takes 180.
+2025-12-29-s1-q50|1/30 is half of 2/30: 50%.
+2025-12-29-s2-q28|MP = 1600 × 120 ÷ 75 = 1600 × 1.6 = 2560.
+2025-12-29-s2-q31|Q alone = product ÷ difference = 15 × 40 ÷ 25 = 24. A quarter = 6.
+2025-12-29-s2-q33|M runs 15 of 30 minutes = half. F fills the other half: 25 ÷ 2 = 12.5.
+2025-12-29-s2-q35|25% is 18, so the first number is 72 = 12 parts. 1 part = 6. The gap 14 − 4 = 10 parts = 60, and 30% of it is 18.
+2025-12-29-s2-q37|5 : 9 and 1 : 3. Both save the same, so make the gaps equal: 1 : 3 = 2 : 6. Saving = 5 − 2 = 3 parts and income = 5 parts: saving × 5/3 = 85,000.
+2025-12-29-s2-q42|50% off is half. Half of 6370 = 3185.
+2025-12-29-s2-q48|2/20 = 1/10. So 10/30 = 1/3 = 33.33%.
+2025-12-29-s3-q28|1/3 + 1/6 + 1/2 = 1, so one work takes just 1 day. Double the work = 2.
+2025-12-29-s3-q29|CP : MP = (100 − 23) : (100 + 44) = 77 : 144. Just read it off.
+2025-12-29-s3-q30|He makes 194 − 80 = 114 extra runs, shared by 6 innings: 114 ÷ 6 = 19.
+2025-12-29-s3-q33|Fewer pipes, more time. 27 is a bit more than half of 46, so the time is a bit less than double 13 (26). Only 22.15 fits.
+2025-12-29-s3-q43|The average rises by 1, so teacher = number of students + new average = 23 + 42 = 65.
+2025-12-29-s3-q47|Digit sum. 10% off leaves 90%, so the answer divides by 9. Only 11,880 (sum 18) does.
+2025-12-30-s1-q27|105 × 60% = 63. Loss 37%.
+2025-12-30-s1-q29|60 = 80%, so 5% = 3.75. 75% = 60 − 3.75 = 56.25. Only one option is under 60.
+2025-12-30-s1-q31|Digit sum. The second discount leaves 72%, so the answer divides by 9. Only 4644 (sum 18) does.
+2025-12-30-s1-q33|Out of 24 parts: 6 + 4 − 3 = 7, so 21 in 3 hours. The other 3 parts at 10 an hour = 0.3 h = 18 min. Total 3 h 18 min.
+2025-12-30-s1-q37|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 14, and half of it is 7.
+2025-12-30-s1-q39|3 is taken from every number, so 3 is taken from the average: 25 − 3 = 22.
+2025-12-30-s1-q41|The average rises by 1, so teacher = number of students + new average = 32 + 22 = 54.
+2025-12-30-s1-q48|Smallest 1/5, biggest 11/16. Multiply by 80: 16 and 55. The gap is 39 parts = 78, so the biggest is 55 × 2 = 110.
+2025-12-30-s2-q30|P alone takes double the time of both, so the two are equal. Q alone = 16. A quarter = 4.
+2025-12-30-s2-q33|Average of the first n even numbers is n + 1: 9 + 1 = 10.
+2025-12-30-s2-q39|Discount is 2790. 32% of 8730 = 2793.6, so a hair below 32: 31.96.
+2025-12-30-s2-q44|The average rises by 1, so teacher = number of students + new average = 34 + 30 = 64.
+2025-12-30-s2-q45|Out of 1440 parts: 45 + 40 − 72 = 13. C empties 13 parts, and it is also 13 units. So the tank is 1440 units.
+2025-12-30-s3-q27|MP = 1848 × 163 ÷ 42 = 44 × 163. 4 × 3 = 12, so it ends in 2: 7172.
+2025-12-30-s3-q28|P alone takes double the time of both, so the two are equal. Q alone = 28. A quarter = 7.
+2025-12-30-s3-q31|7085 − 149 = 6936, ÷ 34 = 204. Gap = 1 part + 39 = 243.
+2025-12-30-s3-q38|20% saved, 80% paid: paid = 4 times saved. 4 × 6925 = 27,700.
+2025-12-30-s3-q42|In 3 : 5 : 7 the middle part is the average. So 5 parts = 16,650, 1 part = 3330, and 7 parts = 23,310. It must be above the average, so only one option fits.
+2025-12-30-s3-q44|5 : 9 and 2 : 4. Both save the same, so make the gaps equal: 2 : 4 = 4 : 8. Saving = 5 − 4 = 1 part, so income = 5 times the saving = 2,40,000.
+2026-01-08-s1-q38|P alone takes double the time of both, so the two are equal. Q alone = 12. A quarter = 3.
+2026-01-08-s1-q46|20% of 10% = 2%. 648 × 50 = 32,400. That is 4/7, so 8100 × 7 = 56,700.
+2026-01-08-s1-q49|Out of 12 parts: +3, +2, −1 = 4 in 3 hours, so 8 in 6 hours. Then A adds 3 (11), and B adds the last 1 in half an hour. Total 7½.
+2026-01-08-s1-q50|4/6 : 1 : 1 = 2 : 3 : 3. The third has 3 parts, so the answer must divide by 3. Only 336 does.
+2026-01-08-s2-q29|90% of 880 = 792, which is 110%. 792 ÷ 11 × 10 = 720.
+2026-01-08-s2-q41|Q alone = product ÷ difference = 15 × 24 ÷ 9 = 40. A quarter = 10.
+2026-01-08-s2-q43|Add only the unit digits: 42, so the total ends in 2. 9 × mean must end in 2, so the mean ends in 8: 58.
+2026-01-08-s2-q44|Primes 61 and 67: middle 64. Multiples of 4: 52 and 56, middle 54. The gap is 10.
+2026-01-08-s2-q48|Multiply by 90: 70 : 135 : 36. These add to exactly 241, so the third gets 36.
+2026-01-08-s3-q29|Cancel side by side: 2000 ÷ 25 = 80, 990 ÷ 11 = 90, 30 ÷ 8 = 3.75. 80 × 90 × 3.75 = 27,000 bricks, less 10% = 24,300.
+2026-01-08-s3-q30|5 : 9 and 2 : 4. Both save the same, so make the gaps equal: 2 : 4 = 4 : 8. Saving = 5 − 4 = 1 part, so income = 5 times the saving = 1,95,000.
+2026-01-08-s3-q35|Net % = 40 − 20 − 8 = 12.
+2026-01-08-s3-q37|P does 1/4 of the joint work, so Q does 3/4. Q alone = 9 × 4/3 = 12. A quarter = 3.
+2026-01-08-s3-q38|He makes 235 − 100 = 135 extra runs, shared by 7 innings: 135 ÷ 7 = 19.3, so 19.
+2026-01-08-s3-q40|Harsh = 16 parts + 23. Even + odd is odd. Only 519 is odd.
+2026-01-08-s3-q42|Full tank = product ÷ difference = 9 × 12 ÷ 3 = 36.
+2026-01-08-s3-q46|27% of 62,000 = 16,740, which is 120%. 16740 ÷ 6 × 5 = 13,950.
+2026-01-09-s1-q33|Q alone = product ÷ difference = 12 × 14 ÷ 2 = 84. A quarter = 21.
+2026-01-09-s1-q39|Add only the unit digits: 43, so the total ends in 3. 9 × mean must end in 3, so the mean ends in 7: 67.
+2026-01-09-s1-q44|Out of 36 parts: 2 + 3 − 1 = 4. A full tank takes 9, so one third takes 3.
+2026-01-09-s1-q46|50% of 80% = 40%, and 3/8 of it is 15%. 537 ÷ 3 × 20 = 3580.
+2026-01-09-s1-q47|Multiply by 6: 3 : 2 : 1. The first has 3 of 6 parts, which is half: 301.
+2026-01-09-s2-q26|5 : 8 and 1 : 4 both have a gap of 3. So saving = 5 − 1 = 4 parts and income = 5 parts: the saving plus its quarter = 1,05,000.
+2026-01-09-s2-q31|Half of 606 is 303. He pays 304, a hair over half, so the discount is a hair under 50: 49.83.
+2026-01-09-s2-q34|5 : 9 : 7. Y has 9 of 21 = 3/7, so the answer must divide by 3. Only 2946 (digit sum 21) does.
+2026-01-09-s2-q37|Out of 60 parts: F = 12 − 4 − 5 = 3. 60 ÷ 3 = 20.
+2026-01-09-s2-q44|Expense = price × quantity: 1 × 5 : 3 × 7 = 5 : 21.
+2026-01-09-s2-q45|P does 1/8 of the joint work, so Q does 7/8. Q alone = 7 × 8/7 = 8. A quarter = 2.
+2026-01-09-s3-q27|66 is the other 80%, and they ask for 80%. Answer 66 itself.
+2026-01-09-s3-q28|25% off 6400 = 4800. Now 12% off 4800 is 576, leaving 4224.
+2026-01-09-s3-q33|Take the work as 12. In a day they do 4 + 3 + 1 = 8. Double the work is 24: 24 ÷ 8 = 3.
+2026-01-09-s3-q35|Add only the unit digits: 40, so the total ends in 0. 9 × mean must end in 0, so the mean ends in 0: 50.
+2026-01-09-s3-q42|A runs 23 of 46 minutes = half. B fills the other half: 32 ÷ 2 = 16.
+2026-02-02-s1-q26|He makes 176 − 90 = 86 extra runs, shared by 8 innings: 86 ÷ 8 = 10.8, so 11.
+2026-02-02-s1-q27|13,403 − 191 = 13,212, ÷ 36 = 367. Gap = 7 × 367 + 15, which ends in 4: 2584.
+2026-02-02-s1-q34|CP : MP = (100 − 77) : (100 + 49) = 23 : 149. Just read it off.
+2026-02-02-s1-q35|The average rises by 1, so teacher = number of students + new average = 24 + 18 = 42.
+2026-02-02-s1-q37|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2026-02-02-s1-q38|P runs 15 of 30 hours = half. Q fills the other half. Equal parts, so 100%.
+2026-02-02-s1-q39|The emptying pipe takes away 1/8 of the flow, so 7/8 is left. Full tank = 7 × 8/7 = 8, and half of it is 4.
+2026-02-02-s1-q42|150 must fall to 135, a drop of 15. 15/150 = 10%.
+2026-02-02-s1-q44|66 is the other 80%. 60% is three quarters of it: 49.5.
+2026-02-02-s2-q30|80% of 6420 = 642 × 8. 2 × 8 = 16, so it ends in 6: 5136.
+2026-02-02-s2-q31|1 + 4 + 9 + 16 = 30, and 30 ÷ 4 = 7.5.
+2026-02-02-s2-q34|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 8, and half of it is 4.
+2026-02-02-s2-q35|Add only the unit digits: 36, so the total ends in 6. 9 × mean must end in 6, so the mean ends in 4: 54.
+2026-02-02-s2-q36|B runs 28 of 35 minutes = 4/5. A fills 1/5: 20 ÷ 5 = 4.
+2026-02-02-s2-q38|Meera = 15 parts + 47. 15 parts end in 0 or 5, so the answer ends in 7 or 2. Only 752 does.
+2026-02-02-s2-q48|10% of 30% = 3%, and 2/3 of it is 2%. 577 × 50 = 28,850.
+2026-02-02-s3-q29|Average of the first n odd numbers is n itself: 6.
+2026-02-02-s3-q30|Take the work as 18. In a day they do 6 + 2 + 1 = 9, so one work takes 2 days. Double = 4.
+2026-02-02-s3-q35|125 × 72% = 90. Loss 10%.
+2026-02-02-s3-q36|50% is 78, so the first is 156 = 12 parts and 1 part = 13. Half of the gap (16 parts) is 8 parts = 104.
+2026-02-02-s3-q46|Out of 72 parts: Z = 9 − 3 − 2 = 4. 72 ÷ 4 = 18.
+2026-02-03-s1-q26|Add only the unit digits: 48, so the total ends in 8. 9 × mean must end in 8, so the mean ends in 2: 42.
+2026-02-03-s1-q33|He pays 278. 30% of 889 is about 267, and 11 more is about 1.25%. Paid 31.25, so off about 68.75: 68.73.
+2026-02-03-s1-q35|175 must fall to 133, a drop of 42. 42/175 = 24%.
+2026-02-03-s1-q37|X is 4000 above Y and Z is 8000 above Y, so the second gap is double the first. Only 14 : 9 : 19 (gaps 5 and 10) fits.
+2026-02-03-s1-q39|4 is added to every number, so 4 is added to the average: 23 + 4 = 27.
+2026-02-03-s1-q45|2/40 = 1/20. So 20/30 = 2/3 = 66.67%.
+2026-02-03-s1-q47|P does 1/4 of the joint work, so Q does 3/4. Q alone = 9 × 4/3 = 12. Three quarters = 9.
+2026-02-03-s1-q49|The 5 minutes do not matter; only the speeds do. Out of 360 parts: 12 + 9 + 8 = 29. Y has 9: 9/29.
+2026-02-03-s1-q50|50% of 20% = 10%, and 5/9 of it is 1/18. 364 × 18 ends in 2 (4 × 8 = 32): 6552.
+2026-02-03-s2-q33|The average rises by 1, so teacher = number of students + new average = 31 + 36 = 67.
+2026-02-03-s2-q38|13 : 3 : 2 makes 18 parts. The second is 3/18 = 1/6. 840 ÷ 6 = 140.
+2026-02-03-s2-q41|Discount is 830. 27% of 3050 = 823.5, so a little above 27: 27.21.
+2026-02-03-s2-q43|He makes 191 − 54 = 137 extra runs, shared by 10 innings: 137 ÷ 10 = 13.7, so 14.
+2026-02-03-s2-q44|2/50 = 1/25. So 25/30 = 5/6 = 83.33%.
+2026-02-03-s2-q48|Out of 72 parts: 4 + 3 = 7, so 35 in 5 days. The other 37 ÷ 3 = 12⅓.
+2026-02-03-s2-q49|Q alone = product ÷ difference = 9 × 12 ÷ 3 = 36. Three quarters = 27.
+2026-02-03-s2-q50|50% of 20% = 10%, and 5/9 of it is 1/18. 409 × 18 ends in 2 (9 × 8 = 72): 7362.
+2026-02-03-s3-q27|He makes 193 − 76 = 117 extra runs, shared by 11 innings: 117 ÷ 11 = 10.6, so 11.
+2026-02-03-s3-q35|Add only the unit digits: 43, so the total ends in 3. 9 × mean must end in 3, so the mean ends in 7: 47.
+2026-02-03-s3-q36|60% is 12, so the first is 20 = 10 parts and 1 part = 2. The gap 5 parts = 10, and 40% of it is 4.
+2026-02-03-s3-q39|5 : 9 and 2 : 4. Both save the same, so make the gaps equal: 2 : 4 = 4 : 8. Saving = 5 − 4 = 1 part, so income = 5 times the saving = 2,10,000.
+2026-02-03-s3-q44|Take the work as 24. In a day they do 8 + 3 + 1 = 12, so one work takes 2 days. Double = 4.
+2026-02-03-s3-q47|1/30 × 100 = 10/3 = 3.3333, so 333.33%.
+2026-02-03-s3-q50|Out of 180 parts: A = 15, B = 12, C = 10. Two hours = 27 + 25 = 52, so 156 in 6 hours. The other 24 ÷ 27 = 8/9. Total 6 8/9.
+2026-02-04-s1-q29|1287 − 87 = 1200, ÷ 40 = 30. Monika = 7 × 30 + 22 = 232. Only it ends in 2.
+2026-02-04-s1-q32|Ignore the full marks. 50 out of 75 = 2/3 = 66.67%.
+2026-02-04-s1-q34|Q alone = product ÷ difference = 12 × 18 ÷ 6 = 36. A quarter = 9.
+2026-02-04-s1-q35|Out of 200 parts: 2 + 8 − C = 5, so C = 5. It empties the tank in 200 ÷ 5 = 40.
+2026-02-04-s1-q36|About 100 books for ₹2030, so a little over 20.30. Only 20.51 fits.
+2026-02-04-s1-q41|5 : 8 and 2 : 4. Both save the same, so make the gaps equal: 10 : 16 and 6 : 12. Saving = 10 − 6 = 4 parts and income = 10 parts, which is 2.5 times the saving = 1,87,500.
+2026-02-04-s2-q30|Full tank = product ÷ difference = 6 × 7 ÷ 1 = 42, and half of it is 21.
+2026-02-04-s2-q32|A does 3/8 alone first. Together 8 × 12 ÷ 20 = 4.8 days for a full work, and 5/8 of it is 3.
+2026-02-04-s2-q33|125 × 32% = 40. Loss 60%.
+2026-02-04-s2-q40|5403 − 123 = 5280, ÷ 30 = 176. Gap = 6 × 176 − 6 = 6 × 175 = 1050.
+2026-02-04-s2-q42|He makes 217 − 59 = 158 extra runs, shared by 8 innings: 158 ÷ 8 = 19.8, so 20.
+2026-02-04-s2-q47|90% of 80% = 72%, and 576 ÷ 72% = 800. That is 2/7 of the number, so 400 × 7 = 2800.
+2026-02-04-s3-q28|CP = 45000 × 56 ÷ 180. 45000 ÷ 180 = 250, and 250 × 56 = 14,000.
+2026-02-04-s3-q29|12 : 2 : 1 makes 15 parts. 270 ÷ 15 = 18, and 2 parts = 36.
+2026-02-04-s3-q31|7 times the girls: 300 × 7 = 2100.
+2026-02-04-s3-q34|Take the work as 6. In a day they do 2 + 1 + 1 = 4. Double the work is 12: 12 ÷ 4 = 3.
+2026-02-04-s3-q40|The average rises by 1, so teacher = number of students + new average = 48 + 20 = 68.
+2026-02-04-s3-q43|Average of the first n odd numbers is n itself: 8.
+2026-02-04-s3-q48|2/60 = 1/30. Both are the same, so 100%.
+2026-02-05-s1-q27|75% off leaves a quarter, so MP = 4 times SP. 56 × 4 = 224, so it ends in 24: 2,77,424.
+2026-02-05-s1-q28|Add only the unit digits: 43, so the total ends in 3 and the mean ends in 7 (9 × 7 = 63). That leaves 57 and 67. The tens digits add to 47, so the total is about 510 and the mean is 57.
+2026-02-05-s1-q29|Q alone = product ÷ difference = 12 × 21 ÷ 9 = 28. A quarter = 7.
+2026-02-05-s1-q38|He makes 266 − 77 = 189 extra runs, shared by 13 innings: 189 ÷ 13 = 14.5, so 15.
+2026-02-05-s1-q40|Full tank = product ÷ difference = 3 × 5 ÷ 2 = 7.5.
+2026-02-05-s2-q27|Out of 396 parts: 4 + 11 − C = 9, so C = 6. 396 ÷ 6 = 66.
+2026-02-05-s2-q31|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 6, and half of it is 3.
+2026-02-05-s2-q40|180 × 65% = 117. Profit 17%.
+2026-02-05-s2-q42|110 × 20% = 22. Loss 78%.
+2026-02-05-s2-q43|About 100 books for ₹2025, so a little over 20.25. Only 20.45 fits.
+2026-02-05-s2-q46|40% of 10% = 4%, and one third of it is 1/75. 512 × 75 = 38,400.
+2026-02-05-s2-q47|Smallest 2/5, biggest 20/11. Multiply by 55/2: 11 and 50. The gap is exactly 39, so the biggest is 50.
+2026-02-05-s3-q26|Gap = 2 parts − 53. Even − odd is odd. Only 1211 is odd.
+2026-02-05-s3-q31|Take the work as 12. In a day they do 4 + 4 + 1 = 9. Three times the work is 36: 36 ÷ 9 = 4.
+2026-02-05-s3-q34|Saving is 3 parts out of 8. 3/8 = 37.5%.
+2026-02-05-s3-q35|MP = 651 × 168 ÷ 14 = 651 × 12 = 7812.
+2026-02-05-s3-q45|Out of 360 parts: A + B = 12 + 8 = 20, so 120 in 6 min. With C: 20 − 15 = 5. The other 240 ÷ 5 = 48. Total 48 + 6 = 54.
+2026-02-05-s3-q50|10% of 80% = 8%. 748 ÷ 8% = 9350. That is 2/3, so 4675 × 3 = 14,025.
+2026-02-06-s1-q32|Gap = 6 parts + 51. Even + odd is odd. Only 3267 is odd.
+2026-02-06-s1-q34|Average of the first n odd numbers is n itself: 10.
+2026-02-06-s1-q35|Add only the unit digits: 49, so the total ends in 9. 9 × mean must end in 9, so the mean ends in 1: 71.
+2026-02-06-s1-q41|Full tank = product ÷ difference = 9 × 12 ÷ 3 = 36, and half of it is 18.
+2026-02-06-s1-q45|Leak time = product ÷ difference = 6 × 8 ÷ 2 = 24.
+2026-02-06-s2-q26|Average of the first n odd numbers is n itself: 14.
+2026-02-06-s2-q29|About 100 books for ₹2035, so a little over 20.35. Only 20.56 fits.
+2026-02-06-s2-q32|12 × 1.4 = 16.8 and 7 × 1.5 = 10.5. Divide both by 2.1: 8 : 5.
+2026-02-06-s2-q33|481 is 37% of x plus VAT. 481 ÷ 37 = 13, so 1300 if there were no VAT. Take out the 25% VAT: 1300 ÷ 1.25 = 1040.
+2026-02-06-s2-q35|The emptying pipe takes away 1/4 of the flow, so 3/4 is left. Full tank = 6 × 4/3 = 8, and half of it is 4.
+2026-02-06-s2-q39|10% of 2000 is 200. 2000 − 200 = 1800.
+2026-02-06-s2-q44|A : B = 4 : 5. A gives 5 L, so B gives 6.25 L, together 11.25 L a minute. 8 hours = 480 min: 11.25 × 480 = 5400.
+2026-02-09-s1-q26|46% of x with VAT = 437. 437 ÷ 46 = 9.5, so 950 without VAT. 950 ÷ 1.52 = 625.
+2026-02-09-s1-q27|In 3 : 5 : 7 the middle part is the average. So 5 parts = 16,425, 1 part = 3285, and 7 parts = 22,995. It must be above the average, so only one option fits.
+2026-02-09-s1-q32|8442 − 148 = 8294, ÷ 29 = 286. Gap = 9 × 286 − 5, which ends in 9: 2569.
+2026-02-09-s1-q33|Total must be 4 × 17 = 68. The three add to 37.4, so a = 68 − 37.4 = 30.6.
+2026-02-09-s1-q40|The ratio is not needed. Sum now = 2 × 35 = 70. After 11 years both are older: 70 + 22 = 92.
+2026-02-09-s1-q42|Q alone = 8 × 20 ÷ 12. Three quarters = 10.
+2026-02-09-s1-q49|Out of 120 parts: 6 + 5 + 4 = 15 counts each person twice. 240 ÷ 15 = 16.
+2026-02-09-s2-q29|13,525 − 127 = 13,398, ÷ 33 = 406. Gap = 2 × 406 − 42 = 770.
+2026-02-09-s2-q35|Both save the same, so make the gaps equal: 2 : 1 = 6 : 3. Saving = 8 − 6 = 2 parts = 160. The gap is 3 parts = 240.
+2026-02-09-s2-q39|10% faster means 1.1 times the speed: 11 ÷ 1.1 = 10. Faster means fewer days, and only one option is under 11.
+2026-02-09-s2-q42|Average of the first n odd numbers is n itself: 16.
+2026-02-09-s2-q44|80% left, then three quarters of it left = 60%. 525 ÷ 6 × 10 = 875.
+2026-02-09-s2-q46|Out of 420 parts: 28 + 12 − 7 = 33. 420 ÷ 33 = 12 8/11. A quick check: 33 × 12 = 396, and 24/33 = 8/11.
+2026-02-09-s3-q42|Chain the ratios: 16 : 24 : 30 : 35. A has 16 parts, so the answer must divide by 16. Only 1520 (16 × 95) does.
+2026-02-09-s3-q44|20% faster means 1.2 times the speed: 12 ÷ 1.2 = 10. Faster means fewer days, and only one option is under 12.
+2026-02-09-s3-q45|Out of 330 parts: 10 + 15 − C = 6, so C = 19. 330 ÷ 19 = 17 7/19 (19 × 17 = 323).
+2026-02-10-s1-q26|10% of 775 = 77.5 and 2% = 15.5. 775 − 93 = 682.
+2026-02-10-s1-q33|Out of 48 parts: 6 + 4 + 3 = 13, so 26 in 2 hours. The other 22 ÷ 10 = 2.2. Total 4.2.
+2026-02-10-s1-q34|Average of the first n odd numbers is n itself: 12.
+2026-02-10-s1-q39|One set costs 1120 + 370 + 525 = 2015. 8060 ÷ 2015 = 4 sets, and 4 × 2 = 8.
+2026-02-10-s1-q41|30% faster means 1.3 times the speed: 13 ÷ 1.3 = 10. Faster means fewer days, and only one option is under 13.
+2026-02-10-s2-q27|80% = 660, so the missing 20% is 660 ÷ 4 = 165. 660 + 165 = 825.
+2026-02-10-s2-q30|The emptying pipe is half as strong, so half the flow is left and the time doubles. Full tank = 4, and half of it is 2.
+2026-02-10-s2-q34|1 + 4 + 9 + 16 + 25 = 55, and 55 ÷ 5 = 11.
+2026-02-10-s2-q36|One skilled man needs 80 days, one semi-skilled 120. 4/80 + 6/120 = 1/20 + 1/20 = 1/10. So 10 days.
+2026-02-10-s2-q39|12,405 − 217 = 12,188, ÷ 44 = 277. Gap = 11 × 277 + 12, which ends in 9: 3059.
+2026-02-10-s2-q40|Total must be 4 × 18 = 72. The three add to 37.4, so a = 72 − 37.4 = 34.6.
+2026-02-10-s2-q49|80% of 60% = 48%. 216 ÷ 48% = 450. That is 3/5, so 150 × 5 = 750.
+2026-02-10-s3-q29|Out of 30 parts: 5 × 5 = 25 in 5 minutes. N does the other 5 at 2 a minute: 2.5. Total 7.5.
+2026-02-10-s3-q32|Total must be 4 × 15 = 60. The three add to 37.4, so a = 60 − 37.4 = 22.6.
+2026-02-10-s3-q45|P does 1/4 of the joint work, so Q does 3/4. Q alone = 3 × 4/3 = 4. A quarter = 1.
+2026-02-10-s3-q46|5398 − 106 = 5292, ÷ 27 = 196. Gap = 17 × 196 − 60 = 3332 − 60 = 3272.
+2026-02-10-s3-q48|80% of 880 = 704, which is 110%. 704 ÷ 11 × 10 = 640.

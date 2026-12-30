@@ -25,7 +25,7 @@
 25|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
 26|N3|easy
 27|P1|easy
-28|PL4|easy
+28|PL1|easy
 29|RP1|easy
 30|PL2|medium
 31|SP3|easy

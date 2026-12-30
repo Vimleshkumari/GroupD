@@ -25,7 +25,7 @@
 25|Sound|Echo and reverberation|easy|Stethoscope: sound reaches the ears by multiple reflections
 26|AG|medium
 27|ME11|easy
-28|W3|easy
+28|A6|easy
 29|W2|easy
 30|S5|easy
 31|SP1|easy

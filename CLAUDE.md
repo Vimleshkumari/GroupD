@@ -17,8 +17,8 @@ Read [PROJECT.md](PROJECT.md) before starting: it has the purpose, decisions, st
 
 - Never edit the files in `data/` by hand. Change `tools/labels/` and run `node build.mjs` in `tools/`.
 - The app has a year switch (2026 by default, 2025, Both). Test changes with all three.
-- The rules below for tricks, diagrams and sketches are required for 2026. The 2025 questions get them later, Priority A topics first; `build.mjs` does not ask for them.
-- Every Maths and Reasoning question needs a pen-free trick using its own numbers. If there is no real shortcut, give the fastest route; do not invent one.
+- The rules below for tricks, diagrams and sketches are required for 2026. The 2025 questions get them step by step, Priority A topics first (Maths Priority A types are done); `build.mjs` does not ask for them.
+- Every Maths and Reasoning question needs a pen-free trick using its own numbers. Look at the options first: last digit, digit sum, which number must divide the answer, odd or even. "Only this option fits" must be tested against all four options. If there is no real shortcut, give the fastest route; do not invent one.
 - Every Seating and Arrangement question needs its final order in `tools/labels/diagrams.list`, using the same seat numbers as its trick. Check the order against every clue.
 - Every other Reasoning question needs a pen sketch in `tools/labels/sketches.list` (kinds in `js/sketch.js`). It must end at the same answer as the trick.
 - Every Reasoning question type needs its steps and a solved example in `js/learn.js`. If new papers add a type, or break a claim such as "all 38 questions", update the lesson.

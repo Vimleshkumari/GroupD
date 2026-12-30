@@ -29,7 +29,7 @@
 29|G1|easy
 30|SP3|easy
 31|PL4|easy
-32|P1|easy
+32|P10|easy
 33|W4|easy
 34|G1|easy
 35|RP5|easy
