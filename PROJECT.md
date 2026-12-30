@@ -21,8 +21,8 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 | Screen | What it does |
 |---|---|
 | Home | How many questions are done, and a priority tree: subject → chapter → question type, each with its question count. Chapters and types also show Priority A, B or C |
-| Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
-| Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
+| Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list". The list starts with the most asked question type |
+| Repeated | The repeated questions themselves, in three groups that are never mixed: same question, same fact, same type. Each shows how often and in which papers. Sort by most asked, latest paper or easiest; filter by subject |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
 | Learn Reasoning (from Home and each Reasoning chapter) | One lesson per chapter: the first thought, what to remember, the steps and a solved example for each question type, common mistakes, and how to know it is learnt. The text is in `js/learn.js`, in both languages |
 | Search (🔍 on every screen) | Finds topics and questions by words in the topic, question, options or fact, in Hindi or English. Can be filtered by subject and difficulty |
@@ -31,7 +31,7 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 **Two totals:** counts on Home and in Subjects include every time a question was asked (4,400 for 2026). Progress and Report count a repeated question once (4,264 for 2026).
 
 Every question shows how many times it came and in which papers, the similar questions of its type, its difficulty, its answer, and the method or fact behind it.
-Every 2026 Maths and Reasoning question, and the 647 Priority A Maths questions of 2025, also has a **⚡ Quick trick**: last digit, digit sum, ruling out options, and so on. Seating and Arrangement tricks also show a picture of the final order: a round table, a row, a stack, floors or weekdays. All other Reasoning tricks have a pen sketch: jumps between numbers, a family tree, a walking path, overlapping circles and so on.
+Every 2026 Maths and Reasoning question, and 701 Maths and 1,138 Reasoning questions of 2025, also has a **⚡ Quick trick**: last digit, digit sum, ruling out options, and so on. Seating and Arrangement tricks also show a picture of the final order: a round table, a row, a stack, floors or weekdays. All other Reasoning tricks have a pen sketch: jumps between numbers, a family tree, a walking path, overlapping circles and so on.
 
 ### Where it stands
 
@@ -49,8 +49,9 @@ Every 2026 Maths and Reasoning question, and the 647 Priority A Maths questions 
 - 8,055 questions: Reasoning 3,012, Maths 2,480, General Science 2,523, General Awareness 40. Each has its topic, type, difficulty and method or fact.
 - Science and General Awareness were read and labelled one by one. Maths and Reasoning types come from rules (`classify-maths.mjs`, `classify-reasoning.mjs`) plus about 200 set by hand, so some are wrong. On the 2026 papers the Maths rules matched 3 of 4 hand labels. The difficulty is the usual one of that type in 2026.
 - Left out: 1,980 current affairs questions (the owner's choice, because they are old) and 46 questions damaged in the PDF.
-- Maths quick tricks are done for the Priority A types of the Priority A chapters (647 questions): Mark-up and discount, Percentage of a total, Dividing in a ratio, Numbers in a ratio, Pipes and cisterns, People working together, Average. Their answers were worked out and 11 wrong types were corrected.
-- Not done yet: tricks and worked-out answers for the other 2025 Maths questions, and tricks and pictures for 2025 Reasoning.
+- Maths quick tricks are done for the Priority A types of the Priority A chapters (647 questions), plus Income, expense and savings (54): Mark-up and discount, Percentage of a total, Dividing in a ratio, Numbers in a ratio, Pipes and cisterns, People working together, Average. Their answers were worked out and 11 wrong types were corrected.
+- Not done yet: tricks and worked-out answers for the other 2025 Maths questions, and tricks and pictures for the other 2025 Reasoning types.
+- Reasoning tricks and pictures are done for the Priority A types of the Priority A chapters (1,138 questions): Count in a letter or symbol series, Number series, Letter-group analogy, Row arrangement, Circular table. Their answers were worked out and all match the PDF.
 
 ## Decisions, and the reasons
 
@@ -169,7 +170,7 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 - **Seven PDF answers are wrong** and are corrected in the app with a note. In 2025: 27 November shift 1 Q.84 (A, not D) and 6 February shift 1 Q.16 (A, not D). In 2026: 3 August shift 3 Q.38 (D, not C), 5 August shift 1 Q.58 (A, not B), 5 August shift 2 Q.47 (D, not A), 10 August shift 1 Q.76 (D, not B) and 12 August shift 2 Q.88 (A, not B).
 - **Two questions cannot be solved**, because their text is damaged in the PDF: 11 August shift 2 Q.58 and 12 August shift 3 Q.31. Other misprints are noted in `corrections.list`, and the note shows with the answer.
-- **Only the 2026 Maths and Reasoning answers and the 647 Priority A Maths answers of 2025 were worked out.** All other answers are the PDF's ticks, so a few could be wrong.
+- **Only the 2026 Maths and Reasoning answers and 1,839 answers of 2025 (701 Maths, 1,138 Reasoning) were worked out.** All other answers are the PDF's ticks, so a few could be wrong.
 - **There are only two exams**, 2025 and August 2026. Longer trends need older papers.
 - Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `extract.mjs`; add new ones there.
 - Python and the GitHub command-line tool were not installed on the first computer, so nothing here depends on them.
@@ -177,5 +178,5 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 ## Next steps
 
 1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
-2. Add quick tricks and pictures to the 2025 Reasoning questions, Priority A topics first, and check their answers and types while doing it. Priority A Maths is done; Priority B Maths is next if the owner asks.
+2. Priority A tricks of 2025 are done for Maths and Reasoning. Priority B is next if the owner asks; check answers and types while doing it.
 3. Lessons like Learn Reasoning for other subjects, if the owner asks. The owner prefers learning content (how to think, what to remember) to planner features such as a daily plan, timed revision or fact cards; do not build those unless asked.

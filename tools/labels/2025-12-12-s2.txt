@@ -56,7 +56,7 @@
 57|BC|medium
 58|NS|medium
 59|LS|easy
-60|LA|medium
+60|RW|medium
 61|NS|medium
 62|CS|easy
 63|NP|easy

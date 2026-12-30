@@ -62,7 +62,7 @@
 62|LA|medium
 63|CW|easy
 64|TN|easy
-65|LA|medium
+65|RW|medium
 66|CS|easy
 67|NS|medium
 68|DO|easy

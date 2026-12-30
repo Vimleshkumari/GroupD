@@ -52,7 +52,7 @@
 52|SY|easy
 53|CS|easy
 54|DS|easy
-55|NS|medium
+55|CS|medium
 56|LA|medium
 57|LX|medium
 58|OD|medium

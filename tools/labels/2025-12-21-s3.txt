@@ -66,7 +66,7 @@
 68|CT|medium
 69|MS|easy
 70|NS|medium
-71|LA|medium
+71|RW|medium
 72|DS|easy
 73|DS|easy
 74|LA|medium

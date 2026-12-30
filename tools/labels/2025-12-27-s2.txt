@@ -56,7 +56,7 @@
 56|CW|easy
 57|RK|easy
 58|RW|medium
-59|LA|medium
+59|RW|medium
 60|OD|medium
 61|NS|medium
 62|OD|medium

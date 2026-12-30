@@ -31,6 +31,8 @@ nav a[aria-current] { color:var(--link); font-weight:700; box-shadow:inset 0 3px
 .bar { display:block; height:6px; margin:8px 0; border-radius:3px; background:var(--line); } .bar span { display:block; height:100%; border-radius:3px; background:var(--link); }
 .filters { display:flex; flex-wrap:wrap; gap:12px; margin:14px 0; font-size:14px; }
 .filters label { flex:1 1 150px; } .filters select { display:block; width:100%; margin-top:4px; padding:10px; font:inherit; font-size:16px; color:inherit; background:var(--card); border:1px solid var(--muted); border-radius:8px; }
+.kinds { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:14px 0; } .kinds button { font:inherit; font-size:15px; padding:10px 4px; color:inherit; background:var(--card); border:1px solid var(--muted); border-radius:8px; cursor:pointer; }
+.kinds [aria-pressed=true] { font-weight:700; color:var(--on-brand); background:var(--brand); border-color:var(--brand); }
 .question { margin:0; } .options { margin:8px 0; padding-left:28px; }
 summary { cursor:pointer; padding:8px 0; color:var(--link); font-weight:600; }
 /* marks and report */

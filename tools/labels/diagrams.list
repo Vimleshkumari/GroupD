@@ -186,3 +186,300 @@
 2026-08-25-s2-q59|row|R P S Q T
 2026-08-25-s2-q68|row|Q S V R U T W
 2026-08-25-s2-q76|floors|V U W C B A
+2025-11-27-s1-q55|row|R O P Y X Q W
+2025-11-27-s1-q57|row|C A E F G B D
+2025-11-27-s1-q58|row|D B L K C I J
+2025-11-27-s2-q58|round|B D I C L K J
+2025-11-27-s2-q74|round|B U C R S A T
+2025-11-27-s2-q80|round|A D B E C F G
+2025-11-27-s3-q63|round|C F B D A E G
+2025-11-27-s3-q64|round|A U S B C R T
+2025-11-27-s3-q80|round|D I C K J B L
+2025-11-28-s1-q59|row|E G L F D M N
+2025-11-28-s1-q62|round|B C D E A F
+2025-11-28-s1-q76|round|P T U S R Q
+2025-11-28-s2-q55|round|A C E G F D B
+2025-11-28-s2-q62|row|C G E F B D A
+2025-11-28-s2-q74|row|K D B L I J C
+2025-11-28-s3-q52|row|A E G C F D B
+2025-11-28-s3-q65|round|B C A G E D F
+2025-11-28-s3-q67|row|D E B A C G F
+2025-12-01-s1-q56|round|A C B S U R T
+2025-12-01-s1-q66|round|C L B D K I J
+2025-12-01-s1-q67|round|A D W Y B X C
+2025-12-01-s2-q66|round|A D E B C G F
+2025-12-01-s2-q72|round|M O N W Y P X
+2025-12-01-s2-q76|row|D X A Y B C W
+2025-12-01-s3-q61|round|C B A F E P Q
+2025-12-01-s3-q73|round|A S C B R U T
+2025-12-01-s3-q78|row|F C A E D B G
+2025-12-02-s1-q55|row|A B D C E
+2025-12-02-s1-q69|round|N O M W P X Y
+2025-12-02-s1-q80|round|A G E B C D F
+2025-12-02-s2-q64|round|B D A E C G F
+2025-12-02-s2-q65|row|D L E M F G N
+2025-12-02-s2-q79|row|A C W D X Y B
+2025-12-02-s3-q67|row|A D G B F C E
+2025-12-02-s3-q70|row|D X A Y B C W
+2025-12-02-s3-q77|round|B D C I J L K
+2025-12-03-s1-q61|row|A E D F B G C
+2025-12-03-s1-q71|round|G I F H N O M
+2025-12-03-s1-q78|round|C B U R T A S
+2025-12-03-s2-q52|round|B X Y D C W A
+2025-12-03-s2-q78|row|D B E C A
+2025-12-03-s2-q79|round|C B E Q P F A
+2025-12-03-s3-q68|round|M O N P L Q
+2025-12-03-s3-q77|row|L D M E N G F
+2025-12-03-s3-q80|row|W B X D Y C A
+2025-12-04-s1-q63|round|A T C B S U R
+2025-12-04-s1-q64|round|F M O N G I H
+2025-12-04-s1-q76|row|D E B A C G F
+2025-12-04-s2-q64|round|B A C E D G F
+2025-12-04-s2-q69|row|D A C Y X B W
+2025-12-04-s2-q78|round|C K J D B L I
+2025-12-04-s3-q59|row|D A C Y X B W
+2025-12-04-s3-q74|round|A F C D B E G
+2025-12-04-s3-q77|row|W D X A Y C B
+2025-12-05-s1-q67|row|B G A C F E D
+2025-12-05-s1-q70|row|O P N L M
+2025-12-05-s1-q71|round|N X O P W M Y
+2025-12-05-s2-q51|round|B F D E G A C
+2025-12-05-s2-q63|row|रवि श्याम जॉन रोहन नोएल राम
+2025-12-05-s2-q77|round|B R U S A C T
+2025-12-05-s3-q57|row|A E D F B G C
+2025-12-05-s3-q65|round|A W C Y X B D
+2025-12-05-s3-q69|round|A G E B C D F
+2025-12-08-s1-q57|row|P X R Y O Q W
+2025-12-08-s1-q71|row|E A G C D F B
+2025-12-08-s1-q75|round|B A T R C S U
+2025-12-08-s2-q61|round|P Q C B A F E
+2025-12-08-s2-q70|round|F C E A D G B
+2025-12-08-s2-q78|round|A D W Y B X C
+2025-12-08-s3-q59|round|A Q P C E F B
+2025-12-08-s3-q69|round|A W C Y X B D
+2025-12-08-s3-q72|round|P T Q U R S
+2025-12-09-s1-q55|round|C E I D J G H
+2025-12-09-s1-q76|row|N P O L Q M
+2025-12-09-s1-q80|round|N X O P W M Y
+2025-12-09-s2-q56|row|A D G B F C E
+2025-12-09-s2-q65|round|A D E B C G F
+2025-12-09-s3-q57|row|W X V Z Y
+2025-12-09-s3-q65|round|F E G A C H D B
+2025-12-09-s3-q80|row|W D X A Y C B
+2025-12-10-s1-q52|round|A B F C E D
+2025-12-10-s1-q68|round|S1 S3 S4 S2 S6 S5
+2025-12-10-s1-q72|row|F C B A D E
+2025-12-10-s2-q59|round|A F C E B D
+2025-12-10-s2-q62|row|C E A F B D
+2025-12-10-s3-q52|round|A C X Y D B W
+2025-12-10-s3-q75|row|S Q P U T R
+2025-12-10-s3-q76|row|W O X P Y Q R
+2025-12-11-s1-q72|row|C F A B D E
+2025-12-11-s1-q76|round|B D C I J L K
+2025-12-11-s1-q77|round|C D F B A E
+2025-12-11-s2-q63|row|A C W D X Y B
+2025-12-11-s2-q65|round|A C E B D F
+2025-12-11-s2-q66|round|B D I C L K J
+2025-12-11-s3-q63|round|C B E Q P F A
+2025-12-11-s3-q72|round|M O N P Y W X
+2025-12-11-s3-q78|round|A W Y B C X D
+2025-12-12-s1-q60|row|B E D C F G A
+2025-12-12-s1-q63|row|W O X P Y R Q
+2025-12-12-s2-q60|row|G E I F H D
+2025-12-12-s2-q76|round|A F C D B E G
+2025-12-12-s2-q80|row|C G E F B D A
+2025-12-12-s3-q55|round|F M O N G I H
+2025-12-12-s3-q60|row|W B X D Y C A
+2025-12-12-s3-q69|round|A D F C B E
+2025-12-14-s1-q55|row|O Q W P X Y R
+2025-12-14-s1-q71|row|C A F D B E
+2025-12-14-s1-q73|round|C K J D B L I
+2025-12-14-s2-q57|round|A E F D H C B G
+2025-12-14-s2-q74|round|A C X Y D B W
+2025-12-14-s2-q79|round|M O N W Y P X
+2025-12-14-s3-q67|row|D A B C E
+2025-12-14-s3-q70|round|A D C F B G E
+2025-12-14-s3-q76|round|M O N P Y W X
+2025-12-15-s1-q56|row|A E G C F D B
+2025-12-15-s1-q58|round|A F E D C B
+2025-12-15-s1-q69|row|C A B E D
+2025-12-15-s2-q53|round|X O N M W Y P
+2025-12-15-s2-q61|round|शेर जिराफ़ बाघ लोमड़ी भालू पांडा
+2025-12-15-s2-q69|round|A E D C B F
+2025-12-15-s3-q53|row|C A B E D
+2025-12-15-s3-q57|row|B G A C F E D
+2025-12-15-s3-q58|row|B C F D E A
+2025-12-16-s1-q53|row|B F E C D A
+2025-12-16-s1-q67|row|F C A E D B G
+2025-12-16-s1-q75|round|C L B D K I J
+2025-12-16-s2-q59|round|X O N M W Y P
+2025-12-16-s2-q76|row|A D C F B E
+2025-12-16-s2-q80|row|K C B J I D L
+2025-12-16-s3-q51|round|A D C F B G E
+2025-12-16-s3-q74|round|M O L N P Q
+2025-12-16-s3-q78|row|C A E F G B D
+2025-12-17-s1-q58|row|A E D C F B
+2025-12-17-s1-q71|round|N O M W P X Y
+2025-12-17-s1-q75|round|G I F H N O M
+2025-12-17-s2-q53|row|O Q W P X Y R
+2025-12-17-s2-q61|round|A Q P C E F B
+2025-12-17-s2-q80|round|A B F D C E
+2025-12-17-s3-q55|row|F A C B E D
+2025-12-17-s3-q60|round|A D C E F B
+2025-12-17-s3-q64|row|I C K L B D J
+2025-12-19-s1-q61|round|A F D C E G B
+2025-12-19-s1-q73|row|C V T D W U B
+2025-12-19-s1-q80|round|B F G A C E D
+2025-12-19-s2-q52|round|A C F D E B
+2025-12-19-s2-q61|row|B E D C F G A
+2025-12-19-s2-q65|row|P X R Y O Q W
+2025-12-19-s3-q65|row|B C F D E A
+2025-12-19-s3-q76|row|X S U T V W R
+2025-12-19-s3-q77|row|N P O B C A D
+2025-12-21-s1-q57|row|A F C D B E
+2025-12-21-s1-q69|round|B A E G F D C
+2025-12-21-s1-q71|row|D F A B E C G
+2025-12-21-s2-q58|row|A B C E D F
+2025-12-21-s2-q59|row|A B G F E D C
+2025-12-21-s2-q61|round|L R P M Q N
+2025-12-21-s3-q63|row|F A C B E D
+2025-12-21-s3-q68|round|मिरियम जेसन टेरेसा जूडिथ बीना अनिल
+2025-12-21-s3-q71|row|N P O L Q M
+2025-12-22-s1-q58|round|A R S B C T U
+2025-12-22-s1-q60|row|A B C E D F
+2025-12-22-s1-q69|row|F A G D C B E
+2025-12-22-s2-q65|round|A D C E B
+2025-12-22-s2-q75|row|V B C D W T U
+2025-12-22-s2-q77|row|D F C A E B
+2025-12-22-s3-q54|round|D B A C E F
+2025-12-22-s3-q68|round|A P B S D R Q C
+2025-12-22-s3-q75|round|Sunita विक्टोरिया सागर जैकब प्रीति एडविन
+2025-12-23-s1-q53|row|B F E C D A
+2025-12-23-s1-q58|round|A E B G F D H C
+2025-12-23-s1-q63|round|Anuj Vasant Hemant Sharad Pradeep
+2025-12-23-s2-q61|row|C A F D B E
+2025-12-23-s2-q73|round|A F C B D E
+2025-12-23-s2-q80|row|D E F A G C B
+2025-12-23-s3-q53|round|B D E F C A
+2025-12-23-s3-q71|round|A G H B F E C D
+2025-12-23-s3-q76|round|G Q H S R I
+2025-12-24-s1-q56|round|B C T R S U A
+2025-12-24-s1-q69|row|C B E D A
+2025-12-24-s1-q73|row|B D J C K I L
+2025-12-24-s2-q55|row|A D E C F B G
+2025-12-24-s2-q58|round|A B F C E D
+2025-12-24-s3-q55|row|U D E F V X W
+2025-12-24-s3-q72|round|H G Q R S I
+2025-12-24-s3-q75|row|A B C E D F
+2025-12-26-s1-q54|row|R M O N L Q S
+2025-12-26-s1-q67|round|A F C E D B
+2025-12-26-s1-q77|round|A B G C D E F
+2025-12-26-s2-q63|row|Q H R G I S
+2025-12-26-s2-q66|row|F B E A G C D
+2025-12-26-s2-q69|row|F C B A D E
+2025-12-26-s3-q59|row|R P V U Q S T
+2025-12-26-s3-q64|round|Amrita Vaibhav Sunita Ruhi Maria Ishan
+2025-12-26-s3-q70|row|D B E C A
+2025-12-27-s1-q54|row|F A C E B D G
+2025-12-27-s1-q67|row|G C E B D A F
+2025-12-27-s1-q79|round|A D C F E B G
+2025-12-27-s2-q58|row|F A C B E D
+2025-12-27-s2-q59|row|F H D G E I
+2025-12-27-s2-q80|round|F D G B H E C A
+2025-12-27-s3-q52|row|F A C B E D
+2025-12-27-s3-q68|round|A C E D B F
+2025-12-27-s3-q71|row|X U F V W E D
+2025-12-29-s1-q52|round|D E F B A C
+2025-12-29-s1-q54|row|Q N O M R S L
+2025-12-29-s1-q70|row|C F D B E A
+2025-12-29-s2-q73|round|B X Y D C W A
+2025-12-29-s2-q76|row|C B E D A
+2025-12-29-s2-q77|row|F X V D U W E
+2025-12-29-s3-q60|round|A D B E C F
+2025-12-29-s3-q64|round|S W R V T P Q U
+2025-12-29-s3-q70|row|F A D G B E C
+2025-12-30-s1-q69|row|C A B E D
+2025-12-30-s1-q72|round|I S R H Q G
+2025-12-30-s1-q76|row|A P N D O C B
+2025-12-30-s2-q56|row|D F C A E B
+2025-12-30-s2-q73|row|Q H G R S I
+2025-12-30-s2-q75|round|Anita Manshad Emily Sunita Hussain Shanti
+2025-12-30-s3-q58|row|A D C F B E
+2025-12-30-s3-q65|round|G P R F Q H E
+2025-12-30-s3-q73|round|A E D B L C
+2026-01-08-s1-q60|round|C B A F E D
+2026-01-08-s1-q63|round|B D A C E F G
+2026-01-08-s1-q69|row|E A D F B C G
+2026-01-08-s2-q53|round|R P Q V S U
+2026-01-08-s2-q74|round|A B E C F D
+2026-01-08-s2-q78|row|O P N L M
+2026-01-08-s3-q72|row|G C F B A E D
+2026-01-08-s3-q76|round|A W Y B C X D
+2026-01-08-s3-q77|row|A B D C E
+2026-01-09-s1-q57|row|D F C A E B
+2026-01-09-s1-q63|row|L M Q R O S N
+2026-01-09-s1-q76|round|S R Q T U P
+2026-01-09-s2-q57|row|F C B D E A
+2026-01-09-s2-q61|round|B F C E A H D G
+2026-01-09-s2-q80|round|प्रियंका रोहित समीर नील एलेक्स जॉन
+2026-01-09-s3-q66|row|D F C A E B
+2026-01-09-s3-q76|row|C E A F B G D
+2026-01-09-s3-q78|row|B C F D E A
+2026-02-02-s1-q69|round|G S H Q R I
+2026-02-02-s1-q76|row|V C B T U D W
+2026-02-02-s2-q52|row|A C B E D F G
+2026-02-02-s2-q56|round|Aman एहसान फारूख छोटू दीपू बाबू गुना हरि
+2026-02-02-s2-q59|row|E K I F J H G
+2026-02-02-s3-q59|row|C A B E D
+2026-02-02-s3-q78|row|R L N M O Q S
+2026-02-03-s1-q65|round|Piku Krishna Aman Shruti Deepa
+2026-02-03-s1-q68|row|U E D V F W X
+2026-02-03-s1-q69|row|W X V Z Y
+2026-02-03-s2-q61|row|B D N C O A P
+2026-02-03-s2-q72|row|C A F D B E
+2026-02-03-s2-q76|round|C X Y B A Z
+2026-02-03-s3-q67|round|A F C E D G B H
+2026-02-03-s3-q70|row|R Q H I G S
+2026-02-03-s3-q80|row|C A G F B D E
+2026-02-04-s1-q59|row|C E A F B D
+2026-02-04-s1-q67|row|U E V D W F X
+2026-02-04-s1-q70|round|P S M D R
+2026-02-04-s2-q61|row|B U T D W V C
+2026-02-04-s2-q62|round|P Q T R S
+2026-02-04-s2-q78|round|B D F C E A
+2026-02-04-s3-q51|round|A C D B G F E
+2026-02-04-s3-q55|round|A C F E D B
+2026-02-04-s3-q70|row|D N A P B O C
+2026-02-05-s1-q61|round|A E C F B D
+2026-02-05-s1-q62|round|M O Q P N R
+2026-02-05-s1-q77|row|C E B G D A F
+2026-02-05-s2-q51|row|D F A C E B
+2026-02-05-s2-q56|row|A E G C F D B
+2026-02-05-s2-q68|row|N L M P O J K
+2026-02-05-s3-q63|row|A B C E D F
+2026-02-05-s3-q69|row|E F A C G B D
+2026-02-05-s3-q76|row|D A B C E
+2026-02-06-s1-q55|row|E A U D S Q R
+2026-02-06-s1-q70|round|D A E G C F B
+2026-02-06-s1-q76|row|R I G H S Q
+2026-02-06-s2-q61|row|H S R Q G I
+2026-02-06-s2-q66|row|A U E R Q S D
+2026-02-06-s2-q74|row|E A F C D B G
+2026-02-09-s1-q63|row|E B F G D C A
+2026-02-09-s1-q67|row|O R S Q T P N
+2026-02-09-s1-q75|round|U V Y T W X
+2026-02-09-s2-q58|round|B C A G E D F
+2026-02-09-s2-q66|round|A C B F D E G
+2026-02-09-s2-q67|row|D B G A F E C
+2026-02-09-s3-q53|round|B F G A E C D
+2026-02-09-s3-q55|round|B C F E G D A
+2026-02-09-s3-q69|row|S Q E A R U D
+2026-02-10-s1-q63|row|E R Q D A U S
+2026-02-10-s1-q69|row|A F D E C B G
+2026-02-10-s1-q80|row|A E B D C G F
+2026-02-10-s2-q64|row|B A C N P D O
+2026-02-10-s2-q73|round|C E D G F B A
+2026-02-10-s2-q75|row|P Q L M O R N
+2026-02-10-s3-q63|row|U A S E R D Q
+2026-02-10-s3-q66|row|C A F D B E
+2026-02-10-s3-q67|round|J K O M N L

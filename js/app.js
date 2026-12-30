@@ -202,7 +202,7 @@ function cycles(list) {
 
 function list(...path) {
   return `${crumbs(path.slice(0, 3))}<h1>${path.length ? title(path.at(-1)) : L('All questions', 'सभी प्रश्न')}</h1>
-    <div class="actions">${button(url('quiz', ['topics', ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(inTopic(path), 'type')}`;
+    <div class="actions">${button(url('quiz', ['topics', ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(inTopic(path), 'asked')}`;
 }
 
 const examName = year => L(`Group D ${year}`, `ग्रुप D ${year}`);
@@ -410,7 +410,12 @@ const GROUP_TITLES = {
   fact: g => L(`${g.times} questions on the same fact`, `एक ही तथ्य पर ${g.times} प्रश्न`),
   type: g => L(`${g.times} questions of the same type`, `एक ही प्रकार के ${g.times} प्रश्न`),
 };
-const kinds = () => ({ question: L('Same question', 'वही प्रश्न'), fact: L('Same fact', 'वही तथ्य'), type: L('Same type, different question', 'वही प्रकार, अलग प्रश्न') });
+// The three kinds are never mixed in one list: name on the button, then what it means.
+const KINDS = () => ({
+  question: [L('Same question', 'वही प्रश्न'), L('The very same question, asked in more than one paper.', 'बिल्कुल वही प्रश्न, जो एक से ज़्यादा पेपर में आया।')],
+  fact: [L('Same fact', 'वही तथ्य'), L('Science and GK: the questions are different, but one fact answers them all.', 'विज्ञान और सामान्य ज्ञान: प्रश्न अलग-अलग हैं, पर एक ही तथ्य से सबका उत्तर मिल जाता है।')],
+  type: [L('Same type', 'वही प्रकार'), L('Maths and Reasoning: the same method with different numbers.', 'गणित और रीजनिंग: तरीका वही, बस संख्याएँ अलग।')],
+});
 const GROUP_PAGE = 20;
 
 function repeatGroups() {
@@ -434,29 +439,39 @@ function repeatGroups() {
 const lastAsked = q => [...q.papers].sort().at(-1); // paper ids start with the date
 
 const GROUP_SORTS = { // [English, Hindi, order]
-  times: ['Most repeated first', 'सबसे ज़्यादा दोहराए गए पहले', (a, b) => b.times - a.times || b.papers - a.papers],
-  papers: ['In most papers first', 'सबसे ज़्यादा पेपर वाले पहले', (a, b) => b.papers - a.papers || b.times - a.times],
-  last: ['Latest first', 'सबसे नए पहले', (a, b) => b.last.localeCompare(a.last) || b.times - a.times],
+  times: ['Most asked first', 'सबसे ज़्यादा पूछे गए पहले', (a, b) => b.times - a.times || b.papers - a.papers],
+  last: ['Latest paper first', 'सबसे नए पेपर वाले पहले', (a, b) => b.last.localeCompare(a.last) || b.times - a.times],
   ease: ['Easiest first', 'सबसे आसान पहले', (a, b) => b.ease - a.ease || b.times - a.times],
 };
 
+let repeatKind = 'question'; // stays the same when the language or the year is changed
 function repeatedScreen() {
-  listing = { groups: repeatGroups(), sort: 'times', kind: 'all', subject: 'all', limit: GROUP_PAGE, step: GROUP_PAGE, render: groupItems };
-  const count = kind => listing.groups.filter(g => g.kind === kind).length;
-  const subjects = [...new Set(bank.questions.map(q => q.subject))];
+  const all = repeatGroups(), groups = all.filter(g => g.kind === repeatKind);
+  listing = { groups, sort: 'times', subject: 'all', limit: GROUP_PAGE, step: GROUP_PAGE, render: groupItems };
+  const subjects = [...new Set(bank.questions.map(q => q.subject))].map(s => [s, groups.filter(g => g.path[0] === s).length]).filter(([, n]) => n);
   return `<h1>${L('Repeated questions', 'दोहराए गए प्रश्न')}</h1>
+    <div class="kinds" role="group" aria-label="${L('What is repeated', 'क्या दोहराया गया')}">${Object.entries(KINDS()).map(([kind, [name]]) =>
+      `<button type="button" data-kind="${kind}" aria-pressed="${kind === repeatKind}">${name}<br><b>${all.filter(g => g.kind === kind).length}</b></button>`).join('')}</div>
+    <p>${KINDS()[repeatKind][1]}</p>
     <div class="filters">
-      ${select('sort', L('Sort', 'क्रम'), Object.entries(GROUP_SORTS).map(([value, [en, hi]]) => [value, L(en, hi)]))}
-      ${select('kind', L('Kind of repeat', 'दोहराव का प्रकार'), [['all', L('All', 'सभी')], ...Object.entries(kinds()).map(([value, text]) => [value, `${text} (${count(value)})`])])}
-      ${select('subject', L('Subject', 'विषय'), [['all', L('All', 'सभी')], ...subjects.map(s => [s, nameOf(s)])])}
+      ${select('sort', L('Arrange', 'क्रम'), Object.entries(GROUP_SORTS).map(([value, [en, hi]]) => [value, L(en, hi)]))}
+      ${select('subject', L('Subject', 'विषय'), [['all', L('All', 'सभी')], ...subjects.map(([s, n]) => [s, `${nameOf(s)} (${n})`])])}
     </div><div id="list">${groupItems()}</div>`;
 }
 
+app.addEventListener('click', e => {
+  const kind = e.target.closest('[data-kind]')?.dataset.kind;
+  if (!kind) return;
+  repeatKind = kind;
+  app.innerHTML = repeatedScreen();
+  app.querySelector(`[data-kind="${kind}"]`).focus({ preventScroll: true });
+});
+
 function groupItems() {
-  const { groups, sort, kind, subject, limit } = listing;
-  const found = groups.filter(g => (kind === 'all' || g.kind === kind) && (subject === 'all' || g.path[0] === subject)).sort(GROUP_SORTS[sort][2]);
+  const { groups, sort, subject, limit } = listing;
+  const found = groups.filter(g => subject === 'all' || g.path[0] === subject).sort(GROUP_SORTS[sort][2]);
   listing.shown = found;
-  return `<p class="muted" role="status">${L(`${found.length} found`, `${found.length} मिले`)}</p>
+  return `<p class="muted" role="status">${found.length ? L(`${found.length} found`, `${found.length} मिले`) : L('Nothing is repeated here yet.', 'यहाँ अभी कुछ नहीं दोहराया गया।')}</p>
     ${found.slice(0, limit).map(groupCard).join('')}
     ${found.length > limit ? `<button class="button" data-more>${L('Show more', 'और दिखाएँ')}</button>` : ''}`;
 }
@@ -464,7 +479,7 @@ function groupItems() {
 function groupCard(g, i) {
   const [q, ...others] = g.items;
   return `<article class="card">
-    <p><b>${GROUP_TITLES[g.kind](g)}</b></p>
+    <p><b>${i + 1}. ${GROUP_TITLES[g.kind](g)}</b></p>
     <p class="muted">${L(`In ${inPapers(g.papers)}`, `${inPapers(g.papers)} में`)} · ${title(g.path[1])}: ${title(g.path[2])}</p>
     <div class="question"><b>${body(q)}</b></div>${optionList(q)}
     ${answerBox(q)}
@@ -511,7 +526,7 @@ function statusScreen(status, ...path) {
     mistakes: L('Questions you last answered wrongly in practice. One leaves this list when you answer it correctly.', 'जिनका पिछला उत्तर अभ्यास में गलत था। सही उत्तर देने पर प्रश्न इस सूची से हट जाता है।'),
   }[status];
   return `${crumbs(path.slice(0, 2), 'report')}<h1>${statusName(status)}${path.length ? `: ${title(path.at(-1))}` : ''}</h1><p class="muted">${help}</p>
-    ${list.length ? `<div class="actions">${button(url('quiz', [status, ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(list, 'type')}` : `<p>${L('Nothing here now.', 'अभी यहाँ कुछ नहीं है।')}</p>`}`;
+    ${list.length ? `<div class="actions">${button(url('quiz', [status, ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(list, 'asked')}` : `<p>${L('Nothing here now.', 'अभी यहाँ कुछ नहीं है।')}</p>`}`;
 }
 
 // The two marks on a question. Pressing the chosen one again makes the question pending.
@@ -530,13 +545,15 @@ function setMark(id, mark) {
 const select = (name, label, choices, current) => `<label>${label} <select data-filter="${name}">${choices.map(([value, text]) =>
   `<option value="${esc(value)}" ${value === current ? 'selected' : ''}>${esc(text)}</option>`).join('')}</select></label>`;
 
-const LIST_SORTS = () => [['type', L('By question type', 'प्रश्न के प्रकार से')], ['asked', L('Most asked first', 'सबसे ज़्यादा पूछे गए पहले')], ['ease', L('Easiest first', 'सबसे आसान पहले')]];
+// Hardly any question comes back word for word, so "most asked" counts the question types.
+const LIST_SORTS = () => [['asked', L('Most asked type first', 'सबसे ज़्यादा पूछा गया प्रकार पहले')], ['chapter', L('Chapter by chapter', 'अध्याय के अनुसार')],
+  ['same', L('Repeated questions first', 'दोहराए गए प्रश्न पहले')], ['ease', L('Easiest first', 'सबसे आसान पहले')]];
 const difficultySelect = () => select('difficulty', L('Difficulty', 'कठिनाई'), [['all', L('All', 'सभी')], ...EASE_ORDER.map(d => [d, levelOf(d)])]);
 
 function listView(questions, sort, paper) {
   listing = { questions, sort, paper, difficulty: 'all', limit: PAGE, step: PAGE, render: listItems };
   return `<div class="filters">
-      ${select('sort', L('Arrange', 'क्रम'), [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS()], sort)}
+      ${select('sort', L('Arrange', 'क्रम'), [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS().filter(([value]) => value !== 'chapter' || new Set(questions.map(q => q.chapter)).size > 1)], sort)}
       ${difficultySelect()}
     </div><div id="list">${listItems()}</div>`;
 }
@@ -547,15 +564,18 @@ function listItems() {
   if (sort !== 'best' && sort !== 'paper') items.sort((a, b) => asked(b) - asked(a)); // these two come in their final order
   if (sort === 'ease') items.sort((a, b) => EASE_ORDER.indexOf(a.difficulty) - EASE_ORDER.indexOf(b.difficulty));
   const typeOf = q => `${q.chapter}: ${q.type}`;
-  const groups = sort === 'type' ? mostAskedGroups(items, typeOf) : [];
-  if (sort === 'type') items = groups.flatMap(([, group]) => group);
-  const sizes = new Map(groups.map(([name, group]) => [name, group.length]));
+  // Both group the questions by type. "chapter" keeps the types of a chapter together, the most asked chapter first.
+  const byType = sort === 'asked' || sort === 'chapter';
+  const groups = !byType ? [] : sort === 'asked' ? mostAskedGroups(items, typeOf)
+    : mostAskedGroups(items, q => q.chapter).flatMap(([, list]) => mostAskedGroups(list, typeOf));
+  if (byType) items = groups.flatMap(([, group]) => group);
+  const sizes = new Map(groups.map(([name, group]) => [name, timesAsked(group)]));
 
-  let heading = null;
+  let heading = null, place = 0;
   const html = items.slice(0, limit).map((q, i) => {
-    const isNew = sort === 'type' && typeOf(q) !== heading;
-    if (isNew) heading = typeOf(q);
-    return (isNew ? `<h2>${title(q.chapter)}: ${title(q.type)} <span class="muted">(${sizes.get(heading)})</span></h2>` : '') + questionCard(q, paper ? numberIn(q, paper) : i + 1);
+    const isNew = byType && typeOf(q) !== heading;
+    if (isNew) { heading = typeOf(q); place++; }
+    return (isNew ? `<h2>${sort === 'asked' && groups.length > 1 ? `${place}. ` : ''}${title(q.chapter)}: ${title(q.type)} <span class="muted">${L(`asked ${plural(sizes.get(heading), 'time')}`, `${plural(sizes.get(heading), 'time')} पूछा गया`)}</span></h2>` : '') + questionCard(q, paper ? numberIn(q, paper) : i + 1);
   }).join('');
   return `<p class="muted" role="status">${plural(items.length, 'question')}</p>${html}
     ${items.length > limit ? `<button class="button" data-more>${L('Show more', 'और दिखाएँ')}</button>` : ''}`;

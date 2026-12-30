@@ -54,7 +54,7 @@
 55|TN|easy
 56|TN|easy
 57|RW|medium
-58|LA|medium
+58|RW|medium
 59|MS|easy
 60|NS|medium
 61|SY|easy

@@ -75,6 +75,6 @@
 75|NS|medium
 76|RW|medium
 77|LA|medium
-78|LA|medium
+78|RW|medium
 79|CS|easy
 80|CL|easy
