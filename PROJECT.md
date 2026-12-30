@@ -18,10 +18,12 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 
 | Screen | What it does |
 |---|---|
-| Home | How many questions are done, and a priority tree: subject → chapter → question type, each with Priority A, B or C |
+| Home | How many questions are done, and a priority tree: subject → chapter → question type, each with its question count. Chapters and types also show Priority A, B or C |
 | Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
 | Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
+
+**Two totals:** counts on Home and in Subjects include every time a question was asked (4,400 in all). Progress and Report count a repeated question once (4,264).
 
 Every question shows how many times it came and in which papers, the similar questions of its type, its difficulty, its answer, and the method or fact behind it.
 Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, testing the options, and so on.
@@ -131,6 +133,7 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
   ```
 
 - Use an existing code, chapter or type name whenever one fits. New names split the counts.
+- After `build.mjs`, open the app and check the new questions in both languages.
 - Work out every Maths answer yourself while writing its trick. The ticks in the PDFs can be wrong.
 
 ## Known problems
