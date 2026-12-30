@@ -1,0 +1,80 @@
+1|Force and Motion|Newton's laws|easy|Inertia: a body keeps its state of rest or motion when a bus stops or a card is flicked
+2|Life Processes|Signs of life|easy|Life on earth depends on carbon-based molecules
+3|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+4|Magnetism|Magnetic field lines|easy|Field lines around a straight wire are circles around it
+5|Carbon Compounds|Ethanoic acid|easy|Alcohol + ethanoic acid gives an ester + water
+6|Food Production|Crops, manure and irrigation|easy|Grain is dried in the sun and then in shade, and fumigated, before storage
+7|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+8|Carbon Compounds|Combustion|easy|Complete combustion of carbon compounds gives CO2, water and energy
+9|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+10|Light|Mirror calculations|easy|Mirror formula: 1/f = 1/v + 1/u, with signs
+11|The Cell|Cell structure|medium|The flat stacked sacs of the Golgi apparatus are called cisternae
+12|Matter and Solutions|States of matter|easy|Latent heat changes the state while the temperature stays the same
+13|Atoms and Molecules|Mass ratio in compounds|medium|Law of constant proportions holds for pure compounds, not mixtures
+14|Electricity|Conductors and circuits|easy|Current flows from positive to negative terminal, opposite to electrons
+15|Force and Motion|Motion graphs|easy|Uniform acceleration: the velocity-time graph is a sloping straight line
+16|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+17|Matter and Solutions|States of matter|easy|Force of attraction holds particles together: strongest in solids, weakest in gases
+18|Light|Images by lenses and mirrors|easy|A concave mirror curves inward, a convex mirror outward
+19|Food Production|Crops, manure and irrigation|medium|Each crop needs its own soil pH
+20|Food Production|Crops, manure and irrigation|easy|Storage losses: insects are biotic; moisture and heat are abiotic
+21|Atoms and Molecules|Isotopes|easy|Isotopes: same number of protons, different neutrons
+22|Force and Motion|Speed and acceleration|medium|s = ½gt² for a falling body
+23|Carbon Compounds|Hydrocarbons|easy|Unsaturated compounds are more reactive, because of the double or triple bond
+24|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+25|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+26|RP1|easy
+27|I3|medium
+28|W3|easy
+29|PL4|easy
+30|S5|easy
+31|AG|medium
+32|PL2|medium
+33|W2|easy
+34|P2|easy
+35|SP8|easy
+36|A6|medium
+37|G1|easy
+38|PL9|easy
+39|P10|easy
+40|P5|medium
+41|ME10|easy
+42|PL3|easy
+43|S5|easy
+44|W4|easy
+45|L3|easy
+46|G1|easy
+47|PL4|easy
+48|N1|medium
+49|ME5|medium
+50|SP6|medium
+51|SY|easy
+52|CS|easy
+53|LX|medium
+54|BC|medium
+55|CS|easy
+56|CL|easy
+57|OD|medium
+58|DS|easy
+59|LA|medium
+60|CT|medium
+61|RK|easy
+62|SY|easy
+63|LA|medium
+64|CT|medium
+65|DN|easy
+66|MS|easy
+67|NP|easy
+68|LX|medium
+69|CL|easy
+70|RW|medium
+71|OD|medium
+72|CS|easy
+73|NS|medium
+74|DN|easy
+75|LA|medium
+76|NS|medium
+77|DS|easy
+78|NS|medium
+79|RK|easy
+80|CS|easy

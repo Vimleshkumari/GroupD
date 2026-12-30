@@ -1,0 +1,80 @@
+1|Magnetism|Magnetic field lines|easy|A current makes a magnetic field, so a compass needle turns
+2|Life Processes|Kidneys and excretion|easy|Kidneys filter nitrogenous waste from the blood
+3|Light|Mirror and lens terms and signs|easy|Centre of curvature: in front of a concave mirror, behind a convex mirror
+4|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+5|Sound|Echo and reverberation|easy|Megaphone, horn and curved ceilings use multiple reflections of sound
+6|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+7|Force and Motion|Pressure and buoyancy|easy|A body floats when its density is less than that of the liquid
+8|Light|Images by lenses and mirrors|easy|Concave mirror uses: dentist, shaving, solar furnace, not rear view
+9|Force and Motion|Circular motion|hard|Linear velocity = radius × angular velocity
+10|Reproduction|Asexual reproduction|easy|Spirogyra reproduces by fragmentation, as its body is a simple filament
+11|Metals and Non-metals|Properties of non-metals|easy|Hydrogen is a non-metal
+12|Electricity|Electric power|medium|Power changes with the square of the current: double current, four times the power
+13|Acids, Bases and Salts|pH|easy|Lower pH means more H⁺ ions
+14|Reproduction|Pregnancy|easy|An unfertilised egg lives about one day
+15|Food Production|Crops, manure and irrigation|medium|Genetically modified crop: a gene for the wanted trait is put in
+16|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+17|Carbon Compounds|Hydrocarbons|easy|Saturated: ethane, propane, butane, cyclohexane
+18|Reproduction|Reproductive organs|easy|Ovaries make hormones, the uterus is part of the female system
+19|Chemical Reactions|Oxidation and reduction|medium|Oxygen is an oxidising agent, not a reducing agent
+20|Life Processes|Photosynthesis|easy|Iodine tests for starch in a leaf
+21|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+22|Food Production|Crops, manure and irrigation|medium|Short-duration crop varieties lower the risk and cost
+23|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+24|Carbon Compounds|Bonds in carbon compounds|easy|Covalent bonds form by sharing electrons
+25|Atoms and Molecules|Molecules and compounds|easy|A compound has molecules made of different elements joined together, such as H2O
+26|AG|medium
+27|S5|easy
+28|W4|easy
+29|ME11|easy
+30|I2|easy
+31|SP3|easy
+32|SP8|easy
+33|PL3|easy
+34|P10|easy
+35|ME10|easy
+36|N2|easy
+37|PL4|easy
+38|ME15|easy
+39|PL4|easy
+40|RP5|easy
+41|L3|easy
+42|RP1|easy
+43|ME15|easy
+44|P1|easy
+45|W3|easy
+46|S3|medium
+47|G1|easy
+48|T2|medium
+49|A4|hard
+50|A1|easy
+51|CL|easy
+52|SY|easy
+53|CS|easy
+54|DS|easy
+55|NS|medium
+56|LA|medium
+57|LX|medium
+58|OD|medium
+59|LA|medium
+60|NS|medium
+61|LA|medium
+62|CS|easy
+63|OD|medium
+64|LS|easy
+65|DM|medium
+66|SY|easy
+67|RW|medium
+68|NS|medium
+69|MS|easy
+70|CT|medium
+71|BC|medium
+72|CW|easy
+73|RK|easy
+74|DO|easy
+75|BX|medium
+76|CT|medium
+77|CS|easy
+78|NP|easy
+79|MO|easy
+80|NS|medium

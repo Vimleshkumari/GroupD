@@ -1,0 +1,80 @@
+1|Control and Coordination|Plant movements|easy|Tendrils: directional growth in response to touch
+2|Light|Images by lenses and mirrors|easy|A convex lens is converging, a concave lens diverging
+3|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells
+4|The Cell|Cell structure|easy|Plant cell wall is made of cellulose, outside the plasma membrane
+5|Force and Motion|Speed and acceleration|medium|s = ½gt² for a falling body
+6|Reproduction|Heredity|easy|Mendel: each trait is controlled by two factors, one from each parent
+7|Life Processes|Transport in plants|easy|A plant wilts when it loses more water than its roots take in
+8|Food Production|Crops, manure and irrigation|easy|New irrigation steps: rainwater harvesting and watershed management
+9|Matter and Solutions|States of matter|easy|Pressure on a gas brings its particles closer
+10|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+11|Tissues|Animal tissues|medium|Fat cells of connective tissue are kept apart by collagen fibres
+12|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+13|Force and Motion|Units|easy|SI unit of density is kg/m³
+14|Force and Motion|Newton's laws|easy|Balanced forces: equal and opposite, no change in motion
+15|Work and Energy|Conservation of energy|easy|Burning wood changes chemical energy into heat
+16|Sound|Uses of ultrasound|medium|Ultrasound is not used for hearing tests or cooking
+17|Metals and Non-metals|Corrosion|easy|Corrosion: metals change into oxides, sulphides or carbonates
+18|Acids, Bases and Salts|Reactions of acids|medium|Concentrated sulphuric acid removes water, for example from glucose
+19|Metals and Non-metals|Extraction of metals|easy|Enrichment removes gangue from the ore, using the difference in properties
+20|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+21|Electricity|Resistance and resistivity|easy|Resistance of a metal increases with length and temperature
+22|Force and Motion|Newton's laws|easy|Pulling the hands back increases the time and reduces the force
+23|Light|Mirror and lens terms and signs|easy|Sign rule: distances along the incident light are positive, against it negative
+24|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+25|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+26|RP5|easy
+27|RP5|easy
+28|AG|medium
+29|P2|easy
+30|P5|medium
+31|A6|medium
+32|W2|easy
+33|PL4|easy
+34|ME10|easy
+35|PL4|easy
+36|S1|easy
+37|PL3|easy
+38|SP3|easy
+39|W3|easy
+40|SP2|easy
+41|ME6|medium
+42|P9|medium
+43|L3|easy
+44|I2|easy
+45|S5|easy
+46|N4|easy
+47|A3|easy
+48|T3|easy
+49|G6|medium
+50|N2|easy
+51|CW|easy
+52|DS|easy
+53|CS|easy
+54|SY|easy
+55|RK|easy
+56|MS|easy
+57|BC|medium
+58|CT|medium
+59|SY|easy
+60|RK|easy
+61|LX|medium
+62|CW|easy
+63|LN|easy
+64|CS|easy
+65|CS|easy
+66|OD|medium
+67|NP|easy
+68|CS|easy
+69|MS|easy
+70|DS|easy
+71|NS|medium
+72|NS|medium
+73|OD|medium
+74|CT|medium
+75|LS|easy
+76|DO|easy
+77|LB|easy
+78|NS|medium
+79|LA|medium
+80|CT|medium

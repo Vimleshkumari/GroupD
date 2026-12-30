@@ -1,0 +1,79 @@
+1|Carbon Compounds|Hydrocarbons|easy|Unsaturated: at least one double or triple bond (ethene, propene)
+2|Our Environment|Waste|easy|Green bin for kitchen waste, blue bin for plastic, metal and glass
+3|Control and Coordination|Plant movements|easy|Plant cells swell or shrink by a change in their water
+4|Magnetism|Magnetic field lines|easy|Field lines around a straight wire are circles around it
+5|Reproduction|Pollination|medium|If the style is cut before pollination, fertilisation does not happen
+6|Metals and Non-metals|Ores and reactivity series|easy|Least reactive metals such as gold are found free in nature
+7|Sound|Nature of sound|easy|Loudness depends on the amplitude
+8|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+9|Force and Motion|Newton's laws|easy|More mass means more inertia, so a stone is harder to move than a ball
+10|Force and Motion|Gravitation and weight|easy|Gravity depends on the mass and is weak for small bodies
+11|Force and Motion|Newton's laws|easy|First law is also called the law of inertia
+12|Electricity|Resistance and resistivity|easy|Resistance of a metal increases with length and temperature
+13|Acids, Bases and Salts|Common salts|easy|Salt of a strong acid and strong base is neutral, such as NaCl
+14|The Cell|Cell structure|easy|Lysosomes digest harmful bacteria and waste; if they burst, the cell digests itself
+15|The Cell|Cell structure|easy|Nucleus controls the cell and its reproduction; its membrane has pores
+16|Atoms and Molecules|Models of the atom|easy|Rutherford's alpha-particle scattering found the nucleus
+17|Light|Dispersion|easy|Violet bends the most in a prism, red the least
+18|Control and Coordination|Hormones|easy|Pituitary gland releases growth hormone, told by the hypothalamus
+19|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+20|Matter and Solutions|States of matter|easy|Temperature and pressure decide the state of matter
+21|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+22|Chemical Reactions|Types of reactions|easy|Barium chloride + sodium sulphate → white precipitate of barium sulphate
+23|Chemical Reactions|Oxidation and reduction|medium|Redox: one substance is oxidised while the other is reduced
+24|Reproduction|Asexual reproduction|easy|Hydra budding: a bud grows, matures and separates as a new Hydra
+25|Matter and Solutions|States of matter|easy|Diffusion: ink or sugar spreads because particles move and have spaces between them
+26|RP4|easy
+27|S1|easy
+28|RP6|easy
+29|AG|medium
+30|ME10|easy
+31|G6|medium
+32|P9|medium
+33|I3|medium
+34|S5|easy
+35|RP7|easy
+36|PL3|easy
+37|SP3|easy
+38|P2|easy
+39|PL4|easy
+40|AG|medium
+41|N3|easy
+42|W3|easy
+43|W3|easy
+44|PL4|easy
+46|SP6|medium
+47|N2|easy
+48|N1|medium
+49|A3|easy
+50|G6|medium
+51|DS|easy
+52|MS|easy
+53|RK|easy
+54|NS|medium
+55|LA|medium
+56|LA|medium
+57|NP|easy
+58|DS|easy
+59|RW|medium
+60|RK|easy
+61|NS|medium
+62|CT|medium
+63|NS|medium
+64|CS|easy
+65|CW|easy
+66|CS|easy
+67|CS|easy
+68|MS|easy
+69|BC|medium
+70|SY|easy
+71|CS|easy
+72|SY|easy
+73|MS|easy
+74|LS|easy
+75|OD|medium
+76|CT|medium
+77|CL|easy
+78|OD|medium
+79|LA|medium
+80|LX|medium

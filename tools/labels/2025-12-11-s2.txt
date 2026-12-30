@@ -1,0 +1,80 @@
+1|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+2|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+3|Magnetism|Force on a conductor|medium|Force is greatest when the wire is at 90° to the field, zero when parallel
+4|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+5|Control and Coordination|Hormones|easy|The pituitary gland makes growth hormone
+6|Force and Motion|Newton's laws|easy|Third law: the bullet goes forward, the gun recoils backward with an equal force
+7|Sound|Echo and reverberation|easy|A clear echo needs an obstacle at least 17.2 m away
+8|Light|Images by lenses and mirrors|easy|Plane mirror: image as far behind as the object is in front; angle in = angle out
+9|Atoms and Molecules|Models of the atom|easy|Most alpha particles went straight, so an atom is mostly empty
+10|Life Processes|Signs of life|easy|Division of labour: in multicellular bodies each part does its own work
+11|Reproduction|Reproductive organs|easy|Testes are outside the abdomen because sperm need a lower temperature
+12|Metals and Non-metals|Ores and reactivity series|easy|The reactivity series lists metals in decreasing reactivity
+13|Acids, Bases and Salts|Common salts|easy|Chlor-alkali process: electricity through brine gives NaOH, chlorine and hydrogen
+14|Carbon Compounds|Allotropes of carbon|easy|Graphite has layers of hexagons with weak forces between them
+15|Work and Energy|Kinetic and potential energy|easy|Kinetic energy is due to motion: ½mv²
+16|Acids, Bases and Salts|Acids and bases in water|easy|Acid and base solutions conduct electricity because of ions
+17|Chemical Reactions|Types of reactions|easy|CaCO₃ → CaO + CO₂ on heating is decomposition; CaO is quicklime
+18|Matter and Solutions|States of matter|easy|Dissolving sugar: its particles go into the spaces between water particles
+19|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+20|Magnetism|Force on a conductor|medium|Ampere: a magnet puts an equal and opposite force on the wire with current
+21|Control and Coordination|Hormones|easy|Hormones are chemicals for control and coordination
+22|Our Environment|Biological magnification|easy|Pesticides cause biological magnification and stay in our food
+23|Matter and Solutions|States of matter|easy|High pressure and low temperature turn a gas into liquid
+24|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+25|Tissues|Animal tissues|medium|Areolar tissue fills space inside organs and supports them; adipose tissue stores fat
+26|P2|easy
+27|L5|easy
+28|SP3|easy
+29|PL3|easy
+30|AG|medium
+31|RP4|easy
+32|SP3|easy
+33|W3|easy
+34|PL3|easy
+35|ME15|easy
+36|W2|easy
+37|PL4|easy
+38|PL4|easy
+39|RP3|easy
+40|I2|easy
+41|G6|medium
+42|P9|medium
+43|S5|easy
+44|N2|easy
+45|S1|easy
+46|A1|easy
+47|A6|medium
+48|ME7|easy
+49|P1|easy
+50|T1|medium
+51|SY|easy
+52|LX|medium
+53|CS|easy
+54|OD|medium
+55|LX|medium
+56|MO|easy
+57|NP|easy
+58|CW|easy
+59|BX|medium
+60|CS|easy
+61|BC|medium
+62|BX|medium
+63|RW|medium
+64|NS|medium
+65|CT|medium
+66|CT|medium
+67|DM|medium
+68|MS|easy
+69|LA|medium
+70|LN|easy
+71|MS|easy
+72|DS|easy
+73|CS|easy
+74|OD|medium
+75|NS|medium
+76|CS|easy
+77|SY|easy
+78|LA|medium
+79|NS|medium
+80|CW|easy

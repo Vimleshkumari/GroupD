@@ -1,0 +1,80 @@
+1|Force and Motion|Speed and acceleration|medium|s = ut + ½at²
+2|Matter and Solutions|States of matter|easy|Gases are compressed easily because of the large spaces between particles
+3|Food Production|Fish, bees and animals|easy|Leghorn is a poultry breed; dwarf broiler parents eat less feed and stand heat
+4|Reproduction|Sexually transmitted diseases|easy|AIDS is caused by a virus (HIV); gonorrhoea and syphilis by bacteria
+5|Light|Refraction|easy|Light bends towards the normal when it enters a denser medium
+6|Carbon Compounds|Hydrocarbons|easy|Isobutane is a branched-chain hydrocarbon
+7|Work and Energy|Conservation of energy|easy|Pendulum and falling body: potential energy changes to kinetic energy and back
+8|Sound|Nature of sound|easy|Sound is a mechanical wave and needs a medium
+9|Reproduction|Birth control|easy|Contraception prevents unplanned pregnancy
+10|Metals and Non-metals|Extraction of metals|medium|Zinc is purified by distillation
+11|Atoms and Molecules|Molecules and compounds|easy|Molecules of an element have only one kind of atom; helium stays as single atoms
+12|The Cell|Cell structure|easy|Plant cell wall is made of cellulose, outside the plasma membrane
+13|Acids, Bases and Salts|Indicators|easy|Olfactory indicators change smell in acid or base: onion, clove oil, vanilla
+14|Force and Motion|Newton's laws|medium|Inertia examples: a body keeps its state; stopping by friction is not inertia
+15|Carbon Compounds|Addition and substitution reactions|medium|Ethene + bromine gives 1,2-dibromoethane
+16|Electricity|Series and parallel|medium|Current in a series circuit = V ÷ total resistance
+17|Carbon Compounds|Properties of ethanol|medium|Hot conc. H2SO4 removes water from ethanol and gives ethene (dehydration)
+18|Life Processes|Digestion|medium|Assimilation: absorbed food is used in the body
+19|Atoms and Molecules|Models of the atom|easy|Thomson's model: electrons sit in a positive sphere, like seeds in a watermelon
+20|Light|Mirror and lens terms and signs|easy|Aperture is the effective diameter of a lens or mirror
+21|Reproduction|Birth control|easy|Oral pills change hormones, stop egg release and may have side effects; no protection from STDs
+22|Tissues|Plant tissues|easy|Plants grow only in the regions that have meristem
+23|Natural Resources|Dams and forests|medium|Large dams displace people and cut forests
+24|Force and Motion|Pressure and buoyancy|easy|Archimedes' principle: upward force = weight of the liquid displaced
+25|Electricity|Resistance and resistivity|easy|Resistivity depends only on the material and temperature, unit ohm-metre
+26|RP6|easy
+27|I2|easy
+28|SP3|easy
+29|PL4|easy
+30|PL4|easy
+31|W3|easy
+32|SP6|medium
+33|ME8|medium
+34|RP4|easy
+35|L5|easy
+36|W4|easy
+37|P2|easy
+38|W3|easy
+39|ME10|easy
+40|A5|easy
+41|ME5|medium
+42|S6|easy
+43|P1|easy
+44|P2|easy
+45|PL9|easy
+46|AG|medium
+47|S5|easy
+48|T2|medium
+49|N2|easy
+50|A6|medium
+51|NS|medium
+52|NS|medium
+53|OD|medium
+54|LS|easy
+55|CT|medium
+56|SY|easy
+57|CS|easy
+58|CS|easy
+59|LN|easy
+60|DS|easy
+61|NS|medium
+62|RW|medium
+63|LA|medium
+64|LX|medium
+65|DS|easy
+66|RK|easy
+67|MS|easy
+68|CS|easy
+69|RK|easy
+70|CW|easy
+71|CS|easy
+72|OD|medium
+73|SY|easy
+74|RW|medium
+75|BC|medium
+76|NP|easy
+77|DO|easy
+78|LB|easy
+79|CL|easy
+80|MO|easy

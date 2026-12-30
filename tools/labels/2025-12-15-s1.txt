@@ -1,0 +1,80 @@
+1|Diversity of Living Organisms|Evolution|medium|Metamorphosis: a tadpole changes into a frog
+2|Electricity|Heating effect of current|easy|Fuse wire works by the heating effect of current
+3|Light|Dispersion|easy|Dispersion happens because colours travel at different speeds in glass
+4|Force and Motion|Gravitation and weight|easy|The earth's gravity gives the force that keeps the moon in its orbit
+5|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+6|Atoms and Molecules|Molecules and compounds|easy|Molecules of elements have the same atoms: H₂, O₂; O₂ is a diatomic non-metal molecule
+7|Chemical Reactions|Types of reactions|easy|Neutralisation gives out heat
+8|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+9|Reproduction|Pollination|easy|Cross-pollination: pollen goes to another flower and gives more variation
+10|Tissues|Animal tissues|easy|Nervous tissue carries messages quickly from one part to another
+11|Work and Energy|Work done|easy|Work = force × displacement
+12|Sound|Uses of ultrasound|easy|Echocardiography uses ultrasound to check the heart
+13|Metals and Non-metals|Extraction of metals|easy|Concentration of an ore removes the unwanted gangue
+14|Tissues|Animal tissues|easy|Nervous tissue is made of neurons: brain, spinal cord and nerves
+15|Force and Motion|Units|easy|SI unit of pressure is the pascal (N/m²)
+16|Our Environment|Waste|easy|Plastic is non-biodegradable
+17|Food Production|Crops, manure and irrigation|easy|Mixed cropping: two or more crops together on the same land
+18|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+19|Light|Images by lenses and mirrors|easy|Concave mirror uses: dentist, shaving, solar furnace, not rear view
+20|Force and Motion|Motion graphs|easy|A curved distance-time graph means non-uniform speed
+21|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+22|Reproduction|Sexually transmitted diseases|easy|AIDS is caused by a virus (HIV); gonorrhoea and syphilis by bacteria
+23|Tissues|Plant tissues|easy|Xylem = tracheids + vessels + xylem parenchyma + xylem fibres
+24|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+25|Acids, Bases and Salts|Common salts|easy|Plaster of Paris is CaSO₄·½H₂O, made by heating gypsum
+26|AG|medium
+27|RP5|easy
+28|A6|medium
+29|PL4|easy
+30|PL4|easy
+31|PL3|easy
+32|ME10|easy
+33|A6|medium
+34|G1|easy
+35|SP3|easy
+36|S5|easy
+37|I3|medium
+38|W2|easy
+39|S1|easy
+40|P1|easy
+41|W3|easy
+42|P9|medium
+43|SP3|easy
+44|P1|easy
+45|N1|medium
+46|N2|easy
+47|A4|hard
+48|RP7|easy
+49|G6|medium
+50|T2|medium
+51|SY|easy
+52|CS|easy
+53|BX|medium
+54|MO|easy
+55|NS|medium
+56|RW|medium
+57|LX|medium
+58|CT|medium
+59|OD|medium
+60|DS|easy
+61|NS|medium
+62|CS|easy
+63|CW|easy
+64|NS|medium
+65|BC|medium
+66|MO|easy
+67|MS|easy
+68|LN|easy
+69|RW|medium
+70|LB|easy
+71|LX|medium
+72|OD|medium
+73|TN|easy
+74|RK|easy
+75|CS|easy
+76|NP|easy
+77|SY|easy
+78|LN|easy
+79|DS|easy
+80|CW|easy

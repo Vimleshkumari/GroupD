@@ -1,0 +1,81 @@
+1|Life Processes|Heart and blood|easy|Arteries have thick, elastic walls for high pressure
+2|Tissues|Plant tissues|easy|Phloem = sieve tubes + companion cells + phloem fibres + phloem parenchyma
+3|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+4|Food Production|Crops, manure and irrigation|easy|Micronutrients (small amounts): manganese, boron, iron, zinc
+5|Light|Images by lenses and mirrors|medium|A ray perpendicular to the axis is not used to draw mirror images
+6|Matter and Solutions|Mixtures|easy|A compound has a fixed composition, a mixture does not
+7|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+8|Force and Motion|Newton's laws|easy|Inertia: a body keeps its state of rest or motion when a bus stops or a card is flicked
+9|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+10|Force and Motion|Units|medium|SI unit of G is N m²/kg²
+11|Atoms and Molecules|Formula unit mass|easy|Formula unit mass: Na2SO4 142 u, ZnO 81 u, NaCl 58.5 u, CaCl2 111 u, MgO 40 u
+12|Force and Motion|Speed and acceleration|easy|Uniform velocity means zero acceleration
+13|Life Processes|Heart and blood|easy|Birds and mammals have a four-chambered heart, fish a two-chambered one
+14|Atoms and Molecules|Subatomic particles|easy|A proton is positive with mass 1 unit
+15|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+16|Sound|Echo and reverberation|easy|Megaphone, horn and curved ceilings use multiple reflections of sound
+17|Reproduction|Fruits and seeds|easy|A seed needs the right conditions (water, air, warmth) to germinate
+18|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+19|Our Environment|Ozone layer|medium|High-energy UV splits oxygen molecules and ozone forms
+20|Light|Mirror calculations|easy|Mirror formula 1/f = 1/v + 1/u works for both mirrors, with signs
+21|Metals and Non-metals|Extraction of metals|easy|Refining removes impurities from the extracted metal
+22|Acids, Bases and Salts|Acids and bases in water|easy|Bases give OH⁻ ions in water
+23|Force and Motion|Units|easy|SI unit of weight is the newton
+24|Work and Energy|Work done|easy|Work done in lifting = mgh
+25|Carbon Compounds|Properties of ethanol|easy|Oxidation of ethanol gives ethanoic acid
+26|PL4|easy
+27|PL3|easy
+28|G3|medium
+29|SP1|easy
+30|RP5|easy
+31|P10|easy
+32|I3|medium
+33|W3|easy
+34|S5|easy
+35|P5|medium
+36|AG|medium
+37|P8|easy
+38|S1|easy
+39|RP7|easy
+40|N3|easy
+41|W3|easy
+42|A1|easy
+43|PL2|medium
+44|ME5|medium
+45|L4|medium
+47|ME10|easy
+48|ME15|easy
+49|T1|medium
+50|SP8|easy
+51|BC|medium
+52|CS|easy
+53|MO|easy
+54|NS|medium
+55|DM|medium
+56|DN|easy
+57|LA|medium
+58|TN|easy
+59|SY|easy
+60|CL|easy
+61|LX|medium
+62|TN|easy
+63|RW|medium
+64|CS|easy
+65|OD|medium
+66|NS|medium
+67|RK|easy
+68|NS|medium
+69|RW|medium
+70|OD|medium
+71|LX|medium
+72|NP|easy
+73|DS|easy
+74|LA|medium
+75|RK|easy
+76|DN|easy
+77|SY|easy
+78|CW|easy
+79|LA|medium
+80|RW|medium
+81|Static GK|Important days|easy|Pravasi Bharatiya Divas is 9 January
+82|Static GK|Science and space|medium|James Watson and Francis Crick found the double helix of DNA (Nobel 1962)

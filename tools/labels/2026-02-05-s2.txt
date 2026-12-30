@@ -1,0 +1,81 @@
+1|Carbon Compounds|Soaps and detergents|medium|Soap solution looks cloudy because micelles scatter light
+2|Control and Coordination|Neuron structure|easy|Dendrites receive the signal and pass it to the cell body
+3|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+4|Tissues|Plant tissues|medium|Meristems: apical (tips), lateral (girth), intercalary (near nodes)
+5|Chemical Reactions|Conservation of mass|easy|Law of conservation of mass: mass is neither created nor destroyed in a reaction
+6|Reproduction|Cell division and genes|medium|Meiosis halves the DNA in gametes, so it does not double each generation
+7|Natural Resources|Dams and forests|easy|Check dams and water harvesting store rain water and recharge ground water
+8|Light|Mirror and lens terms and signs|easy|Magnification = height of image ÷ height of object
+9|Food Production|Crops, manure and irrigation|easy|Irrigation at the right stage raises the yield of a crop
+10|Chemical Reactions|Types of reactions|easy|AgNO₃ + NaCl → white AgCl: double displacement
+11|Light|Images by lenses and mirrors|easy|Concave mirror, object between pole and focus: virtual, erect, enlarged
+12|Electricity|Heating effect of current|easy|A fuse melts and breaks the circuit when the current is too large
+13|Force and Motion|Pressure and buoyancy|easy|Ships and submarines use Archimedes' principle
+14|Carbon Compounds|Hydrocarbons|easy|Ring hydrocarbons: benzene, cyclohexane
+15|Force and Motion|Speed and acceleration|easy|Non-uniform motion: the velocity keeps changing
+16|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+17|Sound|Echo and reverberation|easy|Curved ceilings of halls spread the sound evenly to all parts
+18|Force and Motion|Newton's laws|hard|Net acceleration = (F1 − F2 − friction) ÷ mass
+19|Acids, Bases and Salts|Common salts|easy|Washing soda is Na₂CO₃·10H₂O, made by heating baking soda and recrystallising
+20|Magnetism|Force on a conductor|medium|Current +x and field +y give force along +z
+21|Reproduction|Birth control|easy|Health education and safe behaviour keep reproductive health
+22|Work and Energy|Conservation of energy|easy|Conservation of energy applies to all physical processes
+23|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: water always has H and O in 1:8 by mass
+24|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+25|Matter and Solutions|Mixtures|easy|Compound: elements joined chemically in fixed proportions, cannot be separated by physical methods
+26|N4|easy
+27|W2|easy
+28|T1|medium
+29|ME15|easy
+30|P9|medium
+31|W2|easy
+32|PL7|medium
+33|G1|easy
+34|ME11|easy
+35|I3|medium
+36|P5|medium
+37|ME10|easy
+38|RP5|easy
+39|SP5|medium
+40|PL4|easy
+41|SP1|easy
+42|PL4|easy
+43|S5|easy
+44|AG|medium
+45|S1|easy
+46|P1|easy
+47|RP7|easy
+48|A5|easy
+49|N1|medium
+50|A4|hard
+51|RW|medium
+52|BC|medium
+53|CL|easy
+54|DO|easy
+55|NS|medium
+56|RW|medium
+57|CS|easy
+58|LX|medium
+59|CW|easy
+60|NS|medium
+61|LB|easy
+62|DS|easy
+63|LA|medium
+64|LA|medium
+65|LX|medium
+66|NP|easy
+67|CS|easy
+68|RW|medium
+69|SY|easy
+70|OD|medium
+71|NS|medium
+72|MO|easy
+73|RK|easy
+74|SY|easy
+75|MO|easy
+76|TN|easy
+77|RK|easy
+78|CS|easy
+79|DM|medium
+80|OD|medium
+87|Static GK|Important days|easy|World Health Day is 7 April

@@ -1,0 +1,81 @@
+1|Chemical Reactions|Oxidation and reduction|easy|Reduction: gain of electrons or loss of oxygen
+2|Control and Coordination|Plant movements|medium|Photonasty: non-directional movement due to light
+3|Force and Motion|Speed and acceleration|easy|Thrown upward: velocity falls by g every second, g acts downward
+4|Acids, Bases and Salts|Common salts|easy|Baking soda is a mild base: used as an antacid and in fire extinguishers
+5|Metals and Non-metals|Extraction of metals|easy|Roasting changes sulphide ores into oxides
+6|Atoms and Molecules|Molecules and compounds|medium|Number of atoms: ammonium sulphate 15, ozone 3, water 3
+7|Sound|Echo and reverberation|easy|Megaphone, horn and stethoscope use multiple reflections of sound
+8|Magnetism|Magnetic field lines|easy|Iron filings show the field lines of a magnet
+9|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+10|Force and Motion|Units|easy|Volume is measured in cm³
+11|Control and Coordination|Brain|easy|Forebrain (cerebrum): thinking, learning, senses, feeling of a full stomach
+12|Our Environment|Waste|easy|Repurpose: use broken pots to grow small plants
+13|Magnetism|Solenoid|medium|Inside a solenoid the field goes from south to north
+14|The Cell|Cell structure|easy|Three main parts of a cell: plasma membrane, cytoplasm, nucleus
+15|Light|Eye defects|easy|Hypermetropia: far things clear, near things blurred; needs a convex lens
+16|Matter and Solutions|States of matter|easy|Evaporation happens only at the surface, faster with heat and wind
+17|Work and Energy|Work done|easy|Work is positive when force and displacement have the same direction
+18|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+19|Chemical Reactions|Oxidation and reduction|easy|CuO + H₂ → Cu + H₂O: copper oxide is reduced
+20|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+21|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane; its watery part is the cytosol
+22|Reproduction|Pregnancy|medium|No pregnancy is possible if no egg is released
+23|Atoms and Molecules|Models of the atom|easy|Rutherford's alpha-particle scattering found the nucleus
+24|Force and Motion|Motion graphs|easy|Uniform velocity: the velocity-time graph is a line parallel to the time axis, slope 0
+25|Force and Motion|Speed and acceleration|easy|Non-uniform motion: the velocity keeps changing
+26|G1|easy
+27|W4|easy
+28|PL1|easy
+29|P1|easy
+30|RP7|easy
+31|I3|medium
+32|A6|medium
+33|AG|medium
+34|P8|easy
+35|PL4|easy
+36|SP3|easy
+37|W2|easy
+38|S5|easy
+39|PL1|easy
+40|RP4|easy
+41|SP1|easy
+42|W2|easy
+43|S1|easy
+44|A6|medium
+45|RP1|easy
+46|PL4|easy
+47|L3|easy
+48|T2|medium
+49|ME5|medium
+50|N1|medium
+51|DF|easy
+52|SY|easy
+53|CL|easy
+54|OD|medium
+55|CS|easy
+56|LX|medium
+57|MS|easy
+58|LA|medium
+59|CW|easy
+60|NS|medium
+61|NP|easy
+62|LA|medium
+63|DS|easy
+64|NS|medium
+65|OD|medium
+66|BX|medium
+67|SY|easy
+68|NS|medium
+69|BC|medium
+70|LX|medium
+71|LA|medium
+72|RW|medium
+73|RK|easy
+74|MS|easy
+75|MS|easy
+76|CT|medium
+77|RW|medium
+78|CS|easy
+79|VC|easy
+80|CS|easy
+85|Static GK|Science and space|medium|Chandrayaan-3 recorded over 250 seismic signals near the Moon's south pole

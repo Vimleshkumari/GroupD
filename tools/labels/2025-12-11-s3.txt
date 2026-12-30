@@ -1,0 +1,81 @@
+1|Food Production|Crops, manure and irrigation|easy|Insects that suck sap harm the health of a crop
+2|Light|Refraction|medium|Image in a convex mirror is due to reflection, not refraction
+3|Magnetism|Magnetic field lines|medium|Every part of a loop adds field in the same direction at the centre
+4|Reproduction|Pregnancy|easy|Uterus lining thickens each month to feed an embryo
+5|Atoms and Molecules|Molecules and compounds|medium|Number of atoms: ammonium sulphate 15, ozone 3, water 3
+6|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+7|Atoms and Molecules|Valency|easy|Valency 2: beryllium, oxygen, sulphate, sulphite
+8|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+9|Reproduction|Reproductive organs|easy|The scrotum is about 3°C cooler than the body
+10|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+11|Acids, Bases and Salts|Common salts|easy|Baking soda is a mild base: used as an antacid and in fire extinguishers
+12|Matter and Solutions|Mixtures|easy|Alloys such as brass are mixtures with a variable composition
+13|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+14|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+15|Acids, Bases and Salts|Common salts|medium|Baking soda is made from NaCl, NH₃, CO₂ and water (Solvay process)
+16|The Cell|Osmosis|easy|Osmosis is the movement of water through a selectively permeable membrane
+17|Sound|Uses of ultrasound|easy|Ultrasound finds cracks in metal blocks
+18|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv²
+19|Carbon Compounds|Ethanoic acid|easy|Alcohol + ethanoic acid gives an ester + water
+20|Atoms and Molecules|Atomic mass|easy|Atomic mass is measured against carbon-12
+21|Carbon Compounds|Bonds in carbon compounds|easy|Organic compounds always contain carbon
+22|Food Production|Fish, bees and animals|easy|Shellfish include molluscs and prawns
+23|Reproduction|Cell division and genes|medium|DNA replication makes two similar copies
+24|Force and Motion|Gravitation and weight|easy|Gravity depends on the mass and is weak for small bodies
+25|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+26|W4|easy
+27|S5|easy
+28|RP8|easy
+29|SP3|easy
+30|RP1|easy
+31|P10|easy
+32|PL4|easy
+33|PL4|easy
+34|SP3|easy
+35|P5|medium
+36|ME4|easy
+37|AG|medium
+38|G6|medium
+39|RP8|easy
+40|ME13|medium
+41|I2|easy
+42|T2|medium
+43|A6|medium
+44|PL3|easy
+45|S5|easy
+46|W3|easy
+47|RP4|easy
+48|P1|easy
+49|A1|easy
+50|N1|medium
+51|BX|medium
+52|CW|easy
+53|LB|easy
+54|NS|medium
+55|NS|medium
+56|MO|easy
+57|SY|easy
+58|OD|medium
+59|CS|easy
+60|LS|easy
+61|OD|medium
+62|MS|easy
+63|CT|medium
+64|LN|easy
+65|NS|medium
+66|LS|easy
+67|LN|easy
+68|BC|medium
+69|DS|easy
+70|DN|easy
+71|CS|easy
+72|CT|medium
+73|NP|easy
+74|CS|easy
+75|SY|easy
+76|CW|easy
+77|DS|easy
+78|CT|medium
+79|CS|easy
+80|RK|easy
+91|Static GK|Parks, lakes and wildlife|easy|Simlipal National Park is in Odisha

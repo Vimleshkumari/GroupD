@@ -1,0 +1,81 @@
+1|Electricity|Heating effect of current|medium|Heat per second = V²/R or I²R
+2|Light|Images by lenses and mirrors|easy|A ray through the centre of curvature returns on the same path
+3|Atoms and Molecules|Formula unit mass|easy|Formula unit mass: Na2SO4 142 u, ZnO 81 u, NaCl 58.5 u, CaCl2 111 u, MgO 40 u
+4|Sound|Speed of sound|easy|Sound is fastest in solids, slowest in gases
+5|Force and Motion|Pressure and buoyancy|easy|A body floats when its density is less than that of the liquid
+6|Atoms and Molecules|Atomic mass|easy|Atomic mass: oxygen 16 u, magnesium 24 u, carbon-13 13 u
+7|Carbon Compounds|Soaps and detergents|easy|Hydrophilic head of a micelle faces the water
+8|Metals and Non-metals|Properties of non-metals|easy|Iodine is a non-metal but shines
+9|Metals and Non-metals|Ions|easy|An ion is an atom or group with a charge
+10|Reproduction|Pregnancy|easy|An unfertilised egg lives about one day
+11|Light|Images by lenses and mirrors|easy|Concave mirror, object between pole and focus: virtual, erect, enlarged
+12|Force and Motion|Newton's laws|easy|First law: a passenger keeps moving forward when the car stops
+13|The Cell|Cell structure|easy|Vacuoles store material, they do not make protein
+14|Food Production|Fish, bees and animals|medium|Fish breeding uses hormones
+15|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+16|Work and Energy|Work-energy theorem|medium|Work done to stop a car = its kinetic energy ½mv²
+17|Control and Coordination|Nervous system|easy|The peripheral nervous system links the CNS with the body
+18|Chemical Reactions|Rancidity|easy|Food packets are flushed with nitrogen to stop oxidation
+19|Force and Motion|Speed and acceleration|easy|Uniform motion: equal distances in equal times
+20|Metals and Non-metals|Extraction of metals|easy|Metallurgy: getting metals from their ores in pure form
+21|Reproduction|Pregnancy|easy|A mother with poor food may have a low-weight baby
+22|Tissues|Plant tissues|easy|Sclerenchyma: dead cells with lignin walls, makes a plant hard and stiff
+23|Reproduction|Sexual reproduction|medium|Papaya is a unisexual flower plant
+24|Magnetism|Magnetic field lines|easy|Field lines never cross each other
+25|Carbon Compounds|Combustion|easy|Yellow sooty flame = incomplete combustion, unburnt carbon, unsaturated hydrocarbons
+26|S6|easy
+27|RP7|easy
+28|P9|medium
+29|PL4|easy
+30|SP3|easy
+31|PL4|easy
+32|RP6|easy
+33|W3|easy
+34|I2|easy
+35|PL3|easy
+36|ME3|medium
+37|L3|easy
+38|AG|medium
+39|G6|medium
+40|G6|medium
+41|RP1|easy
+42|S5|easy
+43|N2|easy
+44|P1|easy
+45|ME1|easy
+46|N1|medium
+47|P1|easy
+48|A2|easy
+49|T2|medium
+50|W2|easy
+51|OD|medium
+52|LN|easy
+53|LA|medium
+54|DO|easy
+55|NP|easy
+56|RS|easy
+57|CS|easy
+58|LB|easy
+59|DO|easy
+60|RW|medium
+61|BX|medium
+62|DM|medium
+63|RW|medium
+64|RW|medium
+65|LX|medium
+66|BC|medium
+67|NS|medium
+68|DN|easy
+69|CS|easy
+70|DS|easy
+71|OD|medium
+72|CW|easy
+73|NS|medium
+74|NS|medium
+75|SY|easy
+76|CW|easy
+77|CS|easy
+78|SY|easy
+79|RK|easy
+80|LX|medium
+99|Static GK|Organisations and full forms|easy|ICC: International Cricket Council

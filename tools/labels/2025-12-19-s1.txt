@@ -1,0 +1,78 @@
+1|Work and Energy|Work-energy theorem|medium|Work = ½m(v² − u²)
+2|Atoms and Molecules|Subatomic particles|easy|An electron is negative and has almost no mass
+3|Atoms and Molecules|Chemical formulas|easy|Each element has its own symbol: Na sodium, Pb lead, P phosphorus
+4|Electricity|Series and parallel|hard|A wire cut in n parts joined in parallel has resistance R/n²
+5|Carbon Compounds|Soaps and detergents|easy|Soap does not work well with hard water
+6|Life Processes|Photosynthesis|easy|Starch is the energy store of plants
+7|Light|Atmospheric refraction|easy|Atmospheric refraction makes stars twinkle, and the Sun rise early and set late
+8|Atoms and Molecules|Chemical formulas|easy|Symbols: sodium Na, carbon C, oxygen O
+9|Light|Mirror and lens terms and signs|easy|Aperture is the effective diameter of a lens or mirror
+10|Force and Motion|Gravitation and weight|easy|Weight changes from place to place, mass does not
+11|Life Processes|Digestion|easy|The tongue mixes food with saliva
+12|Electricity|Conductors and circuits|easy|The live wire is red
+13|Atoms and Molecules|Molecules and compounds|easy|Molecules of an element have only one kind of atom; helium stays as single atoms
+14|Reproduction|Birth control|easy|Oral pills change hormones, stop egg release and may have side effects; no protection from STDs
+15|Reproduction|Heredity|easy|Mendel: TT × tt gives all tall plants in F1
+16|Food Production|Crops, manure and irrigation|easy|Insects are a biotic stress; drought, heat and salt are abiotic
+17|The Cell|Cell structure|easy|Lysosomes digest foreign material and worn-out organelles
+18|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+19|Metals and Non-metals|Corrosion|easy|Anodising makes a thick protective oxide layer on aluminium
+20|Atoms and Molecules|Isotopes|medium|Atoms with the same number of neutrons but different protons
+21|Sound|Echo and reverberation|easy|Reverberation: sound lasts because of repeated reflections from hard walls; sound-absorbing material reduces it
+22|Control and Coordination|Nervous system|easy|Reflex arcs are formed in the spinal cord
+23|Carbon Compounds|Ethanoic acid|easy|Ethanoic acid + sodium hydroxide → sodium ethanoate + water
+24|Force and Motion|Newton's laws|easy|Unbalanced force changes the motion, as in a rocket going up
+25|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+26|PL3|easy
+27|P9|medium
+28|P1|easy
+29|S5|easy
+30|PL1|easy
+31|S1|easy
+32|SP3|easy
+33|RP7|easy
+34|SP3|easy
+35|A6|medium
+36|I2|easy
+37|G3|medium
+38|W2|easy
+39|L3|easy
+40|W2|easy
+41|AG|medium
+42|A5|easy
+43|RP4|easy
+44|RP7|easy
+45|PL4|easy
+47|N1|medium
+49|ME11|easy
+50|G6|medium
+51|CS|easy
+52|MO|easy
+53|SY|easy
+54|DS|easy
+55|LB|easy
+56|CS|easy
+57|RK|easy
+58|LA|medium
+59|RK|easy
+60|CL|easy
+61|CT|medium
+62|BC|medium
+63|MO|easy
+64|NS|medium
+65|CL|easy
+66|LX|medium
+67|CS|easy
+68|LA|medium
+69|OD|medium
+70|CS|easy
+71|SY|easy
+72|NP|easy
+73|RW|medium
+74|DS|easy
+75|MS|easy
+76|LS|easy
+77|NS|medium
+78|NS|medium
+79|OD|medium
+80|CT|medium

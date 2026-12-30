@@ -1,0 +1,81 @@
+1|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: water always has H and O in 1:8 by mass
+2|Electricity|Heating effect of current|medium|Heat per second = V²/R or I²R
+3|Life Processes|Kidneys and excretion|easy|Kidneys lie in the abdomen on both sides of the backbone
+4|Force and Motion|Gravitation and weight|easy|Weight changes from place to place, mass does not
+5|Magnetism|Force on a conductor|easy|Fleming's left-hand rule: thumb force, first finger field, middle finger current
+6|Food Production|Crops, manure and irrigation|easy|Weeds such as Parthenium are removed or killed with herbicides
+7|Reproduction|Reproductive organs|easy|Prostate and seminal vesicles add fluid that feeds and moves the sperm
+8|Food Production|Crops, manure and irrigation|easy|Inter-cropping: two or more crops together in a fixed row pattern
+9|Matter and Solutions|Properties of solutions|easy|In a solution the particles never settle
+10|Force and Motion|Newton's laws|easy|Third law: the swimmer pushes water back, water pushes the swimmer forward
+11|Force and Motion|Newton's laws|easy|First law is also called the law of inertia
+12|The Cell|Cell structure|easy|A heart is an organ, not a part of a cell
+13|Carbon Compounds|Combustion|easy|Hydrocarbons burn in enough air to give CO₂ and water
+14|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps some members survive a change
+15|Chemical Reactions|Balancing equations|easy|2C₂H₆ + 7O₂ → 4CO₂ + 6H₂O
+16|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+17|Atoms and Molecules|Subatomic particles|easy|Nucleons are the protons and neutrons in the nucleus
+18|Reproduction|Vegetative propagation|easy|Sweet potato grows new plants from its roots
+19|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+20|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+21|Work and Energy|Kinetic and potential energy|easy|Kinetic energy ∝ v²: double the speed, 4 times the energy
+22|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+23|Light|Dispersion|easy|Dispersion happens because colours travel at different speeds in glass
+24|Sound|Nature of sound|easy|Loudness depends on the amplitude
+25|Light|Dispersion|easy|Dispersion: white light splits into its seven colours
+26|SP3|easy
+27|G6|medium
+28|RP5|easy
+29|PL1|easy
+30|PL3|easy
+31|AG|medium
+32|ME10|easy
+33|N3|easy
+34|N4|easy
+35|RP6|easy
+36|ME4|easy
+37|S5|easy
+38|P1|easy
+39|L3|easy
+40|PL4|easy
+41|P5|medium
+42|I3|medium
+43|SP1|easy
+44|S1|easy
+45|W3|easy
+46|A4|hard
+47|P1|easy
+48|W3|easy
+49|T1|medium
+50|N2|easy
+51|CS|easy
+52|RK|easy
+53|MO|easy
+54|NS|medium
+55|SY|easy
+56|LA|medium
+57|OD|medium
+58|RK|easy
+59|NP|easy
+60|NS|medium
+61|OD|medium
+62|CS|easy
+63|MO|easy
+64|CW|easy
+65|LN|easy
+66|CT|medium
+67|LB|easy
+68|BC|medium
+69|SY|easy
+70|CS|easy
+71|DS|easy
+72|CT|medium
+73|DS|easy
+74|DO|easy
+75|NS|medium
+76|RW|medium
+77|CS|easy
+78|LS|easy
+79|LX|medium
+80|CL|easy
+92|Static GK|Bridges|medium|The new Pamban bridge has a vertical-lift part for ships

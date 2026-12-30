@@ -1,0 +1,79 @@
+1|Force and Motion|Gravitation and weight|hard|F = G m₁m₂ ÷ d²
+2|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+3|Food Production|Crops, manure and irrigation|easy|Macronutrients (large amounts): nitrogen, phosphorus, potassium
+4|Electricity|Resistance and resistivity|hard|Stretching a wire n times makes the resistance n² times
+5|Reproduction|Birth control|easy|Oral pills change hormones, stop egg release and may have side effects; no protection from STDs
+6|Sound|Nature of sound|easy|Sound needs a medium, so there is no sound on the Moon or in vacuum
+7|Work and Energy|Work done|easy|Work = force × displacement
+8|Chemical Reactions|Oxidation and reduction|easy|Reduction: gain of electrons or loss of oxygen
+9|Carbon Compounds|Properties of ethanol|easy|Oxidation of ethanol gives ethanoic acid
+10|Light|Scattering of light|easy|The sky is blue because air scatters blue light the most
+11|Control and Coordination|Hormones|easy|Thyroxin controls metabolism; without it metabolism slows
+12|Control and Coordination|Plant movements|easy|Plants show movement but not locomotion
+13|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+14|Tissues|Animal tissues|easy|Smooth muscle has no stripes, found in the wall of the stomach
+15|Electricity|Ohm's law and charge|easy|Work done on a charge: W = V × Q
+16|Control and Coordination|Hormones|easy|Testosterone brings the changes of puberty in boys
+17|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal → salt + hydrogen gas
+18|Matter and Solutions|States of matter|medium|Heating a gas at fixed volume raises its pressure; heating lowers density
+19|Force and Motion|Newton's laws|medium|Not third law examples: people falling forward in a bus, a falling stone, pushing a car
+20|Light|Eye defects|easy|Hypermetropia: far things clear, near things blurred; needs a convex lens
+21|Carbon Compounds|Bonds in carbon compounds|easy|Covalent bonds form by sharing electrons
+22|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+23|Reproduction|Sexual reproduction|easy|External fertilisation in fish, internal inside the mother
+24|Tissues|Plant tissues|easy|Sclerenchyma: dead cells with lignin walls, makes a plant hard and stiff
+25|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+26|S1|easy
+27|ME15|easy
+28|G1|easy
+29|RP7|easy
+30|N3|easy
+31|PL1|easy
+32|A6|medium
+33|PL1|easy
+34|PL3|easy
+35|T2|medium
+36|P2|easy
+37|I3|medium
+38|RP7|easy
+39|SP3|easy
+40|SP1|easy
+41|RP4|easy
+42|S5|easy
+43|N2|easy
+44|W3|easy
+45|N3|easy
+46|AG|medium
+48|W3|easy
+49|P1|easy
+50|ME7|easy
+51|BC|medium
+52|CS|easy
+53|OD|medium
+54|LB|easy
+55|CS|easy
+56|NS|medium
+57|MS|easy
+58|CT|medium
+59|SY|easy
+60|RW|medium
+61|LN|easy
+62|NS|medium
+63|MO|easy
+64|LB|easy
+65|CS|easy
+66|SY|easy
+67|NP|easy
+68|OD|medium
+69|RW|medium
+70|LS|easy
+71|DS|easy
+72|RK|easy
+73|DS|easy
+74|MS|easy
+75|CL|easy
+76|LX|medium
+77|CW|easy
+78|NS|medium
+79|TN|easy
+80|RK|easy

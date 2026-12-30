@@ -1,0 +1,79 @@
+1|Work and Energy|Kinetic and potential energy|easy|Kinetic energy ∝ v²: double the speed, 4 times the energy
+2|The Cell|Cell structure|easy|Plant cell wall is made of cellulose, outside the plasma membrane
+3|Force and Motion|Units|easy|The joule is not a base unit of the SI
+4|Force and Motion|Pressure and buoyancy|easy|Pressure = force ÷ area: smaller area gives more pressure
+5|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+6|Force and Motion|Circular motion|medium|Distance on a circle = number of rounds × 2πr
+7|Light|Refraction|easy|Glass slab: the ray comes out parallel to the incident ray, shifted sideways
+8|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+9|Reproduction|Pollination|easy|Pollination: pollen goes from anther to stigma, helped by honey bees
+10|Tissues|Plant tissues|easy|Meristem cells: divide actively, thin walls, dense cytoplasm, no vacuoles
+11|Metals and Non-metals|Ions|easy|An ion is an atom or group with a charge
+12|Metals and Non-metals|Properties of metals|medium|Sodium and potassium are soft and light; sodium can be pressed with fingers
+13|Matter and Solutions|States of matter|easy|Particles have space between them, so sugar and salt dissolve
+14|Tissues|Animal tissues|easy|Skeletal muscle fibres have many nuclei
+15|Light|Refraction|easy|Snell's law: sin i ÷ sin r is constant for two media
+16|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+17|Electricity|Conductors and circuits|easy|Circuit symbols: zigzag line is a resistor, long and short line a cell
+18|Metals and Non-metals|Reactions of metals|easy|Sodium reacts violently with cold water
+19|Chemical Reactions|Types of reactions|easy|AgNO₃ + NaCl → white AgCl: double displacement
+20|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections
+21|Sound|Echo and reverberation|easy|Reverberation: sound lasts because of repeated reflections
+22|Natural Resources|Fossil fuels|easy|Coal and petroleum take millions of years to form and are non-renewable
+23|Reproduction|Sexual reproduction|easy|Animals must be physically mature to reproduce sexually
+24|Food Production|Fish, bees and animals|medium|Poultry feed has high levels of vitamins A, D and E
+25|Chemical Reactions|Rancidity|easy|Rancidity: fats and oils in food are oxidised and smell bad
+26|T2|medium
+27|G6|medium
+28|AG|medium
+29|W3|easy
+30|G6|medium
+31|A5|easy
+32|PL3|easy
+33|L3|easy
+34|SP8|easy
+35|P2|easy
+36|I3|medium
+37|P10|easy
+38|SP5|medium
+39|PL4|easy
+40|RP3|easy
+41|A6|medium
+42|W2|easy
+43|S5|easy
+44|RP4|easy
+45|PL1|easy
+46|N2|easy
+47|P1|easy
+49|N5|easy
+50|ME10|easy
+51|CL|easy
+52|OD|medium
+53|RW|medium
+54|NS|medium
+55|LA|medium
+56|RK|easy
+57|SY|easy
+58|DO|easy
+59|LS|easy
+60|SY|easy
+61|CT|medium
+62|DN|easy
+63|DS|easy
+64|CS|easy
+65|LN|easy
+66|MS|easy
+67|BC|medium
+68|DS|easy
+69|CS|easy
+70|LN|easy
+71|CS|easy
+72|OD|medium
+73|LX|medium
+74|NP|easy
+75|CW|easy
+76|BX|medium
+77|NS|medium
+78|CS|easy
+79|NS|medium
+80|CT|medium

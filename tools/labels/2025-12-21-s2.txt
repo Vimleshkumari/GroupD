@@ -1,0 +1,82 @@
+1|Force and Motion|Speed and acceleration|medium|v² = u² + 2as
+2|Force and Motion|Pressure and buoyancy|easy|Pressure = force ÷ area: smaller area gives more pressure
+3|Magnetism|Magnetic field lines|medium|Field at the centre of a loop grows with current and turns, falls with radius
+4|Chemical Reactions|Types of reactions|easy|Displacement: one element pushes out another from its compound
+5|Chemical Reactions|Types of reactions|easy|Double displacement: ions are exchanged
+6|Light|Lens calculations|easy|Power of a lens P = 1/f (in metres)
+7|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+8|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+9|Carbon Compounds|Hydrocarbons|easy|Isobutane is a branched-chain hydrocarbon
+10|Tissues|Plant tissues|easy|Parenchyma: living cells, loosely packed with spaces, stores food; the most common simple tissue
+11|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+12|Carbon Compounds|Soaps and detergents|easy|Soap molecules form micelles to clean dirt
+13|Life Processes|Kidneys and excretion|easy|Plants store waste in vacuoles and falling leaves, or as resin
+14|Reproduction|Cell division and genes|medium|Meiosis halves the DNA in gametes, so it does not double each generation
+15|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+16|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+17|Our Environment|Sustainable development|easy|Sustainable use: greedy use of resources harms the environment
+18|Sound|Nature of sound|easy|Rhinoceroses, whales and elephants use infrasound
+19|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections and pregnancy
+20|Light|Mirror calculations|medium|m = −1: the object is at the centre of curvature
+21|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+22|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+23|Reproduction|Reproductive organs|easy|Stamen = anther + filament
+24|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+25|Control and Coordination|Nervous system|easy|Reflex path: receptor → spinal cord → motor neuron → muscle
+26|W2|easy
+27|L4|medium
+28|RP1|easy
+29|T2|medium
+30|G1|easy
+31|PL4|easy
+32|S1|easy
+33|RP7|easy
+34|S1|easy
+35|ME8|medium
+36|A6|medium
+37|ME5|medium
+38|N3|easy
+39|SP3|easy
+40|AG|medium
+41|PL7|medium
+42|P2|easy
+43|I2|easy
+44|P5|medium
+45|W2|easy
+46|RP7|easy
+47|PL4|easy
+48|A5|easy
+49|SP6|medium
+50|N2|easy
+51|BC|medium
+52|NS|medium
+53|MS|easy
+54|BX|medium
+55|LA|medium
+56|DS|easy
+57|CW|easy
+58|RW|medium
+59|RW|medium
+60|MS|easy
+61|CT|medium
+62|OD|medium
+63|CW|easy
+64|LS|easy
+65|RK|easy
+66|LA|medium
+67|SY|easy
+68|TN|easy
+69|LX|medium
+70|TN|easy
+71|SY|easy
+72|MO|easy
+73|CS|easy
+74|DF|easy
+75|LA|medium
+76|RS|easy
+77|NS|medium
+78|NP|easy
+79|OD|medium
+80|NS|medium
+86|Static GK|Important days|easy|United Nations Day is 24 October
+99|Static GK|Parks, lakes and wildlife|medium|Kuno National Park is in Sheopur district, Madhya Pradesh

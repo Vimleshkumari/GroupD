@@ -1,0 +1,80 @@
+1|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+2|Reproduction|Fruits and seeds|easy|A seed has the embryo; its growth into a plant is germination
+3|Reproduction|Cell division and genes|easy|Cell division makes new cells for growth and repair
+4|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+5|Matter and Solutions|Concentration of solutions|easy|Concentration = amount of solute in a given amount of solvent or solution
+6|Tissues|Animal tissues|easy|Muscles move because of contractile proteins
+7|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+8|Light|Images by lenses and mirrors|easy|Concave mirror, object beyond C: real, inverted, smaller
+9|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+10|Carbon Compounds|Ethanoic acid|easy|Alcohol + ethanoic acid gives an ester + water
+11|Food Production|Crops, manure and irrigation|easy|Hybridisation: crossing plants with good traits to get a better variety
+12|Our Environment|Ecosystem|easy|Microorganisms are biotic, not abiotic
+13|Force and Motion|Speed and acceleration|easy|Uniform velocity means zero acceleration
+14|Chemical Reactions|Rancidity|easy|Rancidity: fats and oils in food are oxidised and smell bad
+15|Magnetism|Solenoid|easy|The field inside a solenoid is uniform, with parallel straight lines
+16|Force and Motion|Gravitation and weight|easy|The same gravity acts on falling bodies and planets; electric attraction is different
+17|Metals and Non-metals|Extraction of metals|easy|Low reactive metals: heating alone is enough (HgO)
+18|Reproduction|Asexual reproduction|easy|Spores: moss and fungi reproduce by spores
+19|Carbon Compounds|Properties of ethanol|easy|Ethanol + sodium → sodium ethoxide + hydrogen
+20|Work and Energy|Work done|easy|Work = force × displacement
+21|Electricity|Electric power|easy|Power P = I²R = V²/R
+22|Light|Mirror and lens terms and signs|easy|Heights above the axis are positive, below it negative
+23|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+24|Sound|Speed of sound|easy|Sound is fastest in solids, slowest in gases
+25|Tissues|Animal tissues|easy|Nervous tissue carries messages quickly from one part to another
+26|L4|medium
+27|I3|medium
+28|RP3|easy
+29|P5|medium
+30|PL4|easy
+31|S5|easy
+32|G1|easy
+33|N3|easy
+34|W2|easy
+35|S5|easy
+36|W2|easy
+37|SP5|medium
+38|RP4|easy
+39|A6|medium
+40|SP8|easy
+41|PL1|easy
+42|AG|medium
+43|PL3|easy
+44|ME7|easy
+45|G1|easy
+46|P2|easy
+47|A4|hard
+48|P1|easy
+49|ME5|medium
+50|N2|easy
+51|SY|easy
+52|RW|medium
+53|LX|medium
+54|RK|easy
+55|TN|easy
+56|CT|medium
+57|LS|easy
+58|CW|easy
+59|RW|medium
+60|LA|medium
+61|MO|easy
+62|DO|easy
+63|NP|easy
+64|CS|easy
+65|NS|medium
+66|RS|easy
+67|SY|easy
+68|BC|medium
+69|NS|medium
+70|DS|easy
+71|MS|easy
+72|OD|medium
+73|LA|medium
+74|DS|easy
+75|RK|easy
+76|OD|medium
+77|LA|medium
+78|CL|easy
+79|TN|easy
+80|NS|medium

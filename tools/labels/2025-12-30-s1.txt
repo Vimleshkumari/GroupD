@@ -1,0 +1,80 @@
+1|The Cell|Cell structure|easy|Endoplasmic reticulum transports material; DNA is in the nucleus
+2|Natural Resources|Dams and forests|medium|Amrita Devi Bishnoi and 363 others died in 1731 to save khejri trees
+3|Force and Motion|Speed and acceleration|easy|Uniform motion: equal distances in equal times
+4|Acids, Bases and Salts|Reactions of acids|easy|CO₂ turns lime water milky because CaCO₃ forms
+5|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+6|Force and Motion|Gravitation and weight|easy|Tides are caused by the gravity of the moon and the sun
+7|Sound|Nature of sound|easy|Pitch depends on the frequency
+8|Metals and Non-metals|Extraction of metals|easy|Low reactive metals: heating alone is enough (HgO)
+9|Metals and Non-metals|Extraction of metals|medium|Zinc: roast or calcine, then reduce, then purify
+10|Matter and Solutions|States of matter|easy|Pressure on a gas brings its particles closer
+11|Chemical Reactions|Types of reactions|easy|Barium chloride + sodium sulphate → white precipitate of barium sulphate
+12|Tissues|Animal tissues|easy|Muscles move because of contractile proteins
+13|Reproduction|Cell division and genes|medium|DNA copies pass on information, with small changes that give variation
+14|Matter and Solutions|States of matter|easy|Rise in temperature increases the space between particles
+15|Acids, Bases and Salts|Common salts|medium|Chlor-alkali process: chlorine at the anode, hydrogen at the cathode, NaOH in the solution
+16|Light|Images by lenses and mirrors|easy|Positive magnification means virtual and erect
+17|Matter and Solutions|Mixtures|easy|A mixture keeps the properties of its parts and separates by physical methods
+18|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+19|Control and Coordination|Neuron structure|easy|The axon is the longest part and carries the impulse away from the cell body
+20|Magnetism|Magnetic field lines|easy|Magnetic field is a vector: it has size and direction
+21|Reproduction|Heredity|easy|Mendel's monohybrid cross gave the law of segregation
+22|Work and Energy|Work-energy theorem|easy|Work done = change in kinetic energy
+23|Food Production|Crops, manure and irrigation|easy|Mixed cropping: two or more crops together on the same land
+24|Light|Structure of the eye|easy|Least distance for clear vision is 25 cm
+25|Electricity|Resistance and resistivity|easy|Resistivity depends only on the material and temperature, unit ohm-metre
+26|SP3|easy
+27|PL4|easy
+28|AG|medium
+29|P1|easy
+30|P2|easy
+31|PL4|easy
+32|P6|medium
+33|W2|easy
+34|A6|medium
+35|SP2|easy
+36|P5|medium
+37|W2|easy
+38|AG|medium
+39|S5|easy
+40|PL3|easy
+41|S5|easy
+42|ME7|easy
+43|N4|easy
+44|G1|easy
+45|I3|medium
+46|T2|medium
+47|ME5|medium
+48|RP7|easy
+49|N1|medium
+50|N2|easy
+51|LX|medium
+52|NS|medium
+53|MS|easy
+54|DS|easy
+55|CW|easy
+56|CS|easy
+57|NP|easy
+58|TN|easy
+59|LA|medium
+60|CS|easy
+61|DN|easy
+62|RK|easy
+63|LA|medium
+64|NS|medium
+65|TN|easy
+66|SY|easy
+67|OD|medium
+68|LS|easy
+69|RW|medium
+70|MO|easy
+71|SY|easy
+72|CT|medium
+73|BC|medium
+74|CW|easy
+75|NS|medium
+76|RW|medium
+77|RK|easy
+78|DS|easy
+79|LA|medium
+80|OD|medium

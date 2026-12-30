@@ -1,0 +1,79 @@
+1|Atoms and Molecules|Molecules and compounds|easy|O₃ is a molecule of an element, not of a compound
+2|Magnetism|Magnetic field lines|easy|Field of a wire grows with the current and falls with the distance
+3|Tissues|Plant tissues|easy|Parenchyma: living cells, loosely packed with spaces, stores food; the most common simple tissue
+4|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+5|Carbon Compounds|Hydrocarbons|easy|Alkynes have the formula CₙH₂ₙ₋₂, such as C₃H₄
+6|Reproduction|Sexually transmitted diseases|easy|HIV does not spread by hugging; safe behaviour protects the partner
+7|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+8|Tissues|Animal tissues|easy|Blood is a connective tissue with plasma as its fluid matrix
+9|Acids, Bases and Salts|Reactions of acids|medium|CO₂ with sodium hydroxide gives sodium carbonate or bicarbonate
+10|Work and Energy|Power|easy|Power = work ÷ time
+11|Food Production|Fish, bees and animals|easy|Leghorn is a poultry breed; dwarf broiler parents eat less feed and stand heat
+12|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+13|Carbon Compounds|Bonds in carbon compounds|medium|Sodium carbonate Na2CO3 is not an organic compound
+14|Chemical Reactions|Types of reactions|easy|Silver chloride breaks into silver and chlorine in sunlight
+15|Force and Motion|Speed and acceleration|easy|v = u + at
+16|Food Production|Crops, manure and irrigation|easy|Macronutrients are needed in large amounts by plants
+17|Light|Mirror and lens terms and signs|easy|Centre of curvature: in front of a concave mirror, behind a convex mirror
+18|Light|Images by lenses and mirrors|easy|Convex mirrors are rear-view mirrors because of the wide view
+19|Reproduction|Asexual reproduction|easy|Hydra budding: a bud grows, matures and separates as a new Hydra
+20|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+21|Tissues|Plant tissues|easy|Meristem cells: divide actively, thin walls, dense cytoplasm, no vacuoles
+22|Electricity|Resistance and resistivity|easy|Resistivity depends only on the material and temperature, unit ohm-metre
+23|Force and Motion|Motion graphs|easy|Slope of a distance-time graph = speed
+24|Carbon Compounds|Ethanoic acid|easy|Alcohol + ethanoic acid gives an ester + water
+25|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+26|ME4|easy
+27|S1|easy
+28|PL1|easy
+29|T2|medium
+30|W3|easy
+31|I3|medium
+32|W4|easy
+33|PL10|easy
+34|SP3|easy
+35|A6|medium
+36|A1|easy
+37|ME15|easy
+38|P10|easy
+39|S5|easy
+40|SP8|easy
+41|N4|easy
+42|AG|medium
+43|RP6|easy
+44|RP8|easy
+45|RP7|easy
+46|PL2|medium
+47|RP4|easy
+48|N1|medium
+49|P1|easy
+51|LS|easy
+52|MS|easy
+53|BC|medium
+54|LA|medium
+55|RW|medium
+56|LX|medium
+57|NP|easy
+58|NS|medium
+59|MS|easy
+60|CT|medium
+61|NS|medium
+62|CS|easy
+63|MS|easy
+64|RW|medium
+65|CS|easy
+66|LA|medium
+67|OD|medium
+68|OD|medium
+69|NS|medium
+70|LA|medium
+71|SY|easy
+72|CW|easy
+73|SY|easy
+74|CS|easy
+75|DS|easy
+76|DS|easy
+77|BX|medium
+78|CL|easy
+79|BX|medium
+80|CS|easy

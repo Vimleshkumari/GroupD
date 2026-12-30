@@ -123,6 +123,10 @@ export const lessons = [
         ['Follow only the 1st letter of each group: D, I, N, S = +5 each time.', 'हर समूह का केवल पहला अक्षर देखें: D, I, N, S = हर बार +5।'],
         ['Find the next one, and cross out the options that do not have it.', 'अगला अक्षर निकालें और जिन विकल्पों में वह नहीं है, उन्हें काटें।'],
         ['Still two left? Follow the 2nd letter in the same way.', 'अब भी दो बचे? दूसरा अक्षर इसी तरह देखें।']] },
+      'Letter-number series': { example: '2025-12-01-s1-q74', steps: [
+        ['Look only at the numbers first: 38, 42, 46 = +4, so the next is 50.', 'पहले केवल संख्याएँ देखें: 38, 42, 46 = +4, तो अगली 50।'],
+        ['Cross out the options with another number.', 'जिन विकल्पों में दूसरी संख्या है, उन्हें काटें।'],
+        ['Still two left? Follow the one letter in which they differ.', 'अब भी दो बचे? जिस अक्षर में वे अलग हैं, केवल वही अक्षर देखें।']] },
       'Number series': { example: '2026-08-03-s1-q58', steps: [
         ['Write the difference between neighbours.', 'पास-पास की संख्याओं का अंतर लिखें।'],
         ['Match it with the table above.', 'उसे ऊपर की तालिका से मिलाएँ।'],
@@ -263,7 +267,7 @@ export const lessons = [
       'Shortest distance': { example: '2026-08-11-s2-q75', steps: [
         ['Write the direction and distance of each part: West 4, North 6, West 10, South 6.', 'हर हिस्से की दिशा और दूरी लिखें: पश्चिम 4, उत्तर 6, पश्चिम 10, दक्षिण 6।'],
         ['Take North minus South, and East minus West.', 'उत्तर में से दक्षिण, और पूर्व में से पश्चिम घटाएँ।'],
-        ['In all 38 such questions of these papers one of them became 0, and the other was the answer.', 'इन पेपरों के ऐसे सभी 38 प्रश्नों में एक 0 हो गया, और दूसरा ही उत्तर था।'],
+        ['In all 38 such questions of 2026 one of them became 0, and the other was the answer.', '2026 के ऐसे सभी 38 प्रश्नों में एक 0 हो गया, और दूसरा ही उत्तर था।'],
         ['If neither is 0, use √(a² + b²).', 'अगर कोई भी 0 न हो, तो √(a² + b²) लगाएँ।']] },
       'Positions of places': { example: '2026-08-13-s2-q72', steps: [
         ['Put the first place in the middle of the page and add one place at a time.', 'पहला स्थान पन्ने के बीच में रखें और एक-एक स्थान जोड़ें।'],

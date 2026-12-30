@@ -1,0 +1,79 @@
+1|Our Environment|Pollution|medium|Fish are a sign of healthy water
+2|Acids, Bases and Salts|Common salts|easy|Chlor-alkali process: electricity through brine gives NaOH, chlorine and hydrogen
+3|Atoms and Molecules|Chemical formulas|easy|Each element has its own symbol: Na sodium, Pb lead, P phosphorus
+4|Matter and Solutions|Concentration of solutions|easy|Mass % = mass of solute ÷ mass of solution × 100
+5|Metals and Non-metals|Extraction of metals|easy|Highly reactive metals: electrolysis of molten ore (Na, Al)
+6|Reproduction|Pollination|easy|Cross-pollination: pollen goes to another flower and gives more variation
+7|Chemical Reactions|Balancing equations|easy|3Fe + 4H₂O → Fe₃O₄ + 4H₂
+8|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+9|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+10|Light|Mirror and lens terms and signs|easy|Focal length is the distance from the optical centre to the focus
+11|Light|Mirror and lens terms and signs|easy|Lens distances are measured from the optical centre
+12|The Cell|Cell structure|easy|Smooth ER makes lipids
+13|Magnetism|Solenoid|easy|A solenoid with current acts like a bar magnet
+14|Tissues|Plant tissues|medium|Meristems: apical (tips), lateral (girth), intercalary (near nodes)
+15|Reproduction|Reproductive organs|easy|Fallopian tube carries the egg from ovary to uterus
+16|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and is fast; the young are alike
+17|Force and Motion|Pressure and buoyancy|easy|Wide tyres lower the pressure, sharp edges raise it
+18|Our Environment|Waste|easy|Household waste has biodegradable and non-biodegradable parts
+19|Force and Motion|Newton's laws|easy|Third law examples: rocket and gases, bird's wings and air, chair and person, wall pushes back
+20|Sound|Echo and reverberation|easy|Megaphone, horn and stethoscope use multiple reflections of sound
+21|Force and Motion|Distance and displacement|easy|Displacement is never more than the distance
+22|Work and Energy|Power|easy|1 watt = 1 joule per second
+23|Carbon Compounds|Hydrocarbons|easy|Hydrocarbons have only carbon and hydrogen
+24|Reproduction|Cell division and genes|easy|Mitosis gives two similar cells with the same chromosome number
+25|Metals and Non-metals|Reactions of metals|medium|A more reactive metal displaces a less reactive one from its salt
+26|S5|easy
+27|RP4|easy
+28|L3|easy
+29|I2|easy
+30|A5|easy
+31|RP1|easy
+32|N3|easy
+33|P2|easy
+34|PL4|easy
+35|S5|easy
+36|SP5|medium
+37|P1|easy
+38|W2|easy
+39|W2|easy
+40|PL8|medium
+41|AG|medium
+42|PL4|easy
+43|G3|medium
+44|P1|easy
+46|ME7|easy
+47|ME8|medium
+48|N1|medium
+49|SP6|medium
+50|T3|easy
+51|BX|medium
+52|TN|easy
+53|LA|medium
+54|DS|easy
+55|NP|easy
+56|CS|easy
+57|DM|medium
+58|CL|easy
+59|SY|easy
+60|LB|easy
+61|LS|easy
+62|RS|easy
+63|LX|medium
+64|CS|easy
+65|NS|medium
+66|BC|medium
+67|LA|medium
+68|CL|easy
+69|CT|medium
+70|RW|medium
+71|DO|easy
+72|OD|medium
+73|RK|easy
+74|OD|medium
+75|MS|easy
+76|RW|medium
+77|SY|easy
+78|NS|medium
+79|DN|easy
+80|NS|medium

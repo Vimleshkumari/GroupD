@@ -1,0 +1,80 @@
+1|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+2|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+3|Reproduction|Fruits and seeds|medium|Wing-like or hairy seeds go by wind, castor bursts, hooked Xanthium sticks to animals
+4|Matter and Solutions|States of matter|easy|Evaporation: a liquid becomes vapour below its boiling point, from the surface
+5|The Cell|Cell structure|medium|Robert Brown described the nucleus in 1831
+6|Light|Scattering of light|easy|The sky is blue because air scatters blue light the most
+7|Force and Motion|Speed and acceleration|easy|Acceleration is negative when it is opposite to the velocity
+8|Chemical Reactions|Types of reactions|easy|Barium chloride + sodium sulphate → white precipitate of barium sulphate
+9|Reproduction|Asexual reproduction|easy|Regeneration: Planaria and Hydra grow a whole body from pieces; dogs cannot
+10|Reproduction|Heredity|easy|Father's X or Y decides the sex: XX girl, XY boy
+11|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+12|Tissues|Animal tissues|easy|Nervous tissue carries messages quickly from one part to another
+13|Life Processes|Heart and blood|easy|Plasma carries food, CO2 and nitrogenous waste
+14|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+15|Metals and Non-metals|Properties of metals|easy|Metals are malleable and ductile
+16|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+17|Work and Energy|Work done|easy|Work = force × displacement
+18|Atoms and Molecules|Molecules and compounds|easy|Copper is an element
+19|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+20|Food Production|Fish, bees and animals|medium|Indian cow is Bos indicus, Red Sindhi resists disease
+21|Sound|Echo and reverberation|easy|Curved ceilings of halls spread the sound evenly to all parts
+22|Natural Resources|Dams and forests|easy|Chipko movement: local people saved the trees of Garhwal
+23|Electricity|Conductors and circuits|easy|A voltmeter is joined in parallel
+24|Chemical Reactions|Balancing equations|easy|CaCO₃ + 2HCl → CaCl₂ + CO₂ + H₂O
+25|Force and Motion|Gravitation and weight|medium|F = G m₁m₂ ÷ d²
+26|RP7|easy
+27|A5|easy
+28|S5|easy
+29|SP3|easy
+30|S5|easy
+31|N3|easy
+32|A6|medium
+33|L4|medium
+34|PL3|easy
+35|G1|easy
+36|W3|easy
+37|RP6|easy
+38|P10|easy
+39|P2|easy
+40|PL4|easy
+41|PL2|medium
+42|AG|medium
+43|I3|medium
+44|ME8|medium
+45|W2|easy
+46|P1|easy
+47|N1|medium
+48|SP8|easy
+49|T1|medium
+50|ME4|easy
+51|OD|medium
+52|CW|easy
+53|CT|medium
+54|LS|easy
+55|LX|medium
+56|MS|easy
+57|SY|easy
+58|MS|easy
+59|OD|medium
+60|NP|easy
+61|NS|medium
+62|NS|medium
+63|BC|medium
+64|CS|easy
+65|CS|easy
+66|RK|easy
+67|MO|easy
+68|CS|easy
+69|NS|medium
+70|LA|medium
+71|CT|medium
+72|SY|easy
+73|CW|easy
+74|LA|medium
+75|RK|easy
+76|CT|medium
+77|DS|easy
+78|DS|easy
+79|LA|medium
+80|CS|easy

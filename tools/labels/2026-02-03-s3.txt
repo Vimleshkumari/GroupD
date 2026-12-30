@@ -1,0 +1,81 @@
+1|Carbon Compounds|Homologous series|easy|Methane, ethane, propane form a homologous series
+2|Light|Images by lenses and mirrors|easy|Concave mirror, object beyond C: real, inverted, smaller
+3|Carbon Compounds|Bonds in carbon compounds|easy|Catenation: carbon atoms bond with each other in long chains
+4|Natural Resources|Dams and forests|easy|Large dams drown forests
+5|Carbon Compounds|Ethanoic acid|easy|Ethanoic (acetic) acid has a sharp, sour smell and taste
+6|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+7|Light|Scattering of light|medium|Scattering depends on the size of the particles
+8|Chemical Reactions|Types of reactions|medium|Combination reactions often give out heat because the product is more stable
+9|Natural Resources|Dams and forests|medium|Planting only one kind of tree harms the varied needs of forest people
+10|Sound|Echo and reverberation|easy|Curved ceilings of halls spread the sound evenly to all parts
+11|Metals and Non-metals|Ions|easy|An ion is an atom or group with a charge
+12|Life Processes|Kidneys and excretion|easy|The nephron takes back glucose, amino acids and water, not urea
+13|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+14|Matter and Solutions|Mixtures|easy|A mixture keeps the properties of its parts and separates by physical methods
+15|Metals and Non-metals|Corrosion|easy|Silver turns black because of silver sulphide
+16|Reproduction|Asexual reproduction|medium|In binary fission the nucleus divides first
+17|Life Processes|Kidneys and excretion|easy|Ureters carry urine from the kidneys to the bladder
+18|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+19|Reproduction|Cell division and genes|easy|Cell division makes new cells for growth and repair
+20|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+21|Electricity|Electric power|easy|1 kWh = 3.6 × 10⁶ J, the commercial unit of energy
+22|Reproduction|Pollination|easy|Pollination: pollen goes from anther to stigma, helped by honey bees
+23|Force and Motion|Speed and acceleration|medium|s = ut + ½at²
+24|Force and Motion|Gravitation and weight|medium|Weight on Earth = 6 × weight on the Moon
+25|Atoms and Molecules|Models of the atom|medium|Radius of an atom is about 10⁻¹⁰ m
+26|T2|medium
+27|S5|easy
+28|ME8|medium
+29|N3|easy
+30|PL3|easy
+31|SP1|easy
+32|P2|easy
+33|AG|medium
+34|N2|easy
+35|S5|easy
+36|RP7|easy
+37|PL1|easy
+38|RP3|easy
+39|RP7|easy
+40|I3|medium
+41|PL1|easy
+42|G1|easy
+43|A6|medium
+44|W3|easy
+45|ME5|medium
+46|A5|easy
+47|P1|easy
+48|A3|easy
+49|SP3|easy
+50|W2|easy
+51|DN|easy
+52|NP|easy
+53|DN|easy
+54|CS|easy
+55|OD|medium
+56|LA|medium
+57|OD|medium
+58|CW|easy
+59|NS|medium
+60|LS|easy
+61|LA|medium
+62|TN|easy
+63|SY|easy
+64|DM|medium
+65|BX|medium
+66|SY|easy
+67|CT|medium
+68|BC|medium
+69|LA|medium
+70|RW|medium
+71|DM|medium
+72|TN|easy
+73|CS|easy
+74|MS|easy
+75|RK|easy
+76|NS|medium
+77|CW|easy
+78|NS|medium
+79|LX|medium
+80|RW|medium
+83|Static GK|Organisations and full forms|easy|ISSF World Cup is for shooting

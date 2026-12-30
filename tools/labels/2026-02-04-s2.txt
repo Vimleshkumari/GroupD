@@ -1,0 +1,80 @@
+1|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+2|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+3|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+4|Chemical Reactions|Types of reactions|easy|Lead nitrate on heating gives yellow PbO, brown NO₂ and O₂
+5|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+6|Force and Motion|Newton's laws|easy|1 newton gives 1 kg an acceleration of 1 m/s²
+7|Metals and Non-metals|Reactions of metals|easy|Iron in copper sulphate: blue solution turns green, brown copper settles on iron
+8|Tissues|Animal tissues|easy|Muscles move because of contractile proteins
+9|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+10|Matter and Solutions|Mixtures|easy|A mixture keeps the properties of its parts and separates by physical methods
+11|Work and Energy|Work done|medium|Work depends on the force, the displacement and the angle between them
+12|Matter and Solutions|Colloids and suspensions|easy|Milk is a colloid, air is not
+13|Our Environment|Waste|medium|Biogas is made from the sludge of a sewage plant
+14|Sound|Nature of sound|easy|Infrasound is below 20 Hz: whales, elephants, rhinoceroses
+15|Natural Resources|Dams and forests|easy|Chipko movement: local people saved the trees of Garhwal
+16|Tissues|Animal tissues|medium|Squamous epithelium is thin and flat, lines the lungs and allows diffusion; skin has it in layers
+17|The Cell|Osmosis|medium|In a hypotonic solution an animal cell can burst, as it has no cell wall
+18|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+19|Reproduction|Cell division and genes|medium|DNA copies pass on information, with small changes that give variation
+20|Light|Scattering of light|easy|Tyndall effect: tiny particles scatter light
+21|Acids, Bases and Salts|Reactions of acids|medium|Zinc gives hydrogen with sulphuric acid and also with sodium hydroxide
+22|Electricity|Ohm's law and charge|easy|Ohm's law: V is proportional to I at a constant temperature
+23|Matter and Solutions|Concentration of solutions|easy|Mass % = mass of solute ÷ mass of solution × 100
+24|Reproduction|Pollination|easy|Pollination: pollen goes from anther to stigma, helped by honey bees
+25|Carbon Compounds|Allotropes of carbon|easy|Graphite conducts electricity because of free electrons
+26|PL1|easy
+27|AG|medium
+28|A6|medium
+29|N4|easy
+30|W2|easy
+31|RP1|easy
+32|W3|easy
+33|PL4|easy
+34|S1|easy
+35|P5|medium
+36|A3|easy
+37|I3|medium
+38|P9|medium
+39|SP3|easy
+40|RP4|easy
+41|PL3|easy
+42|S5|easy
+43|ME11|easy
+44|SP6|medium
+45|N1|medium
+46|SP8|easy
+47|P1|easy
+48|N2|easy
+49|G3|medium
+51|NS|medium
+52|CS|easy
+53|LX|medium
+54|DS|easy
+55|OD|medium
+56|NP|easy
+57|NS|medium
+58|LA|medium
+59|MO|easy
+60|MO|easy
+61|RW|medium
+62|CT|medium
+63|SY|easy
+64|CS|easy
+65|LX|medium
+66|MO|easy
+67|CL|easy
+68|DF|easy
+69|LA|medium
+70|NS|medium
+71|RK|easy
+72|RK|easy
+73|OD|medium
+74|CS|easy
+75|CS|easy
+76|SY|easy
+77|CL|easy
+78|CT|medium
+79|LB|easy
+80|BC|medium
+86|Static GK|Important days|medium|Birsa Munda martyrdom day is 9 June

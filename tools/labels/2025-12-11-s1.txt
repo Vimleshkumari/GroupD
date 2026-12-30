@@ -1,0 +1,82 @@
+1|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+2|Carbon Compounds|Homologous series|easy|Neighbours in a homologous series differ by -CH2-
+3|Atoms and Molecules|Molecules and compounds|easy|A compound has molecules made of different elements joined together, such as H2O
+4|Acids, Bases and Salts|Reactions of acids|easy|CO₂ turns lime water milky because CaCO₃ forms
+5|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+6|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+7|Light|Mirror and lens terms and signs|easy|Heights above the axis are positive, below it negative
+8|Force and Motion|Motion graphs|medium|Negative slope of a velocity-time graph: the body is slowing down
+9|Carbon Compounds|Ethanoic acid|easy|Ethanoic acid + sodium hydroxide → sodium ethanoate + water
+10|Food Production|Crops, manure and irrigation|medium|Irregular canal supply is helped by lifting water straight from the river
+11|Acids, Bases and Salts|Indicators|easy|Litmus: acid turns blue to red, base turns red to blue, neutral no change
+12|Electricity|Conductors and circuits|easy|A voltmeter measures potential difference and is joined in parallel
+13|Control and Coordination|Neuron structure|easy|Neuron parts: dendrites, cell body, axon
+14|Tissues|Animal tissues|medium|Squamous epithelium is thin and flat, lines the lungs and allows diffusion; skin has it in layers
+15|Force and Motion|Momentum|easy|Second law: the momentum changes in the direction of the force
+16|Work and Energy|Kinetic and potential energy|easy|Kinetic energy is due to motion: ½mv²
+17|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+18|The Cell|Cell structure|easy|Nucleus controls the cell and its reproduction; its membrane has pores
+19|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+20|Atoms and Molecules|Atomic number and electrons|easy|Electrons fill K, L, M: oxygen 2,6; chlorine 2,8,7
+21|Our Environment|Ozone layer|easy|CFCs in refrigerators and sprays damage the ozone layer
+22|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+23|Light|Mirror and lens terms and signs|easy|Centre of curvature: in front of a concave mirror, behind a convex mirror
+24|Matter and Solutions|States of matter|easy|Gases are compressed easily because of the large spaces between particles
+25|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+26|A6|medium
+27|PL3|easy
+28|PL1|easy
+29|SP3|easy
+30|RP3|easy
+31|PL8|medium
+32|ME5|medium
+33|S5|easy
+34|AG|medium
+35|ME15|easy
+36|SP3|easy
+37|N4|easy
+38|RP7|easy
+39|P5|medium
+40|PL4|easy
+41|I3|medium
+42|S6|easy
+43|RP1|easy
+44|W4|easy
+45|N4|easy
+46|G1|easy
+47|N2|easy
+48|T2|medium
+49|W2|easy
+50|A4|hard
+51|CS|easy
+52|DS|easy
+53|RK|easy
+54|NS|medium
+55|LB|easy
+56|TN|easy
+57|CS|easy
+58|LA|medium
+59|OD|medium
+60|SY|easy
+61|BX|medium
+62|BC|medium
+63|SY|easy
+64|CW|easy
+65|DN|easy
+66|DS|easy
+67|NS|medium
+68|NP|easy
+69|NS|medium
+70|CW|easy
+71|DN|easy
+72|RW|medium
+73|OD|medium
+74|MS|easy
+75|CS|easy
+76|CT|medium
+77|CT|medium
+78|LB|easy
+79|LS|easy
+80|LX|medium
+98|Static GK|People, books and art|medium|Bal Sahitya Puraskar is for children's writers, prize ₹50,000
+99|Static GK|Organisations and full forms|medium|UNFCCC: United Nations Framework Convention on Climate Change

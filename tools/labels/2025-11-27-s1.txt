@@ -1,0 +1,80 @@
+1|Carbon Compounds|Soaps and detergents|easy|Soap micelles trap oil and dirt
+2|Tissues|Plant tissues|easy|Chlorenchyma has chlorophyll and does photosynthesis
+3|Reproduction|Asexual reproduction|easy|Algae grow fast by fragmentation
+4|Life Processes|Respiration|medium|Asthma affects the bronchi and bronchioles
+5|Carbon Compounds|Naming carbon compounds|medium|A haloalkane has no oxygen in its functional group
+6|Metals and Non-metals|Reactions of metals|easy|Zinc in copper sulphate: the blue colour fades
+7|Matter and Solutions|Concentration of solutions|medium|Concentration: mass by mass, mass by volume, volume by volume; not volume by mass
+8|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+9|Food Production|Fish, bees and animals|easy|Culture fishery is fish farming; capture fishing takes fish from natural water
+10|Reproduction|Cell division and genes|medium|Meiosis halves the DNA in gametes, so it does not double each generation
+11|Force and Motion|Circular motion|easy|Uniform circular motion: the speed stays the same, the direction changes
+12|Reproduction|Sexual reproduction|easy|Sexual reproduction gives variation
+13|Force and Motion|Speed and acceleration|easy|v = u + at
+14|Light|Lens calculations|easy|Power of a lens P = 1/f (in metres)
+15|Chemical Reactions|Physical and chemical changes|easy|Burning naphthalene leaves black soot
+16|Metals and Non-metals|Extraction of metals|easy|Middle metals (iron, zinc): reduction with carbon
+17|Light|Refraction|easy|Refraction makes a straw look bent and letters look raised
+18|Electricity|Ohm's law and charge|easy|Potential difference is measured in volts: 1 volt = 1 joule per coulomb
+19|Work and Energy|Work done|medium|Work can be positive, negative or zero; its unit is the joule
+20|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: a compound always has the same elements in the same mass ratio
+21|Food Production|Fish, bees and animals|easy|Broilers are raised for meat, layers for eggs
+22|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+23|Reproduction|Cell division and genes|easy|DNA copying passes the traits to the next generation
+24|Atoms and Molecules|Isotopes|medium|Chlorine has a fractional atomic mass because of its isotopes
+25|Electricity|Electric power|easy|Power P = I²R = V²/R
+26|S5|easy
+27|W3|easy
+28|PL10|easy
+29|RP4|easy
+30|PL1|easy
+31|I3|medium
+32|ME10|easy
+33|A4|hard
+34|A6|medium
+35|P9|medium
+36|SP1|easy
+37|ME5|medium
+38|L2|easy
+39|S1|easy
+40|SP3|easy
+41|P1|easy
+42|ME8|medium
+43|RP6|easy
+44|PL4|easy
+45|AG|medium
+46|P1|easy
+47|W2|easy
+49|N2|easy
+50|N2|easy
+51|LX|medium
+52|DS|easy
+53|LS|easy
+54|NS|medium
+55|RW|medium
+56|CS|easy
+57|RW|medium
+58|RW|medium
+59|NS|medium
+60|SY|easy
+61|NP|easy
+62|CW|easy
+63|NS|medium
+64|CS|easy
+65|OD|medium
+66|CS|easy
+67|MS|easy
+68|RK|easy
+69|DS|easy
+70|OD|medium
+71|RK|easy
+72|BC|medium
+73|LB|easy
+74|CS|easy
+75|MS|easy
+76|CL|easy
+77|SY|easy
+78|LN|easy
+79|MS|easy
+80|LN|easy
+84|Static GK|People, books and art|medium|Bal Sahitya Puraskar is for children's writers, prize ₹50,000

@@ -1,0 +1,80 @@
+1|Tissues|Plant tissues|medium|Phloem can move material in both directions
+2|Metals and Non-metals|Properties of non-metals|easy|Non-metals are dull, brittle and bad conductors
+3|Food Production|Fish, bees and animals|easy|Rohu is a fresh-water fish, not a sea fish
+4|Reproduction|Reproductive organs|easy|Prostate and seminal vesicles add fluid that feeds and moves the sperm
+5|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+6|Reproduction|Heredity|easy|Father's X or Y decides the sex: XX girl, XY boy
+7|Force and Motion|Newton's laws|easy|Balanced forces: equal and opposite, no change in motion
+8|Electricity|Series and parallel|easy|Parallel: 1/R = 1/R₁ + 1/R₂; the result is less than the smallest
+9|Light|Mirror calculations|easy|Mirror formula: 1/f = 1/v + 1/u, with signs
+10|Matter and Solutions|States of matter|easy|Liquids are harder to compress than gases
+11|Our Environment|Waste|easy|Glass and other non-biodegradable waste stay long in nature
+12|Metals and Non-metals|Ions|easy|The phosphate ion PO₄³⁻ has charge 3−
+13|Carbon Compounds|Naming carbon compounds|easy|3 carbons + -OH = propanol
+14|Force and Motion|Speed and acceleration|easy|v = u + at
+15|Reproduction|Heredity|easy|Chance of a son or a daughter is 50% each
+16|Acids, Bases and Salts|Common salts|easy|Plaster of Paris is CaSO₄·½H₂O, made by heating gypsum
+17|Acids, Bases and Salts|Indicators|easy|Turmeric and red cabbage are natural indicators
+18|Tissues|Plant tissues|easy|Complex permanent tissue has more than one type of cell: xylem and phloem
+19|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+20|Sound|Nature of sound|easy|Sound is made by vibrating bodies
+21|Light|Mirror calculations|easy|Mirror formula 1/f = 1/v + 1/u works for both mirrors, with signs
+22|Acids, Bases and Salts|Reactions of acids|medium|Metal oxide + acid → salt + water; black copper oxide gives a blue-green solution
+23|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane with the organelles
+24|Work and Energy|Work done|medium|Work depends on the force, the displacement and the angle between them
+25|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+26|RP8|easy
+27|P5|medium
+28|RP8|easy
+29|P1|easy
+30|PL1|easy
+31|W3|easy
+32|I2|easy
+33|PL1|easy
+34|W4|easy
+35|RP6|easy
+36|RP8|easy
+37|AG|medium
+38|G6|medium
+39|S5|easy
+40|SP3|easy
+41|ME15|easy
+42|RP7|easy
+43|G6|medium
+44|PL9|easy
+45|SP8|easy
+46|A5|easy
+47|RP1|easy
+48|S5|easy
+49|T1|medium
+50|N2|easy
+51|MS|easy
+52|DS|easy
+53|CT|medium
+54|DS|easy
+55|CS|easy
+56|CS|easy
+57|LA|medium
+58|RK|easy
+59|LS|easy
+60|SY|easy
+61|CT|medium
+62|LX|medium
+63|LN|easy
+64|LA|medium
+65|MO|easy
+66|CW|easy
+67|MS|easy
+68|NP|easy
+69|CT|medium
+70|NS|medium
+71|OD|medium
+72|NS|medium
+73|SY|easy
+74|BX|medium
+75|NS|medium
+76|CL|easy
+77|OD|medium
+78|TN|easy
+79|BC|medium
+80|CS|easy

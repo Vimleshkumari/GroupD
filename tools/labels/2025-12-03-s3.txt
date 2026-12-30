@@ -1,0 +1,80 @@
+1|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+2|Magnetism|Solenoid|easy|The field inside a solenoid is uniform, with parallel straight lines
+3|Carbon Compounds|Hydrocarbons|easy|Saturated: ethane, propane, butane, cyclohexane
+4|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+5|Light|Refraction|easy|A ray through the optical centre of a lens goes straight
+6|Force and Motion|Speed and acceleration|easy|Uniform motion: equal distances in equal times
+7|Acids, Bases and Salts|Common salts|easy|Plaster of Paris is CaSO₄·½H₂O, made by heating gypsum
+8|Reproduction|Sexual reproduction|easy|Sexual reproduction needs both a male and a female
+9|Control and Coordination|Brain|easy|Forebrain (cerebrum): thinking, learning, senses, feeling of a full stomach
+10|Acids, Bases and Salts|Neutralisation|medium|Antacids such as milk of magnesia neutralise extra stomach acid
+11|Work and Energy|Kinetic and potential energy|easy|Kinetic energy is due to motion
+12|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+13|Tissues|Animal tissues|easy|Ligament joins bone to bone, tendon joins muscle to bone
+14|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+15|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+16|Force and Motion|Motion graphs|easy|Slope of a displacement-time graph = velocity
+17|Food Production|Crops, manure and irrigation|easy|Storage losses: insects are biotic; moisture and heat are abiotic
+18|Sound|Echo and reverberation|easy|Curved ceilings of halls spread the sound evenly to all parts
+19|Magnetism|Magnetic field lines|medium|Field at the centre of a loop grows with current and turns, falls with radius
+20|Life Processes|Respiration|easy|Water animals use the oxygen dissolved in water
+21|Light|Eye defects|easy|Presbyopia: with age the ciliary muscles weaken and the lens stiffens
+22|Life Processes|Respiration|easy|Fermentation breaks glucose without oxygen
+23|Carbon Compounds|Naming carbon compounds|medium|CH3CHBrCH2CH2CH3 = 2-bromopentane
+24|Chemical Reactions|Oxidation and reduction|easy|Fe + CuSO₄ → FeSO₄ + Cu: iron is oxidised, copper is reduced
+25|Reproduction|Heredity|easy|Father's X or Y decides the sex: XX girl, XY boy
+26|S6|easy
+27|N4|easy
+28|AG|medium
+29|SP3|easy
+30|RP4|easy
+31|ME5|medium
+32|A6|medium
+33|RP7|easy
+34|PL4|easy
+35|RP6|easy
+36|W3|easy
+37|W2|easy
+38|PL4|easy
+39|I2|easy
+40|G6|medium
+41|P5|medium
+42|P9|medium
+43|S5|easy
+44|T2|medium
+45|SP6|medium
+46|PL3|easy
+47|A4|hard
+48|G6|medium
+49|N2|easy
+50|N2|easy
+51|OD|medium
+52|DS|easy
+53|CS|easy
+54|NS|medium
+55|BX|medium
+56|NS|medium
+57|OD|medium
+58|MS|easy
+59|LX|medium
+60|MS|easy
+61|LB|easy
+62|BC|medium
+63|DS|easy
+64|CS|easy
+65|LS|easy
+66|NP|easy
+67|LN|easy
+68|CT|medium
+69|SY|easy
+70|RK|easy
+71|LN|easy
+72|NS|medium
+73|CL|easy
+74|SY|easy
+75|CS|easy
+76|CS|easy
+77|RW|medium
+78|CW|easy
+79|DO|easy
+80|RW|medium

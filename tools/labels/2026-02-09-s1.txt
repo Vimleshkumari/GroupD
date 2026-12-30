@@ -1,0 +1,80 @@
+1|Reproduction|Pregnancy|easy|Order: zygote → embryo → foetus
+2|Life Processes|Respiration|medium|Low oxygen first affects the electron transport chain
+3|Force and Motion|Pressure and buoyancy|medium|Buoyant force depends on the density of the liquid and the volume displaced
+4|Chemical Reactions|Conservation of mass|easy|Law of conservation of mass: mass is neither created nor destroyed in a reaction
+5|Sound|Echo and reverberation|easy|Distance from an echo = speed × time ÷ 2
+6|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+7|Acids, Bases and Salts|pH|easy|More H⁺ ions = more acidic
+8|Matter and Solutions|Mixtures|easy|Compound: elements joined chemically in fixed proportions, cannot be separated by physical methods
+9|Acids, Bases and Salts|Common salts|easy|Salt of a strong acid and strong base is neutral, such as NaCl
+10|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+11|Electricity|Conductors and circuits|easy|A rheostat changes the current in a circuit
+12|Force and Motion|Motion graphs|easy|Distance-time line parallel to the time axis: the body is at rest
+13|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+14|Light|Atmospheric refraction|easy|Things seen through hot air waver because its refractive index changes
+15|Force and Motion|Speed and acceleration|easy|Average speed is a scalar, in m/s
+16|Reproduction|Heredity|easy|A child gets one copy of each trait from each parent
+17|Food Production|Fish, bees and animals|easy|Crossing local and foreign cattle gives more milk
+18|Magnetism|Magnetic field lines|easy|Field of a wire grows with the current and falls with the distance
+19|Work and Energy|Kinetic and potential energy|medium|Work done by gravity = − change in potential energy
+20|Life Processes|Kidneys and excretion|easy|One-celled organisms remove waste by diffusion
+21|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: a compound always has the same elements in the same mass ratio
+22|Food Production|Crops, manure and irrigation|medium|Cyperus rotundus is a weed
+23|Metals and Non-metals|Corrosion|easy|Copper turns green with moist CO₂ as copper carbonate forms
+24|Life Processes|Signs of life|easy|Division of labour: in multicellular bodies each part does its own work
+25|Reproduction|Birth control|easy|Condom is a barrier method without hormones or surgery
+26|PL4|easy
+27|S5|easy
+28|PL1|easy
+29|I1|medium
+30|ME8|medium
+31|L4|medium
+32|RP4|easy
+33|S5|easy
+34|A1|easy
+35|PL8|medium
+36|ME11|easy
+37|P4|easy
+38|AG|medium
+39|N3|easy
+40|S5|easy
+41|N2|easy
+42|W2|easy
+43|ME5|medium
+44|SP8|easy
+46|T2|medium
+47|P4|easy
+48|A6|medium
+49|W3|easy
+50|A6|medium
+51|LX|medium
+52|LX|medium
+53|LA|medium
+54|DO|easy
+55|SY|easy
+56|RK|easy
+57|CL|easy
+58|LA|medium
+59|NS|medium
+60|MO|easy
+61|BC|medium
+62|MO|easy
+63|RW|medium
+64|CW|easy
+65|RK|easy
+66|LA|medium
+67|RW|medium
+68|SY|easy
+69|NP|easy
+70|TN|easy
+71|RS|easy
+72|NS|medium
+73|LS|easy
+74|OD|medium
+75|CT|medium
+76|OD|medium
+77|DS|easy
+78|NS|medium
+79|CS|easy
+80|TN|easy
+95|Static GK|People, books and art|easy|Sharda Sinha is called Bihar Kokila

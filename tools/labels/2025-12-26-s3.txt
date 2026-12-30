@@ -1,0 +1,80 @@
+1|Force and Motion|Speed and acceleration|easy|Acceleration is negative when it is opposite to the velocity
+2|Reproduction|Sexual reproduction|easy|Order: fertilisation → zygote → embryo → foetus
+3|Metals and Non-metals|Extraction of metals|medium|Chemical refining turns impurities into compounds
+4|Force and Motion|Distance and displacement|easy|Displacement is the shortest distance between the start and the end
+5|Light|Dispersion|easy|Rainbow: refraction, dispersion and internal reflection in raindrops
+6|Chemical Reactions|Types of reactions|easy|Decomposition: one compound breaks into simpler substances
+7|Matter and Solutions|Mixtures|easy|Mixtures can be separated by physical methods, compounds cannot
+8|Sound|Nature of sound|easy|Sound is made by vibrating bodies
+9|Force and Motion|Pressure and buoyancy|medium|Liquid pressure does not depend on the shape of the vessel
+10|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv²
+11|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+12|Carbon Compounds|Naming carbon compounds|medium|Propanone CH3COCH3 is a ketone
+13|Chemical Reactions|Types of reactions|medium|Precipitation reactions give an insoluble solid
+14|Chemical Reactions|Types of reactions|easy|Precipitation reaction: an insoluble solid forms, such as AgCl
+15|Tissues|Animal tissues|easy|Smooth muscle has no stripes, found in the wall of the stomach
+16|Magnetism|Magnetic field lines|easy|Field of a wire grows with the current and falls with the distance
+17|Light|Atmospheric refraction|easy|Atmospheric refraction makes stars twinkle, and the Sun rise early and set late
+18|Control and Coordination|Nervous system|easy|Reflex arcs are formed in the spinal cord
+19|Natural Resources|Dams and forests|easy|Afforestation and social forestry save the forests
+20|Life Processes|Digestion|easy|Salivary amylase breaks starch into sugar
+21|Atoms and Molecules|Molecules and compounds|easy|Molecules of an element have only one kind of atom; helium stays as single atoms
+22|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+23|Reproduction|Pollination|easy|Pollination: pollen goes from anther to stigma, helped by honey bees
+24|Reproduction|Asexual reproduction|easy|Yeast budding: the nucleus divides, the bud grows and separates
+25|Reproduction|Cell division and genes|easy|Meiosis makes the cells for reproduction
+26|PL4|easy
+27|I2|easy
+28|SP3|easy
+29|S5|easy
+30|AG|medium
+31|W2|easy
+32|A5|easy
+33|ME11|easy
+34|P1|easy
+35|PL4|easy
+36|N3|easy
+37|S5|easy
+38|P2|easy
+39|W3|easy
+40|G1|easy
+41|A6|medium
+42|PL3|easy
+43|P1|easy
+45|T2|medium
+46|L2|easy
+47|N5|easy
+48|PL3|easy
+49|SP8|easy
+50|RP3|easy
+51|LA|medium
+52|DN|easy
+53|MS|easy
+54|CS|easy
+55|CS|easy
+56|SY|easy
+57|OD|medium
+58|BC|medium
+59|RW|medium
+60|LA|medium
+61|DF|easy
+62|LX|medium
+63|SY|easy
+64|CT|medium
+65|NP|easy
+66|TN|easy
+67|NS|medium
+68|MO|easy
+69|LS|easy
+70|RW|medium
+71|OD|medium
+72|RK|easy
+73|LA|medium
+74|CS|easy
+75|DS|easy
+76|CL|easy
+77|RK|easy
+78|NS|medium
+79|CW|easy
+80|NS|medium
+95|Static GK|Important days|easy|National Space Day is 23 August (Chandrayaan-3 landing)

@@ -1,0 +1,80 @@
+1|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+2|Acids, Bases and Salts|pH|easy|Adding OH⁻ ions raises the pH
+3|Atoms and Molecules|Molecules and compounds|easy|Oxygen is an element, H₂O is a molecule of a compound
+4|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+5|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+6|Light|Images by lenses and mirrors|easy|Convex lens, object at infinity: point-size image at F
+7|Sound|Nature of sound|easy|Sound is made by vibrating bodies
+8|Food Production|Crops, manure and irrigation|easy|Fodder crops should be tall with many branches
+9|Electricity|Series and parallel|medium|A bulb and a heater need different currents, so they are not joined in series
+10|Life Processes|Signs of life|easy|Life needs molecular movement, in plants too; visible movement is not a must
+11|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxide + base → salt + water, so non-metal oxides are acidic
+12|Life Processes|Heart and blood|easy|Red blood cells carry oxygen
+13|Atoms and Molecules|Molecules and compounds|easy|A compound has molecules made of different elements joined together, such as H2O
+14|Our Environment|Biological magnification|easy|Biological magnification: harmful chemicals are most in the top consumer
+15|Work and Energy|Power|easy|Power = work ÷ time
+16|Reproduction|Reproductive organs|medium|Calyx sepals, corolla petals, androecium stamens, gynoecium carpels
+17|Magnetism|Electric motor|easy|An electric motor works by the force on a current-carrying conductor
+18|Life Processes|Kidneys and excretion|easy|The nephron is the filtering unit of the kidney
+19|Carbon Compounds|Bonds in carbon compounds|easy|Carbon compounds have covalent bonds
+20|Atoms and Molecules|Isotopes|easy|Isotopes: same number of protons, different neutrons
+21|Light|Refraction|medium|The law of refraction holds for angles between 0° and 90°
+22|Reproduction|Reproductive organs|easy|Fertilisation takes place in the fallopian tube (oviduct)
+23|Chemical Reactions|Types of reactions|easy|AgNO₃ + NaCl → white AgCl: double displacement
+24|Force and Motion|Speed and acceleration|easy|A dropped body starts with zero velocity
+25|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+26|S5|easy
+27|G1|easy
+28|ME10|easy
+29|ME4|easy
+30|N4|easy
+31|P8|easy
+32|I2|easy
+33|PL4|easy
+34|RP3|easy
+35|PL4|easy
+36|PL3|easy
+37|RP4|easy
+38|SP3|easy
+39|S5|easy
+40|N1|medium
+41|A6|medium
+42|SP3|easy
+43|L3|easy
+44|AG|medium
+45|P1|easy
+46|A4|hard
+47|W2|easy
+48|T1|medium
+49|W2|easy
+50|P1|easy
+51|DM|medium
+52|LA|medium
+53|BC|medium
+54|NS|medium
+55|OD|medium
+56|CS|easy
+57|MO|easy
+58|SY|easy
+59|CS|easy
+60|LA|medium
+61|LS|easy
+62|MS|easy
+63|CS|easy
+64|MO|easy
+65|CT|medium
+66|NS|medium
+67|LN|easy
+68|RW|medium
+69|RW|medium
+70|CL|easy
+71|DS|easy
+72|NP|easy
+73|NS|medium
+74|RK|easy
+75|CS|easy
+76|RK|easy
+77|SY|easy
+78|OD|medium
+79|LX|medium
+80|CL|easy

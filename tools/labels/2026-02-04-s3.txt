@@ -1,0 +1,81 @@
+1|Work and Energy|Work done|medium|Work can be positive, negative or zero; its unit is the joule
+2|Atoms and Molecules|Subatomic particles|easy|Nucleons are the protons and neutrons in the nucleus
+3|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+4|Sound|Echo and reverberation|easy|Distance from an echo = speed × time ÷ 2
+5|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps it adapt and survive
+6|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+7|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+8|Matter and Solutions|States of matter|easy|Solids have a fixed shape and volume because particles are held in fixed places
+9|Force and Motion|Motion graphs|easy|Slope of a distance-time graph = speed
+10|Chemical Reactions|Oxidation and reduction|easy|CuO + H₂ → Cu + H₂O: hydrogen is oxidised
+11|Magnetism|Magnetic field lines|medium|Field at the centre of a loop grows with current and turns, falls with radius
+12|Metals and Non-metals|Extraction of metals|easy|Roasting: a sulphide ore is heated in air to give the oxide
+13|Tissues|Animal tissues|medium|Red blood cells are cells, not a tissue
+14|Light|Refractive index|easy|Absolute refractive index is always more than 1
+15|Food Production|Crops, manure and irrigation|easy|Sowing on time avoids competition with weeds
+16|Carbon Compounds|Addition and substitution reactions|easy|Unsaturated compounds give addition reactions: atoms join at the double bond
+17|Light|Mirror and lens terms and signs|easy|Focal length: convex lens and convex mirror +, concave lens and concave mirror −
+18|Atoms and Molecules|Models of the atom|medium|Bohr's model: M shell means n = 3; it works for hydrogen
+19|Reproduction|Sexually transmitted diseases|easy|AIDS is caused by a virus (HIV); gonorrhoea and syphilis by bacteria
+20|Force and Motion|Circular motion|easy|Velocity in circular motion is along the tangent
+21|Chemical Reactions|Types of reactions|easy|Neutralisation is a double displacement reaction
+22|Life Processes|Respiration|medium|Breaking the last phosphate bond of ATP gives 30.5 kJ/mol
+23|Our Environment|Waste|easy|Reduce, reuse and recycle plastic; do not bury it
+24|Magnetism|Solenoid|easy|The field inside a solenoid is uniform, with parallel straight lines
+25|Matter and Solutions|States of matter|easy|Latent heat changes the state while the temperature stays the same
+26|I3|medium
+27|PL1|easy
+28|PL4|easy
+29|RP4|easy
+30|SP1|easy
+31|RP7|easy
+32|RP8|easy
+33|ME11|easy
+34|W3|easy
+35|PL3|easy
+36|AG|medium
+37|L2|easy
+38|ME11|easy
+39|G1|easy
+40|S5|easy
+41|P10|easy
+42|N4|easy
+43|S5|easy
+44|SP1|easy
+45|A4|hard
+46|T2|medium
+47|P4|easy
+48|P1|easy
+49|W4|easy
+50|N5|easy
+51|CT|medium
+52|CS|easy
+53|DS|easy
+54|NS|medium
+55|CT|medium
+56|RK|easy
+57|SY|easy
+58|CW|easy
+59|OD|medium
+60|CS|easy
+61|RK|easy
+62|LS|easy
+63|MS|easy
+64|DN|easy
+65|MO|easy
+66|LA|medium
+67|LX|medium
+68|NP|easy
+69|LB|easy
+70|RW|medium
+71|CL|easy
+72|NS|medium
+73|OD|medium
+74|LN|easy
+75|NS|medium
+76|CS|easy
+77|SY|easy
+78|BC|medium
+79|CS|easy
+80|DS|easy
+93|Static GK|Organisations and full forms|easy|The United Nations was founded in 1945

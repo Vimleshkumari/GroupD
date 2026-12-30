@@ -1,0 +1,80 @@
+1|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+2|Sound|Echo and reverberation|easy|A clear echo needs an obstacle at least 17.2 m away
+3|Acids, Bases and Salts|Common salts|medium|Bleaching powder disinfects and bleaches, it does not remove permanent hardness
+4|Carbon Compounds|Homologous series|medium|Melting and boiling points rise with the molecular mass in a series
+5|Matter and Solutions|States of matter|easy|Fast particles leave the surface of a liquid and become vapour
+6|Matter and Solutions|Mixtures|easy|A compound has a fixed composition, a mixture does not
+7|Chemical Reactions|Rancidity|easy|Rancidity: fats and oils in food are oxidised and smell bad
+8|Metals and Non-metals|Corrosion|easy|Anodising makes a thick protective oxide layer on aluminium
+9|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+10|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+11|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+12|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+13|Reproduction|Asexual reproduction|easy|Hydra uses regenerative cells for budding
+14|Light|Eye defects|easy|Myopia: near things clear, far things blurred; needs a concave lens
+15|Force and Motion|Circular motion|easy|Uniform circular motion: the speed stays the same, the direction changes
+16|Tissues|Animal tissues|medium|Cuboidal epithelium lines kidney tubules and salivary gland ducts
+17|Force and Motion|Speed and acceleration|medium|Change km/h to m/s (× 5/18) first, then a = (v − u) ÷ t
+18|Light|Mirror and lens terms and signs|easy|Sign rule: distances along the incident light are positive, against it negative
+19|Food Production|Crops, manure and irrigation|easy|Hybridisation: crossing plants with good traits to get a better variety
+20|Tissues|Animal tissues|medium|Squamous epithelium is thin and flat, lines the lungs and allows diffusion; skin has it in layers
+21|Electricity|Resistance and resistivity|easy|Alloys such as nichrome make heating wires
+22|Electricity|Heating effect of current|medium|Heat per second = V²/R or I²R
+23|Food Production|Fish, bees and animals|easy|Broilers are raised for meat, layers for eggs
+24|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+25|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+26|P1|easy
+27|W2|easy
+28|S1|easy
+29|RP5|easy
+30|RP4|easy
+31|L3|easy
+32|S5|easy
+33|P5|medium
+34|ME15|easy
+35|RP5|easy
+36|G1|easy
+37|A6|medium
+38|PL4|easy
+39|I2|easy
+40|PL7|medium
+41|SP1|easy
+42|ME11|easy
+43|P2|easy
+44|SP3|easy
+45|PL4|easy
+46|N2|easy
+47|AG|medium
+48|N2|easy
+49|W3|easy
+50|T2|medium
+51|BX|medium
+52|BC|medium
+53|LN|easy
+54|OD|medium
+55|CT|medium
+56|SY|easy
+57|CS|easy
+58|CL|easy
+59|NP|easy
+60|RW|medium
+61|MS|easy
+62|MO|easy
+63|SY|easy
+64|DM|medium
+65|DS|easy
+66|CS|easy
+67|LS|easy
+68|MO|easy
+69|CT|medium
+70|RK|easy
+71|NS|medium
+72|LA|medium
+73|LX|medium
+74|OD|medium
+75|CS|easy
+76|LN|easy
+77|CS|easy
+78|NS|medium
+79|CW|easy
+80|NS|medium

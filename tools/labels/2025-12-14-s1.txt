@@ -1,0 +1,80 @@
+1|Chemical Reactions|Conservation of mass|easy|Lavoisier gave the law of conservation of mass
+2|Light|Lens calculations|easy|Magnification of a lens m = v/u
+3|Food Production|Crops, manure and irrigation|easy|Macronutrients are needed in large amounts by plants
+4|Atoms and Molecules|Chemical formulas|easy|Each element has its own symbol: Na sodium, Pb lead, P phosphorus
+5|Sound|Uses of ultrasound|easy|Ultrasound finds cracks in metal blocks
+6|Reproduction|Heredity|medium|Mendel used true-breeding parents to follow the traits clearly
+7|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+8|Control and Coordination|Nervous system|easy|Central nervous system = brain + spinal cord
+9|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+10|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+11|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+12|Light|Refractive index|medium|Refractive index depends on the colour of light and the two media
+13|Electricity|Ohm's law and charge|easy|Work done on a charge: W = V × Q
+14|Metals and Non-metals|Extraction of metals|medium|Anode mud: insoluble impurities that settle below the anode
+15|Electricity|Ohm's law and charge|medium|Ohm's law holds for metal conductors at a constant temperature
+16|Acids, Bases and Salts|pH|easy|pH scale runs from 0 to 14: below 7 acid, 7 neutral, above 7 base
+17|Matter and Solutions|States of matter|easy|Diffusion: particles of two substances mix by their own motion
+18|Chemical Reactions|Rancidity|easy|Food packets are flushed with nitrogen to stop oxidation
+19|Work and Energy|Kinetic and potential energy|medium|Potential energy can be negative, it depends on the reference point
+20|Diversity of Living Organisms|Animal groups|easy|Snakes are vertebrates with bones
+21|Reproduction|Asexual reproduction|easy|Plasmodium reproduces by multiple fission
+22|The Cell|Cell structure|easy|Animal cells have no cell wall and no plastids; plant cells have both
+23|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+24|Chemical Reactions|Types of reactions|easy|CaCO₃ → CaO + CO₂ on heating is decomposition; CaO is quicklime
+25|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+26|W4|easy
+27|PL4|easy
+28|P2|easy
+29|SP1|easy
+30|G6|medium
+31|N2|easy
+32|S5|easy
+33|PL2|medium
+34|W3|easy
+35|L3|easy
+36|P1|easy
+37|PL8|medium
+38|I3|medium
+39|ME7|easy
+40|RP7|easy
+41|AG|medium
+42|S5|easy
+43|W3|easy
+44|T2|medium
+45|RP4|easy
+46|A6|medium
+47|ME5|medium
+48|A1|easy
+49|P1|easy
+50|SP6|medium
+51|NS|medium
+52|OD|medium
+53|DS|easy
+54|CS|easy
+55|RW|medium
+56|LN|easy
+57|BC|medium
+58|RK|easy
+59|NP|easy
+60|CW|easy
+61|CW|easy
+62|MS|easy
+63|LX|medium
+64|LA|medium
+65|SY|easy
+66|LX|medium
+67|DO|easy
+68|CS|easy
+69|CS|easy
+70|NS|medium
+71|RW|medium
+72|BX|medium
+73|CT|medium
+74|CS|easy
+75|DS|easy
+76|SY|easy
+77|OD|medium
+78|MS|easy
+79|LA|medium
+80|NS|medium

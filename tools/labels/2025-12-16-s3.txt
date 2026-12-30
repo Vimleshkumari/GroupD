@@ -1,0 +1,83 @@
+1|Life Processes|Heart and blood|easy|Plasma carries food, CO2 and nitrogenous waste
+2|Force and Motion|Circular motion|easy|A stone on a string goes straight along the tangent when released
+3|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+4|Metals and Non-metals|Extraction of metals|easy|Concentration of an ore removes the unwanted gangue
+5|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+6|Control and Coordination|Neuron structure|easy|Dendrites receive the signal and pass it to the cell body
+7|Natural Resources|Fossil fuels|easy|Coal and petroleum formed from dead plants and animals over millions of years
+8|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives out heat
+9|Tissues|Animal tissues|medium|Ciliated epithelium is in the respiratory tract
+10|Force and Motion|Pressure and buoyancy|medium|Pressure = weight ÷ area it rests on
+11|Tissues|Animal tissues|easy|Cartilage makes bone joints smooth, found in ear and trachea, and is flexible
+12|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+13|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives out heat
+14|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+15|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+16|Chemical Reactions|Conservation of mass|medium|Total mass of reactants = total mass of products
+17|Electricity|Series and parallel|medium|Current in a series circuit = V ÷ total resistance
+18|Carbon Compounds|Homologous series|easy|Neighbours in a homologous series differ by -CH2-
+19|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+20|Matter and Solutions|States of matter|easy|Force of attraction holds particles together: strongest in solids, weakest in gases
+21|Reproduction|Reproductive organs|medium|The thalamus holds the parts of a flower
+22|Atoms and Molecules|Subatomic particles|easy|J. J. Thomson discovered the electron
+23|Reproduction|Asexual reproduction|easy|Hydra uses regenerative cells for budding
+24|Light|Images by lenses and mirrors|easy|A convex lens is converging, a concave lens diverging
+25|Force and Motion|Motion graphs|easy|Uniform speed: the distance-time graph is a sloping straight line
+26|PL4|easy
+27|ME10|easy
+28|ME15|easy
+29|G6|medium
+30|PL4|easy
+31|S1|easy
+32|W3|easy
+33|S5|easy
+34|P5|medium
+35|G6|medium
+36|SP3|easy
+37|I2|easy
+38|AG|medium
+39|RP4|easy
+40|RP1|easy
+41|L2|easy
+42|W2|easy
+43|N1|medium
+44|P1|easy
+45|P1|easy
+46|T2|medium
+47|A3|easy
+48|A5|easy
+49|PL3|easy
+50|SP6|medium
+51|CT|medium
+52|LN|easy
+53|NS|medium
+54|RK|easy
+55|CS|easy
+56|LN|easy
+57|RK|easy
+58|CW|easy
+59|OD|medium
+60|DN|easy
+61|OD|medium
+62|LA|medium
+63|CS|easy
+64|SY|easy
+65|DN|easy
+66|DM|medium
+67|CS|easy
+68|NS|medium
+69|NS|medium
+70|BC|medium
+71|NP|easy
+72|DS|easy
+73|LS|easy
+74|CT|medium
+75|CL|easy
+76|MS|easy
+77|CS|easy
+78|RW|medium
+79|LX|medium
+80|SY|easy
+89|Static GK|Bridges|medium|Chenab rail bridge is 359 m above the river bed
+90|Static GK|Parks, lakes and wildlife|medium|Vedanthangal in Tamil Nadu is the oldest bird sanctuary of India
+98|Static GK|Important days|easy|National Vaccination Day, 16 March: first polio drops

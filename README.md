@@ -53,4 +53,7 @@ Put the PDFs in `pdf/`, run `npm install` once inside `tools/`, then from `tools
    writing it: if the tick in the PDF is wrong, add the question to `labels/corrections.list`.
    Write the final order of every seating question in `labels/diagrams.list`; the app draws it.
    Write a pen sketch for every other Reasoning question in `labels/sketches.list`.
-4. `node build.mjs` updates `data/questions.json`.
+4. `node build.mjs` updates the files in `data/`.
+
+The 2025 book of 101 papers has its own tools: `extract-book.mjs`, `crop-book.mjs` and `label-book.mjs`.
+See [PROJECT.md](PROJECT.md).

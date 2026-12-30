@@ -1,0 +1,80 @@
+1|Matter and Solutions|States of matter|easy|Dissolving sugar: its particles go into the spaces between water particles
+2|The Cell|Cell structure|medium|Mitochondria and plastids have their own DNA and ribosomes; lysosomes do not
+3|Chemical Reactions|Types of reactions|medium|Decomposition reactions take in energy
+4|Matter and Solutions|States of matter|easy|Evaporation cools: acetone takes heat from the palm
+5|Carbon Compounds|Allotropes of carbon|easy|Graphite conducts electricity because of free electrons
+6|Reproduction|Pregnancy|easy|Puberty: reproductive tissue matures, moods change, moustache grows, voice cracks
+7|Magnetism|Magnetic field lines|easy|Field lines go from north to south outside the magnet and form closed loops
+8|Tissues|Plant tissues|easy|Xylem = tracheids + vessels + xylem parenchyma + xylem fibres
+9|Control and Coordination|Brain|medium|The motor area of the brain moves the voluntary muscles
+10|Force and Motion|Speed and acceleration|easy|v = u + at
+11|Sound|Uses of ultrasound|medium|Ultrasound is not used for hearing tests or cooking
+12|Electricity|Ohm's law and charge|easy|Ohm's law: V is proportional to I at a constant temperature
+13|Life Processes|Digestion|easy|Salivary amylase breaks starch into sugar
+14|Food Production|Crops, manure and irrigation|easy|Micronutrients (small amounts): manganese, boron, iron, zinc
+15|Reproduction|Fruits and seeds|easy|A seed has the embryo; its growth into a plant is germination
+16|Force and Motion|Pressure and buoyancy|easy|Buoyant force = weight of the liquid displaced
+17|Light|Images by lenses and mirrors|easy|Concave mirror, object at C: image at C, same size, real
+18|Acids, Bases and Salts|Common salts|medium|Salt of a weak acid and strong base is basic: sodium acetate, sodium bicarbonate
+19|Light|Dispersion|medium|Newton explained the spectrum; a second upside-down prism gives white light again
+20|Force and Motion|Speed and acceleration|easy|Non-uniform motion: the velocity keeps changing
+21|Work and Energy|Conservation of energy|easy|Mechanical energy = kinetic energy + potential energy
+22|Reproduction|Heredity|medium|Temperature decides the sex of the young in some reptiles
+23|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+24|Carbon Compounds|Properties of ethanol|easy|Ethanol: pleasant smell, volatile, mixes with water
+25|Matter and Solutions|States of matter|easy|Gas: large distances and very weak forces between the particles
+26|N2|easy
+27|W3|easy
+28|W4|easy
+29|SP3|easy
+30|S5|easy
+31|S5|easy
+32|RP1|easy
+33|ME8|medium
+34|G1|easy
+35|P5|medium
+36|P10|easy
+37|N3|easy
+38|A6|medium
+39|SP8|easy
+40|PL8|medium
+41|PL4|easy
+42|PL2|medium
+43|RP5|easy
+44|I3|medium
+45|P1|easy
+46|AG|medium
+47|A3|easy
+48|T2|medium
+49|N2|easy
+50|ME11|easy
+51|BC|medium
+52|LB|easy
+53|LX|medium
+54|CS|easy
+55|LA|medium
+56|MO|easy
+57|CT|medium
+58|MO|easy
+59|CW|easy
+60|OD|medium
+61|LA|medium
+62|RK|easy
+63|TN|easy
+64|LX|medium
+65|NS|medium
+66|SY|easy
+67|DS|easy
+68|CS|easy
+69|DS|easy
+70|SY|easy
+71|CS|easy
+72|NS|medium
+73|BX|medium
+74|CT|medium
+75|OD|medium
+76|NS|medium
+77|CW|easy
+78|NP|easy
+79|CT|medium
+80|DN|easy

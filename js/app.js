@@ -7,7 +7,9 @@ const PAGE = 50; // questions added to a list at a time
 const FEW = 20;  // below this many papers, warn that the counts are not reliable
 let lang = 'hi';
 try { lang = localStorage.getItem('groupd-lang') === 'en' ? 'en' : 'hi'; } catch { /* storage blocked: Hindi */ }
-let bank = { names: {}, papers: [], questions: [] };
+let years = '2026'; // which exams the whole app counts: '2026', '2025' or 'both'
+try { years = ['2025', 'both'].includes(localStorage.getItem('groupd-years')) ? localStorage.getItem('groupd-years') : '2026'; } catch { /* storage blocked: 2026 */ }
+let bank = { names: {}, papers: [], questions: [] }; // the questions of the chosen years
 let paperById = new Map();
 let progress = loadProgress(); // { questionId: { right, wrong, lastCorrect, mark: 'done' or 'revisit' } }
 let session = null;            // practice: { list, index, chosen, score, back }
@@ -116,7 +118,8 @@ function topicCard(href, name, list, max, priority) {
 
 // Every paper has the same number of questions from a subject, so that is what its card says.
 function subjectCard(name, list) {
-  const each = plural(Math.round(timesAsked(list) / papersWith(list)), 'question');
+  const average = timesAsked(list) / bank.papers.length, about = Math.abs(average - Math.round(average)) > 0.46;
+  const each = (about ? L('about ', 'लगभग ') : '') + plural(Math.round(average), 'question');
   const perPaper = L(`${each} in every paper · ${list.length} to practise here`, `हर पेपर में ${each} · अभ्यास के लिए ${list.length}`);
   return `<a class="card" href="${esc(url('topics', [name]))}">
     <span class="row"><b>${title(name)}</b></span>
@@ -162,7 +165,7 @@ function branch(path, heading, inside) {
 function topics(...path) {
   path = path.slice(0, LEVELS.length);
   const list = inTopic(path);
-  if (!list.length) return `<h1>${L('Topic not found', 'विषय नहीं मिला')}</h1>${button(url('topics'), L('All subjects', 'सभी विषय'))}`;
+  if (!list.length) return `<h1>${L('Nothing here for the chosen year', 'चुने हुए वर्ष में यहाँ कुछ नहीं है')}</h1>${button(url('topics'), L('All subjects', 'सभी विषय'))}`;
   const actions = `<div class="actions">${button(url('quiz', ['topics', ...path]), L('Practise all', 'सभी का अभ्यास करें'))}${button(url('list', path), L('View list', 'सूची देखें'), 'plain')}</div>`;
   if (!path.length) return `<h1>${levelTitle(0)}</h1>${mostAskedGroups(list, LEVELS[0]).map(([name, items]) => subjectCard(name, items)).join('')}`;
 
@@ -186,21 +189,23 @@ function children(path, list) {
     topicCard(url(depth === LEVELS.length - 1 ? 'list' : 'topics', [...path, name]), name, items, max, priority.get(name))).join('');
 }
 
-// Average per paper, so a cycle with more shifts does not look more important.
+// Average per paper, so the year with more papers does not look more important.
 function cycles(list) {
-  const rows = [...groupBy(bank.papers, p => p.cycle)].map(([cycle, papers]) => {
+  const rows = [...groupBy(bank.papers, p => p.year)].map(([year, papers]) => {
     const ids = new Set(papers.map(p => p.id));
-    return { cycle, average: sum(list, q => q.papers.filter(id => ids.has(id)).length) / papers.length };
+    return { year, average: sum(list, q => q.papers.filter(id => ids.has(id)).length) / papers.length };
   });
   const max = Math.max(...rows.map(r => r.average)) || 1;
   return `<h2>${L('Average questions per paper', 'हर पेपर में औसत प्रश्न')}</h2><div class="card">${rows.map(r =>
-    `<div class="row"><span>${esc(r.cycle)}</span><b>${r.average.toFixed(1)}</b></div>${bar(r.average / max)}`).join('')}</div>`;
+    `<div class="row"><span>${examName(r.year)}</span><b>${r.average.toFixed(1)}</b></div>${bar(r.average / max)}`).join('')}</div>`;
 }
 
 function list(...path) {
   return `${crumbs(path.slice(0, 3))}<h1>${path.length ? title(path.at(-1)) : L('All questions', 'सभी प्रश्न')}</h1>
     <div class="actions">${button(url('quiz', ['topics', ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(inTopic(path), 'type')}`;
 }
+
+const examName = year => L(`Group D ${year}`, `ग्रुप D ${year}`);
 
 // ---------- search: topics and questions from the whole app ----------
 // Makes different spellings of a word equal: small letters, no nukta, सम्बन्ध = संबंध, ² = 2, 1,200 = 1200.
@@ -305,15 +310,16 @@ function paperDetails(id) {
   const count = list => sum(list, q => q.papers.filter(p => p === id).length); // two papers ask one question twice
   const row = (name, value) => `<div><dt>${name}</dt><dd>${value}</dd></div>`;
   return `<div class="row"><h2 id="paper-title">${esc(paperName(id))}</h2><button type="button" class="close" data-close aria-label="${L('Close', 'बंद करें')}">✕</button></div>
-    <dl>${row(L('Exam', 'परीक्षा'), english(`RRB ${paper.cycle}`))}
+    <dl>${row(L('Exam', 'परीक्षा'), `RRB ${examName(paper.year)}`)}
       ${row(L('Exam date', 'परीक्षा की तारीख'), paperDate(id, true))}
-      ${row(L('Shift', 'शिफ्ट'), id.split('-s')[1])}
+      ${row(L('Shift', 'शिफ्ट'), id.split('-s')[1] + (paper.time ? ` <span lang="en">(${esc(paper.time)})</span>` : ''))}
       ${row(L('Questions', 'प्रश्न'), count(questions))}
       ${[...groupBy(questions, LEVELS[0])].map(([name, list]) => row(`<span class="inner">${title(name)}</span>`, count(list))).join('')}
       ${row(L('Difficulty', 'कठिनाई'), EASE_ORDER.map(d => `${levelOf(d)} ${count(questions.filter(q => q.difficulty === d))}`).join(' · '))}
       ${row(L('Also asked in another paper', 'दूसरे पेपर में भी आए'), count(questions.filter(q => new Set(q.papers).size > 1)))}
       ${row(L('Your progress', 'आपकी प्रगति'), doneOf(questions.filter(STATUSES.done).length, questions.length))}
       ${row(L('PDF file', 'PDF फ़ाइल'), `<span class="file" lang="en">${esc(paper.file)}</span>`)}</dl>
+    ${paper.year === '2025' ? `<p class="muted">${L('Current affairs questions of the 2025 papers are not in the app.', '2025 के पेपरों के समसामयिकी (करंट अफेयर्स) वाले प्रश्न ऐप में नहीं हैं।')}</p>` : ''}
     ${button(url('paper', [id]), L('See its questions', 'इसके प्रश्न देखें'))}`;
 }
 
@@ -375,13 +381,14 @@ function learn(chapter) {
     <div class="card lines">${memoryList.map(([en, hi, at]) => `<a class="leaf" href="${esc(url('learn', [at]))}"><span class="row"><span>${say([en, hi])}</span><span class="muted">›</span></span></a>`).join('')}</div>
     <h2>${L('Lessons, in the order to learn them', 'पाठ, सीखने के क्रम में')}</h2>
     <p class="muted">${L('The first four use the same alphabet skill, so learn them together.', 'पहले चार में वर्णमाला की वही समझ लगती है, इसलिए उन्हें साथ में सीखें।')}</p>
-    ${lessons.map((l, i) => `<a class="card" href="${esc(url('learn', [l.chapter]))}"><span class="row"><b>${i + 1}. ${title(l.chapter)}</b>${badge(priority.get(l.chapter))}</span>
+    ${lessons.map((l, i) => `<a class="card" href="${esc(url('learn', [l.chapter]))}"><span class="row"><b>${i + 1}. ${title(l.chapter)}</b>${priority.has(l.chapter) ? badge(priority.get(l.chapter)) : ''}</span>
       <span class="muted">${plural(Object.keys(l.types).length, 'type')} · ${perPaper(inChapter(l.chapter))}</span></a>`).join('')}`;
 }
 
 function lessonScreen(l) {
   const list = inChapter(l.chapter), at = lessons.indexOf(l), next = lessons[at + 1];
-  const byType = mostAskedGroups(list, LEVELS[2]);
+  // A chapter that did not come in the chosen year still shows its steps.
+  const byType = list.length ? mostAskedGroups(list, LEVELS[2]) : Object.keys(l.types).map(type => [type, []]);
   return `<p class="crumbs"><a href="#learn">${L('All lessons', 'सभी पाठ')}</a></p><h1>${at + 1}. ${title(l.chapter)}</h1>
     <p class="muted">${plural(byType.length, 'type')} · ${perPaper(list)}</p>
     <div class="card think"><b>💭 ${L('Think first', 'पहले यह सोचें')}</b><p>${say(l.mind)}</p></div>
@@ -390,7 +397,7 @@ function lessonScreen(l) {
     ${byType.map(([type, items]) => `<div class="card"><p class="row"><b>${title(type)}</b><span class="muted count">${plural(timesAsked(items), 'question')}</span></p>
       ${numbered(l.types[type].steps)}
       <details data-example="${esc(l.types[type].example)}"><summary>${L('See a solved example', 'हल किया हुआ उदाहरण देखें')}</summary></details>
-      <p><a class="part" href="${esc(url('list', ['Reasoning', l.chapter, type]))}">${L('Questions of this type', 'इस प्रकार के प्रश्न')} ›</a></p></div>`).join('')}
+      ${items.length ? `<p><a class="part" href="${esc(url('list', ['Reasoning', l.chapter, type]))}">${L('Questions of this type', 'इस प्रकार के प्रश्न')} ›</a></p>` : ''}</div>`).join('')}
     <h2>${L('Common mistakes', 'आम गलतियाँ')}</h2><div class="card remember">${l.mistakes.map(m => `<p>✗ ${say(m)}</p>`).join('')}</div>
     <div class="card think"><b>✓ ${L('You have learnt it when', 'आपने इसे सीख लिया, जब')}</b><p>${say(l.ready)}</p></div>
     <div class="actions">${button(url('quiz', ['topics', 'Reasoning', l.chapter]), L('Practise this chapter', 'इस अध्याय का अभ्यास करें'))}${next ? button(url('learn', [next.chapter]), `${L('Next lesson', 'अगला पाठ')}: ${title(next.chapter)}`, 'plain') : ''}</div>`;
@@ -481,7 +488,7 @@ function statusLinks(path, list) {
 function report(...path) {
   path = path.slice(0, 2);
   const list = inTopic(path);
-  if (!list.length) return `<h1>${L('Topic not found', 'विषय नहीं मिला')}</h1>${button(url('report'), L('Report', 'रिपोर्ट'))}`;
+  if (!list.length) return `<h1>${L('Nothing here for the chosen year', 'चुने हुए वर्ष में यहाँ कुछ नहीं है')}</h1>${button(url('report'), L('Report', 'रिपोर्ट'))}`;
   const right = sum(list, q => progress[q.id]?.right ?? 0), tries = right + sum(list, q => progress[q.id]?.wrong ?? 0);
   // Subjects keep their usual order; chapters and types come in order of priority.
   const parts = path.length ? rankTopics(path, list) : mostAskedGroups(list, LEVELS[0]).map(([name, items]) => ({ name, list: items }));
@@ -672,6 +679,9 @@ function showLanguage() {
   langButton.textContent = L('हिंदी', 'English');
   langButton.lang = L('hi', 'en');
   document.getElementById('find').ariaLabel = L('Search', 'खोजें');
+  const picker = document.getElementById('years');
+  picker.ariaLabel = L('Papers of which year', 'किस वर्ष के पेपर');
+  picker.options[2].text = L('Both', 'दोनों');
   const tabs = [L('Home', 'होम'), L('Subjects', 'विषय'), L('Repeated', 'दोहराए गए'), L('Report', 'रिपोर्ट')];
   document.querySelectorAll('nav a').forEach((a, i) => { a.textContent = tabs[i]; });
 }
@@ -708,7 +718,7 @@ app.addEventListener('toggle', e => {
   const { group, similar, branch: key } = e.target.dataset;
   if (key) return e.target.open ? openBranches.add(key) : openBranches.delete(key);
   if (e.target.dataset.example && e.target.open && !e.target.querySelector('.example')) {
-    const q = bank.questions.find(x => x.id === e.target.dataset.example);
+    const q = [banks[2026], banks[2025]].map(b => b?.questions.find(x => x.id === e.target.dataset.example)).find(Boolean);
     e.target.insertAdjacentHTML('beforeend', `<div class="example"><div class="question"><b>${body(q)}</b></div>${optionList(q)}${answerBox(q)}</div>`);
     e.target.querySelector('.trick').open = true;
     return;
@@ -752,27 +762,71 @@ app.addEventListener('click', e => {
   }
 });
 
-try {
-  const res = await fetch('data/questions.json');
+// ---------- years: every screen uses only the questions of the chosen years ----------
+const banks = {}; // the files loaded so far. 2026 is always loaded, because the solved examples come from it
+const FILES = { 2026: 'data/questions.json', 2025: 'data/questions-2025.json' };
+async function loadBank(year) {
+  if (banks[year]) return;
+  const res = await fetch(FILES[year]);
   if (!res.ok) throw new Error(res.status);
-  bank = await res.json();
+  banks[year] = await res.json();
+  saveImages(banks[year]).catch(console.error);
+}
+
+// A question asked in both years becomes one question with the papers of both.
+function joinBanks(a, b) {
+  const byId = new Map(a.questions.map(q => [q.id, q]));
+  for (const q of b.questions) {
+    const same = byId.get(q.id);
+    byId.set(q.id, same ? { ...same, papers: [...same.papers, ...q.papers], numbers: [...same.numbers, ...q.numbers] } : q);
+  }
+  return { names: { ...a.names, ...b.names }, papers: [...b.papers, ...a.papers], questions: [...byId.values()] };
+}
+
+async function useYears(chosen) {
+  await Promise.all([loadBank(2026), chosen !== '2026' && loadBank(2025)]);
+  bank = chosen === 'both' ? banks.both ??= joinBanks(banks[2026], banks[2025]) : banks[chosen];
+  years = chosen;
   paperById = new Map(bank.papers.map(p => [p.id, p]));
+  searchIndex = null;
+}
+
+const yearSelect = document.getElementById('years');
+yearSelect.addEventListener('change', async () => {
+  const chosen = yearSelect.value;
+  yearSelect.disabled = true;
+  app.ariaBusy = 'true';
+  try {
+    await useYears(chosen);
+    try { localStorage.setItem('groupd-years', years); } catch { /* storage blocked: resets when the app closes */ }
+    route();
+  } catch (err) {
+    console.error(err);
+    yearSelect.value = years; // the old questions stay on the screen
+    alert(L('Could not load these papers. Check your connection and try again.', 'ये पेपर नहीं खुले। इंटरनेट जाँचें और दोबारा कोशिश करें।'));
+  }
+  app.ariaBusy = 'false';
+  yearSelect.disabled = false;
+  yearSelect.focus({ preventScroll: true });
+});
+
+// Fetch pictures not saved yet, so every question also works offline.
+async function saveImages({ questions }) {
+  if (!('serviceWorker' in navigator)) return;
+  await navigator.serviceWorker.ready;
+  const cache = await caches.open('groupd-images');
+  for (const { image } of questions) if (image && !(await cache.match(image))) await cache.add(image);
+}
+
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(console.error);
+
+try {
+  // If the 2025 papers cannot be loaded, the app still opens with 2026.
+  await useYears(years).catch(err => { if (years === '2026') throw err; console.error(err); return useYears('2026'); });
+  yearSelect.value = years;
   addEventListener('hashchange', route);
   route();
 } catch (err) {
   console.error(err);
   app.innerHTML = `<h1>${L('Could not load the questions', 'प्रश्न नहीं खुले')}</h1><p>${L('Check your connection and reopen the app.', 'इंटरनेट जाँचें और ऐप दोबारा खोलें।')}</p>`;
-}
-
-if ('serviceWorker' in navigator) {
-  navigator.serviceWorker.register('sw.js').catch(console.error);
-  navigator.serviceWorker.ready.then(saveImages).catch(console.error);
-}
-
-// Fetch pictures not saved yet, so every question also works offline.
-async function saveImages() {
-  const cache = await caches.open('groupd-images');
-  for (const { image } of bank.questions) {
-    if (image && !(await cache.match(image))) await cache.add(image);
-  }
 }

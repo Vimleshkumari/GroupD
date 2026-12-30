@@ -1,0 +1,81 @@
+1|Control and Coordination|Brain|easy|Forebrain (cerebrum): thinking, learning, senses, feeling of a full stomach
+2|Sound|Uses of ultrasound|easy|Ultrasound in pregnancy checks the growth of the baby
+3|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+4|Force and Motion|Motion graphs|easy|Uniform speed: the distance-time graph is a sloping straight line
+5|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+6|Tissues|Animal tissues|easy|Blood is a connective tissue with plasma as its fluid matrix
+7|Diversity of Living Organisms|Biodiversity|medium|In a stable place variations matter less
+8|Matter and Solutions|Separating mixtures|easy|Filtration separates a suspension
+9|Reproduction|Asexual reproduction|easy|Hydra uses regenerative cells for budding
+10|Food Production|Fish, bees and animals|easy|Culture fishery is fish farming; capture fishing takes fish from natural water
+11|Electricity|Resistance and resistivity|medium|Resistivity ρ = RA/L
+12|Light|Refraction|easy|Spectacle lenses work by refraction
+13|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+14|Tissues|Animal tissues|easy|Muscles move because of contractile proteins
+15|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane; its watery part is the cytosol
+16|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+17|Carbon Compounds|Hydrocarbons|easy|Butane is a straight-chain hydrocarbon
+18|Carbon Compounds|Properties of ethanol|medium|Even a little ethanol causes drunkenness; pure ethanol is not safe to drink
+19|Carbon Compounds|Hydrocarbons|easy|Methane is CH4
+20|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+21|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+22|Chemical Reactions|Oxidation and reduction|easy|Reduction: loss of oxygen, gain of hydrogen or gain of electrons
+23|Work and Energy|Work done|easy|Work is zero when the displacement is zero or perpendicular to the force
+24|Light|Images by lenses and mirrors|easy|A convex lens is converging, a concave lens diverging
+25|Matter and Solutions|States of matter|easy|Solids have a fixed shape and volume because particles are held in fixed places
+26|L2|easy
+27|N3|easy
+28|PL1|easy
+29|A6|medium
+30|P2|easy
+31|A5|easy
+32|RP4|easy
+33|I3|medium
+34|S5|easy
+35|S5|easy
+36|PL2|medium
+37|SP2|easy
+38|P4|easy
+39|G6|medium
+40|PL3|easy
+41|W2|easy
+42|P5|medium
+43|AG|medium
+44|W4|easy
+45|W2|easy
+46|T3|easy
+47|ME5|medium
+48|A3|easy
+49|SP2|easy
+50|ME9|medium
+51|CS|easy
+52|LA|medium
+53|LX|medium
+54|BC|medium
+55|RW|medium
+56|NS|medium
+57|LA|medium
+58|LA|medium
+59|RK|easy
+60|LX|medium
+61|DS|easy
+62|OD|medium
+63|CL|easy
+64|SY|easy
+65|CS|easy
+66|DS|easy
+67|MO|easy
+68|RK|easy
+69|SY|easy
+70|CT|medium
+71|CS|easy
+72|DN|easy
+73|TN|easy
+74|NS|medium
+75|NS|medium
+76|RW|medium
+77|CL|easy
+78|OD|medium
+79|NP|easy
+80|MS|easy
+99|Static GK|Constitution|hard|Article 223: acting Chief Justice of a High Court

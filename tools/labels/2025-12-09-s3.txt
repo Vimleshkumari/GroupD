@@ -1,0 +1,80 @@
+1|Metals and Non-metals|Extraction of metals|easy|Concentration of an ore removes the unwanted gangue
+2|Force and Motion|Gravitation and weight|easy|A falling body accelerates because of the Earth's gravity
+3|Tissues|Plant tissues|easy|Sclerenchyma gives strength, as in the husk of a coconut
+4|The Cell|Cell structure|easy|The plasma membrane is made of lipids and proteins
+5|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections and pregnancy
+6|Light|Lens calculations|easy|Lens formula: 1/f = 1/v − 1/u
+7|Matter and Solutions|States of matter|easy|Dissolving sugar: its particles go into the spaces between water particles
+8|Our Environment|Waste|easy|Biodegradable substances are broken down by organisms into simple ones
+9|Electricity|Ohm's law and charge|medium|Ohm's law holds for metal conductors at a constant temperature
+10|Matter and Solutions|States of matter|easy|Solids: fixed shape and volume; liquids: fixed volume only; gases: neither
+11|Acids, Bases and Salts|Common salts|medium|Slaked lime + CO2 in air gives a shiny layer of calcium carbonate (whitewash)
+12|Force and Motion|Newton's laws|medium|Not third law examples: people falling forward in a bus, a falling stone, pushing a car
+13|Reproduction|Fruits and seeds|easy|Seed dispersal carries seeds to new places and avoids crowding
+14|Electricity|Ohm's law and charge|easy|Electric current is the rate of flow of charge, Q = I × t
+15|Light|Refractive index|easy|Absolute refractive index = speed of light in vacuum ÷ speed in the medium
+16|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+17|Food Production|Crops, manure and irrigation|easy|Insect pests cut roots and leaves, suck sap and bore into stem and fruit
+18|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms long chains because of tetravalency and catenation
+19|Chemical Reactions|Balancing equations|easy|Balanced equation: equal atoms of each element on both sides
+20|Force and Motion|Newton's laws|easy|Third law examples: rocket and gases, bird's wings and air, chair and person, wall pushes back
+21|Control and Coordination|Neuron structure|easy|The neuron is the longest cell of the body
+22|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+23|Acids, Bases and Salts|Acids and bases in water|easy|Add acid to water slowly, never water to acid
+24|Atoms and Molecules|Atomic mass|medium|Atomic size is in nanometres; hydrogen radius is about 10⁻¹⁰ m
+25|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+26|ME10|easy
+27|P9|medium
+28|G1|easy
+29|SP3|easy
+30|RP7|easy
+31|RP4|easy
+32|W3|easy
+33|I2|easy
+34|N2|easy
+35|N4|easy
+36|AG|medium
+37|RP4|easy
+38|N3|easy
+39|PL3|easy
+40|PL4|easy
+41|SP3|easy
+42|S5|easy
+43|PL4|easy
+44|ME6|medium
+45|A6|medium
+46|T2|medium
+47|P1|easy
+48|A5|easy
+49|W4|easy
+50|S1|easy
+51|NS|medium
+52|LA|medium
+53|LX|medium
+54|NS|medium
+55|SY|easy
+56|TN|easy
+57|RW|medium
+58|LA|medium
+59|VC|easy
+60|DS|easy
+61|NS|medium
+62|BX|medium
+63|RK|easy
+64|SY|easy
+65|CT|medium
+66|BC|medium
+67|CW|easy
+68|CS|easy
+69|MO|easy
+70|MS|easy
+71|OD|medium
+72|NP|easy
+73|DS|easy
+74|LS|easy
+75|CW|easy
+76|CS|easy
+77|LB|easy
+78|OD|medium
+79|MS|easy
+80|RW|medium

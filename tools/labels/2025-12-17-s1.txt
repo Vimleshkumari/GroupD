@@ -1,0 +1,80 @@
+1|Reproduction|Heredity|easy|Tall plant and round seed are dominant traits
+2|Sound|Echo and reverberation|easy|A clear echo needs a gap of at least 0.1 s
+3|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+4|Light|Dispersion|medium|Newton explained the spectrum; a second upside-down prism gives white light again
+5|Reproduction|Birth control|easy|Oral pills change hormones, stop egg release and may have side effects; no protection from STDs
+6|Reproduction|Sexually transmitted diseases|easy|HIV does not spread by hugging; safe behaviour protects the partner
+7|Tissues|Animal tissues|easy|Epithelial tissue covers and protects the body, with tightly packed cells
+8|Atoms and Molecules|Isotopes|medium|Protium has mass number 1, deuterium 2
+9|Acids, Bases and Salts|Indicators|easy|Olfactory indicators change smell in acid or base: onion, clove oil, vanilla
+10|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+11|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+12|Electricity|Electric power|easy|1 kWh = 3.6 × 10⁶ J, the commercial unit of energy
+13|Light|Structure of the eye|easy|Ciliary muscles change the shape and focal length of the eye lens
+14|Work and Energy|Power|easy|Power = work ÷ time
+15|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+16|Natural Resources|Fossil fuels|easy|Petroleum is non-renewable, so it must be saved
+17|Acids, Bases and Salts|Indicators|easy|Phenolphthalein: colourless in acid, pink in base
+18|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+19|Atoms and Molecules|Models of the atom|medium|Alpha particles are doubly charged helium ions
+20|Control and Coordination|Nervous system|easy|Reflex arcs are formed in the spinal cord
+21|The Cell|Cell structure|medium|The nucleolus makes ribosomes
+22|Force and Motion|Gravitation and weight|easy|Weight changes from place to place, mass does not
+23|Carbon Compounds|Hydrocarbons|easy|Saturated: ethane, propane, butane, cyclohexane
+24|Electricity|Conductors and circuits|easy|Circuit symbols: zigzag line is a resistor, long and short line a cell
+25|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+26|N1|medium
+27|PL4|easy
+28|ME10|easy
+29|A2|easy
+30|SP8|easy
+31|PL3|easy
+32|A6|medium
+33|AG|medium
+34|G6|medium
+35|S5|easy
+36|RP3|easy
+37|W3|easy
+38|W2|easy
+39|S5|easy
+40|L5|easy
+41|P1|easy
+42|PL4|easy
+43|I2|easy
+44|P5|medium
+45|SP1|easy
+46|N5|easy
+47|RP4|easy
+48|G6|medium
+49|T2|medium
+50|P1|easy
+51|LA|medium
+52|CS|easy
+53|SY|easy
+54|MS|easy
+55|NS|medium
+56|BC|medium
+57|CS|easy
+58|RW|medium
+59|LN|easy
+60|NS|medium
+61|SY|easy
+62|CW|easy
+63|MS|easy
+64|CS|easy
+65|LB|easy
+66|OD|medium
+67|NS|medium
+68|LX|medium
+69|BX|medium
+70|DS|easy
+71|CT|medium
+72|DN|easy
+73|CS|easy
+74|DS|easy
+75|CT|medium
+76|NP|easy
+77|CW|easy
+78|OD|medium
+79|RK|easy
+80|LS|easy

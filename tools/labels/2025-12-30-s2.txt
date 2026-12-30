@@ -1,0 +1,80 @@
+1|Food Production|Crops, manure and irrigation|medium|Lack of nutrients weakens plants and lowers resistance to disease
+2|Electricity|Electric power|easy|Power P = VI = I²R = V²/R
+3|Chemical Reactions|Oxidation and reduction|medium|Redox: one substance is oxidised while the other is reduced
+4|Matter and Solutions|States of matter|easy|Diffusion: ink or sugar spreads because particles move and have spaces between them
+5|Atoms and Molecules|Molecules and compounds|easy|Oxygen is an element, H₂O is a molecule of a compound
+6|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal → salt + hydrogen gas
+7|Light|Refractive index|easy|Higher refractive index, slower light
+8|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal → salt + hydrogen gas
+9|Force and Motion|Circular motion|medium|Speed on a circle = 2πr ÷ t
+10|Reproduction|Heredity|easy|Gregor Mendel gave the laws of inheritance, using science and maths
+11|Control and Coordination|Nervous system|easy|Reflex action: the hand pulls back before the pain is felt
+12|Carbon Compounds|Allotropes of carbon|easy|Fullerene C60 is cage-shaped
+13|The Cell|Cell structure|easy|Lysosomes digest harmful bacteria and waste; if they burst, the cell digests itself
+14|The Cell|Cell structure|easy|Nucleus controls the cell and its reproduction; its membrane has pores
+15|Electricity|Ohm's law and charge|easy|Ohm's law graph (V against I) is a straight line through the origin
+16|Force and Motion|Pressure and buoyancy|easy|Buoyant force depends on the density of the liquid and the volume displaced
+17|Sound|Nature of sound|easy|Sound is made by vibrating bodies
+18|Atoms and Molecules|Atomic number and electrons|easy|Maximum electrons in a shell = 2n² (M shell 18), outermost shell 8
+19|Work and Energy|Work done|easy|Work is positive when force and displacement have the same direction
+20|Matter and Solutions|Mixtures|easy|Heterogeneous mixtures: soil, sand and water
+21|Force and Motion|Motion graphs|easy|A curved distance-time graph means non-uniform speed
+22|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+23|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells
+24|The Cell|Cell structure|medium|Membrane-bound organelles are absent in prokaryotic cells
+25|Matter and Solutions|Colloids and suspensions|easy|Tyndall effect: colloids scatter light, true solutions do not
+26|A6|medium
+27|RP3|easy
+28|P10|easy
+29|PL2|medium
+30|W2|easy
+31|I3|medium
+32|P10|easy
+33|S5|easy
+34|T2|medium
+35|SP3|easy
+36|P6|medium
+37|PL8|medium
+38|L4|medium
+39|PL4|easy
+40|ME7|easy
+41|RP6|easy
+42|AG|medium
+43|N4|easy
+44|S5|easy
+45|W2|easy
+46|SP1|easy
+47|A1|easy
+48|ME5|medium
+49|N1|medium
+50|G3|medium
+51|DM|medium
+52|SY|easy
+53|LS|easy
+54|TN|easy
+55|SY|easy
+56|RW|medium
+57|DN|easy
+58|LA|medium
+59|TN|easy
+60|NP|easy
+61|OD|medium
+62|NS|medium
+63|LX|medium
+64|MO|easy
+65|NS|medium
+66|DS|easy
+67|MS|easy
+68|NS|medium
+69|BX|medium
+70|CW|easy
+71|BC|medium
+72|OD|medium
+73|RW|medium
+74|CL|easy
+75|CT|medium
+76|CS|easy
+77|TN|easy
+78|LA|medium
+79|RK|easy
+80|LA|medium

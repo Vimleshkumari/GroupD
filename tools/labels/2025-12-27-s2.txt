@@ -1,0 +1,81 @@
+1|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal → salt + hydrogen gas
+2|Matter and Solutions|Colloids and suspensions|easy|Tyndall effect: colloids scatter light, true solutions do not
+3|Our Environment|Ozone layer|easy|CFCs damage the ozone layer
+4|Our Environment|Waste|easy|Biodegradable substances are broken down by organisms into simple ones
+5|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+6|Force and Motion|Newton's laws|easy|Inertia: a body keeps its state of rest or motion when a bus stops or a card is flicked
+7|Magnetism|Force on a conductor|medium|Force is greatest when the wire is at 90° to the field, zero when parallel
+8|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+9|Tissues|Animal tissues|medium|Squamous epithelium is thin and flat, lines the lungs and allows diffusion; skin has it in layers
+10|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+11|Force and Motion|Pressure and buoyancy|easy|Lactometer and hydrometer use Archimedes' principle
+12|Acids, Bases and Salts|Indicators|easy|Olfactory indicators change smell in acid or base: onion, clove oil, vanilla
+13|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+14|Light|Images by lenses and mirrors|easy|Concave mirror, object between pole and focus: virtual, erect, enlarged
+15|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+16|Sound|Echo and reverberation|easy|A clear echo needs a gap of at least 0.1 s
+17|The Cell|Cell structure|easy|Rough ER has ribosomes, smooth ER does not
+18|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+19|Metals and Non-metals|Extraction of metals|easy|Enrichment removes gangue from the ore, using the difference in properties
+20|Force and Motion|Newton's laws|easy|1 newton gives 1 kg an acceleration of 1 m/s²
+21|Light|Lens calculations|easy|Lens formula: 1/f = 1/v − 1/u
+22|Reproduction|Reproductive organs|easy|Flower: stamen makes pollen; carpel = stigma, style, ovary
+23|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+24|Acids, Bases and Salts|Indicators|easy|Turmeric and red cabbage are natural indicators
+25|Reproduction|Fruits and seeds|easy|Seed dispersal carries seeds to new places and avoids crowding
+26|PL4|easy
+27|I2|easy
+28|ME7|easy
+29|S5|easy
+30|AG|medium
+31|S1|easy
+32|W3|easy
+33|P1|easy
+34|PL3|easy
+35|N1|medium
+36|W4|easy
+37|L4|medium
+38|N4|easy
+39|RP4|easy
+40|SP1|easy
+41|G1|easy
+42|RP1|easy
+43|P1|easy
+44|PL4|easy
+45|ME15|easy
+46|A1|easy
+47|T1|medium
+48|SP6|medium
+49|P10|easy
+50|P1|easy
+51|MO|easy
+52|SY|easy
+53|CS|easy
+54|MS|easy
+55|LS|easy
+56|CW|easy
+57|RK|easy
+58|RW|medium
+59|LA|medium
+60|OD|medium
+61|NS|medium
+62|OD|medium
+63|LA|medium
+64|DS|easy
+65|BC|medium
+66|CS|easy
+67|CL|easy
+68|CS|easy
+69|SY|easy
+70|DS|easy
+71|RS|easy
+72|NS|medium
+73|NS|medium
+74|LA|medium
+75|RK|easy
+76|MO|easy
+77|LX|medium
+78|NP|easy
+79|LB|easy
+80|CT|medium
+88|Static GK|People, books and art|medium|Thiyam Suryamukhi Devi is known for Manipuri dance

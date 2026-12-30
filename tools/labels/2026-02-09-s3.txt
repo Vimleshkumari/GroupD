@@ -1,0 +1,80 @@
+1|Reproduction|Asexual reproduction|easy|Rhizopus makes spores in a sporangium
+2|Matter and Solutions|States of matter|easy|Pressure on a gas brings its particles closer
+3|Reproduction|Asexual reproduction|medium|A multicellular plant does not reproduce by binary fission
+4|Carbon Compounds|Bonds in carbon compounds|easy|Catenation: carbon atoms bond with each other in long chains
+5|Atoms and Molecules|Chemical formulas|easy|Each element has its own symbol: Na sodium, Pb lead, P phosphorus
+6|Tissues|Plant tissues|easy|Xylem carries water and minerals, phloem carries food
+7|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+8|Acids, Bases and Salts|Indicators|medium|Olfactory indicators change smell; turmeric and litmus change colour
+9|Tissues|Plant tissues|easy|Phloem = sieve tubes + companion cells + phloem fibres + phloem parenchyma
+10|Force and Motion|Gravitation and weight|easy|Weight changes from place to place, mass does not
+11|Force and Motion|Speed and acceleration|easy|Average speed is a scalar, in m/s
+12|Control and Coordination|Neuron structure|easy|Synapse: the gap between two neurons, crossed by neurotransmitters
+13|Light|Mirror calculations|medium|Magnification of a mirror m = −v/u
+14|Chemical Reactions|Rancidity|easy|Airtight packing slows the oxidation of oily food (rancidity)
+15|Tissues|Animal tissues|medium|Areolar tissue fills space inside organs and supports them; adipose tissue stores fat
+16|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+17|Matter and Solutions|States of matter|easy|Space between particles increases from solid to gas
+18|Force and Motion|Speed and acceleration|medium|Same force for double the time gives double the change in velocity
+19|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+20|Food Production|Crops, manure and irrigation|medium|Plant diseases spread through soil, water and air
+21|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+22|Electricity|Heating effect of current|easy|Tungsten filament: high resistance and high melting point
+23|Electricity|Heating effect of current|easy|Heater, iron, toaster and fuse use the heating effect; a mixer does not
+24|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+25|Reproduction|Reproductive organs|medium|At birth a girl's ovaries have thousands of immature eggs
+26|SP3|easy
+27|ME10|easy
+28|PL3|easy
+29|L4|medium
+30|PL1|easy
+31|P5|medium
+32|RP3|easy
+33|P5|medium
+34|SP5|medium
+35|AG|medium
+36|ME10|easy
+37|I3|medium
+38|A6|medium
+39|P10|easy
+40|PL1|easy
+41|S1|easy
+42|RP4|easy
+43|S1|easy
+44|W3|easy
+45|W2|easy
+46|N5|easy
+47|T1|medium
+48|T1|medium
+49|A5|easy
+50|A6|medium
+51|NP|easy
+52|LA|medium
+53|CT|medium
+54|CS|easy
+55|CT|medium
+56|SY|easy
+57|CS|easy
+58|SY|easy
+59|NS|medium
+60|RK|easy
+61|OD|medium
+62|CS|easy
+63|LA|medium
+64|DO|easy
+65|TN|easy
+66|BC|medium
+67|LX|medium
+68|MO|easy
+69|RW|medium
+70|DS|easy
+71|DM|medium
+72|NS|medium
+73|LX|medium
+74|LA|medium
+75|CW|easy
+76|CL|easy
+77|MO|easy
+78|RK|easy
+79|NS|medium
+80|OD|medium

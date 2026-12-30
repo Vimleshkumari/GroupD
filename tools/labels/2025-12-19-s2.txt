@@ -1,0 +1,80 @@
+1|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+2|Force and Motion|Motion graphs|easy|A curved velocity-time graph means non-uniform acceleration
+3|Carbon Compounds|Homologous series|easy|Neighbours in a homologous series differ by 14 u
+4|Work and Energy|Power|easy|Power tells how fast work is done
+5|Control and Coordination|Neuron structure|easy|The axon is the longest part and carries the impulse away from the cell body
+6|Control and Coordination|Neuron structure|easy|Dendrites receive the message; without them a neuron gets no signal
+7|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+8|Light|Lens calculations|easy|Power of a lens P = 1/f (in metres)
+9|Sound|Echo and reverberation|easy|Megaphone, horn and stethoscope use multiple reflections of sound
+10|Metals and Non-metals|Extraction of metals|easy|Metallurgy: getting metals from their ores in pure form
+11|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+12|Force and Motion|Gravitation and weight|easy|Gravitational force: F = Gm₁m₂/r²; less distance or more mass, more force
+13|Acids, Bases and Salts|Acids and bases in water|easy|Acids give H⁺ ions in water
+14|Electricity|Series and parallel|easy|Parallel: 1/R = 1/R₁ + 1/R₂; the result is less than the smallest
+15|Tissues|Animal tissues|easy|Muscles move because of contractile proteins
+16|Light|Mirror calculations|medium|Magnification of a mirror m = −v/u
+17|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and is fast; the young are alike
+18|Reproduction|Pregnancy|easy|Uterus lining thickens each month to feed an embryo
+19|Reproduction|Asexual reproduction|easy|Spores: moss and fungi reproduce by spores
+20|Electricity|Resistance and resistivity|easy|Conductors, resistors and insulators differ in resistance
+21|Carbon Compounds|Addition and substitution reactions|easy|Substitution: chlorine replaces hydrogen of an alkane in sunlight
+22|Acids, Bases and Salts|Reactions of acids|easy|Acid + metal → salt + hydrogen gas
+23|Force and Motion|Circular motion|easy|Speed on a circle = 2πr ÷ t
+24|Life Processes|Photosynthesis|easy|Photosynthesis needs sunlight, chlorophyll, CO2 and water
+25|Food Production|Crops, manure and irrigation|medium|Intercropping: two or more crops grown in rows in the same field
+26|L3|easy
+27|P10|easy
+28|G6|medium
+29|SP1|easy
+30|A6|medium
+31|W3|easy
+32|S5|easy
+33|I2|easy
+34|G6|medium
+35|RP5|easy
+36|PL1|easy
+37|RP3|easy
+38|PL4|easy
+39|N3|easy
+40|SP1|easy
+41|AG|medium
+42|G3|medium
+43|W2|easy
+44|S1|easy
+45|G1|easy
+46|A5|easy
+47|P1|easy
+48|P10|easy
+49|N5|easy
+50|PL3|easy
+51|MO|easy
+52|CT|medium
+53|MS|easy
+54|CS|easy
+55|LB|easy
+56|CW|easy
+57|OD|medium
+58|DM|medium
+59|CW|easy
+60|MS|easy
+61|RW|medium
+62|NS|medium
+63|OD|medium
+64|BC|medium
+65|RW|medium
+66|SY|easy
+67|LX|medium
+68|LB|easy
+69|DS|easy
+70|BX|medium
+71|NS|medium
+72|NP|easy
+73|LX|medium
+74|RK|easy
+75|TN|easy
+76|LB|easy
+77|CS|easy
+78|SY|easy
+79|CS|easy
+80|NS|medium

@@ -1,0 +1,81 @@
+1|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+2|Force and Motion|Gravitation and weight|easy|G is a universal constant, the same everywhere
+3|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+4|Carbon Compounds|Bonds in carbon compounds|easy|Carbon compounds have covalent bonds
+5|Reproduction|Asexual reproduction|easy|Yeast reproduces by budding
+6|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+7|Tissues|Plant tissues|easy|Meristem cells: divide actively, thin walls, dense cytoplasm, no vacuoles
+8|Acids, Bases and Salts|Common salts|easy|Washing soda removes the hardness of water
+9|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+10|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+11|Light|Images by lenses and mirrors|easy|Concave mirror, object beyond C: real, inverted, smaller
+12|Force and Motion|Newton's laws|easy|Third law: the bullet goes forward, the gun recoils backward with an equal force
+13|Tissues|Animal tissues|easy|Connective tissue: cells loosely spaced in a matrix; epithelial and muscle tissues are not connective
+14|Chemical Reactions|Types of reactions|easy|Precipitation reaction: an insoluble solid forms, such as AgCl
+15|Food Production|Fish, bees and animals|easy|Bee keeping (apiary) gives honey
+16|Force and Motion|Newton's laws|easy|Third law examples: rocket and gases, bird's wings and air, chair and person, wall pushes back
+17|Work and Energy|Work done|easy|Work needs a force and a displacement
+18|Electricity|Series and parallel|easy|Parallel: 1/R = 1/R₁ + 1/R₂; the result is less than the smallest
+19|Reproduction|Pollination|easy|Pollination agents: wind, water, insects and animals, not light
+20|Light|Refraction|easy|A ray through the optical centre of a lens goes straight
+21|Our Environment|Waste|easy|Biodegradable waste goes in a separate bin; banana-leaf plates cut waste
+22|Matter and Solutions|States of matter|easy|Particles of matter are always moving, so smells and ink spread
+23|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+24|Atoms and Molecules|Valency|easy|Valency 2: beryllium, oxygen, sulphate, sulphite
+25|Acids, Bases and Salts|Common salts|easy|Plaster of Paris is CaSO₄·½H₂O, made by heating gypsum
+26|W3|easy
+27|G6|medium
+28|PL3|easy
+29|SP3|easy
+30|S6|easy
+31|PL1|easy
+32|PL4|easy
+33|RP8|easy
+34|AG|medium
+35|ME5|medium
+36|RP6|easy
+37|RP4|easy
+38|P5|medium
+39|S5|easy
+40|I2|easy
+41|ME10|easy
+42|P1|easy
+43|SP6|medium
+44|N5|easy
+45|P1|easy
+46|A6|medium
+47|W2|easy
+49|T2|medium
+50|A5|easy
+51|LN|easy
+52|LN|easy
+53|DS|easy
+54|OD|medium
+55|CW|easy
+56|DN|easy
+57|SY|easy
+58|CT|medium
+59|CT|medium
+60|LX|medium
+61|MO|easy
+62|RW|medium
+63|RK|easy
+64|NS|medium
+65|CW|easy
+66|NS|medium
+67|NS|medium
+68|CS|easy
+69|CS|easy
+70|CS|easy
+71|CS|easy
+72|BX|medium
+73|MS|easy
+74|BC|medium
+75|LN|easy
+76|SY|easy
+77|NP|easy
+78|DS|easy
+79|LS|easy
+80|OD|medium
+92|Static GK|Parks, lakes and wildlife|medium|Menar, a Ramsar wetland, is in Rajasthan
+94|Static GK|Important days|medium|World Bicycle Day is 3 June

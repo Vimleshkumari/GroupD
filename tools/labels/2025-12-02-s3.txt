@@ -1,0 +1,79 @@
+1|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+2|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+3|Light|Structure of the eye|easy|Ciliary muscles change the shape and focal length of the eye lens
+4|Force and Motion|Circular motion|easy|Uniform circular motion: the speed stays the same, the direction changes
+5|Force and Motion|Newton's laws|easy|A heavier vehicle needs more force to stop
+6|Force and Motion|Gravitation and weight|easy|F = G m₁m₂ ÷ d², so force ∝ mass
+7|Reproduction|Sexually transmitted diseases|easy|Many unprotected partners raise the risk of HIV
+8|Life Processes|Signs of life|easy|Life needs molecular movement, in plants too; visible movement is not a must
+9|Control and Coordination|Hormones|medium|Too much growth hormone in adults causes acromegaly
+10|Chemical Reactions|Physical and chemical changes|medium|Burning in air is a chemical property
+11|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+12|Our Environment|Food chain|easy|Each step of a food chain is a trophic level; autotrophs are the first
+13|Work and Energy|Kinetic and potential energy|easy|Kinetic energy ∝ v²
+14|Tissues|Plant tissues|easy|Parenchyma is the most common simple permanent tissue
+15|Food Production|Fish, bees and animals|easy|Bee keeping (apiary) gives honey
+16|Carbon Compounds|Properties of ethanol|easy|Ethanol burns with a clean blue flame, without smoke
+17|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+18|Matter and Solutions|Colloids and suspensions|easy|Tyndall effect: colloids scatter light, true solutions do not
+19|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+20|Metals and Non-metals|Extraction of metals|easy|Roasting changes sulphide ores into oxides
+21|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+22|Carbon Compounds|Bonds in carbon compounds|easy|Covalent carbon compounds have low melting and boiling points
+23|Acids, Bases and Salts|Common salts|easy|Baking soda is NaHCO₃, sodium hydrogencarbonate
+24|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+25|Sound|Echo and reverberation|easy|Stethoscope: sound reaches the ears by multiple reflections
+26|AG|medium
+27|ME11|easy
+28|W3|easy
+29|W2|easy
+30|S5|easy
+31|SP1|easy
+32|PL4|easy
+33|SP3|easy
+34|P4|easy
+35|PL8|medium
+36|W3|easy
+37|I2|easy
+38|PL1|easy
+39|G6|medium
+40|N4|easy
+41|RP6|easy
+42|PL3|easy
+43|S5|easy
+44|N4|easy
+45|RP5|easy
+46|G6|medium
+47|N2|easy
+48|A4|hard
+49|P1|easy
+51|LN|easy
+52|CW|easy
+53|SY|easy
+54|LX|medium
+55|CS|easy
+56|SY|easy
+57|DS|easy
+58|LA|medium
+59|CS|easy
+60|OD|medium
+61|CL|easy
+62|BX|medium
+63|TN|easy
+64|LS|easy
+65|MO|easy
+66|OD|medium
+67|RW|medium
+68|NP|easy
+69|CS|easy
+70|RW|medium
+71|BC|medium
+72|MS|easy
+73|NS|medium
+74|MS|easy
+75|NS|medium
+76|NS|medium
+77|CT|medium
+78|DS|easy
+79|LA|medium
+80|BX|medium

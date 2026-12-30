@@ -1,0 +1,80 @@
+1|Force and Motion|Pressure and buoyancy|medium|Buoyant force depends on the density of the liquid and the volume displaced
+2|Life Processes|Respiration|easy|Air path: nostrils → throat → lungs → alveoli
+3|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+4|Magnetism|Force on a conductor|easy|Fleming's left-hand rule: thumb force, first finger field, middle finger current
+5|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+6|Chemical Reactions|Types of reactions|easy|Double displacement: ions are exchanged
+7|Chemical Reactions|Oxidation and reduction|easy|Copper heated in air forms black copper oxide
+8|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+9|Light|Mirror and lens terms and signs|easy|Focal length: convex lens and convex mirror +, concave lens and concave mirror −
+10|Reproduction|Heredity|easy|Tall plant and round seed are dominant traits
+11|Reproduction|Cell division and genes|easy|Mitosis gives two similar cells with the same chromosome number
+12|Reproduction|Asexual reproduction|medium|Regeneration: cells divide by mitosis and form the lost parts
+13|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+14|Light|Structure of the eye|easy|Accommodation: the eye lens changes its focal length to focus
+15|Food Production|Fish, bees and animals|medium|Apis florea is the little bee
+16|Metals and Non-metals|Properties of metals|medium|Mercury: a metal that is liquid and a poorer conductor
+17|Matter and Solutions|Mixtures|easy|Heterogeneous mixtures: soil, sand and water
+18|The Cell|Cell structure|medium|Golgi apparatus makes complex sugars from simple sugars
+19|Force and Motion|Motion graphs|easy|A curved distance-time graph means non-uniform speed
+20|Sound|Nature of sound|easy|Pitch depends on the frequency
+21|Metals and Non-metals|Corrosion|easy|Rusting needs both oxygen and water
+22|Force and Motion|Motion graphs|easy|Slope of a distance-time graph = speed
+23|Reproduction|Pregnancy|easy|Good food and care before birth keep the mother healthy
+24|Natural Resources|Dams and forests|easy|Johad is a traditional water harvesting way of Rajasthan
+25|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+26|S5|easy
+27|N3|easy
+28|RP5|easy
+29|S5|easy
+30|P10|easy
+31|A6|medium
+32|RP7|easy
+33|PL4|easy
+34|I3|medium
+35|W2|easy
+36|L1|easy
+37|PL1|easy
+38|P10|easy
+39|PL4|easy
+40|ME8|medium
+41|SP8|easy
+42|ME5|medium
+43|G3|medium
+44|W2|easy
+45|AG|medium
+46|SP1|easy
+47|N1|medium
+48|RP6|easy
+49|N5|easy
+50|T1|medium
+51|LX|medium
+52|NS|medium
+53|LX|medium
+54|LA|medium
+55|RK|easy
+56|NS|medium
+57|SY|easy
+58|DS|easy
+59|SY|easy
+60|BC|medium
+61|RW|medium
+62|CS|easy
+63|MO|easy
+64|CS|easy
+65|NP|easy
+66|RW|medium
+67|RS|easy
+68|DS|easy
+69|OD|medium
+70|LA|medium
+71|OD|medium
+72|NS|medium
+73|RK|easy
+74|RW|medium
+75|LA|medium
+76|CW|easy
+77|MO|easy
+78|MS|easy
+79|CW|easy
+80|TN|easy

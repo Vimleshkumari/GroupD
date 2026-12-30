@@ -1,0 +1,80 @@
+1|Force and Motion|Pressure and buoyancy|easy|Archimedes' principle: upward force = weight of the liquid displaced
+2|Metals and Non-metals|Extraction of metals|easy|Gangue: soil and sand mixed with an ore
+3|Acids, Bases and Salts|Common salts|easy|Salt of a strong acid and strong base is neutral, such as NaCl
+4|Electricity|Series and parallel|easy|Series: resistances are added, R = R₁ + R₂ + …
+5|Force and Motion|Units|easy|Force is a vector, measured in newtons
+6|Tissues|Animal tissues|easy|Muscle tissue has contractile proteins that cause movement
+7|Light|Mirror and lens terms and signs|easy|The principal axis passes through the pole and the centre of curvature
+8|Metals and Non-metals|Ions|easy|An ion is an atom or group with a charge
+9|Atoms and Molecules|Formula unit mass|easy|Formula unit mass: Na2SO4 142 u, ZnO 81 u, NaCl 58.5 u, CaCl2 111 u, MgO 40 u
+10|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+11|Our Environment|Waste|easy|Plastic is non-biodegradable
+12|Acids, Bases and Salts|Common salts|easy|Washing soda is Na₂CO₃·10H₂O, made by heating baking soda and recrystallising
+13|Atoms and Molecules|Models of the atom|easy|Most alpha particles went straight, so an atom is mostly empty
+14|Our Environment|Biological magnification|easy|Pesticides cause biological magnification and stay in our food
+15|Tissues|Plant tissues|easy|Complex permanent tissue has more than one type of cell: xylem and phloem
+16|Work and Energy|Power|easy|Power = work ÷ time
+17|Reproduction|Heredity|easy|A child gets one copy of each trait from each parent
+18|The Cell|Osmosis|easy|Hypertonic solution takes water out and the cell shrinks
+19|Chemical Reactions|Rancidity|easy|Food packets are flushed with nitrogen to stop oxidation
+20|Carbon Compounds|Naming carbon compounds|medium|Propanone CH3COCH3 is a ketone
+21|Light|Dispersion|easy|Angle of deviation is between the incident and the emergent ray of a prism
+22|Reproduction|Vegetative propagation|easy|Vegetative propagation suits seedless plants such as banana
+23|Electricity|Series and parallel|medium|Current in a series circuit = V ÷ total resistance
+24|Reproduction|Heredity|medium|Temperature decides the sex of the young in some reptiles
+25|Force and Motion|Newton's laws|hard|Without friction a body keeps moving for ever
+26|I2|easy
+27|RP8|easy
+28|RP5|easy
+29|A6|medium
+30|PL2|medium
+31|P5|medium
+32|P1|easy
+33|S5|easy
+34|SP3|easy
+35|P6|medium
+36|SP8|easy
+37|S6|easy
+38|W3|easy
+39|PL3|easy
+40|PL4|easy
+41|AG|medium
+42|P2|easy
+43|ME10|easy
+44|ME7|easy
+45|W4|easy
+46|A5|easy
+47|ME4|easy
+48|N1|medium
+49|W2|easy
+50|T1|medium
+51|TN|easy
+52|CT|medium
+53|SY|easy
+54|BX|medium
+55|MS|easy
+56|LB|easy
+57|MS|easy
+58|DS|easy
+59|BC|medium
+60|OD|medium
+61|NP|easy
+62|LX|medium
+63|SY|easy
+64|NS|medium
+65|LS|easy
+66|CL|easy
+67|CS|easy
+68|LB|easy
+69|RK|easy
+70|LA|medium
+71|DN|easy
+72|CL|easy
+73|NS|medium
+74|RS|easy
+75|RW|medium
+76|RW|medium
+77|DS|easy
+78|NS|medium
+79|CS|easy
+80|OD|medium

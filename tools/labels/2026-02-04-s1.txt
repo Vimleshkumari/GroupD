@@ -1,0 +1,80 @@
+1|Control and Coordination|Plant movements|easy|Tendrils are sensitive to touch and help plants climb
+2|Tissues|Plant tissues|easy|Complex permanent tissue has more than one type of cell: xylem and phloem
+3|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+4|Work and Energy|Conservation of energy|easy|Just before hitting the ground: kinetic energy highest, potential energy lowest
+5|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+6|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+7|Life Processes|Transport in plants|easy|Transpiration pull and root pressure move water up
+8|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+9|Electricity|Heating effect of current|easy|Heater, iron, toaster and fuse use the heating effect; a mixer does not
+10|Metals and Non-metals|Ions|easy|Ionic compounds have strong electrostatic forces between the ions
+11|Force and Motion|Motion graphs|easy|Uniform acceleration: the velocity-time graph is a sloping straight line
+12|Atoms and Molecules|Mass ratio in compounds|easy|Carbon and oxygen in CO₂ are in 3:8 by mass
+13|Reproduction|Reproductive organs|medium|Prostate and seminal vesicles: fluid that nourishes and carries the sperm
+14|Carbon Compounds|Properties of ethanol|easy|Oxidation of ethanol gives ethanoic acid
+15|Carbon Compounds|Ethanoic acid|medium|Ethanol + ethanoic acid gives ethyl ethanoate
+16|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+17|Light|Atmospheric refraction|easy|Stars twinkle because of atmospheric refraction, more near the horizon
+18|Light|Images by lenses and mirrors|easy|Convex lens, object at infinity: point-size image at F
+19|Force and Motion|Gravitation and weight|medium|F = G m₁m₂ ÷ d²
+20|Sound|Echo and reverberation|easy|Stethoscope: sound reaches the ears by multiple reflections
+21|Magnetism|Magnetic field lines|easy|Field lines go from north to south outside the magnet and form closed loops
+22|Metals and Non-metals|Ions|easy|An atom that loses an electron becomes a cation
+23|The Cell|Cell structure|medium|Centrosome is found in animal cells, not in higher plant cells
+24|Force and Motion|Speed and acceleration|medium|s = ut + ½at²
+25|Our Environment|Biological magnification|easy|Pesticides cause biological magnification and stay in our food
+26|RP3|easy
+27|N3|easy
+28|S1|easy
+29|RP4|easy
+30|I3|medium
+31|PL2|medium
+32|P1|easy
+33|ME4|easy
+34|W2|easy
+35|W2|easy
+36|S5|easy
+37|PL3|easy
+38|AG|medium
+39|N1|medium
+40|P10|easy
+41|RP7|easy
+42|SP1|easy
+43|SP8|easy
+44|PL1|easy
+45|G3|medium
+46|N2|easy
+48|N5|easy
+49|ME5|medium
+50|T2|medium
+51|DN|easy
+52|DS|easy
+53|CL|easy
+54|MS|easy
+55|LX|medium
+56|NS|medium
+57|CS|easy
+58|LA|medium
+59|RW|medium
+60|MS|easy
+61|CS|easy
+62|NS|medium
+63|SY|easy
+64|CW|easy
+65|OD|medium
+66|CS|easy
+67|RW|medium
+68|TN|easy
+69|SY|easy
+70|CT|medium
+71|OD|medium
+72|LS|easy
+73|LA|medium
+74|NS|medium
+75|LA|medium
+76|NP|easy
+77|DS|easy
+78|RK|easy
+79|BC|medium
+80|RK|easy
+95|Static GK|Important days|medium|Hindi Journalism Day is 30 May

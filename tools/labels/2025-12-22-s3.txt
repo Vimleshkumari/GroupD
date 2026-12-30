@@ -1,0 +1,81 @@
+1|Carbon Compounds|Hydrocarbons|easy|Saturated hydrocarbons have only single bonds between carbon atoms
+2|Tissues|Plant tissues|easy|Xylem carries water and minerals, phloem carries food
+3|Reproduction|Sexual reproduction|easy|Zygote is the first result of fertilisation
+4|Electricity|Series and parallel|easy|Parallel: the voltage is the same, currents are added
+5|Matter and Solutions|States of matter|easy|Heating a solid: particles vibrate more, it melts and then boils
+6|Reproduction|Asexual reproduction|medium|Leishmania divides in a fixed plane, Amoeba in any plane
+7|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+8|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+9|Acids, Bases and Salts|Indicators|medium|Olfactory indicators change smell; turmeric and litmus change colour
+10|Carbon Compounds|Hydrocarbons|medium|2-methylpropane and butane have the same formula C4H10
+11|Force and Motion|Pressure and buoyancy|easy|Pressure = thrust ÷ area
+12|Control and Coordination|Neuron structure|easy|The axon is the longest part and carries the impulse away from the cell body
+13|Acids, Bases and Salts|pH|medium|p in pH means potenz (power), pH shows the hydrogen ion concentration
+14|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+15|Food Production|Crops, manure and irrigation|easy|Grain is dried in the sun and then in shade, and fumigated, before storage
+16|Tissues|Animal tissues|easy|Voluntary muscles are striated, with light and dark bands
+17|Light|Lens calculations|easy|Lens formula: 1/f = 1/v − 1/u
+18|Tissues|Animal tissues|easy|Connective tissue: cells loosely spaced in a matrix; epithelial and muscle tissues are not connective
+19|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+20|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+21|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+22|Acids, Bases and Salts|Indicators|easy|Litmus: acid turns blue to red, base turns red to blue, neutral no change
+23|Reproduction|Sexual reproduction|easy|Zygote is the first result of fertilisation
+24|Matter and Solutions|Colloids and suspensions|medium|The dispersion medium holds the dispersed phase of a colloid
+25|Force and Motion|Speed and acceleration|easy|Velocity = distance ÷ time
+26|RP3|easy
+27|L3|easy
+28|PL3|easy
+29|P1|easy
+30|S5|easy
+31|A6|medium
+32|RP8|easy
+33|W2|easy
+34|RP7|easy
+35|P5|medium
+36|I3|medium
+37|PL4|easy
+38|ME5|medium
+39|S1|easy
+40|AG|medium
+41|PL4|easy
+42|SP1|easy
+43|PL1|easy
+44|ME8|medium
+45|A5|easy
+46|A5|easy
+47|T3|easy
+48|SP6|medium
+49|G3|medium
+50|W3|easy
+51|BC|medium
+52|NS|medium
+53|RK|easy
+54|CT|medium
+55|MS|easy
+56|RK|easy
+57|OD|medium
+58|CL|easy
+59|LA|medium
+60|CS|easy
+61|NP|easy
+62|CS|easy
+63|SY|easy
+64|DS|easy
+65|LA|medium
+66|CL|easy
+67|LX|medium
+68|CT|medium
+69|TN|easy
+70|LA|medium
+71|NS|medium
+72|MO|easy
+73|SY|easy
+74|DN|easy
+75|CT|medium
+76|DS|easy
+77|CS|easy
+78|OD|medium
+79|NS|medium
+80|LX|medium
+84|Static GK|Important days|easy|Parakram Diwas, Netaji's birthday, is 23 January

@@ -1,0 +1,81 @@
+1|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+2|Force and Motion|Gravitation and weight|easy|The earth's gravity gives the force that keeps the moon in its orbit
+3|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+4|Acids, Bases and Salts|Indicators|easy|Phenolphthalein: colourless in acid, pink in base
+5|Metals and Non-metals|Ions|medium|Phosphoric acid is made of H⁺ and PO₄³⁻ ions
+6|Food Production|Crops, manure and irrigation|easy|Plants get carbon and oxygen from the air
+7|Metals and Non-metals|Extraction of metals|medium|Chemical refining turns impurities into compounds
+8|Electricity|Series and parallel|medium|Current in a series circuit = V ÷ total resistance
+9|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+10|The Cell|Cell structure|easy|Onion peel cells are small similar units
+11|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+12|Acids, Bases and Salts|Acids and bases in water|easy|Acids give H⁺ ions in water
+13|Chemical Reactions|Balancing equations|easy|3MnO₂ + 4Al → 3Mn + 2Al₂O₃
+14|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+15|Our Environment|Food chain|medium|Removing a key species disturbs the food web the most
+16|Work and Energy|Work done|easy|Work done in lifting = mgh
+17|Sound|Nature of sound|easy|Pitch depends on the frequency
+18|Reproduction|Heredity|easy|Mendel worked on pea plants with 7 pairs of traits
+19|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+20|Force and Motion|Motion graphs|easy|A curved distance-time graph means non-uniform speed
+21|Light|Images by lenses and mirrors|easy|Concave mirror uses: dentist, shaving, solar furnace, not rear view
+22|Tissues|Animal tissues|easy|Cartilage makes bone joints smooth, found in ear and trachea, and is flexible
+23|Force and Motion|Speed and acceleration|easy|Average velocity = (u + v) ÷ 2 for uniform acceleration
+24|Matter and Solutions|States of matter|easy|Temperature or pressure change brings a change of state
+25|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+26|A5|easy
+27|PL4|easy
+28|RP4|easy
+29|G1|easy
+30|RP8|easy
+31|SP1|easy
+32|W2|easy
+33|PL2|medium
+34|P2|easy
+35|I3|medium
+36|ME4|easy
+37|PL3|easy
+38|L5|easy
+39|S5|easy
+40|P4|easy
+41|A6|medium
+42|AG|medium
+43|ME11|easy
+44|S1|easy
+45|RP3|easy
+46|SP6|medium
+47|N1|medium
+48|T2|medium
+49|P1|easy
+50|W3|easy
+51|NS|medium
+52|OD|medium
+53|SY|easy
+54|MO|easy
+55|LA|medium
+56|CS|easy
+57|RW|medium
+58|CS|easy
+59|OD|medium
+60|CL|easy
+61|CS|easy
+62|SY|easy
+63|LA|medium
+64|RK|easy
+65|NP|easy
+66|NS|medium
+67|LA|medium
+68|LS|easy
+69|CT|medium
+70|DO|easy
+71|RW|medium
+72|DO|easy
+73|TN|easy
+74|DS|easy
+75|CW|easy
+76|LX|medium
+77|BC|medium
+78|NS|medium
+79|DM|medium
+80|BX|medium
+100|Static GK|Important days|easy|Martyrs' Day: 30 January (Gandhi) and 23 March (Bhagat Singh, Rajguru, Sukhdev)

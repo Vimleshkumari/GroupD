@@ -1,0 +1,79 @@
+1|Reproduction|Heredity|easy|Father's X or Y decides the sex: XX girl, XY boy
+2|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane with the organelles
+3|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+4|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+5|Sound|Echo and reverberation|easy|Curved ceilings of halls spread the sound evenly to all parts
+6|Life Processes|Digestion|easy|Peristalsis pushes food through the gut
+7|Magnetism|Solenoid|easy|The field of a solenoid grows with the current and the turns per length
+8|Natural Resources|Dams and forests|easy|Check dams and water harvesting store rain water and recharge ground water
+9|Light|Refraction|easy|A ray through the optical centre of a lens goes straight
+10|Carbon Compounds|Combustion|easy|Blue flame = complete combustion
+11|Work and Energy|Work done|medium|Work can be positive, negative or zero; its unit is the joule
+12|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+13|Force and Motion|Newton's laws|easy|Inertia is proportional to mass
+14|Chemical Reactions|Physical and chemical changes|easy|Physical change forms no new substance: dissolving, crystallisation, change of state
+15|Magnetism|Magnetic field lines|easy|Field lines close together mean a strong field
+16|Carbon Compounds|Combustion|easy|Yellow sooty flame = incomplete combustion, unburnt carbon, unsaturated hydrocarbons
+17|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+18|Carbon Compounds|Bonds in carbon compounds|easy|Catenation: carbon atoms bond with each other in long chains
+19|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+20|Matter and Solutions|States of matter|easy|Water vapour of air condenses on a cold glass
+21|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+22|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+23|Natural Resources|Dams and forests|easy|Chipko movement: local people saved the trees of Garhwal
+24|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+25|Control and Coordination|Neuron structure|easy|The axon is the longest part and carries the impulse away from the cell body
+26|SP1|easy
+27|PL4|easy
+28|PL2|medium
+29|P8|easy
+30|W2|easy
+31|I3|medium
+32|PL3|easy
+33|SP2|easy
+34|S5|easy
+35|G3|medium
+36|W3|easy
+37|N4|easy
+38|P2|easy
+39|RP4|easy
+40|S5|easy
+41|AG|medium
+42|L3|easy
+43|N1|medium
+44|ME5|medium
+45|ME11|easy
+47|A6|medium
+48|A4|hard
+49|P1|easy
+50|N2|easy
+51|CS|easy
+52|LA|medium
+53|DS|easy
+54|RK|easy
+55|TN|easy
+56|NS|medium
+57|SY|easy
+58|MS|easy
+59|NS|medium
+60|LA|medium
+61|NP|easy
+62|OD|medium
+63|DS|easy
+64|RW|medium
+65|OD|medium
+66|CS|easy
+67|LX|medium
+68|BC|medium
+69|LX|medium
+70|MS|easy
+71|RK|easy
+72|SY|easy
+73|CT|medium
+74|MO|easy
+75|RW|medium
+76|LA|medium
+77|CW|easy
+78|NS|medium
+79|CW|easy
+80|CS|easy

@@ -1,0 +1,81 @@
+1|Life Processes|Signs of life|easy|Nutrition: taking energy from outside the body
+2|Force and Motion|Newton's laws|easy|First law is also called the law of inertia
+3|Light|Dispersion|medium|A triangular prism has three rectangular side faces
+4|Metals and Non-metals|Properties of non-metals|easy|Non-metals are dull, brittle and bad conductors
+5|Electricity|Conductors and circuits|easy|Circuit symbols: zigzag line is a resistor, long and short line a cell
+6|Food Production|Crops, manure and irrigation|easy|Insecticides and natural enemies control crop pests
+7|Matter and Solutions|States of matter|easy|Solids: fixed shape and volume; liquids: fixed volume only; gases: neither
+8|Force and Motion|Distance and displacement|easy|Back at the start: displacement is 0, so the average velocity is 0
+9|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+10|Acids, Bases and Salts|Neutralisation|easy|In neutralisation H⁺ of the acid joins OH⁻ of the base to form water
+11|The Cell|Cell structure|medium|Golgi apparatus is linked with the ER; Camillo Golgi first saw it
+12|Control and Coordination|Neuron structure|easy|Neuron parts: dendrites, cell body, axon
+13|Sound|Echo and reverberation|easy|Reverberation: sound lasts because of repeated reflections from hard walls; sound-absorbing material reduces it
+14|Light|Images by lenses and mirrors|easy|Convex lens, object at 2F: image at 2F, same size, real
+15|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+16|Force and Motion|Distance and displacement|medium|Distance adds every part, displacement is only start to end
+17|Carbon Compounds|Properties of ethanol|easy|Ethanol is used as a fuel and is added to petrol
+18|Electricity|Series and parallel|easy|Series: resistances are added, R = R₁ + R₂ + …
+19|Food Production|Crops, manure and irrigation|easy|Macronutrients such as phosphorus are needed in large amounts, micronutrients in small
+20|Life Processes|Signs of life|easy|Reproduction is not needed to keep an individual alive
+21|Work and Energy|Work done|easy|Work = force × displacement
+22|Reproduction|Asexual reproduction|easy|Plasmodium reproduces by multiple fission
+23|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+24|Our Environment|Sustainable development|easy|Unequal distribution of resources causes poor living standards
+25|Atoms and Molecules|Chemical formulas|easy|Formulas: glucose C6H12O6, magnesium chloride MgCl2, aluminium oxide Al2O3
+26|I2|easy
+27|S5|easy
+28|RP6|easy
+29|S5|easy
+30|P1|easy
+31|P6|medium
+32|RP8|easy
+33|P10|easy
+34|PL1|easy
+35|W4|easy
+36|A6|medium
+37|S5|easy
+38|P5|medium
+39|W3|easy
+40|PL3|easy
+41|ME10|easy
+42|PL1|easy
+43|SP1|easy
+44|ME8|medium
+45|SP3|easy
+46|A4|hard
+47|N1|medium
+48|T1|medium
+49|ME5|medium
+50|A4|hard
+51|NS|medium
+52|BC|medium
+53|NS|medium
+54|CS|easy
+55|OD|medium
+56|RK|easy
+57|CL|easy
+58|LS|easy
+59|LA|medium
+60|LA|medium
+61|CT|medium
+62|LB|easy
+63|RK|easy
+64|MO|easy
+65|TN|easy
+66|CS|easy
+67|DS|easy
+68|SY|easy
+69|CL|easy
+70|OD|medium
+71|DO|easy
+72|CS|easy
+73|CT|medium
+74|LX|medium
+75|MS|easy
+76|NP|easy
+77|NS|medium
+78|RW|medium
+79|DS|easy
+80|SY|easy
+100|Static GK|Constitution|easy|The 106th Constitution Amendment is the Nari Shakti Vandan Adhiniyam

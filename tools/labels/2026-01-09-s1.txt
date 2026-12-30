@@ -1,0 +1,79 @@
+1|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+2|Carbon Compounds|Naming carbon compounds|easy|3 carbons + -OH = propanol
+3|Light|Dispersion|easy|Rainbow: refraction, dispersion and internal reflection in raindrops
+4|Light|Lens calculations|easy|Power of a lens P = 1/f (in metres)
+5|The Cell|Osmosis|easy|Plasmolysis: a living plant cell loses water and shrinks from the wall; dead cells do not
+6|Force and Motion|Pressure and buoyancy|easy|Archimedes' principle: upward force = weight of the liquid displaced
+7|Life Processes|Respiration|easy|Alveoli are surrounded by capillaries where gases are exchanged
+8|Atoms and Molecules|Mass ratio in compounds|medium|Law of constant proportions holds for pure compounds, not mixtures
+9|Our Environment|Biological magnification|easy|Biological magnification: harmful chemicals are most in the top consumer
+10|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+11|Reproduction|Heredity|easy|TT × tt gives all Tt in F1
+12|Matter and Solutions|Separating mixtures|easy|Filtration separates a suspension
+13|Sound|Speed of sound|easy|Lightning is seen before thunder, because light is faster
+14|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+15|Force and Motion|Momentum|easy|Momentum is a vector: it has magnitude and direction
+16|Matter and Solutions|States of matter|easy|Forces between particles: greatest in solids, least in gases
+17|The Cell|Cell structure|easy|Chloroplasts and plastids are found in plant cells, not in animal cells
+18|Metals and Non-metals|Extraction of metals|easy|Highly reactive metals: electrolysis of molten ore (Na, Al)
+19|Acids, Bases and Salts|Acids and bases in water|easy|Bases give OH⁻ ions in water
+20|Natural Resources|Fossil fuels|easy|Coal and petroleum formed from dead plants and animals over millions of years
+21|Reproduction|Sexual reproduction|medium|Reproduction keeps a species going over generations
+22|Reproduction|Reproductive organs|easy|Sepals protect the flower bud
+23|Carbon Compounds|Properties of ethanol|easy|Ethanol is used as a fuel and is added to petrol
+24|Control and Coordination|Neuron structure|easy|Synapse: the gap between two neurons, crossed by neurotransmitters
+25|Electricity|Electric power|easy|Power P = I²R = V²/R
+26|G6|medium
+27|N4|easy
+28|G1|easy
+29|PL1|easy
+30|P2|easy
+31|I2|easy
+32|PL2|medium
+33|W2|easy
+34|P4|easy
+35|PL3|easy
+36|AG|medium
+37|SP8|easy
+38|RP3|easy
+39|S5|easy
+40|ME11|easy
+41|A6|medium
+43|A4|hard
+44|W2|easy
+46|P1|easy
+47|RP4|easy
+48|S3|medium
+49|N2|easy
+50|SP1|easy
+51|LX|medium
+52|OD|medium
+53|OD|medium
+54|NS|medium
+55|DM|medium
+56|NS|medium
+57|RW|medium
+58|CW|easy
+59|SY|easy
+60|LS|easy
+61|TN|easy
+62|SY|easy
+63|RW|medium
+64|BX|medium
+65|RK|easy
+66|CW|easy
+67|DS|easy
+68|LA|medium
+69|NP|easy
+70|LN|easy
+71|CS|easy
+72|CS|easy
+73|NS|medium
+74|CS|easy
+75|MO|easy
+76|CT|medium
+77|LA|medium
+78|BC|medium
+79|DN|easy
+80|DN|easy
+88|Static GK|Important days|easy|International Women's Day is 8 March

@@ -1,0 +1,81 @@
+1|Electricity|Heating effect of current|easy|Heater, iron, toaster and fuse use the heating effect; a mixer does not
+2|Tissues|Plant tissues|easy|Phloem = sieve tubes + companion cells + phloem fibres + phloem parenchyma
+3|Force and Motion|Distance and displacement|easy|Distance needs only a magnitude (scalar)
+4|Acids, Bases and Salts|pH|easy|pH scale runs from 0 to 14: below 7 acid, 7 neutral, above 7 base
+5|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+6|Work and Energy|Conservation of energy|easy|Energy is never created or destroyed, the total stays the same
+7|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+8|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+9|The Cell|Cell structure|easy|Leucoplasts are white (colourless) plastids
+10|Metals and Non-metals|Corrosion|easy|Corrosion: metals change into oxides, sulphides or carbonates
+11|Electricity|Conductors and circuits|easy|Earth wire protects from electric shock
+12|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+13|Atoms and Molecules|Atomic mass|easy|Atomic mass is measured against carbon-12
+14|Metals and Non-metals|Corrosion|medium|Dissolved salts make rusting faster
+15|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+16|Light|Images by lenses and mirrors|easy|Convex lens, object beyond 2F: real, inverted, smaller
+17|Reproduction|Reproductive organs|easy|Testes make sperm and testosterone
+18|Sound|Nature of sound|easy|Pitch depends on the frequency
+19|Natural Resources|Dams and forests|easy|Check dams and water harvesting store rain water and recharge ground water
+20|Carbon Compounds|Bonds in carbon compounds|easy|Catenation: carbon atoms bond with each other in long chains
+21|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+22|Carbon Compounds|Hydrocarbons|easy|Saturated: ethane, propane, butane, cyclohexane
+23|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+24|Control and Coordination|Plant movements|easy|Touch-me-not folds because its cells change their water content
+25|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps some members survive a change
+26|SP8|easy
+27|PL4|easy
+28|W3|easy
+29|PL3|easy
+30|P1|easy
+31|RP8|easy
+32|T2|medium
+33|ME13|medium
+34|RP10|medium
+35|S1|easy
+36|P9|medium
+37|A6|medium
+38|SP3|easy
+39|PL4|easy
+40|A3|easy
+41|I2|easy
+42|RP1|easy
+43|AG|medium
+44|W3|easy
+45|RP5|easy
+46|ME8|medium
+47|N1|medium
+48|A3|easy
+49|G1|easy
+50|P1|easy
+51|LB|easy
+52|LS|easy
+53|NP|easy
+54|NS|medium
+55|MO|easy
+56|RW|medium
+57|TN|easy
+58|BC|medium
+59|DN|easy
+60|BX|medium
+61|RK|easy
+62|LA|medium
+63|CL|easy
+64|NS|medium
+65|CT|medium
+66|CS|easy
+67|CS|easy
+68|LX|medium
+69|OD|medium
+70|MS|easy
+71|OD|medium
+72|RW|medium
+73|CW|easy
+74|NS|medium
+75|DM|medium
+76|CS|easy
+77|SY|easy
+78|DM|medium
+79|SY|easy
+80|LA|medium
+95|Static GK|People, books and art|medium|Ahilyabai Holkar was born in Chondi village, Maharashtra

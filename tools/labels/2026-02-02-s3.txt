@@ -1,0 +1,80 @@
+1|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+2|Reproduction|Birth control|easy|Oral pills change hormones, stop egg release and may have side effects; no protection from STDs
+3|Chemical Reactions|Conservation of mass|easy|Total mass of reactants = total mass of products
+4|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+5|Our Environment|Food chain|easy|Food web is made of many food chains joined together
+6|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+7|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxide + base → salt + water, so non-metal oxides are acidic
+8|Natural Resources|Dams and forests|easy|Check dams and water harvesting store rain water and recharge ground water
+9|Matter and Solutions|Concentration of solutions|easy|Concentration = amount of solute in a solvent; more solute, more concentrated
+10|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+11|The Cell|Cell structure|medium|Mitochondria and plastids have their own DNA and ribosomes; lysosomes do not
+12|The Cell|Cell structure|easy|Prokaryotic cells have no nucleus with a membrane
+13|Force and Motion|Pressure and buoyancy|easy|Pressure = thrust ÷ area
+14|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+15|Sound|Nature of sound|easy|Pitch depends on the frequency
+16|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+17|Force and Motion|Speed and acceleration|easy|v = u + at
+18|Life Processes|Digestion|easy|Salivary amylase breaks starch into sugar
+19|Light|Refractive index|easy|Absolute refractive index = speed of light in vacuum ÷ speed in the medium
+20|Metals and Non-metals|Corrosion|medium|Zinc protects even when scratched, because it is more reactive than iron
+21|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+22|Metals and Non-metals|Ions|medium|Ionic compounds do not dissolve in kerosene or petrol
+23|Acids, Bases and Salts|pH|easy|Tooth decay starts when the pH of the mouth is below 5.5
+24|Reproduction|Vegetative propagation|easy|Vegetative propagation grows plants that do not make seeds
+25|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+26|ME4|easy
+27|P10|easy
+28|RP1|easy
+29|S5|easy
+30|W3|easy
+31|ME7|easy
+32|S1|easy
+33|AG|medium
+34|RP8|easy
+35|PL4|easy
+36|RP7|easy
+37|RP8|easy
+38|PL9|easy
+39|SP3|easy
+40|PL1|easy
+41|I2|easy
+42|SP2|easy
+43|G1|easy
+44|T2|medium
+45|P5|medium
+46|W3|easy
+47|L4|medium
+48|P4|easy
+49|A3|easy
+50|N1|medium
+51|DS|easy
+52|SY|easy
+53|MS|easy
+54|NP|easy
+55|RK|easy
+56|CW|easy
+57|LA|medium
+58|OD|medium
+59|RW|medium
+60|RK|easy
+61|LA|medium
+62|BC|medium
+63|NS|medium
+64|OD|medium
+65|LA|medium
+66|DS|easy
+67|CS|easy
+68|LX|medium
+69|MS|easy
+70|TN|easy
+71|NS|medium
+72|LS|easy
+73|SY|easy
+74|NS|medium
+75|CL|easy
+76|CT|medium
+77|DO|easy
+78|RW|medium
+79|CS|easy
+80|CS|easy

@@ -1,0 +1,80 @@
+1|Matter and Solutions|States of matter|easy|Diffusion: ink or sugar spreads because particles move and have spaces between them
+2|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+3|Matter and Solutions|Colloids and suspensions|easy|A colloid is a heterogeneous mixture of very small particles
+4|Electricity|Heating effect of current|medium|Copper heats least, as its resistance is very low
+5|Metals and Non-metals|Reactions of metals|medium|Thermite: aluminium + iron(III) oxide
+6|Metals and Non-metals|Ores and reactivity series|medium|Pyrite is a sulphide ore
+7|Light|Mirror calculations|easy|Mirror formula: 1/f = 1/v + 1/u, with signs
+8|Electricity|Conductors and circuits|easy|Household wires: live red, neutral black, earth green
+9|Reproduction|Asexual reproduction|easy|Regeneration: Planaria and Hydra grow a whole body from pieces; dogs cannot
+10|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+11|Sound|Nature of sound|easy|In a longitudinal wave particles move to and fro along the wave
+12|Acids, Bases and Salts|Common salts|easy|Heating baking soda gives CO₂
+13|Carbon Compounds|Addition and substitution reactions|easy|Unsaturated compounds give addition reactions: atoms join at the double bond
+14|Force and Motion|Speed and acceleration|medium|s = ut + ½at²
+15|Tissues|Plant tissues|easy|Collenchyma gives flexible support to stems and tendrils
+16|Life Processes|Kidneys and excretion|easy|Urine path: kidney → ureter → bladder → urethra
+17|Matter and Solutions|States of matter|easy|Gas particles move fastest and are farthest apart
+18|Work and Energy|Work done|easy|Work needs a force and a displacement
+19|Our Environment|Ozone layer|easy|CFCs in refrigerators and sprays damage the ozone layer
+20|Reproduction|Pregnancy|easy|Placenta gives food and oxygen to the embryo and removes its waste
+21|Light|Scattering of light|medium|Red sunrise and sunset are due to scattering, not refraction
+22|Tissues|Plant tissues|easy|Xylem = tracheids + vessels + xylem parenchyma + xylem fibres
+23|Food Production|Crops, manure and irrigation|easy|Weeds such as Parthenium are removed or killed with herbicides
+24|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+25|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+26|PL1|easy
+27|N3|easy
+28|ME11|easy
+29|RP4|easy
+30|PL1|easy
+31|N1|medium
+32|G1|easy
+33|A6|medium
+34|PL1|easy
+35|RP7|easy
+36|N2|easy
+37|ME7|easy
+38|S1|easy
+39|W3|easy
+40|P10|easy
+41|I3|medium
+42|S5|easy
+43|AG|medium
+44|P1|easy
+45|SP1|easy
+46|W2|easy
+48|RP6|easy
+49|PL3|easy
+50|T1|medium
+51|LA|medium
+52|LX|medium
+53|CL|easy
+54|CS|easy
+55|LA|medium
+56|NS|medium
+57|BC|medium
+58|CT|medium
+59|CS|easy
+60|OD|medium
+61|NS|medium
+62|LS|easy
+63|DS|easy
+64|NP|easy
+65|CS|easy
+66|CT|medium
+67|RW|medium
+68|NS|medium
+69|OD|medium
+70|CS|easy
+71|CW|easy
+72|RK|easy
+73|SY|easy
+74|LA|medium
+75|MO|easy
+76|DS|easy
+77|RK|easy
+78|SY|easy
+79|MO|easy
+80|DN|easy
+92|Static GK|Science and space|easy|Aditya-L1 is India's first space mission to study the Sun

@@ -1,0 +1,78 @@
+1|Acids, Bases and Salts|Common salts|easy|Washing soda is Na₂CO₃·10H₂O, made by heating baking soda and recrystallising
+2|Reproduction|Reproductive organs|easy|Testes are in the scrotum outside the body as sperm need a lower temperature
+3|Atoms and Molecules|Chemical formulas|easy|Each element has its own symbol: Na sodium, Pb lead, P phosphorus
+4|Reproduction|Birth control|easy|Copper-T is placed in the uterus to prevent pregnancy
+5|Electricity|Conductors and circuits|easy|A voltmeter measures potential difference and is joined in parallel
+6|Magnetism|Magnetic field lines|easy|Field of a wire grows with the current and falls with the distance
+7|Force and Motion|Gravitation and weight|easy|F = G m₁m₂ ÷ d², so force ∝ mass
+8|Metals and Non-metals|Properties of metals|easy|Ductile = drawn into wires, malleable = beaten into sheets
+9|Work and Energy|Work done|easy|Work = force × displacement
+10|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+11|Life Processes|Kidneys and excretion|easy|Kidneys filter nitrogenous waste from the blood
+12|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+13|Control and Coordination|Nervous system|easy|Reflex action: quick pull of the hand from a hot object
+14|Atoms and Molecules|Molecules and compounds|medium|Lavoisier defined an element as a substance that cannot be broken by reactions
+15|Matter and Solutions|Colloids and suspensions|easy|Milk is a colloid, air is not
+16|Life Processes|Photosynthesis|easy|Autotrophs make food from CO₂ and water in sunlight; extra is stored as starch
+17|Light|Images by lenses and mirrors|easy|Convex mirrors are rear-view mirrors because of the wide view
+18|Life Processes|Digestion|easy|Salivary amylase breaks starch into sugar
+19|Control and Coordination|Nervous system|easy|Gustatory receptors detect taste, olfactory receptors smell
+20|Reproduction|Reproductive organs|easy|The stigma receives pollen, it does not make male cells
+21|Sound|Speed of sound|easy|Sound is fastest in solids, slowest in gases
+22|Metals and Non-metals|Ions|easy|Ionic compounds form when a metal gives electrons to a non-metal
+23|Metals and Non-metals|Extraction of metals|medium|Zinc: roast or calcine, then reduce, then purify
+24|Light|Atmospheric refraction|easy|Stars twinkle because of atmospheric refraction, more near the horizon
+25|Carbon Compounds|Ethanoic acid|easy|Ethanoic acid + carbonate gives CO₂
+26|PL4|easy
+27|W2|easy
+28|G6|medium
+29|N3|easy
+30|RP1|easy
+31|P5|medium
+32|P5|medium
+33|AG|medium
+34|SP3|easy
+35|I3|medium
+36|PL3|easy
+37|S1|easy
+38|W2|easy
+39|S5|easy
+40|PL1|easy
+41|PL3|easy
+42|ME4|easy
+43|A6|medium
+44|L4|medium
+45|G1|easy
+46|N5|easy
+47|SP6|medium
+50|P1|easy
+51|LA|medium
+52|OD|medium
+53|NS|medium
+54|LA|medium
+55|TN|easy
+56|BC|medium
+57|CS|easy
+58|SY|easy
+59|MS|easy
+60|NP|easy
+61|CS|easy
+62|CS|easy
+63|RW|medium
+64|RK|easy
+65|CW|easy
+66|OD|medium
+67|SY|easy
+68|CT|medium
+69|MS|easy
+70|NS|medium
+71|LA|medium
+72|DS|easy
+73|DS|easy
+74|LA|medium
+75|LS|easy
+76|LX|medium
+77|DO|easy
+78|RK|easy
+79|NS|medium
+80|CW|easy

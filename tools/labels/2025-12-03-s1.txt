@@ -1,0 +1,80 @@
+1|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+2|Atoms and Molecules|Models of the atom|easy|Thomson's model: electrons sit in a positive sphere, like seeds in a watermelon
+3|Our Environment|Food chain|easy|Only 10% of energy goes to the next trophic level
+4|Metals and Non-metals|Extraction of metals|easy|Concentration of an ore removes the unwanted gangue
+5|Acids, Bases and Salts|Common salts|easy|Washing soda is Na₂CO₃·10H₂O, made by heating baking soda and recrystallising
+6|Reproduction|Pregnancy|easy|Placenta gives food and oxygen to the embryo and removes its waste
+7|Light|Dispersion|easy|Dispersion: white light splits into its seven colours
+8|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+9|Magnetism|Magnetic field lines|easy|Field lines go from north to south outside the magnet and form closed loops
+10|Reproduction|Sexual reproduction|easy|Sexual reproduction gives variation, which helps a species survive
+11|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+12|Atoms and Molecules|Models of the atom|easy|Rutherford's alpha-particle scattering found the nucleus
+13|Chemical Reactions|Types of reactions|easy|Lead nitrate + potassium iodide → yellow lead iodide
+14|Control and Coordination|Plant movements|easy|Geotropism: roots grow with gravity
+15|Reproduction|Birth control|easy|Vasectomy blocks the sperm duct, a blocked fallopian tube stops the egg
+16|Electricity|Electric power|easy|Power P = I²R = V²/R
+17|Force and Motion|Circular motion|easy|Velocity in circular motion is along the tangent
+18|Carbon Compounds|Bonds in carbon compounds|easy|Carbon compounds have covalent bonds
+19|Atoms and Molecules|Valency|easy|Valency 2: beryllium, oxygen, sulphate, sulphite
+20|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+21|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+22|The Cell|Cell structure|easy|Plant cell wall is made of cellulose, outside the plasma membrane
+23|Reproduction|Cell division and genes|easy|Mitosis gives two similar cells with the same chromosome number
+24|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+25|Light|Atmospheric refraction|easy|Atmospheric refraction makes stars twinkle, and the Sun rise early and set late
+26|S5|easy
+27|PL7|medium
+28|I3|medium
+29|RP4|easy
+30|SP8|easy
+31|P1|easy
+32|RP5|easy
+33|ME11|easy
+34|PL4|easy
+35|ME8|medium
+36|W4|easy
+37|RP3|easy
+38|G6|medium
+39|W4|easy
+40|PL4|easy
+41|W2|easy
+42|P9|medium
+43|S5|easy
+44|A6|medium
+45|AG|medium
+46|A4|hard
+47|P1|easy
+48|T2|medium
+49|A1|easy
+50|SP6|medium
+51|NP|easy
+52|SY|easy
+53|MS|easy
+54|LN|easy
+55|CS|easy
+56|DS|easy
+57|MS|easy
+58|NS|medium
+59|MS|easy
+60|LS|easy
+61|RW|medium
+62|BC|medium
+63|BX|medium
+64|OD|medium
+65|NS|medium
+66|SY|easy
+67|CW|easy
+68|CS|easy
+69|BX|medium
+70|CS|easy
+71|CT|medium
+72|CS|easy
+73|CL|easy
+74|OD|medium
+75|LX|medium
+76|DS|easy
+77|LA|medium
+78|CT|medium
+79|NS|medium
+80|LA|medium

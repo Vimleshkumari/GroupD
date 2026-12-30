@@ -1,0 +1,79 @@
+1|The Cell|Cell structure|easy|Amoeba takes in food with its flexible plasma membrane
+2|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+3|Light|Electromagnetic spectrum|medium|Frequency of light = speed ÷ wavelength
+4|Our Environment|Biological magnification|easy|Biological magnification: harmful chemicals are most in the top consumer
+5|Reproduction|Pregnancy|easy|Puberty: reproductive tissue matures, moods change, moustache grows, voice cracks
+6|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+7|Force and Motion|Pressure and buoyancy|easy|Lactometer and hydrometer use Archimedes' principle
+8|Light|Images by lenses and mirrors|easy|A convex lens is converging, a concave lens diverging
+9|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+10|Reproduction|Reproductive organs|easy|Fertilisation takes place in the fallopian tube (oviduct)
+11|Light|Images by lenses and mirrors|easy|Convex lens, object at 2F: image at 2F, same size, real
+12|Carbon Compounds|Addition and substitution reactions|easy|Alkanes give substitution reactions: hydrogen is replaced by another atom
+13|Food Production|Fish, bees and animals|easy|Culture fishery is fish farming; capture fishing takes fish from natural water
+14|Reproduction|Fruits and seeds|medium|Seed dispersal: dandelion by wind, lotus by water, mango by animals, castor by bursting
+15|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+16|The Cell|Cell structure|medium|Mitochondria and plastids have their own DNA and ribosomes; lysosomes do not
+17|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+18|Magnetism|Force on a conductor|medium|Force is greatest when the wire is at 90° to the field, zero when parallel
+19|Work and Energy|Kinetic and potential energy|easy|Kinetic energy ∝ v²
+20|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+21|Acids, Bases and Salts|Indicators|easy|Olfactory indicators change smell in acid or base: onion, clove oil, vanilla
+22|Metals and Non-metals|Extraction of metals|medium|In electrolytic refining the electrolyte is a solution or melt of the metal's salt
+23|The Cell|Cell structure|easy|Chloroplasts have chlorophyll for photosynthesis
+24|Force and Motion|Motion graphs|easy|Uniform acceleration: the velocity-time graph is a sloping straight line
+25|Atoms and Molecules|Subatomic particles|medium|The electron cloud decides the size of an atom
+26|AG|medium
+27|S1|easy
+28|PL3|easy
+29|W2|easy
+30|SP5|medium
+31|I3|medium
+32|S5|easy
+33|T3|easy
+34|P5|medium
+35|RP8|easy
+36|PL1|easy
+37|P5|medium
+38|ME7|easy
+39|N3|easy
+40|P7|medium
+41|SP7|medium
+42|P5|medium
+43|L2|easy
+44|ME5|medium
+45|W2|easy
+46|RP4|easy
+47|A4|hard
+48|PL4|easy
+50|G3|medium
+51|DS|easy
+52|LA|medium
+53|SY|easy
+54|LX|medium
+55|OD|medium
+56|BC|medium
+57|MO|easy
+58|RS|easy
+59|DN|easy
+60|TN|easy
+61|NS|medium
+62|CS|easy
+63|RW|medium
+64|CL|easy
+65|NS|medium
+66|RW|medium
+67|CT|medium
+68|CL|easy
+69|RK|easy
+70|DS|easy
+71|CS|easy
+72|SY|easy
+73|NS|medium
+74|NP|easy
+75|RK|easy
+76|LA|medium
+77|LA|medium
+78|LX|medium
+79|MS|easy
+80|OD|medium

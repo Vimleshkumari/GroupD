@@ -1,0 +1,80 @@
+1|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+2|Our Environment|Waste|easy|Plastic is non-biodegradable
+3|Metals and Non-metals|Properties of metals|medium|Sodium and potassium are soft and light; sodium can be pressed with fingers
+4|Matter and Solutions|States of matter|easy|Evaporation happens at any temperature
+5|Force and Motion|Pressure and buoyancy|easy|Buoyant force acts upward
+6|Tissues|Animal tissues|easy|Connective tissue: cells loosely spaced in a matrix; epithelial and muscle tissues are not connective
+7|Work and Energy|Work done|easy|Pushing a wall does no work, because it does not move
+8|Carbon Compounds|Ethanoic acid|medium|Carboxylic acids are weak acids
+9|Reproduction|Cell division and genes|medium|Cytokinesis is the division of the cytoplasm after the nucleus divides
+10|Light|Mirror and lens terms and signs|easy|Focal length: convex lens and convex mirror +, concave lens and concave mirror −
+11|Matter and Solutions|Mixtures|easy|Compound: elements joined chemically in fixed proportions, cannot be separated by physical methods
+12|Magnetism|Electric motor|easy|An electric motor works by the force on a current-carrying conductor
+13|Reproduction|Heredity|easy|Father's X or Y decides the sex: XX girl, XY boy
+14|Sound|Nature of sound|easy|Human hearing: 20 Hz to 20,000 Hz
+15|Reproduction|Pregnancy|easy|Without fertilisation the uterus lining breaks and leaves as blood and mucus
+16|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+17|Light|Mirror and lens terms and signs|easy|The principal axis passes through the pole and the centre of curvature
+18|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+19|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+20|Force and Motion|Newton's laws|medium|Not third law examples: people falling forward in a bus, a falling stone, pushing a car
+21|Reproduction|Pregnancy|easy|The embryo is implanted in the lining of the uterus
+22|Reproduction|Cell division and genes|easy|Mitosis gives two similar cells with the same chromosome number
+23|Carbon Compounds|Hydrocarbons|medium|Vegetable oils have long unsaturated carbon chains
+24|Diversity of Living Organisms|Biodiversity|easy|Biodiversity hotspots of India: Western Ghats and Eastern Himalaya
+25|Atoms and Molecules|Atomic number and electrons|easy|Maximum electrons in a shell = 2n² (M shell 18), outermost shell 8
+26|RP4|easy
+27|S1|easy
+28|S1|easy
+29|N3|easy
+30|SP8|easy
+31|W3|easy
+32|RP3|easy
+33|PL1|easy
+34|RP7|easy
+35|PL4|easy
+36|ME4|easy
+37|I3|medium
+38|A6|medium
+39|AG|medium
+40|PL7|medium
+41|P9|medium
+42|L3|easy
+43|G1|easy
+44|ME8|medium
+45|W2|easy
+46|T1|medium
+47|SP6|medium
+48|A4|hard
+49|N5|easy
+50|P1|easy
+51|DM|medium
+52|LA|medium
+53|NS|medium
+54|OD|medium
+55|CS|easy
+56|RK|easy
+57|CW|easy
+58|OD|medium
+59|MS|easy
+60|CS|easy
+61|LX|medium
+62|LA|medium
+63|RW|medium
+64|SY|easy
+65|MO|easy
+66|TN|easy
+67|DS|easy
+68|CW|easy
+69|RW|medium
+70|NS|medium
+71|CS|easy
+72|NS|medium
+73|SY|easy
+74|LN|easy
+75|BC|medium
+76|RW|medium
+77|NP|easy
+78|RK|easy
+79|MS|easy
+80|LX|medium

@@ -1,0 +1,80 @@
+1|Force and Motion|Pressure and buoyancy|medium|An object denser than water sinks: density = mass ÷ volume
+2|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+3|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives out heat
+4|Life Processes|Nutrition in simple organisms|easy|Holozoic nutrition: whole food is taken in and digested inside the body
+5|Chemical Reactions|Physical and chemical changes|easy|Physical change forms no new substance: dissolving, crystallisation, change of state
+6|Metals and Non-metals|Properties of non-metals|easy|Chlorine is a non-metal
+7|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections and pregnancy
+8|Force and Motion|Motion graphs|easy|Uniform velocity: the velocity-time graph is a line parallel to the time axis, slope 0
+9|Metals and Non-metals|Reactions of metals|easy|Copper does not react with dilute HCl
+10|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+11|Electricity|Series and parallel|easy|Parallel: 1/R = 1/R₁ + 1/R₂; the result is less than the smallest
+12|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+13|Light|Dispersion|easy|Rainbow: refraction, dispersion and internal reflection in raindrops
+14|Electricity|Electric power|easy|Power P = I²R = V²/R
+15|Food Production|Fish, bees and animals|easy|Poultry diseases are caused by viruses, bacteria and fungi
+16|Life Processes|Nutrition in simple organisms|medium|Insect-eating plants trap insects to get nitrogen
+17|Light|Images by lenses and mirrors|easy|Convex lens, object at 2F: image at 2F, same size, real
+18|Natural Resources|Dams and forests|easy|Afforestation and social forestry save the forests
+19|Work and Energy|Work done|easy|Work = force × displacement
+20|Matter and Solutions|States of matter|easy|Heating a solid: particles vibrate more, it melts and then boils
+21|Reproduction|Sexual reproduction|easy|Sexual reproduction gives variation, which helps a species survive
+22|Reproduction|Asexual reproduction|easy|Regeneration: each cut piece of Hydra grows into a new animal
+23|Sound|Speed of sound|easy|Speed of sound in air rises with temperature
+24|Acids, Bases and Salts|Common salts|easy|Chlor-alkali process: electricity through brine gives NaOH, chlorine and hydrogen
+25|Acids, Bases and Salts|Indicators|easy|Litmus: acid turns blue to red, base turns red to blue, neutral no change
+26|RP7|easy
+27|SP8|easy
+28|P5|medium
+29|ME4|easy
+30|S4|medium
+31|PL4|easy
+32|S1|easy
+33|PL1|easy
+34|RP4|easy
+35|G1|easy
+36|T1|medium
+37|W3|easy
+38|PL8|medium
+39|N4|easy
+40|A6|medium
+41|AG|medium
+42|AG|medium
+43|I3|medium
+44|PL4|easy
+45|W2|easy
+46|P5|medium
+47|ME7|easy
+48|L3|easy
+49|N1|medium
+50|SP6|medium
+51|MS|easy
+52|NP|easy
+53|MS|easy
+54|LA|medium
+55|MO|easy
+56|CS|easy
+57|LA|medium
+58|SY|easy
+59|NS|medium
+60|SY|easy
+61|CT|medium
+62|NS|medium
+63|RK|easy
+64|BC|medium
+65|NS|medium
+66|LA|medium
+67|CL|easy
+68|CS|easy
+69|DS|easy
+70|OD|medium
+71|CS|easy
+72|BX|medium
+73|CW|easy
+74|OD|medium
+75|LS|easy
+76|CS|easy
+77|LA|medium
+78|LX|medium
+79|DM|medium
+80|CT|medium

@@ -8,14 +8,16 @@ Read [PROJECT.md](PROJECT.md) before starting: it has the purpose, decisions, st
 
 - Before coding, explain what you will do, why, and the advantages.
 - Use simple English and short answers. Write every app label in both languages with `L('simple English', 'Hindi')`; questions stay in Hindi.
-- Keep token use low: let the scripts read PDFs, and do not read whole PDFs or `data/questions.json` into the chat.
+- Keep token use low: let the scripts read PDFs, and do not read whole PDFs or the files in `data/` into the chat.
 - Do not add a mock test.
 - Commit and push only when asked. Never commit PDFs, and keep the repository private.
 - Run `git pull` before starting, because the owner uses two laptops.
 
 ## Rules for changes
 
-- Never edit `data/questions.json` by hand. Change `tools/labels/` and run `node build.mjs` in `tools/`.
+- Never edit the files in `data/` by hand. Change `tools/labels/` and run `node build.mjs` in `tools/`.
+- The app has a year switch (2026 by default, 2025, Both). Test changes with all three.
+- The rules below for tricks, diagrams and sketches are required for 2026. The 2025 questions get them later, Priority A topics first; `build.mjs` does not ask for them.
 - Every Maths and Reasoning question needs a pen-free trick using its own numbers. If there is no real shortcut, give the fastest route; do not invent one.
 - Every Seating and Arrangement question needs its final order in `tools/labels/diagrams.list`, using the same seat numbers as its trick. Check the order against every clue.
 - Every other Reasoning question needs a pen sketch in `tools/labels/sketches.list` (kinds in `js/sketch.js`). It must end at the same answer as the trick.

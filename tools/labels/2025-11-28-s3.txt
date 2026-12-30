@@ -1,0 +1,80 @@
+1|Matter and Solutions|Separating mixtures|easy|Centrifugation separates colloids
+2|Light|Refraction|easy|Glass slab: the ray comes out parallel to the incident ray, shifted sideways
+3|Light|Mirror and lens terms and signs|easy|The principal axis passes through the pole and the centre of curvature
+4|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+5|Metals and Non-metals|Extraction of metals|easy|Low reactive metals: heating alone is enough (HgO)
+6|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+7|Metals and Non-metals|Reactions of metals|easy|Sodium reacts violently with cold water
+8|Force and Motion|Pressure and buoyancy|easy|A liquid presses equally in all directions at the same depth
+9|Electricity|Conductors and circuits|easy|A plug key joins or breaks the circuit
+10|Reproduction|Birth control|medium|Abortion is not a method of contraception
+11|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+12|Electricity|Ohm's law and charge|easy|Potential difference = work done ÷ charge
+13|Metals and Non-metals|Corrosion|easy|Paint, oil and grease prevent rusting
+14|Chemical Reactions|Types of reactions|easy|Lead nitrate on heating gives yellow PbO, brown NO₂ and O₂
+15|Our Environment|Ozone layer|easy|Ozone protects the earth from ultraviolet rays
+16|Diversity of Living Organisms|Naming organisms|medium|Scientific names: Italian bee Apis mellifera, Indian bee Apis cerana indica
+17|Force and Motion|Units|easy|SI unit of pressure is the pascal (N/m²)
+18|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+19|Force and Motion|Distance and displacement|easy|Displacement is the shortest distance between the start and the end
+20|Sound|Echo and reverberation|easy|Stethoscope: sound reaches the ears by multiple reflections
+21|Work and Energy|Work done|easy|Work is positive when force and displacement have the same direction
+22|The Cell|Cell structure|easy|Lysosomes are the suicide bags: digest waste and worn-out organelles
+23|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+24|Reproduction|Heredity|easy|Mendel: TT × tt gives all tall plants in F1
+25|Acids, Bases and Salts|Common salts|easy|Chlor-alkali process: electricity through brine gives NaOH, chlorine and hydrogen
+26|RP4|easy
+27|A6|medium
+28|PL3|easy
+29|I2|easy
+30|S5|easy
+31|ME10|easy
+32|SP1|easy
+33|W3|easy
+34|P9|medium
+35|AG|medium
+36|PL4|easy
+37|A5|easy
+38|S5|easy
+39|ME8|medium
+40|SP1|easy
+41|PL1|easy
+42|W3|easy
+43|N3|easy
+44|W4|easy
+45|N2|easy
+46|RP4|easy
+47|T1|medium
+48|P1|easy
+49|ME7|easy
+50|P1|easy
+51|BX|medium
+52|RW|medium
+53|CS|easy
+54|NS|medium
+55|RK|easy
+56|DS|easy
+57|MO|easy
+58|MS|easy
+59|LA|medium
+60|LA|medium
+61|CS|easy
+62|NP|easy
+63|OD|medium
+64|NS|medium
+65|CT|medium
+66|CS|easy
+67|RW|medium
+68|LS|easy
+69|SY|easy
+70|DS|easy
+71|BC|medium
+72|OD|medium
+73|LN|easy
+74|NS|medium
+75|MO|easy
+76|CW|easy
+77|CS|easy
+78|SY|easy
+79|CW|easy
+80|LX|medium

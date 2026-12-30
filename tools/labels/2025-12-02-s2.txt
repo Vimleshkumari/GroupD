@@ -1,0 +1,79 @@
+1|Electricity|Ohm's law and charge|easy|Electric current is the rate of flow of charge, Q = I × t
+2|Food Production|Crops, manure and irrigation|easy|Grain is dried in the sun and then in shade, and fumigated, before storage
+3|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+4|Work and Energy|Work-energy theorem|easy|Work done = change in kinetic energy
+5|Sound|Echo and reverberation|easy|Stethoscope: sound reaches the ears by multiple reflections
+6|Carbon Compounds|Naming carbon compounds|easy|Aldehyde group is -CHO
+7|Control and Coordination|Neuron structure|easy|The cell body has the nucleus and cytoplasm
+8|Light|Images by lenses and mirrors|easy|Concave lens: always virtual, erect and smaller, between F and O
+9|Matter and Solutions|States of matter|medium|Heating a gas at fixed volume raises its pressure; heating lowers density
+10|Chemical Reactions|Types of reactions|easy|Lead nitrate + potassium iodide → yellow lead iodide
+11|Force and Motion|Pressure and buoyancy|easy|Buoyant force depends on the density of the liquid and the volume displaced
+12|Electricity|Ohm's law and charge|medium|Electric field lines never cross each other
+13|Reproduction|Birth control|easy|Vasectomy blocks the sperm duct, a blocked fallopian tube stops the egg
+14|Control and Coordination|Hormones|easy|Adrenaline: released into the blood in danger; blood to the gut goes down
+15|The Cell|Cell structure|easy|DNA in the nucleus has the information to make proteins
+16|Food Production|Crops, manure and irrigation|easy|Insecticides and natural enemies control crop pests
+17|Carbon Compounds|Properties of ethanol|easy|Ethanol is used as a fuel and is added to petrol
+18|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+19|Carbon Compounds|Properties of ethanol|easy|Ethanol mixes with water because of its -OH group
+20|Metals and Non-metals|Properties of metals|easy|Metals are sonorous: they ring when struck
+21|Light|Mirror and lens terms and signs|easy|Heights above the axis are positive, below it negative
+22|The Cell|Cell structure|easy|Smooth ER makes lipids
+23|Matter and Solutions|Mixtures|easy|Heterogeneous mixtures: soil, sand and water
+24|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+25|Reproduction|Birth control|easy|Health education and safe behaviour keep reproductive health
+26|SP8|easy
+27|S5|easy
+28|PL4|easy
+29|SP3|easy
+30|SP2|easy
+31|AG|medium
+32|N2|easy
+33|RP5|easy
+34|P1|easy
+35|L2|easy
+36|I2|easy
+37|RP5|easy
+38|W4|easy
+39|W2|easy
+40|AG|medium
+41|S6|easy
+42|PL3|easy
+43|PL2|medium
+44|P4|easy
+45|G1|easy
+46|A5|easy
+47|ME5|medium
+49|N1|medium
+50|P1|easy
+51|DS|easy
+52|NS|medium
+53|RK|easy
+54|DO|easy
+55|BC|medium
+56|CS|easy
+57|SY|easy
+58|DS|easy
+59|CL|easy
+60|NP|easy
+61|CL|easy
+62|OD|medium
+63|BX|medium
+64|CT|medium
+65|RW|medium
+66|OD|medium
+67|SY|easy
+68|NS|medium
+69|CS|easy
+70|VC|easy
+71|LB|easy
+72|MS|easy
+73|TN|easy
+74|LB|easy
+75|NS|medium
+76|LA|medium
+77|LX|medium
+78|MO|easy
+79|RW|medium
+80|LS|easy

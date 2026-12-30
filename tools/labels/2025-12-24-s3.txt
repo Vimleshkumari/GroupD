@@ -1,0 +1,80 @@
+1|Life Processes|Need for transport systems|easy|Diffusion is not enough for large bodies with many cells
+2|Force and Motion|Newton's laws|medium|Third law: two joined spring balances show the same reading
+3|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+4|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+5|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+6|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+7|Electricity|Heating effect of current|easy|A fuse melts and breaks the circuit when the current is too large
+8|Reproduction|Cell division and genes|easy|Cell division makes new cells for growth and repair
+9|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+10|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+11|Our Environment|Biological magnification|easy|Biological magnification: harmful chemicals are most in the top consumer
+12|Force and Motion|Gravitation and weight|easy|Gravity always attracts
+13|Matter and Solutions|States of matter|easy|Liquids: fixed volume, no fixed shape
+14|Light|Images by lenses and mirrors|easy|Convex lens, object at infinity: point-size image at F
+15|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+16|Tissues|Animal tissues|easy|Epithelial tissue covers and protects the body, with tightly packed cells
+17|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+18|Acids, Bases and Salts|Common salts|easy|Washing soda removes the hardness of water
+19|Reproduction|Pregnancy|easy|Uterus lining thickens each month to feed an embryo
+20|Force and Motion|Motion graphs|easy|A curved distance-time graph means non-uniform speed
+21|Light|Mirror calculations|easy|R = 2f
+22|Our Environment|Waste|easy|Reduce, reuse and recycle plastic; do not bury it
+23|The Cell|Cell structure|easy|Animal cells have no cell wall and no plastids; plant cells have both
+24|Atoms and Molecules|Valency|easy|Valency depends on the outermost (valence) electrons
+25|Sound|Nature of sound|easy|Time period = 1 ÷ frequency
+26|P5|medium
+27|PL3|easy
+28|A5|easy
+29|A6|medium
+30|T2|medium
+31|S5|easy
+32|PL2|medium
+33|RP7|easy
+34|PL4|easy
+35|N4|easy
+36|L4|medium
+37|ME4|easy
+38|I3|medium
+39|P2|easy
+40|RP1|easy
+41|W3|easy
+42|SP3|easy
+43|G6|medium
+44|ME4|easy
+45|RP4|easy
+46|SP1|easy
+47|S5|easy
+48|AG|medium
+49|W2|easy
+50|N5|easy
+51|DF|easy
+52|SY|easy
+53|NS|medium
+54|MS|easy
+55|RW|medium
+56|RK|easy
+57|LB|easy
+58|NS|medium
+59|LX|medium
+60|NS|medium
+61|DS|easy
+62|CL|easy
+63|CW|easy
+64|TN|easy
+65|CS|easy
+66|SY|easy
+67|NP|easy
+68|OD|medium
+69|OD|medium
+70|CS|easy
+71|BC|medium
+72|CT|medium
+73|LS|easy
+74|CS|easy
+75|RW|medium
+76|MS|easy
+77|DN|easy
+78|LA|medium
+79|LA|medium
+80|RK|easy

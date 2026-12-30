@@ -1,0 +1,79 @@
+1|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv²
+2|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+3|Carbon Compounds|Properties of ethanol|easy|Alcohols have the -OH group
+4|Chemical Reactions|Oxidation and reduction|easy|Oxidation: gain of oxygen, loss of hydrogen or loss of electrons
+5|Force and Motion|Gravitation and weight|easy|g decreases with height
+6|Sound|Echo and reverberation|easy|Echo time = 2 × distance ÷ speed of sound
+7|Reproduction|Pregnancy|easy|The embryo is implanted in the lining of the uterus
+8|Electricity|Resistance and resistivity|easy|Resistivity depends only on the material and temperature, unit ohm-metre
+9|Light|Structure of the eye|easy|Ciliary muscles change the shape and focal length of the eye lens
+10|Natural Resources|Dams and forests|easy|Large dams control the river flow and floods
+11|Matter and Solutions|States of matter|easy|Gas particles move fastest and are farthest apart
+12|Tissues|Animal tissues|easy|Nervous tissue is made of neurons: brain, spinal cord and nerves
+13|Reproduction|Birth control|easy|Tubectomy is for women, vasectomy for men
+14|Light|Mirror and lens terms and signs|medium|The optical centre is not the centre of curvature
+15|Magnetism|Solenoid|easy|A solenoid with current acts like a bar magnet
+16|Atoms and Molecules|Molecules and compounds|easy|Molecules of elements have the same atoms: H₂, O₂; O₂ is a diatomic non-metal molecule
+17|Chemical Reactions|Balancing equations|easy|2Al + 6HCl → 2AlCl₃ + 3H₂
+18|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+19|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and is fast; the young are alike
+20|Life Processes|Respiration|easy|The lungs are in the chest cavity
+21|Tissues|Plant tissues|easy|Xylem carries water and minerals, phloem carries food
+22|Carbon Compounds|Allotropes of carbon|easy|Fullerene C60 is cage-shaped
+23|Atoms and Molecules|Isotopes|easy|Isotopes: same chemical properties, different physical properties
+24|Acids, Bases and Salts|pH|easy|More H⁺ ions means lower pH
+25|Control and Coordination|Brain|easy|Forebrain (cerebrum): thinking, learning, senses, feeling of a full stomach
+26|W3|easy
+27|A6|medium
+28|AG|medium
+29|I2|easy
+30|PL4|easy
+31|P8|easy
+32|PL3|easy
+33|PL4|easy
+34|W4|easy
+35|RP4|easy
+36|P10|easy
+37|SP3|easy
+38|SP1|easy
+39|ME4|easy
+40|S1|easy
+41|N4|easy
+42|S5|easy
+43|N2|easy
+44|G6|medium
+45|RP1|easy
+46|N3|easy
+47|A5|easy
+49|P1|easy
+50|T2|medium
+51|NS|medium
+52|CS|easy
+53|MS|easy
+54|TN|easy
+55|RW|medium
+56|DS|easy
+57|CW|easy
+58|CL|easy
+59|DS|easy
+60|MS|easy
+61|NS|medium
+62|BX|medium
+63|OD|medium
+64|LN|easy
+65|MO|easy
+66|CS|easy
+67|OD|medium
+68|LN|easy
+69|CT|medium
+70|SY|easy
+71|CS|easy
+72|LN|easy
+73|BC|medium
+74|RK|easy
+75|LX|medium
+76|SY|easy
+77|NS|medium
+78|NP|easy
+79|LS|easy
+80|CT|medium

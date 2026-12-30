@@ -1,0 +1,80 @@
+1|Acids, Bases and Salts|Acids and bases in water|medium|Acid–base pairs: acetic acid is an acid, sodium hydroxide a base
+2|Atoms and Molecules|Subatomic particles|easy|J. J. Thomson discovered the electron
+3|Matter and Solutions|Mixtures|easy|Vinegar is homogeneous
+4|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+5|The Cell|Cell structure|medium|Ribosomes have no membrane
+6|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+7|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+8|Force and Motion|Speed and acceleration|medium|s = ut + ½at²
+9|Control and Coordination|Plant movements|easy|Touch-me-not folds because its cells change their water content
+10|Acids, Bases and Salts|Indicators|easy|Olfactory indicators change smell in acid or base: onion, clove oil, vanilla
+11|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+12|Reproduction|Heredity|easy|Mendel: each trait is controlled by two factors, one from each parent
+13|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+14|Metals and Non-metals|Ions|easy|Ionic compounds form when a metal gives electrons to a non-metal
+15|Electricity|Series and parallel|easy|Parallel: 1/R = 1/R₁ + 1/R₂; the result is less than the smallest
+16|Sound|Echo and reverberation|medium|Echoes and reverberation make sound less clear
+17|Light|Mirror and lens terms and signs|easy|Centre of curvature: in front of a concave mirror, behind a convex mirror
+18|Our Environment|Ozone layer|easy|Ozone protects the earth from ultraviolet rays
+19|Tissues|Animal tissues|easy|Ligament joins bone to bone, tendon joins muscle to bone
+20|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+21|Tissues|Plant tissues|medium|Aerenchyma: parenchyma with large air spaces that helps water plants float
+22|Force and Motion|Pressure and buoyancy|medium|Hydrometers, lactometers and ships use Archimedes' principle, an ammeter does not
+23|Reproduction|Birth control|easy|Copper-T is placed in the uterus
+24|Light|Lens calculations|easy|Magnification of a lens m = v/u
+25|Work and Energy|Kinetic and potential energy|easy|Kinetic energy ∝ v²: double the speed, 4 times the energy
+26|RP4|easy
+27|P1|easy
+28|W2|easy
+29|A6|medium
+30|PL3|easy
+31|S5|easy
+32|PL4|easy
+33|AG|medium
+34|S1|easy
+35|P2|easy
+36|N3|easy
+37|S1|easy
+38|PL4|easy
+39|ME11|easy
+40|I2|easy
+41|RP6|easy
+42|W2|easy
+43|SP3|easy
+44|ME10|easy
+45|SP1|easy
+46|ME8|medium
+47|A3|easy
+48|A4|hard
+49|T3|easy
+50|N2|easy
+51|MS|easy
+52|CS|easy
+53|RW|medium
+54|CS|easy
+55|RK|easy
+56|SY|easy
+57|LA|medium
+58|DM|medium
+59|NS|medium
+60|CW|easy
+61|SY|easy
+62|CS|easy
+63|NP|easy
+64|CS|easy
+65|BC|medium
+66|LX|medium
+67|RW|medium
+68|OD|medium
+69|OD|medium
+70|MS|easy
+71|BX|medium
+72|NS|medium
+73|LN|easy
+74|NS|medium
+75|CT|medium
+76|DS|easy
+77|MS|easy
+78|LS|easy
+79|LB|easy
+80|CL|easy

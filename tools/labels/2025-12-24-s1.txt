@@ -1,0 +1,80 @@
+1|The Cell|Cell structure|easy|The shape of a cell helps its work
+2|Magnetism|Magnetic field lines|easy|Field lines close together mean a strong field
+3|Matter and Solutions|Concentration of solutions|medium|Concentration: mass by mass, mass by volume, volume by volume; not volume by mass
+4|Carbon Compounds|Hydrocarbons|easy|Saturated hydrocarbons have only single bonds between carbon atoms
+5|Reproduction|Birth control|medium|Birth control pills are not a permanent method
+6|Metals and Non-metals|Reactions of metals|easy|Iron in copper sulphate: blue solution turns green, brown copper settles on iron
+7|The Cell|Cell structure|easy|Plant cells have large vacuoles filled with cell sap
+8|Force and Motion|Gravitation and weight|easy|Weight changes from place to place, mass does not
+9|Control and Coordination|Nervous system|medium|Cranial nerves start from the brain, spinal nerves from the spinal cord
+10|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: water from any source has the same composition
+11|Work and Energy|Conservation of energy|easy|Energy is never created or destroyed, the total stays the same
+12|Matter and Solutions|States of matter|easy|Particles of matter are always moving; diffusion is fastest in hot gases
+13|Reproduction|Pregnancy|easy|The embryo is implanted in the lining of the uterus
+14|Acids, Bases and Salts|pH|easy|Rinse the mouth after vomiting, as the acid harms the teeth
+15|Carbon Compounds|Properties of ethanol|easy|Ethanol + sodium → sodium ethoxide + hydrogen
+16|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+17|Sound|Echo and reverberation|easy|Megaphone, horn and shehnai send sound in one direction
+18|Reproduction|Reproductive organs|easy|Fallopian tube carries the egg from ovary to uterus
+19|Force and Motion|Newton's laws|easy|Mass is the measure of inertia: more mass, more inertia
+20|Light|Eye defects|easy|Hypermetropia: far things clear, near things blurred; needs a convex lens
+21|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Na > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+22|Our Environment|Ecosystem|easy|Decomposers return nutrients to the soil
+23|Force and Motion|Newton's laws|easy|Third law: action and reaction are equal and opposite and act on two different bodies
+24|Light|Images by lenses and mirrors|easy|Concave mirror uses: dentist, shaving, solar furnace, not rear view
+25|The Cell|Cell structure|easy|Every cell has a cell membrane and cytoplasm
+26|RP6|easy
+27|L3|easy
+28|P4|easy
+29|RP5|easy
+30|SP6|medium
+31|A6|medium
+32|I2|easy
+33|S5|easy
+34|PL4|easy
+35|G6|medium
+36|PL4|easy
+37|W3|easy
+38|P5|medium
+39|AG|medium
+40|G6|medium
+41|P10|easy
+42|N2|easy
+43|ME5|medium
+44|PL4|easy
+45|SP1|easy
+46|RP8|easy
+47|S5|easy
+48|W4|easy
+49|A4|hard
+50|T1|medium
+51|OD|medium
+52|LA|medium
+53|SY|easy
+54|LA|medium
+55|CS|easy
+56|CT|medium
+57|NS|medium
+58|MS|easy
+59|CL|easy
+60|BX|medium
+61|OD|medium
+62|NP|easy
+63|CS|easy
+64|BC|medium
+65|LA|medium
+66|DS|easy
+67|DS|easy
+68|NS|medium
+69|RW|medium
+70|CS|easy
+71|SY|easy
+72|MO|easy
+73|RW|medium
+74|MS|easy
+75|LX|medium
+76|NS|medium
+77|CS|easy
+78|CW|easy
+79|LS|easy
+80|BX|medium

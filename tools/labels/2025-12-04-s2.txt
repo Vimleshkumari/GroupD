@@ -1,0 +1,80 @@
+1|Metals and Non-metals|Ions|easy|Ionic compounds dissolve in water
+2|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+3|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+4|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+5|Control and Coordination|Neuron structure|easy|Neuron parts: dendrites, cell body, axon
+6|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+7|Metals and Non-metals|Extraction of metals|medium|Copper refining uses acidified copper sulphate solution
+8|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+9|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+10|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+11|Magnetism|Force on a conductor|easy|Reversing the current reverses the force
+12|Tissues|Plant tissues|easy|Apical meristem increases the height of a plant
+13|Acids, Bases and Salts|Acids and bases in water|easy|Acids give H⁺ ions in water
+14|Sound|Nature of sound|easy|Loudness depends on the amplitude
+15|Tissues|Animal tissues|medium|The tongue is moved by voluntary muscles
+16|Force and Motion|Pressure and buoyancy|medium|A liquid presses on the base and walls of its container
+17|Light|Eye defects|easy|Myopia: near things clear, far things blurred; needs a concave lens
+18|Natural Resources|Dams and forests|easy|Chipko movement started in Reni village when trees were given to a contractor
+19|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+20|Work and Energy|Work done|easy|Work is zero when the displacement is zero or perpendicular to the force
+21|Light|Lens calculations|easy|Power of a lens P = 1/f (in metres)
+22|Matter and Solutions|States of matter|easy|Forces between particles: greatest in solids, least in gases
+23|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+24|Reproduction|Reproductive organs|easy|Fallopian tube carries the egg from ovary to uterus
+25|Food Production|Fish, bees and animals|medium|Honey quality depends on the flowers (pasturage) near the bees
+26|PL4|easy
+27|W2|easy
+28|ME7|easy
+29|P9|medium
+30|RP5|easy
+31|SP3|easy
+32|A6|medium
+33|S1|easy
+34|S1|easy
+35|N3|easy
+36|T2|medium
+37|PL4|easy
+38|W3|easy
+39|G6|medium
+40|AG|medium
+41|P5|medium
+42|I3|medium
+43|ME5|medium
+44|P1|easy
+45|PL3|easy
+46|N1|medium
+47|RP7|easy
+48|SP6|medium
+49|N2|easy
+50|A2|easy
+51|BC|medium
+52|CS|easy
+53|LS|easy
+54|CW|easy
+55|DS|easy
+56|MS|easy
+57|BX|medium
+58|SY|easy
+59|OD|medium
+60|LA|medium
+61|NP|easy
+62|CS|easy
+63|LA|medium
+64|CT|medium
+65|LA|medium
+66|DN|easy
+67|MS|easy
+68|CS|easy
+69|RW|medium
+70|NS|medium
+71|SY|easy
+72|OD|medium
+73|NS|medium
+74|BX|medium
+75|NS|medium
+76|LX|medium
+77|CS|easy
+78|CT|medium
+79|DS|easy
+80|CW|easy

@@ -1,0 +1,79 @@
+1|Light|Images by lenses and mirrors|easy|Convex lens, object at F: image at infinity
+2|Reproduction|Fruits and seeds|easy|Burrs with hooks are spread by animals
+3|Magnetism|Magnetic field lines|medium|Field near a straight wire: found with the right-hand thumb rule
+4|The Cell|Cell structure|easy|Plasma membrane lets only some substances pass: selectively permeable
+5|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+6|Control and Coordination|Neuron structure|easy|A neuron has a nucleus
+7|Acids, Bases and Salts|Common salts|easy|Baking soda is NaHCO₃, sodium hydrogencarbonate
+8|Matter and Solutions|States of matter|easy|Melting: a solid takes in heat and becomes liquid
+9|Food Production|Fish, bees and animals|easy|Draught animals work on farms, milch animals give milk
+10|Light|Structure of the eye|easy|The iris controls the size of the pupil
+11|Chemical Reactions|Types of reactions|easy|Neutralisation is a double displacement reaction
+12|Electricity|Conductors and circuits|easy|Current flows only in a closed circuit
+13|Reproduction|Pregnancy|easy|The embryo is implanted in the lining of the uterus
+14|Force and Motion|Circular motion|easy|Uniform circular motion: the speed stays the same, the direction changes
+15|The Cell|Osmosis|easy|Gases cross the cell membrane by diffusion, from high to low concentration
+16|Reproduction|Pollination|easy|Wind pollination: pollen is carried by the wind to another flower
+17|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+18|Carbon Compounds|Hydrocarbons|easy|Isobutane is a branched-chain hydrocarbon
+19|Food Production|Crops, manure and irrigation|easy|Composting turns farm waste into manure rich in nutrients
+20|Matter and Solutions|States of matter|easy|Particles of matter are always moving; diffusion is fastest in hot gases
+21|Force and Motion|Gravitation and weight|easy|All bodies fall with the same acceleration in vacuum
+22|Chemical Reactions|Oxidation and reduction|medium|MnO₂ + 4HCl: MnO₂ is reduced, HCl is oxidised
+23|Work and Energy|Conservation of energy|easy|Mechanical energy = kinetic energy + potential energy
+24|Matter and Solutions|Mixtures|easy|A compound has a fixed composition, a mixture does not
+25|Sound|Nature of sound|easy|Sound in air is a longitudinal, mechanical wave
+26|ME10|easy
+27|I2|easy
+28|G1|easy
+29|ME10|easy
+30|N3|easy
+31|PL1|easy
+32|W2|easy
+33|P8|easy
+34|SP3|easy
+35|PL4|easy
+36|ME11|easy
+37|RP5|easy
+38|RP4|easy
+39|A6|medium
+40|W2|easy
+41|P5|medium
+42|AG|medium
+43|A5|easy
+44|SP1|easy
+45|S5|easy
+46|S1|easy
+47|PL3|easy
+48|P10|easy
+49|N1|medium
+51|CS|easy
+52|RW|medium
+53|SY|easy
+54|NS|medium
+55|BC|medium
+56|CS|easy
+57|MS|easy
+58|NS|medium
+59|LX|medium
+60|CS|easy
+61|MO|easy
+62|MS|easy
+63|RK|easy
+64|LA|medium
+65|NS|medium
+66|NP|easy
+67|CW|easy
+68|CT|medium
+69|LX|medium
+70|DS|easy
+71|RW|medium
+72|CL|easy
+73|DS|easy
+74|BX|medium
+75|SY|easy
+76|OD|medium
+77|VC|easy
+78|LA|medium
+79|OD|medium
+80|LA|medium

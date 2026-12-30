@@ -1,0 +1,80 @@
+1|Light|Images by lenses and mirrors|medium|Concave mirror, object between F and C: real, inverted, enlarged
+2|Force and Motion|Pressure and buoyancy|easy|Buoyant force: water pushes a body up; a floating body displaces its own weight
+3|Food Production|Crops, manure and irrigation|easy|Hybridisation: crossing plants with good traits to get a better variety
+4|Matter and Solutions|States of matter|easy|High pressure and low temperature turn a gas into liquid
+5|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+6|Metals and Non-metals|Corrosion|easy|Copper turns green on corrosion
+7|Atoms and Molecules|Molecules and compounds|easy|Salt (NaCl) and sugar are compounds
+8|Force and Motion|Speed and acceleration|easy|SI unit of velocity is m/s, of acceleration m/s²
+9|Carbon Compounds|Hydrocarbons|easy|Unsaturated: at least one double or triple bond (ethene, propene)
+10|Life Processes|Respiration|easy|Water animals breathe faster because water has little dissolved oxygen
+11|Tissues|Animal tissues|medium|Ciliated columnar epithelium moves mucus in the breathing tract
+12|Control and Coordination|Nervous system|medium|If the brain is fine but a hand cannot move, the spinal cord or nerves may be damaged
+13|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+14|Metals and Non-metals|Corrosion|medium|Sulphuric acid is the electrolyte in anodising
+15|Reproduction|Vegetative propagation|easy|Cutting is a way of vegetative propagation
+16|Carbon Compounds|Hydrocarbons|easy|Ring hydrocarbons: benzene, cyclohexane
+17|Work and Energy|Work done|easy|Work = force × displacement
+18|Atoms and Molecules|Formula unit mass|easy|Formula unit mass: Na2SO4 142 u, ZnO 81 u, NaCl 58.5 u, CaCl2 111 u, MgO 40 u
+19|Electricity|Series and parallel|easy|Series: resistances are added, R = R₁ + R₂ + …
+20|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+21|Reproduction|Reproductive organs|easy|Fallopian tube carries the egg from ovary to uterus
+22|Sound|Nature of sound|easy|A tone has one frequency, a note is a mixture
+23|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+24|Tissues|Animal tissues|easy|Nervous tissue is made of neurons: brain, spinal cord and nerves
+25|Light|Mirror calculations|medium|m = −1: the object is at the centre of curvature
+26|PL1|easy
+27|P5|medium
+28|L4|medium
+29|PL8|medium
+30|S1|easy
+31|I3|medium
+32|A5|easy
+33|G1|easy
+34|RP7|easy
+35|A1|easy
+36|PL1|easy
+37|RP4|easy
+38|SP3|easy
+39|SP1|easy
+40|RP3|easy
+41|W4|easy
+42|AG|medium
+43|W2|easy
+44|S5|easy
+45|W3|easy
+46|T1|medium
+47|ME5|medium
+48|P1|easy
+49|ME10|easy
+50|N5|easy
+51|RK|easy
+52|CS|easy
+53|CS|easy
+54|LN|easy
+55|CW|easy
+56|MO|easy
+57|DS|easy
+58|MO|easy
+59|NP|easy
+60|NS|medium
+61|CS|easy
+62|LX|medium
+63|DF|easy
+64|OD|medium
+65|CT|medium
+66|BX|medium
+67|OD|medium
+68|CS|easy
+69|MS|easy
+70|LA|medium
+71|CL|easy
+72|SY|easy
+73|BC|medium
+74|NS|medium
+75|RW|medium
+76|LA|medium
+77|RW|medium
+78|NS|medium
+79|LS|easy
+80|SY|easy

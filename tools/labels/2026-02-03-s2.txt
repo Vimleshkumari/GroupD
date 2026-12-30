@@ -1,0 +1,80 @@
+1|Light|Mirror and lens terms and signs|easy|Centre of curvature: in front of a concave mirror, behind a convex mirror
+2|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+3|Chemical Reactions|Oxidation and reduction|easy|PbO + H₂ → Pb + H₂O: hydrogen is oxidised
+4|Acids, Bases and Salts|pH|medium|Falling pH means more acidity, rising pH more basicity
+5|Magnetism|Force on a conductor|easy|Fleming's left-hand rule: thumb force, first finger field, middle finger current
+6|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+7|Acids, Bases and Salts|pH|easy|Sodium hydroxide has a very high pH
+8|Electricity|Series and parallel|easy|House appliances are joined in parallel, so each gets full voltage and works alone
+9|Control and Coordination|Hormones|easy|Iodine is needed to make thyroxine
+10|Sound|Nature of sound|easy|Sound in air is a longitudinal wave, not transverse
+11|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps some members survive a change
+12|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+13|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+14|Matter and Solutions|States of matter|easy|Evaporation rises with heat, surface and wind; falls with humidity
+15|Tissues|Animal tissues|easy|Epithelial tissue covers and protects the body, with tightly packed cells
+16|Reproduction|Fruits and seeds|easy|After fertilisation the ovary becomes the fruit and the ovule the seed
+17|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+18|Force and Motion|Newton's laws|easy|Balanced forces: equal and opposite, no change in motion
+19|Control and Coordination|Hormones|easy|Insulin lowers blood sugar; too little insulin keeps it high
+20|Force and Motion|Motion graphs|easy|A curved velocity-time graph means non-uniform acceleration
+21|Life Processes|Need for transport systems|easy|Diffusion is not enough for large bodies with many cells
+22|Light|Images by lenses and mirrors|easy|At least two reflected rays are needed to find an image
+23|The Cell|Cell structure|easy|Cell wall gives shape and protection, not protein
+24|Carbon Compounds|Homologous series|easy|Neighbours in a homologous series differ by -CH2-
+25|Reproduction|Birth control|medium|Vasectomy cuts the sperm duct, it does not lower desire
+26|I3|medium
+27|PL2|medium
+28|ME7|easy
+29|G6|medium
+30|A6|medium
+31|P10|easy
+32|AG|medium
+33|S5|easy
+34|RP3|easy
+35|W4|easy
+36|A1|easy
+37|PL3|easy
+38|RP4|easy
+39|SP3|easy
+40|N2|easy
+41|PL4|easy
+42|SP5|medium
+43|S5|easy
+44|P1|easy
+45|ME5|medium
+46|T1|medium
+47|A4|hard
+48|W3|easy
+49|W2|easy
+50|P1|easy
+51|CL|easy
+52|LA|medium
+53|LS|easy
+54|TN|easy
+55|OD|medium
+56|NS|medium
+57|CW|easy
+58|BX|medium
+59|LB|easy
+60|CS|easy
+61|RW|medium
+62|NS|medium
+63|DS|easy
+64|TN|easy
+65|RK|easy
+66|SY|easy
+67|DO|easy
+68|OD|medium
+69|NP|easy
+70|SY|easy
+71|DN|easy
+72|RW|medium
+73|NS|medium
+74|DF|easy
+75|MS|easy
+76|CT|medium
+77|CS|easy
+78|LA|medium
+79|LX|medium
+80|BC|medium

@@ -1,0 +1,79 @@
+1|Reproduction|Reproductive organs|easy|The stigma receives pollen, it does not make male cells
+2|Sound|Echo and reverberation|easy|Megaphone, horn and stethoscope use multiple reflections of sound
+3|Our Environment|Waste|easy|Glass and other non-biodegradable waste stay long in nature
+4|Force and Motion|Speed and acceleration|medium|v² = u² + 2as
+5|Atoms and Molecules|Subatomic particles|easy|Nucleons are the protons and neutrons in the nucleus
+6|Matter and Solutions|Mixtures|easy|Heterogeneous mixtures: soil, sand and water
+7|Reproduction|Asexual reproduction|easy|Asexual reproduction needs only one parent
+8|Force and Motion|Speed and acceleration|easy|Average speed is a scalar, in m/s
+9|Matter and Solutions|States of matter|easy|Particles of matter are always moving
+10|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+11|Control and Coordination|Brain|easy|Medulla: blood pressure, saliva and vomiting
+12|Work and Energy|Work done|easy|Work needs a force and a displacement
+13|Electricity|Heating effect of current|easy|Tungsten filament: high resistance and high melting point
+14|Tissues|Plant tissues|easy|Sclerenchyma: dead cells with lignin walls, makes a plant hard and stiff
+15|Metals and Non-metals|Corrosion|easy|Anodising makes a thick protective oxide layer on aluminium
+16|Light|Images by lenses and mirrors|easy|Convex lens, object between F and 2F: real, enlarged, beyond 2F
+17|Metals and Non-metals|Properties of non-metals|easy|Non-metals are dull, brittle and bad conductors
+18|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+19|Control and Coordination|Hormones|easy|The pituitary gland makes growth hormone
+20|Life Processes|Digestion|easy|Villi increase the surface for absorption in the small intestine
+21|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+22|Carbon Compounds|Soaps and detergents|easy|The water-loving end of soap is ionic
+23|Light|Scattering of light|easy|The sky is blue because air scatters blue light the most
+24|Force and Motion|Pressure and buoyancy|easy|Pressure = force ÷ area
+25|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+26|PL1|easy
+27|AG|medium
+28|RP4|easy
+29|G1|easy
+30|A4|hard
+31|S1|easy
+32|S5|easy
+33|I6|medium
+34|A6|medium
+35|PL3|easy
+36|P5|medium
+37|W3|easy
+38|SP1|easy
+39|RP4|easy
+40|SP5|medium
+41|W4|easy
+42|PL2|medium
+43|P9|medium
+44|W4|easy
+45|ME5|medium
+46|N2|easy
+47|P1|easy
+48|ME5|medium
+50|N2|easy
+51|OD|medium
+52|DS|easy
+53|RW|medium
+54|NS|medium
+55|TN|easy
+56|TN|easy
+57|RW|medium
+58|LA|medium
+59|MS|easy
+60|NS|medium
+61|SY|easy
+62|LA|medium
+63|BX|medium
+64|LS|easy
+65|LX|medium
+66|RK|easy
+67|DS|easy
+68|NS|medium
+69|CL|easy
+70|LN|easy
+71|SY|easy
+72|LN|easy
+73|OD|medium
+74|CL|easy
+75|NP|easy
+76|BC|medium
+77|MO|easy
+78|MS|easy
+79|CS|easy
+80|CS|easy

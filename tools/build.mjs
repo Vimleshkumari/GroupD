@@ -1,5 +1,6 @@
-// Combines every labelled paper into ../data/questions.json. Usage: node build.mjs
-// A question that appears in several papers is stored once, with all its papers listed.
+// Combines the labelled papers into ../data/questions.json (2026) and ../data/questions-2025.json. Usage: node build.mjs
+// A question that appears in several papers is stored once per file, with all its papers listed. A question asked in both
+// years has the same id in both files, so the app can join them and a Done mark counts for both.
 import fs from 'node:fs';
 import { sketchKinds } from '../js/sketch.js';
 import { lessons, memoryList } from '../js/learn.js';
@@ -7,7 +8,10 @@ import { lessons, memoryList } from '../js/learn.js';
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const SAME_FACT_SUBJECTS = ['General Science', 'General Awareness'];
 const LEVELS = ['easy', 'medium', 'hard'];
-const papers = [], byKey = new Map(), keyOf = new Map(), problems = [];
+const keyOf = new Map(), problems = [];
+// The 2026 papers come first, so their question ids never change. The 2025 papers come from one book: they get
+// labels step by step, and tricks and pictures only for some questions, so a missing one is not an error.
+const years = { 2026: { papers: [], byKey: new Map() }, 2025: { papers: [], byKey: new Map(), partial: true, waiting: 0 } };
 
 const readRows = file => fs.readFileSync(file, 'utf8').split(/\r?\n/).filter(line => line && !line.startsWith('#')).map(line => line.split('|'));
 const types = new Map(readRows('labels/types.list').map(([code, ...rest]) => [code, rest]));
@@ -28,6 +32,8 @@ for (const [id, { kind, order }] of diagrams) if (!DIAGRAMS.includes(kind) || (k
 const sketches = new Map(readRows('labels/sketches.list').map(([id, kind, ...json]) => [id, { kind, data: JSON.parse(json.join('|')) }]));
 for (const [id, { kind }] of sketches) if (!sketchKinds.includes(kind)) problems.push(`sketches.list: ${id} has an unknown kind`);
 
+const damaged = new Set(readRows('labels/damaged.list').map(([id]) => id.trim())); // text lost in the 2025 PDF: left out
+
 const names = Object.fromEntries(readRows('labels/hindi.list')); // Hindi titles, shown instead of the English names
 
 // A label is one of: type code|difficulty, news topic|difficulty|fact, or chapter|type|difficulty|method or fact.
@@ -38,14 +44,17 @@ function expand([a, b, c, d]) {
   return [chapter, type, b, method];
 }
 
-for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort()) {
-  const id = file.replace('.txt', '');
+const yearOf = id => id < '2026-03' ? 2025 : 2026; // the 2025 exam ran from November 2025 to February 2026
+for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort((a, b) => yearOf(b) - yearOf(a) || a.localeCompare(b))) {
+  const id = file.replace('.txt', ''), year = years[yearOf(id)], { papers, byKey, partial } = year;
   const paper = JSON.parse(fs.readFileSync(`work/${id}.json`));
   const [y, m, d] = paper.date.split('-');
-  papers.push({ id, name: `${+d} ${MONTHS[m - 1]} ${y}, Shift ${paper.shift}`, cycle: paper.cycle, file: paper.file });
+  papers.push({ id, name: `${+d} ${MONTHS[m - 1]} ${y}, Shift ${paper.shift}`, year: String(yearOf(id)), ...(paper.time && { time: paper.time }), file: paper.file });
   const labels = new Map(readRows(`labels/${file}`).map(([n, ...rest]) => [+n, expand(rest)]));
 
   paper.questions.forEach((q, i) => {
+    if (damaged.has(q.id)) return;
+    if (partial && !labels.has(i + 1)) { year.waiting++; return; }
     const [chapter, type, difficulty, note] = labels.get(i + 1) || [];
     const image = fs.existsSync(`../images/${q.id}.webp`) ? `images/${q.id}.webp` : undefined;
     if (!chapter || !type || !note || !LEVELS.includes(difficulty)) problems.push(`${q.id}: label missing or incomplete`);
@@ -62,10 +71,16 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
       if (q.question !== first.question) (first.otherWordings ??= []).push(q.question);
       return;
     }
+    const earlier = partial && years[2026].byKey.get(key);
+    if (earlier) {
+      const { otherWordings, ...same } = earlier;
+      byKey.set(key, { ...same, papers: [id], numbers: [i + 1] });
+      return;
+    }
     const fix = corrections.get(q.id), trick = tricks.get(q.id), diagram = diagrams.get(q.id), sketch = sketches.get(q.id);
-    if (['Maths', 'Reasoning'].includes(q.subject) && !trick) problems.push(`${q.id}: no quick trick in tricks.list`);
-    if (q.subject === 'Reasoning' && chapter !== 'Seating and Arrangement' && !sketch) problems.push(`${q.id}: no sketch in sketches.list`);
-    if (chapter === 'Seating and Arrangement' && !diagram) problems.push(`${q.id}: no picture in diagrams.list`);
+    if (!partial && ['Maths', 'Reasoning'].includes(q.subject) && !trick) problems.push(`${q.id}: no quick trick in tricks.list`);
+    if (!partial && q.subject === 'Reasoning' && chapter !== 'Seating and Arrangement' && !sketch) problems.push(`${q.id}: no sketch in sketches.list`);
+    if (!partial && chapter === 'Seating and Arrangement' && !diagram) problems.push(`${q.id}: no picture in diagrams.list`);
     byKey.set(key, {
       id: q.id, subject: q.subject, chapter, type, [SAME_FACT_SUBJECTS.includes(q.subject) ? 'fact' : 'method']: note, difficulty,
       question: q.question, ...(image && { image }), options: optionsInImage ? ['A', 'B', 'C', 'D'] : q.options, ...(optionsInImage && { optionsInImage }),
@@ -73,18 +88,21 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
     });
   });
 }
+const every = Object.values(years).flatMap(y => [...y.byKey.values()]);
 for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) problems.push(`same.list: ${id} not found`);
-for (const id of [...tricks.keys(), ...corrections.keys(), ...diagrams.keys(), ...sketches.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list, corrections.list, diagrams.list or sketches.list: ${id} not found`);
+for (const id of [...tricks.keys(), ...corrections.keys(), ...diagrams.keys(), ...sketches.keys()]) if (!every.some(q => q.id === id)) problems.push(`tricks.list, corrections.list, diagrams.list or sketches.list: ${id} not found`);
 for (const [id, { answer, note }] of corrections) if (answer < 0 || !note) problems.push(`corrections.list: ${id} incomplete`);
-for (const name of new Set([...byKey.values()].flatMap(q => [q.subject, q.chapter, q.type]))) if (name && !names[name]) problems.push(`hindi.list: no Hindi title for "${name}"`);
+for (const name of new Set(every.flatMap(q => [q.subject, q.chapter, q.type]))) if (name && !names[name]) problems.push(`hindi.list: no Hindi title for "${name}"`);
 // Every Reasoning question type needs its steps and a solved example in js/learn.js.
 const steps = new Map(lessons.flatMap(l => Object.entries(l.types).map(([type, t]) => [`${l.chapter}|${type}`, t])));
-const reasoning = [...byKey.values()].filter(q => q.subject === 'Reasoning');
+const reasoning = every.filter(q => q.subject === 'Reasoning');
 for (const key of new Set(reasoning.map(q => `${q.chapter}|${q.type}`))) if (!steps.has(key)) problems.push(`js/learn.js: no steps for "${key}"`);
 for (const [key, { example }] of steps) if (!reasoning.some(q => q.id === example && `${q.chapter}|${q.type}` === key)) problems.push(`js/learn.js: the example of "${key}" is not a question of that type`);
 for (const [, , chapter] of memoryList) if (!lessons.some(l => l.chapter === chapter)) problems.push(`js/learn.js: no lesson "${chapter}"`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
-const questions = [...byKey.values()];
 const lines = list => list.map(x => '    ' + JSON.stringify(x)).join(',\n');
-fs.writeFileSync('../data/questions.json', `{\n  "names": ${JSON.stringify(names)},\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
-console.log(`${papers.length} paper(s), ${questions.length} questions, ${questions.filter(q => q.image).length} with pictures`);
+for (const [year, { papers, byKey, waiting }] of Object.entries(years)) {
+  const questions = [...byKey.values()];
+  fs.writeFileSync(year === '2026' ? '../data/questions.json' : `../data/questions-${year}.json`, `{\n  "names": ${JSON.stringify(names)},\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
+  console.log(`${year}: ${papers.length} papers, ${questions.length} questions, ${questions.filter(q => q.image).length} with pictures${waiting ? `, ${waiting} still without a label` : ''}`);
+}

@@ -1,0 +1,80 @@
+1|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+2|Atoms and Molecules|Subatomic particles|easy|Nucleons are the protons and neutrons in the nucleus
+3|Force and Motion|Newton's laws|easy|Mass is the measure of inertia: more mass, more inertia
+4|Metals and Non-metals|Ions|easy|Ionic compounds form when a metal gives electrons to a non-metal
+5|Acids, Bases and Salts|Common salts|easy|Sodium hydroxide is used to make soap and paper
+6|Force and Motion|Speed and acceleration|easy|Acceleration is negative when it is opposite to the velocity
+7|Light|Structure of the eye|easy|The retina changes light into electrical signals
+8|Electricity|Ohm's law and charge|easy|Work done on a charge: W = V × Q
+9|Work and Energy|Kinetic and potential energy|medium|Kinetic energy does not depend on the direction of motion
+10|The Cell|Cell structure|easy|Onion bulbs of any size have similar small cells
+11|The Cell|Cell structure|medium|The vacuole of a plant cell fills 50 to 90% of the cell
+12|Reproduction|Pregnancy|easy|Puberty: reproductive tissue matures, moods change, moustache grows, voice cracks
+13|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+14|Matter and Solutions|Mixtures|easy|Compound: elements joined chemically in fixed proportions, cannot be separated by physical methods
+15|Food Production|Crops, manure and irrigation|easy|Macronutrients are needed in large amounts by plants
+16|Sound|Nature of sound|easy|Rarefaction is the low-pressure region, compression the high-pressure one
+17|Matter and Solutions|States of matter|easy|Liquids: fixed volume, no fixed shape
+18|Electricity|Ohm's law and charge|medium|Ohm's law holds for metal conductors at a constant temperature
+19|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxide + base → salt + water, so non-metal oxides are acidic
+20|Our Environment|Waste|easy|Plastic is non-biodegradable
+21|Atoms and Molecules|Chemical formulas|easy|Formulas: glucose C6H12O6, magnesium chloride MgCl2, aluminium oxide Al2O3
+22|Force and Motion|Units|medium|SI unit of G is N m²/kg²
+23|Reproduction|Fruits and seeds|medium|Wing-like or hairy seeds go by wind, castor bursts, hooked Xanthium sticks to animals
+24|Reproduction|Fruits and seeds|easy|Petals, sepals, stamens, style and stigma dry up after fertilisation
+25|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+26|N3|easy
+27|P1|easy
+28|PL4|easy
+29|RP1|easy
+30|PL2|medium
+31|SP3|easy
+32|S1|easy
+33|W3|easy
+34|AG|medium
+35|S5|easy
+36|I2|easy
+37|ME11|easy
+38|P2|easy
+39|P5|medium
+40|SP1|easy
+41|A6|medium
+42|W2|easy
+43|G3|medium
+44|RP6|easy
+45|N3|easy
+46|PL3|easy
+47|ME8|medium
+48|A3|easy
+49|N2|easy
+50|T1|medium
+51|DN|easy
+52|BC|medium
+53|DS|easy
+54|DS|easy
+55|LS|easy
+56|NS|medium
+57|DN|easy
+58|CS|easy
+59|CL|easy
+60|BX|medium
+61|NS|medium
+62|SY|easy
+63|BX|medium
+64|NP|easy
+65|LA|medium
+66|RW|medium
+67|LX|medium
+68|MO|easy
+69|LA|medium
+70|SY|easy
+71|OD|medium
+72|OD|medium
+73|CS|easy
+74|CS|easy
+75|NS|medium
+76|RW|medium
+77|LA|medium
+78|LA|medium
+79|CS|easy
+80|CL|easy

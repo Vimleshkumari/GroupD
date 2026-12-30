@@ -1,0 +1,79 @@
+1|Light|Refraction|easy|Light bends towards the normal when it enters a denser medium
+2|Control and Coordination|Neuron structure|hard|Nissl granules make protein in a neuron
+3|Control and Coordination|Plant movements|easy|Touch-me-not folds because its cells change their water content
+4|Electricity|Heating effect of current|easy|In a circuit with only resistance, all the energy becomes heat
+5|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+6|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+7|Force and Motion|Motion graphs|easy|Uniform acceleration: the velocity-time graph is a sloping straight line
+8|Carbon Compounds|Combustion|medium|Charcoal burns without a flame
+9|Carbon Compounds|Bonds in carbon compounds|easy|Covalent bonds form by sharing electrons
+10|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+11|Life Processes|Nutrition in simple organisms|easy|Amoeba: ingestion → digestion → absorption → egestion
+12|Electricity|Heating effect of current|medium|A fuse is joined in series with the circuit
+13|Reproduction|Heredity|easy|Mendel worked on pea plants with 7 pairs of traits
+14|Chemical Reactions|Types of reactions|easy|Double displacement: ions are exchanged
+15|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives out heat
+16|Force and Motion|Gravitation and weight|easy|A freely falling body does not change its direction
+17|Sound|Nature of sound|easy|Sound needs a medium, so there is no sound on the Moon or in vacuum
+18|Reproduction|Cell division and genes|medium|Meiosis halves the DNA in gametes, so it does not double each generation
+19|Metals and Non-metals|Ores and reactivity series|easy|Reactivity order: K > Ca > Mg > Al > Zn > Fe > Pb > Cu > Ag > Au
+20|Matter and Solutions|States of matter|easy|Diffusion: particles of two substances mix by their own motion
+21|Light|Images by lenses and mirrors|easy|Concave mirror, object at infinity: real, point-size image at the focus
+22|The Cell|Cell structure|easy|Nucleus controls the cell and its reproduction; its membrane has pores
+23|Our Environment|Waste|easy|Reduce, reuse and recycle plastic; do not bury it
+24|Reproduction|Asexual reproduction|easy|Hydra uses regenerative cells for budding
+26|S1|easy
+27|PL3|easy
+28|N4|easy
+29|P10|easy
+30|P9|medium
+31|PL4|easy
+32|PL1|easy
+33|ME8|medium
+34|P1|easy
+35|RP4|easy
+36|SP3|easy
+37|W3|easy
+38|AG|medium
+39|SP3|easy
+40|L3|easy
+41|W2|easy
+42|RP1|easy
+43|RP6|easy
+44|I2|easy
+45|ME8|medium
+46|N1|medium
+47|G6|medium
+48|A5|easy
+49|T1|medium
+50|S1|easy
+51|CW|easy
+52|SY|easy
+53|LA|medium
+54|DO|easy
+55|OD|medium
+56|NP|easy
+57|BX|medium
+58|LA|medium
+59|CT|medium
+60|DS|easy
+61|OD|medium
+62|LA|medium
+63|SY|easy
+64|MO|easy
+65|LS|easy
+66|CS|easy
+67|LX|medium
+68|CL|easy
+69|CT|medium
+70|NS|medium
+71|NS|medium
+72|CT|medium
+73|BX|medium
+74|DN|easy
+75|CS|easy
+76|NS|medium
+77|CS|easy
+78|DS|easy
+79|BC|medium
+80|CS|easy

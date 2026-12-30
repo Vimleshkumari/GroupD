@@ -1,0 +1,80 @@
+1|Light|Dispersion|easy|Violet bends the most in a prism, red the least
+2|Control and Coordination|Hormones|easy|Pituitary gland releases growth hormone, told by the hypothalamus
+3|Force and Motion|Distance and displacement|easy|Back at the start: displacement is 0, so the average velocity is 0
+4|Matter and Solutions|States of matter|easy|Sugar dissolves in water because particles have spaces between them
+5|Electricity|Conductors and circuits|easy|Current flows from positive to negative terminal, opposite to electrons
+6|Work and Energy|Sources of energy|easy|Windmill blades turn by the kinetic energy of wind
+7|Reproduction|Heredity|medium|A recessive trait is hidden in F1 and comes back in F2
+8|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+9|Force and Motion|Pressure and buoyancy|easy|Pressure = thrust ÷ area
+10|Force and Motion|Distance and displacement|easy|Back at the start: displacement is 0, so the average velocity is 0
+11|Acids, Bases and Salts|Common salts|medium|Chlor-alkali process: chlorine at the anode, hydrogen at the cathode
+12|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+13|Matter and Solutions|States of matter|easy|Particles of matter are always moving; diffusion is fastest in hot gases
+14|The Cell|Cell structure|easy|Rough ER has ribosomes and makes protein, smooth ER makes fat
+15|Sound|Echo and reverberation|easy|Megaphone, horn and curved ceilings use multiple reflections of sound
+16|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+17|Our Environment|Waste|easy|Plastic is non-biodegradable and stays unchanged for long
+18|Carbon Compounds|Naming carbon compounds|easy|The functional group decides the chemical properties
+19|Acids, Bases and Salts|pH|easy|Tooth decay starts when the pH of the mouth is below 5.5
+20|Control and Coordination|Neuron structure|easy|Dendrites receive the signal and pass it to the cell body
+21|Reproduction|Sexual reproduction|easy|External fertilisation in fish, internal inside the mother
+22|Light|Dispersion|easy|Dispersion: white light splits into its seven colours
+23|Chemical Reactions|Types of reactions|medium|Whitewash: Ca(OH)₂ slowly forms a thin layer of CaCO₃ with CO₂ of air
+24|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+25|Carbon Compounds|Bonds in carbon compounds|medium|H2 has the fewest shared electron pairs (one)
+26|S6|easy
+27|PL4|easy
+28|AG|medium
+29|P9|medium
+30|N3|easy
+31|P1|easy
+32|PL1|easy
+33|SP8|easy
+34|W3|easy
+35|RP3|easy
+36|ME11|easy
+37|W2|easy
+38|RP1|easy
+39|PL3|easy
+40|G1|easy
+41|S5|easy
+42|I6|medium
+43|A6|medium
+44|N5|easy
+45|T2|medium
+46|A1|easy
+47|SP6|medium
+48|N1|medium
+49|N2|easy
+50|P1|easy
+51|CS|easy
+52|NP|easy
+53|LX|medium
+54|DO|easy
+55|BX|medium
+56|BC|medium
+57|LN|easy
+58|OD|medium
+59|CT|medium
+60|DN|easy
+61|CW|easy
+62|MS|easy
+63|NS|medium
+64|CW|easy
+65|OD|medium
+66|SY|easy
+67|NS|medium
+68|DS|easy
+69|DM|medium
+70|LA|medium
+71|LA|medium
+72|BX|medium
+73|CS|easy
+74|LS|easy
+75|NS|medium
+76|RW|medium
+77|SY|easy
+78|CS|easy
+79|CS|easy
+80|RW|medium

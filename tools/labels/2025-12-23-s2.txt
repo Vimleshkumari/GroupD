@@ -1,0 +1,78 @@
+1|Matter and Solutions|Mixtures|easy|A mixture keeps the properties of its parts and separates by physical methods
+2|Force and Motion|Gravitation and weight|easy|Gravitational force: F = Gm₁m₂/r²; less distance or more mass, more force
+3|Carbon Compounds|Combustion|easy|Complete combustion of carbon compounds gives CO2, water and energy
+4|Work and Energy|Conservation of energy|easy|Mechanical energy = kinetic energy + potential energy
+5|Reproduction|Pregnancy|easy|Menstruation: without fertilisation the lining breaks and leaves as blood and mucus
+6|Matter and Solutions|States of matter|easy|Evaporation cools: sweat takes heat from the skin
+7|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+8|Carbon Compounds|Hydrocarbons|easy|Butane is a straight-chain hydrocarbon
+9|Our Environment|Pollution|easy|A badly kept vehicle works poorly and pollutes more
+10|Tissues|Animal tissues|easy|Ligament joins bone to bone, tendon joins muscle to bone
+11|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+12|Light|Images by lenses and mirrors|easy|Convex lens, object at F: image at infinity
+13|Control and Coordination|Plant movements|easy|Touch-me-not leaves move by a change of water in the cells
+14|Life Processes|Digestion|easy|Bile makes the food alkaline and breaks large fat drops
+15|Electricity|Series and parallel|easy|Parallel: the voltage is the same, currents are added
+16|Carbon Compounds|Properties of ethanol|easy|Ethanol is used as a fuel and is added to petrol
+17|Matter and Solutions|States of matter|easy|Solid: strong forces between the particles
+18|Reproduction|Birth control|medium|Copper-T can irritate the uterus
+19|Force and Motion|Newton's laws|easy|Inertia: a body keeps its state of rest or motion when a bus stops or a card is flicked
+20|Reproduction|Fruits and seeds|easy|Seed dispersal carries seeds to new places and avoids crowding
+21|Electricity|Series and parallel|easy|Series: resistances are added, R = R₁ + R₂ + …
+22|Metals and Non-metals|Extraction of metals|easy|Middle metals (iron, zinc): reduction with carbon
+23|Light|Mirror and lens terms and signs|easy|Focal length: convex lens and convex mirror +, concave lens and concave mirror −
+24|Tissues|Plant tissues|easy|Parenchyma: living cells, loosely packed with spaces, stores food; the most common simple tissue
+25|Chemical Reactions|Types of reactions|easy|Barium chloride + sodium sulphate → white precipitate of barium sulphate
+26|PL3|easy
+27|G1|easy
+28|N4|easy
+29|S5|easy
+30|I3|medium
+31|A6|medium
+32|AG|medium
+33|PL4|easy
+34|PL2|medium
+35|S1|easy
+36|P5|medium
+37|W3|easy
+38|RP4|easy
+39|W2|easy
+40|RP5|easy
+41|RP7|easy
+42|P8|easy
+43|SP3|easy
+44|SP5|medium
+45|N5|easy
+46|N2|easy
+47|ME9|medium
+50|ME7|easy
+51|SY|easy
+52|NP|easy
+53|NS|medium
+54|MO|easy
+55|DS|easy
+56|BX|medium
+57|LA|medium
+58|DM|medium
+59|CS|easy
+60|CW|easy
+61|RW|medium
+62|LS|easy
+63|SY|easy
+64|CS|easy
+65|MO|easy
+66|BX|medium
+67|BC|medium
+68|LB|easy
+69|NS|medium
+70|LX|medium
+71|NS|medium
+72|TN|easy
+73|CT|medium
+74|LA|medium
+75|OD|medium
+76|CS|easy
+77|MS|easy
+78|CW|easy
+79|OD|medium
+80|RW|medium

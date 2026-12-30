@@ -1,0 +1,79 @@
+1|Force and Motion|Circular motion|easy|Speed on a circle = 2πr ÷ t
+2|Light|Refractive index|easy|Absolute refractive index = speed of light in vacuum ÷ speed in the medium
+3|Electricity|Conductors and circuits|easy|A voltmeter measures potential difference and is joined in parallel
+4|Force and Motion|Motion graphs|easy|Uniform velocity: the velocity-time graph is a line parallel to the time axis, slope 0
+5|Matter and Solutions|States of matter|easy|Gases are compressed easily because of the large spaces between particles
+6|Light|Refraction|easy|Light bends towards the normal when it enters a denser medium
+7|Force and Motion|Gravitation and weight|easy|g = GM ÷ R²
+8|Work and Energy|Power|medium|Power = mgh ÷ t
+9|Electricity|Heating effect of current|easy|Joule's law: heat H = I²Rt
+10|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+11|Natural Resources|Fossil fuels|easy|Coal and petroleum take millions of years to form and are non-renewable
+12|Atoms and Molecules|Molecules and compounds|medium|Number of atoms: ammonium sulphate 15, ozone 3, water 3
+13|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+14|Life Processes|Signs of life|easy|Division of labour: in multicellular bodies each part does its own work
+15|The Cell|Cell structure|easy|Lysosomes are the suicide bags: digest waste and worn-out organelles
+16|Atoms and Molecules|Atomic number and electrons|easy|Electrons fill K, L, M: oxygen 2,6; chlorine 2,8,7
+17|Food Production|Fish, bees and animals|easy|Composite fish culture and ponds: fresh-water fish farming (aquaculture)
+18|Sound|Uses of ultrasound|easy|Ultrasound cleans objects of odd shapes
+19|Metals and Non-metals|Extraction of metals|medium|Dredging is not a method of concentrating ores
+20|Reproduction|Cell division and genes|medium|DNA copies pass on information, with small changes that give variation
+21|Reproduction|Reproductive organs|easy|Prostate and seminal vesicles add fluid that feeds and moves the sperm
+22|Metals and Non-metals|Reactions of metals|easy|Iron in copper sulphate: blue solution turns green, brown copper settles on iron
+23|Chemical Reactions|Types of reactions|easy|Barium chloride + sodium sulphate → white precipitate of barium sulphate
+24|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+25|Chemical Reactions|Types of reactions|easy|CaO + H₂O → Ca(OH)₂ is a combination reaction that gives out heat
+26|A6|medium
+27|PL4|easy
+28|W2|easy
+29|S5|easy
+30|I2|easy
+31|S1|easy
+32|G6|medium
+33|W3|easy
+34|RP1|easy
+35|W4|easy
+36|ME5|medium
+37|SP3|easy
+38|P5|medium
+39|PL3|easy
+40|S5|easy
+41|PL4|easy
+42|G6|medium
+43|RP4|easy
+44|SP5|medium
+45|P1|easy
+46|N1|medium
+47|P1|easy
+48|N2|easy
+49|A5|easy
+51|LX|medium
+52|CS|easy
+53|MS|easy
+54|BX|medium
+55|SY|easy
+56|CS|easy
+57|BC|medium
+58|NS|medium
+59|LS|easy
+60|LA|medium
+61|NS|medium
+62|CS|easy
+63|NP|easy
+64|SY|easy
+65|CW|easy
+66|CS|easy
+67|DS|easy
+68|LA|medium
+69|RK|easy
+70|CW|easy
+71|LN|easy
+72|DS|easy
+73|NS|medium
+74|DO|easy
+75|OD|medium
+76|CT|medium
+77|OD|medium
+78|LB|easy
+79|MS|easy
+80|RW|medium

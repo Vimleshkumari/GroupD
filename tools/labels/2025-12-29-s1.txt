@@ -1,0 +1,80 @@
+1|The Cell|Cell structure|easy|Amoeba has a changing shape
+2|Reproduction|Pregnancy|easy|Puberty starts earlier in girls than in boys
+3|Light|Atmospheric refraction|easy|Atmospheric refraction makes stars twinkle, and the Sun rise early and set late
+4|Force and Motion|Gravitation and weight|medium|g is greatest at the poles
+5|Control and Coordination|Nervous system|easy|Reflex arcs are formed in the spinal cord
+6|Acids, Bases and Salts|Reactions of acids|medium|Metal oxide + acid → salt + water; black copper oxide gives a blue-green solution
+7|Work and Energy|Work done|easy|Work is measured in joules
+8|Magnetism|Magnetic field lines|easy|Right-hand thumb rule: thumb shows current, curled fingers show the magnetic field
+9|Reproduction|Asexual reproduction|easy|Asexual reproduction occurs in lower and higher plants
+10|Atoms and Molecules|Molecules and compounds|easy|Salt (NaCl) and sugar are compounds
+11|Metals and Non-metals|Properties of non-metals|easy|Non-metals are dull, brittle and bad conductors
+12|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+13|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+14|Atoms and Molecules|Models of the atom|hard|Radiation behaves both as a wave and as particles
+15|Electricity|Series and parallel|easy|House appliances are joined in parallel, so each gets full voltage and works alone
+16|Food Production|Crops, manure and irrigation|medium|Hybrid varieties that bear bad weather give a steady crop
+17|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+18|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane with the organelles
+19|Force and Motion|Circular motion|easy|Uniform circular motion: the speed stays the same, the direction changes
+20|Light|Mirror calculations|easy|R = 2f
+21|Matter and Solutions|States of matter|easy|Clothes dry faster with more surface and more wind
+22|Reproduction|Pregnancy|easy|Puberty: reproductive tissue matures, moods change, moustache grows, voice cracks
+23|Sound|Echo and reverberation|easy|Megaphone, horn and stethoscope use multiple reflections of sound
+24|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+25|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+26|P5|medium
+27|S5|easy
+28|T2|medium
+29|SP3|easy
+30|A6|medium
+31|PL4|easy
+32|G1|easy
+33|AG|medium
+34|PL3|easy
+35|N4|easy
+36|PL1|easy
+37|ME10|easy
+38|P10|easy
+39|I3|medium
+40|SP8|easy
+41|S1|easy
+42|L4|medium
+43|RP4|easy
+44|RP5|easy
+45|W3|easy
+46|W3|easy
+47|ME4|easy
+48|N1|medium
+49|A5|easy
+50|P1|easy
+51|DN|easy
+52|CT|medium
+53|CW|easy
+54|RW|medium
+55|LA|medium
+56|MO|easy
+57|MS|easy
+58|TN|easy
+59|CS|easy
+60|NS|medium
+61|LA|medium
+62|NS|medium
+63|NP|easy
+64|CS|easy
+65|SY|easy
+66|BC|medium
+67|OD|medium
+68|DS|easy
+69|LX|medium
+70|RW|medium
+71|LS|easy
+72|NS|medium
+73|LA|medium
+74|DS|easy
+75|SY|easy
+76|RK|easy
+77|RK|easy
+78|CW|easy
+79|CS|easy
+80|OD|medium

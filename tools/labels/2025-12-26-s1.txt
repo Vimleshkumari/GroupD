@@ -1,0 +1,78 @@
+1|Electricity|Electric power|easy|1 kWh = 3.6 × 10⁶ J, the commercial unit of energy
+2|Force and Motion|Newton's laws|easy|Double the mass, half the acceleration for the same force
+3|Matter and Solutions|Mixtures|easy|Homogeneous mixtures: air, alloys such as brass, salt or sugar water, vinegar
+4|Food Production|Crops, manure and irrigation|easy|Inter-cropping: two or more crops together in a fixed row pattern
+5|Carbon Compounds|Bonds in carbon compounds|easy|Carbon forms many compounds because of catenation and tetravalency
+6|Reproduction|Sexual reproduction|easy|Zygote is the first result of fertilisation
+7|Force and Motion|Pressure and buoyancy|easy|Hydrometer and ship design use Archimedes' principle
+8|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: double length and double area give the same resistance
+9|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+10|Force and Motion|Newton's laws|easy|An unbalanced force changes the speed or the direction of motion
+11|Atoms and Molecules|Formula unit mass|easy|Formula unit mass = sum of the atomic masses in one formula unit of an ionic compound
+12|Light|Images by lenses and mirrors|easy|Convex lens, object at F: image at infinity
+13|Acids, Bases and Salts|Reactions of acids|medium|Nitric acid does not give hydrogen with metals, because it oxidises it to water
+14|Acids, Bases and Salts|pH|easy|pH scale runs from 0 to 14: below 7 acid, 7 neutral, above 7 base
+15|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+16|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+17|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+18|Tissues|Animal tissues|medium|Muscle cells have more active mitochondria during exercise
+19|Life Processes|Signs of life|easy|Nutrition gives energy and raw material from outside
+20|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+21|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+22|Matter and Solutions|States of matter|easy|Latent heat changes the state while the temperature stays the same
+23|Our Environment|Food chain|easy|Tertiary consumers are at the fourth trophic level
+24|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+25|Reproduction|Pregnancy|easy|An unfertilised egg lives about one day
+26|AG|medium
+27|I2|easy
+28|SP8|easy
+29|PL3|easy
+30|L3|easy
+31|G1|easy
+32|W2|easy
+33|RP1|easy
+34|W4|easy
+35|P1|easy
+36|S5|easy
+37|P2|easy
+38|PL4|easy
+39|PL1|easy
+40|A6|medium
+41|RP4|easy
+42|S1|easy
+43|W2|easy
+44|N1|medium
+45|A4|hard
+46|SP6|medium
+47|P1|easy
+48|ME6|medium
+51|LX|medium
+52|RK|easy
+53|NS|medium
+54|RW|medium
+55|NP|easy
+56|CS|easy
+57|CS|easy
+58|OD|medium
+59|OD|medium
+60|SY|easy
+61|DN|easy
+62|LA|medium
+63|CL|easy
+64|DS|easy
+65|BC|medium
+66|RK|easy
+67|CT|medium
+68|MO|easy
+69|LS|easy
+70|CS|easy
+71|NS|medium
+72|LA|medium
+73|DS|easy
+74|CS|easy
+75|CL|easy
+76|NS|medium
+77|CT|medium
+78|MS|easy
+79|SY|easy
+80|LA|medium

@@ -1,0 +1,81 @@
+1|Light|Mirror calculations|easy|R = 2f
+2|Carbon Compounds|Allotropes of carbon|easy|Diamond is an allotrope of carbon
+3|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+4|Sound|Nature of sound|easy|Infrasound is below 20 Hz: whales, elephants, rhinoceroses
+5|Force and Motion|Newton's laws|easy|Third law examples: rocket and gases, bird's wings and air, chair and person, wall pushes back
+6|Electricity|Resistance and resistivity|easy|Resistivity depends only on the material and temperature, unit ohm-metre
+7|Work and Energy|Work done|medium|Displacement = work ÷ force; negative work means opposite directions
+8|Life Processes|Photosynthesis|easy|Breaking food for energy is respiration, not photosynthesis
+9|Magnetism|Magnetic field lines|easy|Field of a wire grows with the current and falls with the distance
+10|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+11|Metals and Non-metals|Corrosion|easy|Corrosion: metals change into oxides, sulphides or carbonates
+12|Our Environment|Sustainable development|easy|Fluorescent tubes and efficient bulbs save energy at home
+13|Metals and Non-metals|Reactions of metals|easy|Sodium reacts violently with cold water
+14|Matter and Solutions|Concentration of solutions|easy|Concentration = amount of solute in a solvent; more solute, more concentrated
+15|Light|Images by lenses and mirrors|easy|Concave mirror uses: dentist, shaving, solar furnace, not rear view
+16|The Cell|Osmosis|easy|Plasmolysis: a living plant cell loses water and shrinks from the wall; dead cells do not
+17|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps some members survive a change
+18|Control and Coordination|Hormones|easy|Insulin lowers blood sugar; too little insulin keeps it high
+19|Reproduction|Cell division and genes|medium|Meiosis halves the DNA in gametes, so it does not double each generation
+20|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+21|Carbon Compounds|Addition and substitution reactions|easy|Alkanes give substitution reactions: hydrogen is replaced by another atom
+22|Chemical Reactions|Types of reactions|easy|Decomposition: one compound breaks into simpler substances
+23|Reproduction|Pregnancy|easy|The embryo is implanted in the lining of the uterus
+24|Matter and Solutions|Concentration of solutions|easy|Concentration = amount of solute in a given amount of solution
+25|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+26|A6|medium
+27|G1|easy
+28|N1|medium
+29|S4|medium
+30|W3|easy
+31|PL4|easy
+32|P2|easy
+33|PL3|easy
+34|W3|easy
+35|I3|medium
+36|P6|medium
+37|PL4|easy
+38|P10|easy
+39|AG|medium
+40|SP8|easy
+41|S5|easy
+42|RP4|easy
+43|W4|easy
+44|A2|easy
+45|P2|easy
+46|ME5|medium
+47|N2|easy
+48|SP6|medium
+49|T3|easy
+50|G6|medium
+51|OD|medium
+52|NS|medium
+53|SY|easy
+54|CS|easy
+55|RK|easy
+56|LA|medium
+57|DO|easy
+58|CS|easy
+59|NS|medium
+60|DN|easy
+61|LS|easy
+62|LA|medium
+63|CW|easy
+64|TN|easy
+65|LA|medium
+66|CS|easy
+67|NS|medium
+68|DO|easy
+69|BX|medium
+70|NP|easy
+71|DS|easy
+72|LB|easy
+73|SY|easy
+74|LX|medium
+75|BC|medium
+76|RW|medium
+77|RW|medium
+78|OD|medium
+79|CW|easy
+80|DM|medium
+97|Static GK|People, books and art|easy|Charaka is the father of medicine in ancient India

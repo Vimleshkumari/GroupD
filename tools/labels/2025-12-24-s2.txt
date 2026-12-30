@@ -1,0 +1,79 @@
+1|Matter and Solutions|States of matter|easy|Kinetic energy of particles rises with temperature
+2|Chemical Reactions|Physical and chemical changes|easy|Chemical change forms a new substance: burning, rusting, zinc with acid
+3|Chemical Reactions|Types of reactions|easy|Combination: two or more substances form one product
+4|Tissues|Animal tissues|easy|Blood is a connective tissue with plasma as its fluid matrix
+5|Metals and Non-metals|Ions|easy|Ionic compounds are brittle and conduct when molten or in water
+6|Electricity|Heating effect of current|easy|A fuse melts and breaks the circuit when the current is too large
+7|Force and Motion|Gravitation and weight|medium|Cavendish first measured the gravitational constant G
+8|Sound|Echo and reverberation|easy|Megaphone, horn and curved ceilings use multiple reflections of sound
+9|Light|Structure of the eye|easy|Image on the retina is real and inverted
+10|Metals and Non-metals|Properties of metals|easy|Metals are malleable and ductile
+11|Reproduction|Pollination|easy|Cross-pollination gives stronger plants
+12|Light|Refractive index|easy|Absolute refractive index = speed of light in vacuum ÷ speed in the medium
+13|Tissues|Animal tissues|easy|Plant tissues have dead supporting cells, animal tissues mostly living
+14|Force and Motion|Newton's laws|easy|Third law: the bullet goes forward, the gun recoils backward with an equal force
+15|Metals and Non-metals|Reactions of metals|easy|Metal activity with dilute HCl: Mg fastest, then Al, Zn, Fe
+16|Reproduction|Pregnancy|easy|Placenta gives food and oxygen to the embryo and removes its waste
+17|Food Production|Crops, manure and irrigation|easy|Insect pests cut roots and leaves, suck sap and bore into stem and fruit
+18|Food Production|Crops, manure and irrigation|easy|Macronutrients such as phosphorus are needed in large amounts, micronutrients in small
+19|Magnetism|Force on a conductor|easy|Fleming's left-hand rule: thumb force, first finger field, middle finger current
+20|Control and Coordination|Brain|easy|Thinking and learning are done by the forebrain
+21|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+22|Atoms and Molecules|Mass ratio in compounds|easy|Constant proportions: water always has H and O in 1:8 by mass
+23|Tissues|Plant tissues|easy|Meristem cells: divide actively, thin walls, dense cytoplasm, no vacuoles
+24|Reproduction|Reproductive organs|easy|Testes make sperm and testosterone
+25|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+26|ME10|easy
+27|PL4|easy
+28|RP5|easy
+29|G1|easy
+30|P5|medium
+31|W2|easy
+32|PL3|easy
+33|RP7|easy
+34|T1|medium
+35|N3|easy
+36|W2|easy
+37|AG|medium
+38|ME10|easy
+39|SP1|easy
+40|S1|easy
+41|I3|medium
+42|ME15|easy
+43|RP4|easy
+44|P9|medium
+45|PL4|easy
+46|S1|easy
+47|A1|easy
+49|N2|easy
+50|SP6|medium
+51|NP|easy
+52|OD|medium
+53|RW|medium
+54|CL|easy
+55|RW|medium
+56|BX|medium
+57|SY|easy
+58|CT|medium
+59|NS|medium
+60|BC|medium
+61|LA|medium
+62|NS|medium
+63|LS|easy
+64|DO|easy
+65|MO|easy
+66|SY|easy
+67|DS|easy
+68|CW|easy
+69|CS|easy
+70|TN|easy
+71|CS|easy
+72|LA|medium
+73|CS|easy
+74|BX|medium
+75|LA|medium
+76|OD|medium
+77|LX|medium
+78|MS|easy
+79|NS|medium
+80|DF|easy

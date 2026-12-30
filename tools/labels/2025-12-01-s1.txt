@@ -1,0 +1,80 @@
+1|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+2|Reproduction|Reproductive organs|easy|Vas deferens carries sperm towards the urethra
+3|The Cell|Cell structure|easy|Chromoplasts give yellow, orange or red colour
+4|Sound|Nature of sound|easy|Amplitude is the greatest distance from the mean position
+5|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+6|Light|Mirror calculations|easy|Mirror formula: 1/f = 1/v + 1/u, with signs
+7|Work and Energy|Power|easy|Power = work ÷ time
+8|Acids, Bases and Salts|Indicators|medium|In acid: methyl orange red, phenolphthalein colourless, litmus red
+9|Our Environment|Climate change|easy|Carbon dioxide from burning fossil fuels causes the greenhouse effect
+10|Reproduction|Heredity|medium|A recessive trait shows only in tt or rr plants
+11|The Cell|Cell structure|easy|Lysosomes digest foreign material and worn-out organelles
+12|Carbon Compounds|Bonds in carbon compounds|medium|Sodium carbonate Na2CO3 is not an organic compound
+13|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+14|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+15|Tissues|Animal tissues|easy|Four animal tissues: epithelial, connective, muscular, nervous
+16|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+17|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+18|Electricity|Resistance and resistivity|easy|Resistance R = ρL/A: long and thin wire more, short and thick wire less
+19|Diversity of Living Organisms|Biodiversity|easy|Conserving forests saves the biodiversity we inherited
+20|Force and Motion|Speed and acceleration|easy|Uniform motion: equal distances in equal times
+21|Metals and Non-metals|Extraction of metals|easy|Electrolytic refining: impure metal is the anode, pure metal the cathode
+22|Magnetism|Magnetic field lines|easy|Field lines go from north to south outside the magnet and form closed loops
+23|Carbon Compounds|Ethanoic acid|medium|Formula of formic acid is HCOOH
+24|Light|Dispersion|easy|Angle of deviation is between the incident and the emergent ray of a prism
+25|Carbon Compounds|Properties of ethanol|easy|Ethanol burns with a clean blue flame, without smoke
+26|T2|medium
+27|RP5|easy
+28|S5|easy
+29|RP4|easy
+30|W3|easy
+31|PL4|easy
+32|P9|medium
+33|G6|medium
+34|SP1|easy
+35|P1|easy
+36|AG|medium
+37|G1|easy
+38|L5|easy
+39|N3|easy
+40|P2|easy
+41|I2|easy
+42|PL9|easy
+43|A6|medium
+44|SP3|easy
+45|PL4|easy
+46|W4|easy
+47|N1|medium
+48|A5|easy
+49|G6|medium
+50|S4|medium
+51|DO|easy
+52|DS|easy
+53|LB|easy
+54|NS|medium
+55|NS|medium
+56|CT|medium
+57|CS|easy
+58|BX|medium
+59|RK|easy
+60|CL|easy
+61|CS|easy
+62|MS|easy
+63|NP|easy
+64|SY|easy
+65|SY|easy
+66|CT|medium
+67|CT|medium
+68|DS|easy
+69|OD|medium
+70|LB|easy
+71|NS|medium
+72|MS|easy
+73|CS|easy
+74|LX|medium
+75|LX|medium
+76|LB|easy
+77|BC|medium
+78|OD|medium
+79|CS|easy
+80|CL|easy

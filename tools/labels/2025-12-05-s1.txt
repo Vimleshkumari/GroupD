@@ -1,0 +1,79 @@
+1|Force and Motion|Speed and acceleration|easy|Thrown upward: velocity falls by g every second, g acts downward
+2|Carbon Compounds|Bonds in carbon compounds|easy|Carbon compounds have covalent bonds
+3|Acids, Bases and Salts|pH|easy|pH scale runs from 0 to 14: below 7 acid, 7 neutral, above 7 base
+4|Light|Structure of the eye|easy|Ciliary muscles change the shape and focal length of the eye lens
+5|Atoms and Molecules|Models of the atom|easy|Thomson's model: electrons sit in a positive sphere, like seeds in a watermelon
+6|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections such as HIV
+7|Light|Dispersion|easy|Angle of deviation is between the incident and the emergent ray of a prism
+8|Reproduction|Fruits and seeds|easy|Seed dispersal carries seeds to new places and avoids crowding
+9|The Cell|Cell structure|easy|Golgi apparatus stores, modifies and packs products in vesicles, and helps make lysosomes
+10|Atoms and Molecules|Atomic number and electrons|easy|Mass number = protons + neutrons
+11|Matter and Solutions|States of matter|easy|Particles of matter are always moving, so smells and ink spread
+12|Acids, Bases and Salts|Common salts|easy|Sodium hydroxide is used to make soap and paper
+13|Sound|Nature of sound|easy|Sound needs a medium, so there is no sound on the Moon or in vacuum
+14|Carbon Compounds|Allotropes of carbon|easy|Allotropes: same chemical properties, different physical properties
+15|Magnetism|Magnetic field lines|easy|Field lines close together mean a strong field
+16|Food Production|Fish, bees and animals|easy|Cross-breeding joins long milk giving with resistance to disease
+17|Tissues|Plant tissues|easy|Phloem = sieve tubes + companion cells + phloem fibres + phloem parenchyma
+18|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+19|Force and Motion|Speed and acceleration|medium|Change km/h to m/s (× 5/18) first, then a = (v − u) ÷ t
+20|Control and Coordination|Nervous system|easy|The nervous system controls responses in animals
+21|Our Environment|Food chain|easy|Food web is made of many food chains joined together
+22|Reproduction|Reproductive organs|easy|Fertilisation takes place in the fallopian tube (oviduct)
+23|Chemical Reactions|Rancidity|easy|Food packets are flushed with nitrogen to stop oxidation
+24|Work and Energy|Work done|easy|Work = force × displacement
+25|Force and Motion|Newton's laws|medium|Not third law examples: people falling forward in a bus, a falling stone, pushing a car
+26|PL1|easy
+27|P1|easy
+28|I2|easy
+29|SP8|easy
+30|W3|easy
+31|RP4|easy
+32|S5|easy
+33|L5|easy
+34|P2|easy
+35|PL4|easy
+36|ME11|easy
+37|N3|easy
+38|A4|hard
+39|RP4|easy
+40|AG|medium
+41|W2|easy
+42|P5|medium
+43|RP6|easy
+44|PL9|easy
+45|G1|easy
+46|S1|easy
+47|SP3|easy
+48|N2|easy
+49|T2|medium
+51|MS|easy
+52|DS|easy
+53|NS|medium
+54|LA|medium
+55|LA|medium
+56|MS|easy
+57|BX|medium
+58|CL|easy
+59|NS|medium
+60|RK|easy
+61|CS|easy
+62|SY|easy
+63|NP|easy
+64|CS|easy
+65|SY|easy
+66|CS|easy
+67|RW|medium
+68|LS|easy
+69|BC|medium
+70|RW|medium
+71|CT|medium
+72|NS|medium
+73|CL|easy
+74|CS|easy
+75|MS|easy
+76|LA|medium
+77|LX|medium
+78|DS|easy
+79|OD|medium
+80|OD|medium

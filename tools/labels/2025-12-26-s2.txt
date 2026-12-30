@@ -1,0 +1,80 @@
+1|Tissues|Animal tissues|easy|Epithelial tissue covers and protects the body, with tightly packed cells
+2|Food Production|Fish, bees and animals|easy|Leghorn is a poultry breed; dwarf broiler parents eat less feed and stand heat
+3|Atoms and Molecules|Atomic mass|medium|Atomic radius is measured in nanometres
+4|Metals and Non-metals|Ores and reactivity series|easy|Least reactive metals such as gold are found free in nature
+5|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+6|Atoms and Molecules|Models of the atom|easy|Thomson's model is like a Christmas pudding
+7|Metals and Non-metals|Corrosion|easy|Rusting needs both air (oxygen) and water
+8|Acids, Bases and Salts|Acids and bases in water|medium|Glucose and alcohol do not conduct because they give no ions
+9|Reproduction|Asexual reproduction|easy|Binary fission: a one-celled organism divides into two equal cells, as in Amoeba
+10|Sound|Nature of sound|easy|Sound needs a medium, so there is no sound on the Moon or in vacuum
+11|Atoms and Molecules|Chemical formulas|easy|In a formula the metal is written first
+12|Force and Motion|Pressure and buoyancy|easy|A body floats when its density is less than that of the liquid
+13|Life Processes|Heart and blood|easy|Birds and mammals have a four-chambered heart, fish a two-chambered one
+14|Reproduction|Fruits and seeds|medium|Wing-like or hairy seeds go by wind, castor bursts, hooked Xanthium sticks to animals
+15|Light|Lens calculations|easy|Power of a lens = 1/f, so a short focal length means more power
+16|Force and Motion|Newton's laws|medium|Inertia examples: a body keeps its state; stopping by friction is not inertia
+17|Reproduction|Heredity|easy|Mendel worked on pea plants with 7 pairs of traits
+18|Food Production|Crops, manure and irrigation|easy|Hybridisation: crossing plants with good traits to get a better variety
+19|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+20|Magnetism|Magnetic field lines|easy|Magnetic field is a vector: it has size and direction
+21|Metals and Non-metals|Corrosion|easy|Silver turns black because of silver sulphide
+22|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+23|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+24|Work and Energy|Kinetic and potential energy|easy|Kinetic energy = ½mv²
+25|Electricity|Series and parallel|easy|Series: resistances are added, R = R₁ + R₂ + …
+26|S5|easy
+27|SP1|easy
+28|I2|easy
+29|W3|easy
+30|A4|hard
+31|W3|easy
+32|ME11|easy
+33|L3|easy
+34|RP1|easy
+35|N3|easy
+36|G3|medium
+37|PL4|easy
+38|S5|easy
+39|PL4|easy
+40|P2|easy
+41|RP4|easy
+42|A6|medium
+43|AG|medium
+44|PL3|easy
+45|P1|easy
+46|SP1|easy
+47|N1|medium
+49|ME5|medium
+50|P1|easy
+51|TN|easy
+52|NS|medium
+53|DS|easy
+54|CS|easy
+55|LA|medium
+56|NP|easy
+57|LA|medium
+58|CW|easy
+59|MO|easy
+60|DS|easy
+61|NS|medium
+62|LS|easy
+63|RW|medium
+64|SY|easy
+65|LA|medium
+66|RW|medium
+67|CS|easy
+68|BC|medium
+69|LA|medium
+70|MS|easy
+71|RK|easy
+72|DN|easy
+73|CS|easy
+74|OD|medium
+75|OD|medium
+76|SY|easy
+77|RK|easy
+78|CL|easy
+79|NS|medium
+80|LX|medium
+89|Static GK|Important days|hard|International Sex Workers' Day is 2 June

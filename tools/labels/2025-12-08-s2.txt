@@ -1,0 +1,80 @@
+1|Metals and Non-metals|Properties of non-metals|easy|Bromine is a liquid non-metal
+2|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+3|Sound|Nature of sound|easy|Loudness depends on the amplitude
+4|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+5|Metals and Non-metals|Ores and reactivity series|easy|Least reactive metals such as gold are found free in nature
+6|Reproduction|Pollination|easy|Cross-pollination: pollen goes to another flower and gives more variation
+7|Force and Motion|Speed and acceleration|easy|Thrown upward: velocity falls by g every second, g acts downward
+8|Force and Motion|Circular motion|easy|Velocity in circular motion is along the tangent
+9|Reproduction|Asexual reproduction|easy|Fragmentation: the body breaks into pieces that grow into new ones, as in Spirogyra
+10|Matter and Solutions|States of matter|easy|Particles of matter are always moving
+11|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+12|Electricity|Heating effect of current|easy|Joule heating: a current heats the conductor
+13|The Cell|Cell structure|easy|Chloroplasts and plastids are found in plant cells, not in animal cells
+14|Atoms and Molecules|Models of the atom|easy|Bohr: electrons move in fixed orbits (shells) without losing energy
+15|Light|Images by lenses and mirrors|easy|Concave mirror, object between pole and focus: virtual, erect, enlarged
+16|Our Environment|Waste|easy|Biodegradable waste goes in a separate bin; banana-leaf plates cut waste
+17|Control and Coordination|Hormones|easy|Adrenaline: released into the blood in danger; blood to the gut goes down
+18|Force and Motion|Speed and acceleration|medium|v² = u² + 2as
+19|Acids, Bases and Salts|Common salts|easy|Bleaching powder is made by passing chlorine over dry slaked lime Ca(OH)₂
+20|The Cell|Cell structure|easy|Every cell has a cell membrane and cytoplasm
+21|Reproduction|Cell division and genes|medium|The sex chromosomes of a man (X, Y) do not match in size
+22|Carbon Compounds|Properties of ethanol|easy|Common name of ethanol is ethyl alcohol
+23|Light|Refractive index|easy|Refractive index has no unit
+24|Electricity|Electric power|medium|Power changes with the square of the current: double current, four times the power
+25|Life Processes|Kidneys and excretion|easy|The nephron takes back glucose, amino acids and water, not urea
+26|S5|easy
+27|SP3|easy
+28|P10|easy
+29|N2|easy
+30|PL3|easy
+31|W3|easy
+32|AG|medium
+33|PL1|easy
+34|L3|easy
+35|S5|easy
+36|A6|medium
+37|P5|medium
+38|PL4|easy
+39|RP3|easy
+40|G6|medium
+41|ME11|easy
+42|RP5|easy
+43|SP8|easy
+44|W2|easy
+45|G6|medium
+46|I2|easy
+47|P1|easy
+48|T2|medium
+49|N2|easy
+50|A4|hard
+51|DS|easy
+52|SY|easy
+53|LX|medium
+54|NS|medium
+55|MS|easy
+56|CS|easy
+57|LX|medium
+58|DS|easy
+59|TN|easy
+60|LA|medium
+61|CT|medium
+62|CS|easy
+63|NS|medium
+64|OD|medium
+65|BX|medium
+66|NP|easy
+67|CS|easy
+68|MS|easy
+69|LA|medium
+70|CT|medium
+71|RK|easy
+72|BC|medium
+73|NS|medium
+74|MS|easy
+75|OD|medium
+76|CW|easy
+77|LA|medium
+78|CT|medium
+79|SY|easy
+80|CL|easy

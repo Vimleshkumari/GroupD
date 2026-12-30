@@ -1,0 +1,80 @@
+1|Food Production|Fish, bees and animals|easy|Bee keeping needs flowers through the year; bees are kept in an apiary
+2|Metals and Non-metals|Corrosion|easy|Paint, oil and grease prevent rusting
+3|Metals and Non-metals|Ores and reactivity series|easy|The reactivity series lists metals in decreasing reactivity
+4|Force and Motion|Newton's laws|easy|Third law: the bullet goes forward, the gun recoils backward with an equal force
+5|Carbon Compounds|Hydrocarbons|easy|Unsaturated: at least one double or triple bond (ethene, propene)
+6|Electricity|Ohm's law and charge|easy|Work done on a charge: W = V × Q
+7|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+8|Reproduction|Sexual reproduction|easy|Sexual reproduction joins the DNA of two parents and gives variation
+9|Light|Lens calculations|easy|Magnification of a lens m = v/u
+10|Reproduction|Heredity|medium|Temperature decides the sex of the young in some reptiles
+11|Sound|Nature of sound|easy|Sound in air is a longitudinal, mechanical wave
+12|Food Production|Fish, bees and animals|easy|Pomfret is a popular sea fish of India
+13|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+14|Work and Energy|Conservation of energy|easy|Pendulum and falling body: potential energy changes to kinetic energy and back
+15|Atoms and Molecules|Atomic number and electrons|easy|Atomic number = number of protons
+16|Light|Mirror and lens terms and signs|easy|Lens distances are measured from the optical centre
+17|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+18|Force and Motion|Pressure and buoyancy|easy|Pressure = force ÷ area: smaller area gives more pressure
+19|Atoms and Molecules|Atomic mass|easy|Atomic mass: oxygen 16 u, magnesium 24 u, carbon-13 13 u
+20|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+21|Reproduction|Asexual reproduction|medium|Leishmania divides in a fixed plane, Amoeba in any plane
+22|Tissues|Animal tissues|easy|Connective tissue: cells loosely spaced in a matrix; epithelial and muscle tissues are not connective
+23|Chemical Reactions|Conservation of mass|easy|Law of conservation of mass: mass is neither created nor destroyed in a reaction
+24|Life Processes|Respiration|easy|Anaerobic respiration in muscles gives lactic acid (cramps)
+25|Magnetism|Magnetic field lines|medium|Field at the centre of a loop grows with current and turns, falls with radius
+26|G6|medium
+27|SP3|easy
+28|A6|medium
+29|PL4|easy
+30|RP4|easy
+31|G6|medium
+32|SP5|medium
+33|AG|medium
+34|PL3|easy
+35|S6|easy
+36|I2|easy
+37|W2|easy
+38|P5|medium
+39|W4|easy
+40|A5|easy
+41|W4|easy
+42|P6|medium
+43|N4|easy
+44|ME8|medium
+45|PL4|easy
+46|T2|medium
+47|P1|easy
+48|S1|easy
+49|P1|easy
+50|A4|hard
+51|DS|easy
+52|CS|easy
+53|CS|easy
+54|CS|easy
+55|MO|easy
+56|LB|easy
+57|CS|easy
+58|SY|easy
+59|SY|easy
+60|CL|easy
+61|LN|easy
+62|DO|easy
+63|CT|medium
+64|CT|medium
+65|NP|easy
+66|OD|medium
+67|LX|medium
+68|NS|medium
+69|LB|easy
+70|BX|medium
+71|DS|easy
+72|BC|medium
+73|RK|easy
+74|OD|medium
+75|LX|medium
+76|RW|medium
+77|NS|medium
+78|MO|easy
+79|NS|medium
+80|CW|easy

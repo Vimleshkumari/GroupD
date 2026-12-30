@@ -1,0 +1,80 @@
+1|Magnetism|Force on a conductor|easy|Reversing the current reverses the force
+2|Sound|Speed of sound|easy|Speed of sound = frequency × wavelength
+3|Electricity|Electric power|easy|Power P = VI, so current = P ÷ V
+4|Tissues|Plant tissues|medium|Meristems: apical (tips), lateral (girth), intercalary (near nodes)
+5|Carbon Compounds|Bonds in carbon compounds|easy|Carbon compounds have covalent bonds
+6|Reproduction|Sexual reproduction|easy|Sexual reproduction gives more variation
+7|Light|Lens calculations|easy|Lens formula: 1/v − 1/u = 1/f
+8|Atoms and Molecules|Models of the atom|medium|Rutherford's model could not explain why the atom is stable
+9|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+10|Acids, Bases and Salts|Reactions of acids|easy|CO₂ turns lime water milky because CaCO₃ forms
+11|Work and Energy|Work done|easy|Work done in lifting = mgh
+12|The Cell|Cell structure|easy|Plasma membrane lets only some substances pass: selectively permeable
+13|Reproduction|Heredity|medium|Mendel chose pea plants for their clear contrasting traits
+14|Carbon Compounds|Naming carbon compounds|easy|2 carbons + -OH = ethanol
+15|Force and Motion|Pressure and buoyancy|easy|Buoyant force: water pushes a body up; a floating body displaces its own weight
+16|Matter and Solutions|Colloids and suspensions|easy|Suspension: heterogeneous, large particles that can be seen and settle down
+17|Light|Mirror calculations|easy|Mirror formula: 1/f = 1/v + 1/u, with signs
+18|Food Production|Crops, manure and irrigation|easy|Drip and sprinkler are irrigation methods, a check dam is not
+19|Food Production|Crops, manure and irrigation|easy|Irrigation at the right stage raises the yield of a crop
+20|Life Processes|Respiration|easy|Anaerobic respiration in muscles gives lactic acid (cramps)
+21|Atoms and Molecules|Molecular mass|easy|Molecular mass = sum of the atomic masses in the molecule
+22|Acids, Bases and Salts|Reactions of acids|easy|Metal carbonate or hydrogencarbonate + acid → salt + water + CO₂
+23|Reproduction|Vegetative propagation|easy|Cutting is a way of vegetative propagation
+24|Force and Motion|Distance and displacement|easy|Back at the start: displacement is 0, so the average velocity is 0
+25|Carbon Compounds|Soaps and detergents|easy|Detergents work in both hard and soft water
+26|ME10|easy
+27|PL1|easy
+28|PL9|easy
+29|S5|easy
+30|G6|medium
+31|PL4|easy
+32|W4|easy
+33|SP3|easy
+34|W2|easy
+35|AG|medium
+36|P1|easy
+37|SP3|easy
+38|A5|easy
+39|RP4|easy
+40|RP5|easy
+41|RP8|easy
+42|I2|easy
+43|W3|easy
+44|ME4|easy
+45|P9|medium
+46|S2|medium
+47|N1|medium
+48|ME5|medium
+49|P1|easy
+50|T2|medium
+51|MS|easy
+52|NS|medium
+53|LX|medium
+54|NS|medium
+55|CS|easy
+56|CW|easy
+57|RW|medium
+58|NS|medium
+59|OD|medium
+60|LA|medium
+61|LA|medium
+62|CS|easy
+63|MS|easy
+64|SY|easy
+65|CT|medium
+66|LS|easy
+67|CS|easy
+68|DS|easy
+69|CT|medium
+70|LA|medium
+71|DS|easy
+72|BC|medium
+73|CL|easy
+74|SY|easy
+75|BX|medium
+76|CS|easy
+77|OD|medium
+78|MO|easy
+79|BX|medium
+80|NP|easy

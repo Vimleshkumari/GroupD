@@ -1,0 +1,79 @@
+1|Metals and Non-metals|Ions|easy|Ionic compounds form when a metal gives electrons to a non-metal
+2|Electricity|Series and parallel|easy|Series: the current is the same in every resistor
+3|Control and Coordination|Plant movements|easy|Plants respond to touch and light without a nervous system
+4|Force and Motion|Pressure and buoyancy|easy|Ice floats because it is less dense than water
+5|The Cell|Cell structure|easy|Cytoplasm is the fluid inside the plasma membrane; its watery part is the cytosol
+6|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+7|Matter and Solutions|Mixtures|easy|A compound has a fixed composition, a mixture does not
+8|Carbon Compounds|Hydrocarbons|easy|Isobutane is a branched-chain hydrocarbon
+9|The Cell|Cell structure|easy|Cells differ in shape and size according to their work
+10|Atoms and Molecules|Isotopes|easy|Isobars: different atomic number, same mass number
+11|Reproduction|Birth control|easy|Vasectomy blocks the sperm duct, a blocked fallopian tube stops the egg
+12|Force and Motion|Newton's laws|medium|Force = mass × change in velocity ÷ time
+13|Sound|Nature of sound|easy|Loudness depends on the amplitude
+14|Reproduction|Asexual reproduction|easy|Hydra uses regenerative cells for budding
+15|Acids, Bases and Salts|pH|easy|Tooth decay starts when the mouth pH is below 5.5
+16|Work and Energy|Conservation of energy|easy|Energy is never created or destroyed, the total stays the same
+17|Carbon Compounds|Naming carbon compounds|medium|A prefix or suffix in the name shows the functional group
+18|Electricity|Conductors and circuits|easy|Circuit symbols: zigzag line is a resistor, long and short line a cell
+19|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+20|Light|Images by lenses and mirrors|easy|Convex mirror: always virtual, erect and smaller
+21|Tissues|Animal tissues|easy|Skeletal muscles show light and dark bands
+22|Force and Motion|Units|easy|SI unit of pressure is the pascal (N/m²)
+23|Our Environment|Food chain|easy|Butterflies and squirrels eat plants: primary consumers
+24|Light|Eye defects|easy|Myopia: near things clear, far things blurred; needs a concave lens
+25|Force and Motion|Newton's laws|easy|Inertia: a body keeps its state of rest or motion when a bus stops or a card is flicked
+26|W3|easy
+27|SP3|easy
+28|S5|easy
+29|AG|medium
+30|L4|medium
+31|RP8|easy
+32|P10|easy
+33|RP3|easy
+34|PL1|easy
+35|ME15|easy
+36|PL3|easy
+37|RP4|easy
+38|PL4|easy
+39|I2|easy
+40|G1|easy
+41|A6|medium
+42|RP7|easy
+43|SP1|easy
+44|ME7|easy
+46|A4|hard
+47|N2|easy
+48|W4|easy
+49|P1|easy
+50|S1|easy
+51|LS|easy
+52|CT|medium
+53|SY|easy
+54|CW|easy
+55|NP|easy
+56|LX|medium
+57|LA|medium
+58|LN|easy
+59|OD|medium
+60|CS|easy
+61|DO|easy
+62|DO|easy
+63|RK|easy
+64|DN|easy
+65|DS|easy
+66|RK|easy
+67|NS|medium
+68|CT|medium
+69|SY|easy
+70|CS|easy
+71|NS|medium
+72|LA|medium
+73|OD|medium
+74|NS|medium
+75|BC|medium
+76|DS|easy
+77|CS|easy
+78|LN|easy
+79|CS|easy
+80|CW|easy

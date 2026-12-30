@@ -1,0 +1,82 @@
+1|Light|Images by lenses and mirrors|easy|Concave mirror, object beyond C: real, inverted, smaller
+2|Light|Mirror and lens terms and signs|easy|Principal focus: parallel rays meet there, or seem to come from there
+3|Sound|Nature of sound|easy|Sound needs a medium, so there is no sound on the Moon or in vacuum
+4|Life Processes|Signs of life|easy|Life processes need oxygen even during sleep
+5|Carbon Compounds|Properties of ethanol|easy|Ethanol + sodium gives hydrogen gas
+6|Reproduction|Fruits and seeds|easy|A seed has the embryo; its growth into a plant is germination
+7|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+8|Control and Coordination|Nervous system|easy|Central nervous system = brain + spinal cord
+9|Force and Motion|Speed and acceleration|easy|Velocity = distance ÷ time
+10|Matter and Solutions|States of matter|easy|Forces between particles: greatest in solids, least in gases
+11|Force and Motion|Circular motion|easy|Uniform circular motion examples: satellite, moon, fan at a fixed speed
+12|Acids, Bases and Salts|Neutralisation|easy|Non-metal oxide + base → salt + water, so non-metal oxides are acidic
+13|Food Production|Crops, manure and irrigation|easy|Store grain dry and cool, moisture and heat spoil it
+14|Carbon Compounds|Hydrocarbons|medium|Cyclopropane is the smallest ring alkane
+15|Acids, Bases and Salts|Acids and bases in water|easy|Bases and acids give ions in water, such as Na⁺ and OH⁻ or H₃O⁺ and Cl⁻
+16|Reproduction|Reproductive organs|easy|Testes are in the scrotum outside the body as sperm need a lower temperature
+17|Electricity|Heating effect of current|medium|A fuse is joined in series with the circuit
+18|Life Processes|Signs of life|easy|Division of labour: in multicellular bodies each part does its own work
+19|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+20|Matter and Solutions|States of matter|easy|Evaporation cools: sweat takes heat from the skin
+21|Reproduction|Sexually transmitted diseases|easy|Condoms lower the risk of sexually transmitted infections and pregnancy
+22|Electricity|Ohm's law and charge|easy|Ohm's law: V = I × R, so V is proportional to I
+23|The Cell|Cell structure|easy|Plant cell wall is made of cellulose, outside the plasma membrane
+24|Force and Motion|Pressure and buoyancy|medium|Pressure of a gas = force of its particles on each unit area of the wall
+25|Carbon Compounds|Hydrocarbons|easy|Unsaturated compounds are more reactive, because of the double or triple bond
+26|S1|easy
+27|S1|easy
+28|ME15|easy
+29|PL2|medium
+30|I3|medium
+31|N3|easy
+32|G1|easy
+33|T1|medium
+34|RP6|easy
+35|PL8|medium
+36|ME10|easy
+37|L3|easy
+38|W2|easy
+39|A6|medium
+40|P10|easy
+41|P5|medium
+42|AG|medium
+43|PL1|easy
+44|N5|easy
+45|A4|hard
+46|P1|easy
+47|SP1|easy
+48|SP1|easy
+49|W2|easy
+50|RP4|easy
+51|NS|medium
+52|CW|easy
+53|SY|easy
+54|LN|easy
+55|CS|easy
+56|LA|medium
+57|MS|easy
+58|CL|easy
+59|BC|medium
+60|CT|medium
+61|OD|medium
+62|MS|easy
+63|CT|medium
+64|CS|easy
+65|DS|easy
+66|LX|medium
+67|LA|medium
+68|DM|medium
+69|RW|medium
+70|NS|medium
+71|NS|medium
+72|SY|easy
+73|BX|medium
+74|BX|medium
+75|LS|easy
+76|TN|easy
+77|CS|easy
+78|OD|medium
+79|NP|easy
+80|MO|easy
+81|Static GK|Constitution|medium|Manual scavenging breaks Articles 17 and 21
+99|Static GK|Organisations and full forms|easy|NATO: an attack on one member is an attack on all

@@ -1,0 +1,79 @@
+1|Carbon Compounds|Homologous series|easy|Neighbours in a homologous series differ by -CH2-
+2|Force and Motion|Newton's laws|easy|Second law: a = F ÷ m, F = m × a
+3|Metals and Non-metals|Ores and reactivity series|easy|A more reactive metal displaces a less reactive one from its salt solution
+4|Food Production|Crops, manure and irrigation|easy|Rabi crops are harvested in summer (March–April)
+5|Light|Lens calculations|easy|Magnification of a lens m = v/u
+6|Sound|Echo and reverberation|easy|A clear echo needs a gap of at least 0.1 s
+7|Carbon Compounds|Combustion|easy|Complete combustion of carbon compounds gives CO2, water and energy
+8|Magnetism|Magnetic field lines|easy|Field lines never cross each other
+9|Reproduction|Reproductive organs|easy|Flower: stamen makes pollen; carpel = stigma, style, ovary
+10|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+11|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+12|Food Production|Crops, manure and irrigation|easy|Insect pests cut roots and leaves, suck sap and bore into stem and fruit
+13|Matter and Solutions|States of matter|easy|Liquids: fixed volume, no fixed shape
+14|Force and Motion|Speed and acceleration|medium|v² = u² + 2as
+15|Matter and Solutions|Colloids and suspensions|easy|A colloid is a heterogeneous mixture of very small particles
+16|Light|Dispersion|easy|Order of colours: VIBGYOR
+17|Reproduction|Reproductive organs|easy|Fallopian tube carries the egg from ovary to uterus
+18|Force and Motion|Speed and acceleration|easy|Average velocity = displacement ÷ time
+19|Carbon Compounds|Hydrocarbons|easy|Ring hydrocarbons: benzene, cyclohexane
+20|Tissues|Animal tissues|medium|Squamous epithelium is thin and flat, lines the lungs and allows diffusion; skin has it in layers
+21|Tissues|Plant tissues|easy|Apical meristem at the tips of root and shoot increases the length
+22|The Cell|Cell structure|medium|Plastids are easy to see: large and coloured
+23|Electricity|Electric power|medium|At the same voltage a lower resistance uses more power
+24|Chemical Reactions|Types of reactions|easy|Neutralisation is a double displacement reaction
+25|Atoms and Molecules|Isotopes|easy|Isotopes: same number of protons, different neutrons
+26|P10|easy
+27|PL4|easy
+28|S5|easy
+29|W2|easy
+30|SP3|easy
+31|P10|easy
+32|N4|easy
+33|G1|easy
+34|SP1|easy
+35|PL8|medium
+36|AG|medium
+37|PL3|easy
+38|S5|easy
+39|P4|easy
+40|W2|easy
+41|PL1|easy
+42|I2|easy
+43|A6|medium
+44|N1|medium
+45|G6|medium
+46|RP5|easy
+47|N1|medium
+49|ME5|medium
+50|T1|medium
+51|RK|easy
+52|SY|easy
+53|NS|medium
+54|NP|easy
+55|LS|easy
+56|CS|easy
+57|DS|easy
+58|LX|medium
+59|LA|medium
+60|NS|medium
+61|CT|medium
+62|CT|medium
+63|CW|easy
+64|NS|medium
+65|BX|medium
+66|DS|easy
+67|CW|easy
+68|SY|easy
+69|OD|medium
+70|LA|medium
+71|MS|easy
+72|CS|easy
+73|MS|easy
+74|CS|easy
+75|MS|easy
+76|LA|medium
+77|RW|medium
+78|BC|medium
+79|CS|easy
+80|OD|medium

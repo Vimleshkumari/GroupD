@@ -1,0 +1,79 @@
+1|Sound|Nature of sound|easy|Infrasound is below 20 Hz: whales, elephants, rhinoceroses
+2|Light|Images by lenses and mirrors|easy|Concave mirror, object beyond C: real, inverted, smaller
+3|Force and Motion|Motion graphs|easy|A curved velocity-time graph means non-uniform acceleration
+4|Reproduction|Reproductive organs|easy|Prostate and seminal vesicles add fluid that feeds and moves the sperm
+5|Force and Motion|Motion graphs|easy|Area under a velocity-time graph = displacement
+6|Chemical Reactions|Oxidation and reduction|easy|Reduction: loss of oxygen, gain of hydrogen or gain of electrons
+7|Metals and Non-metals|Extraction of metals|easy|Highly reactive metals: electrolysis of molten ore (Na, Al)
+8|Atoms and Molecules|Subatomic particles|medium|The electron cloud decides the size of an atom
+9|Tissues|Plant tissues|easy|Collenchyma gives flexible support to stems and tendrils
+10|Tissues|Animal tissues|medium|Cuboidal epithelium lines kidney tubules and salivary gland ducts
+11|Carbon Compounds|Ethanoic acid|easy|Esters smell sweet
+12|Matter and Solutions|Mixtures|easy|Compound: elements joined chemically in fixed proportions, cannot be separated by physical methods
+13|Diversity of Living Organisms|Biodiversity|easy|Variety within a species helps some members survive a change
+14|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and is fast; the young are alike
+15|Life Processes|Respiration|easy|Fermentation breaks glucose without oxygen
+16|Acids, Bases and Salts|pH|easy|pH in daily life: stomach about 2, tooth decay below 5.5
+17|Electricity|Conductors and circuits|easy|Earth wire protects from electric shock
+18|Atoms and Molecules|Atomic number and electrons|easy|Maximum electrons in a shell = 2n² (M shell 18), outermost shell 8
+19|Light|Images by lenses and mirrors|easy|Plane mirror: image as far behind as the object is in front; angle in = angle out
+20|Control and Coordination|Plant movements|easy|Tendrils: directional growth in response to touch
+21|Our Environment|Food chain|easy|Each step of a food chain is a trophic level; autotrophs are the first
+22|Chemical Reactions|Physical and chemical changes|easy|Physical change forms no new substance: dissolving, crystallisation, change of state
+23|Force and Motion|Speed and acceleration|medium|v² = 2gh for a body falling from rest or thrown up
+24|Work and Energy|Kinetic and potential energy|easy|Potential energy is due to position or shape
+25|Electricity|Series and parallel|medium|Current in a series circuit = V ÷ total resistance
+26|G1|easy
+27|PL2|medium
+28|AG|medium
+29|PL4|easy
+30|P10|easy
+31|P5|medium
+32|A6|medium
+33|ME7|easy
+34|SP3|easy
+35|SP1|easy
+36|RP3|easy
+37|I2|easy
+38|P5|medium
+39|L2|easy
+40|N4|easy
+41|W2|easy
+42|PL1|easy
+43|S5|easy
+44|S5|easy
+45|ME7|easy
+46|A5|easy
+48|RP4|easy
+49|T1|medium
+50|N5|easy
+51|CS|easy
+52|NS|medium
+53|CT|medium
+54|NP|easy
+55|CW|easy
+56|SY|easy
+57|BX|medium
+58|MO|easy
+59|CS|easy
+60|LA|medium
+61|BC|medium
+62|LS|easy
+63|DN|easy
+64|CW|easy
+65|LX|medium
+66|CS|easy
+67|BX|medium
+68|DS|easy
+69|CS|easy
+70|DS|easy
+71|SY|easy
+72|LA|medium
+73|OD|medium
+74|CT|medium
+75|NS|medium
+76|OD|medium
+77|LA|medium
+78|RW|medium
+79|DO|easy
+80|NS|medium

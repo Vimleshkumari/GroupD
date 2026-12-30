@@ -1,0 +1,81 @@
+1|Chemical Reactions|Conservation of mass|easy|Total mass of reactants = total mass of products
+2|Force and Motion|Units|easy|SI unit of density is kg/m³
+3|Metals and Non-metals|Extraction of metals|easy|Middle metals (iron, zinc): reduction with carbon
+4|Sound|Nature of sound|easy|Pitch depends on the frequency
+5|Atoms and Molecules|Formula unit mass|easy|Formula unit mass: Na2SO4 142 u, ZnO 81 u, NaCl 58.5 u, CaCl2 111 u, MgO 40 u
+6|Magnetism|Solenoid|easy|A solenoid with current acts like a bar magnet
+7|Force and Motion|Speed and acceleration|easy|Acceleration = (v − u) ÷ t
+8|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+9|Reproduction|Sexually transmitted diseases|medium|HIV window period: antibody tests do not yet show the infection
+10|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and is fast; the young are alike
+11|Acids, Bases and Salts|Neutralisation|easy|Neutralisation: acid + base → salt + water
+12|The Cell|Cell structure|easy|Nucleus controls the cell and its reproduction; its membrane has pores
+13|Electricity|Resistance and resistivity|easy|A resistor increases resistance and limits the current
+14|Carbon Compounds|Soaps and detergents|easy|Soap micelles trap oil and dirt
+15|Carbon Compounds|Ethanoic acid|easy|Vinegar is 5–8% acetic acid in water
+16|Force and Motion|Speed and acceleration|easy|Average speed = total distance ÷ total time
+17|Control and Coordination|Hormones|easy|Adrenaline: released into the blood in danger; blood to the gut goes down
+18|Food Production|Fish, bees and animals|easy|Bee keeping needs flowers through the year; bees are kept in an apiary
+19|The Cell|Cell structure|easy|Lysosomes digest foreign material and worn-out organelles
+20|Tissues|Plant tissues|easy|Parenchyma: living cells, loosely packed with spaces, stores food; the most common simple tissue
+21|Light|Mirror and lens terms and signs|easy|Sign rule: distances along the incident light are positive, against it negative
+22|Force and Motion|Gravitation and weight|easy|The same gravity acts on falling bodies and planets; electric attraction is different
+23|Light|Eye defects|easy|Presbyopia: with age the ciliary muscles weaken and the lens stiffens
+24|Reproduction|Asexual reproduction|medium|Binary fission gives two cells, multiple fission many
+25|Atoms and Molecules|Isotopes|easy|Isotopes: same number of protons, different neutrons
+26|W2|easy
+27|AG|medium
+28|N3|easy
+29|S5|easy
+30|G1|easy
+31|AG|medium
+32|S5|easy
+33|ME11|easy
+34|PL1|easy
+35|PL4|easy
+36|I2|easy
+37|SP3|easy
+38|P1|easy
+39|PL7|medium
+40|A5|easy
+41|SP8|easy
+42|W3|easy
+43|RP3|easy
+44|G5|easy
+45|P10|easy
+46|T3|easy
+47|L2|easy
+48|RP4|easy
+49|N1|medium
+50|P1|easy
+51|LS|easy
+52|RK|easy
+53|RW|medium
+54|LA|medium
+55|MS|easy
+56|RK|easy
+57|CS|easy
+58|CT|medium
+59|NP|easy
+60|LX|medium
+61|BC|medium
+62|LA|medium
+63|CT|medium
+64|OD|medium
+65|NS|medium
+66|NS|medium
+67|CL|easy
+68|DS|easy
+69|MO|easy
+70|CS|easy
+71|NS|medium
+72|CS|easy
+73|LA|medium
+74|CS|easy
+75|CW|easy
+76|OD|medium
+77|DF|easy
+78|SY|easy
+79|MS|easy
+80|SY|easy
+81|Static GK|Parks, lakes and wildlife|medium|Eravikulam National Park in Kerala is the home of the Nilgiri tahr

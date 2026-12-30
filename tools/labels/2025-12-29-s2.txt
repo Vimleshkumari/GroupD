@@ -1,0 +1,80 @@
+1|Reproduction|Sexual reproduction|easy|In plants: pollination → pollen tube → fertilisation → embryo → seedling
+2|Food Production|Fish, bees and animals|medium|Indian cow is Bos indicus, Red Sindhi resists disease
+3|Carbon Compounds|Hydrocarbons|medium|Benzene C6H6: ring of 6 carbons, 3 single and 3 double bonds
+4|Sound|Nature of sound|medium|Speed = frequency × wavelength
+5|Life Processes|Heart and blood|easy|The circulatory system is the main transport system in animals
+6|Our Environment|Waste|easy|Reduce, reuse and recycle plastic; do not bury it
+7|Atoms and Molecules|Chemical formulas|medium|A two-letter symbol: first letter capital, second small
+8|Electricity|Conductors and circuits|easy|An ammeter measures current and is joined in series
+9|Metals and Non-metals|Extraction of metals|easy|Zinc and copper are purified by electrolytic refining
+10|Chemical Reactions|Conservation of mass|easy|Law of conservation of mass: mass is neither created nor destroyed in a reaction
+11|Magnetism|Solenoid|easy|The field of a solenoid grows with the current and the turns per length
+12|Light|Mirror and lens terms and signs|easy|Lens distances are measured from the optical centre
+13|Acids, Bases and Salts|Common salts|easy|Salt of a strong acid and strong base is neutral, such as NaCl
+14|Life Processes|Photosynthesis|easy|Autotrophs make food from CO₂ and water in sunlight; extra is stored as starch
+15|Work and Energy|Work done|easy|Work is negative when the force acts against the motion, such as friction
+16|Force and Motion|Momentum|easy|Momentum is a vector: it has magnitude and direction
+17|Reproduction|Vegetative propagation|easy|Vegetative propagation: new plants from root, stem or leaf; same as the parent, fruit earlier than seeds
+18|Reproduction|Reproductive organs|easy|Flower: stamen makes pollen; carpel = stigma, style, ovary
+19|Atoms and Molecules|Molecules and compounds|easy|An element has only one kind of atom, such as sodium
+20|Force and Motion|Pressure and buoyancy|easy|Lactometer and hydrometer use Archimedes' principle
+21|Force and Motion|Speed and acceleration|easy|Non-uniform motion: the velocity keeps changing
+22|Tissues|Plant tissues|easy|Complex permanent tissue has more than one type of cell: xylem and phloem
+23|Light|Images by lenses and mirrors|easy|Concave mirror, object at C: image at C, same size, real
+24|Acids, Bases and Salts|Reactions of acids|medium|Metal oxide + acid → salt + water; black copper oxide gives a blue-green solution
+25|Chemical Reactions|Oxidation and reduction|easy|Fe + CuSO₄ → FeSO₄ + Cu: iron is oxidised, copper is reduced
+26|I3|medium
+27|PL3|easy
+28|PL4|easy
+29|A6|medium
+30|SP3|easy
+31|W2|easy
+32|S1|easy
+33|W2|easy
+34|AG|medium
+35|RP7|easy
+36|N3|easy
+37|RP7|easy
+38|SP1|easy
+39|T2|medium
+40|N2|easy
+41|RP5|easy
+42|PL4|easy
+43|S1|easy
+44|ME4|easy
+45|ME11|easy
+46|G1|easy
+47|P2|easy
+48|P1|easy
+49|L5|easy
+50|A4|hard
+51|CS|easy
+52|NS|medium
+53|LA|medium
+54|TN|easy
+55|CS|easy
+56|OD|medium
+57|MO|easy
+58|BX|medium
+59|MS|easy
+60|LS|easy
+61|BC|medium
+62|MO|easy
+63|NS|medium
+64|NP|easy
+65|LA|medium
+66|SY|easy
+67|CL|easy
+68|CS|easy
+69|CL|easy
+70|SY|easy
+71|OD|medium
+72|LA|medium
+73|CT|medium
+74|BX|medium
+75|LX|medium
+76|RW|medium
+77|RW|medium
+78|NS|medium
+79|DM|medium
+80|DS|easy

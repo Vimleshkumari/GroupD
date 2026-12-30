@@ -1,0 +1,79 @@
+1|Sound|Nature of sound|easy|Loudness depends on the amplitude
+2|The Cell|Cell structure|easy|Mitochondria: powerhouse, release energy as ATP, folded inner membrane
+3|Reproduction|Sexually transmitted diseases|easy|AIDS (HIV) spreads through sexual contact
+4|Matter and Solutions|States of matter|easy|Solids: fixed shape and volume; liquids: fixed volume only; gases: neither
+5|Work and Energy|Kinetic and potential energy|easy|Potential energy = mgh
+6|Force and Motion|Gravitation and weight|easy|Weight on the Moon is 1/6 of that on the Earth, because g is less there
+7|Food Production|Crops, manure and irrigation|easy|Inter-cropping: two or more crops together in a fixed row pattern
+8|Force and Motion|Newton's laws|easy|Third law: the bullet goes forward, the gun recoils backward with an equal force
+9|Force and Motion|Speed and acceleration|easy|v = u + at
+10|Our Environment|Food chain|easy|Number of organisms is least at the top trophic level
+11|Matter and Solutions|States of matter|easy|Diffusion is fastest in gases
+12|Reproduction|Sexually transmitted diseases|easy|AIDS (HIV) spreads through sexual contact
+13|Reproduction|Vegetative propagation|easy|Bryophyllum grows new plants from buds on the leaf edges
+14|Acids, Bases and Salts|pH|easy|Lower pH means more H⁺ ions
+15|Light|Mirror calculations|easy|R = 2f
+16|Matter and Solutions|States of matter|easy|Liquids: fixed volume, no fixed shape
+17|Light|Lens calculations|easy|Magnification of a lens m = v/u
+18|Metals and Non-metals|Corrosion|easy|Galvanisation: a zinc layer protects iron
+19|Carbon Compounds|Hydrocarbons|easy|Saturated: ethane, propane, butane, cyclohexane
+20|The Cell|Cell structure|medium|Mitochondria have their own DNA and ribosomes and make some of their proteins
+21|Acids, Bases and Salts|Reactions of acids|easy|CO₂ turns lime water milky because CaCO₃ forms
+22|Carbon Compounds|Hydrocarbons|easy|Butane is a straight-chain hydrocarbon
+23|Electricity|Electric power|easy|Electric energy = power × time
+24|The Cell|Osmosis|easy|Gases cross the cell membrane by diffusion, from high to low concentration
+25|Electricity|Ohm's law and charge|easy|Work done on a charge: W = V × Q
+26|RP5|easy
+27|W3|easy
+28|P5|medium
+29|S5|easy
+30|I3|medium
+31|G1|easy
+32|PL4|easy
+33|S5|easy
+34|S5|easy
+35|P9|medium
+36|SP3|easy
+37|A6|medium
+38|PL3|easy
+39|SP3|easy
+40|W4|easy
+41|G6|medium
+42|RP1|easy
+43|PL4|easy
+44|W4|easy
+45|ME7|easy
+47|N2|easy
+48|A5|easy
+49|N2|easy
+50|P1|easy
+51|NP|easy
+52|LS|easy
+53|CS|easy
+54|CS|easy
+55|BC|medium
+56|OD|medium
+57|LA|medium
+58|TN|easy
+59|DS|easy
+60|CW|easy
+61|MS|easy
+62|SY|easy
+63|CT|medium
+64|CT|medium
+65|MS|easy
+66|SY|easy
+67|LB|easy
+68|RK|easy
+69|NS|medium
+70|OD|medium
+71|TN|easy
+72|NS|medium
+73|MS|easy
+74|CL|easy
+75|LX|medium
+76|BX|medium
+77|DS|easy
+78|NS|medium
+79|LA|medium
+80|CT|medium
