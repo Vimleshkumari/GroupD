@@ -1,3 +1,5 @@
+import { sketch } from './sketch.js';
+
 const app = document.getElementById('app');
 const STORE = 'groupd-progress';
 const PAGE = 50; // questions added to a list at a time
@@ -8,7 +10,7 @@ let bank = { names: {}, papers: [], questions: [] };
 let paperById = new Map();
 let progress = loadProgress(); // { questionId: { right, wrong, lastCorrect, mark: 'done' or 'revisit' } }
 let session = null;            // practice: { list, index, chosen, score, back }
-let listing = null;            // list view: { questions, sort, difficulty, limit }
+let listing = null;            // list view: { questions, sort, difficulty, limit }, plus { query, subject } in search and { paper } for one paper
 
 function loadProgress() {
   try { return JSON.parse(localStorage.getItem(STORE)) || {}; } catch { return {}; }
@@ -128,8 +130,10 @@ function crumbs(path, screen = 'topics') {
 // ---------- screens ----------
 function home() {
   const done = bank.questions.filter(STATUSES.done).length;
-  return `<a class="card" href="#report"><span class="row"><b>${L('Your progress', 'आपकी प्रगति')}</b><span>${doneOf(done, bank.questions.length)}</span></span>
+  return `<a class="card search-link" href="#search"><span aria-hidden="true">🔍</span> ${L('Search a question or topic', 'प्रश्न या विषय खोजें')}</a>
+    <a class="card" href="#report"><span class="row"><b>${L('Your progress', 'आपकी प्रगति')}</b><span>${doneOf(done, bank.questions.length)}</span></span>
       ${bar(done / bank.questions.length)}</a>
+    <a class="card" href="#papers"><span class="row"><b>${L('Papers added', 'जोड़े गए पेपर')}</b><span>${bank.papers.length} ›</span></span></a>
     <h2>${L('What to study first', 'पहले क्या पढ़ें')}</h2>
     <p class="muted">${L('Open a subject, start with a Priority A chapter, then its Priority A types.', 'विषय खोलें, प्राथमिकता A वाले अध्याय से शुरू करें, फिर उसके प्राथमिकता A वाले प्रकार पढ़ें।')}</p>
     ${mostAskedGroups(bank.questions, LEVELS[0]).map(([subject, questions]) => branch([subject], subjectRow(subject, questions), rankTopics([subject], questions).map(chapter =>
@@ -193,6 +197,135 @@ function list(...path) {
   return `${crumbs(path.slice(0, 3))}<h1>${path.length ? title(path.at(-1)) : L('All questions', 'सभी प्रश्न')}</h1>
     <div class="actions">${button(url('quiz', ['topics', ...path]), L('Practise all', 'सभी का अभ्यास करें'))}</div>${listView(inTopic(path), 'type')}`;
 }
+
+// ---------- search: topics and questions from the whole app ----------
+// Makes different spellings of a word equal: small letters, no nukta, सम्बन्ध = संबंध, ² = 2, 1,200 = 1200.
+const plain = s => ' ' + s.normalize('NFKC').toLowerCase().replace(/[\u093c\u200b-\u200d]/g, '').replace(/ँ/g, 'ं')
+  .replace(/ङ्(?=[कखगघ])|ञ्(?=[चछजझ])|ण्(?=[टठडढ])|न्(?=[तथदध])|म्(?=[पफबभ])/g, 'ं')
+  .replace(/(\d),(?=\d)/g, '$1').replace(/[^\p{L}\p{M}\p{N}]+/gu, ' ').trim();
+const bothNames = name => `${name} ${bank.names[name] ?? ''}`;
+// A search word must be the start of a word, so "age" does not find "percentage".
+const hasAll = (text, words) => words.every(w => text.includes(' ' + w));
+
+let searchIndex = null; // built at the first search
+function buildIndex() {
+  const topics = new Map();
+  const questions = bank.questions.map(q => {
+    const path = LEVELS.slice(0, 3).map(level => level(q));
+    path.forEach((name, i) => {
+      const at = path.slice(0, i + 1), key = JSON.stringify(at);
+      if (!topics.has(key)) topics.set(key, { path: at, own: plain(bothNames(name)), all: plain(at.map(bothNames).join(' ')), times: 0 });
+      topics.get(key).times += asked(q);
+    });
+    const question = plain([q.question, ...(q.otherWordings ?? [])].join(' ')), topic = plain(path.map(bothNames).join(' '));
+    return { q, question, topic, all: `${question}${topic}${plain([...q.options, q.method ?? '', q.fact ?? ''].join(' '))}` };
+  });
+  return { questions, topics: [...topics.values()] };
+}
+
+const TOPICS_SHOWN = 8;
+function find(query) {
+  searchIndex ??= buildIndex();
+  const phrase = plain(query), words = phrase.split(' ').filter(Boolean);
+  if (phrase.trim().length < 2) return null;
+  // Best first: the words together in the question, all of them in the question, in its topic, then in its options or fact.
+  const place = x => x.question.includes(phrase) ? 0 : hasAll(x.question, words) ? 1 : hasAll(x.topic, words) ? 2 : 3;
+  return {
+    topics: searchIndex.topics.filter(t => hasAll(t.all, words) && words.some(w => hasAll(t.own, [w])))
+      .sort((a, b) => a.path.length - b.path.length || b.times - a.times),
+    questions: searchIndex.questions.filter(x => hasAll(x.all, words)).map(x => ({ q: x.q, place: place(x) }))
+      .sort((a, b) => a.place - b.place || asked(b.q) - asked(a.q)).map(x => x.q),
+  };
+}
+
+function searchScreen(query = '') {
+  listing = { questions: [], query, sort: 'best', difficulty: 'all', subject: 'all', limit: PAGE, step: PAGE, render: searchItems };
+  const subjects = [...new Set(bank.questions.map(q => q.subject))];
+  return `<h1>${L('Search', 'खोजें')}</h1>
+    <input id="query" type="search" value="${esc(query)}" autocomplete="off" enterkeyhint="search" aria-label="${L('Search a question or topic', 'प्रश्न या विषय खोजें')}" placeholder="${L('Question, topic or fact', 'प्रश्न, विषय या तथ्य')}">
+    <div class="filters">
+      ${select('subject', L('Subject', 'विषय'), [['all', L('All', 'सभी')], ...subjects.map(s => [s, nameOf(s)])])}
+      ${select('sort', L('Arrange', 'क्रम'), [['best', L('Best match first', 'सबसे मिलते-जुलते पहले')], ...LIST_SORTS()])}
+      ${difficultySelect()}
+    </div><div id="list">${searchItems()}</div>`;
+}
+
+function searchItems() {
+  const { query, subject } = listing, found = find(query);
+  if (!found) return `<p class="muted">${L('Type at least 2 letters, in Hindi or English. Examples: percentage, प्रतिशत, blood, न्यूटन.', 'कम से कम 2 अक्षर लिखें, हिंदी या अंग्रेज़ी में। जैसे: प्रतिशत, percentage, रक्त, न्यूटन।')}</p>`;
+  const wanted = name => subject === 'all' || subject === name;
+  const topicsFound = found.topics.filter(t => wanted(t.path[0]));
+  listing.questions = found.questions.filter(q => wanted(q.subject));
+  if (!topicsFound.length && !listing.questions.length) return `<p role="status">${L('Nothing found. Try fewer words or another spelling.', 'कुछ नहीं मिला। कम शब्द या दूसरी वर्तनी लिखकर देखें।')}</p>`;
+  return `${topicsFound.length ? `<h2>${L('Topics', 'विषय और अध्याय')}</h2><div class="card lines">${topicsFound.slice(0, TOPICS_SHOWN).map(t => `<a class="leaf" href="${esc(url('topics', t.path))}">
+      <span class="row"><span>${title(t.path.at(-1))}${t.path.length > 1 ? `<br><span class="muted">${t.path.slice(0, -1).map(title).join(' › ')}</span>` : ''}</span><span class="muted count">${plural(t.times, 'question')}</span></span></a>`).join('')}</div>` : ''}
+    <h2>${L('Questions', 'प्रश्न')}</h2>${listItems()}`;
+}
+
+let typing;
+app.addEventListener('input', e => {
+  if (e.target.id !== 'query') return;
+  clearTimeout(typing);
+  typing = setTimeout(() => {
+    if (!e.target.isConnected) return;
+    listing.query = e.target.value.trim();
+    listing.limit = listing.step;
+    // The words are kept in the address, so Back returns to the same results.
+    history.replaceState(null, '', url('search', listing.query ? [listing.query] : []));
+    document.getElementById('list').innerHTML = listing.render();
+  }, 200);
+});
+
+// ---------- papers: which papers are in the app ----------
+const paperQuestions = id => bank.questions.filter(q => q.papers.includes(id));
+const numberIn = (q, id) => q.numbers[q.papers.indexOf(id)];
+function paperDate(id, weekday) { // "3 August 2026, Monday"
+  const [year, month, day] = id.split('-').map(Number);
+  const date = new Date(year, month - 1, day), locale = L('en-IN', 'hi-IN');
+  const text = `${day} ${L(date.toLocaleDateString(locale, { month: 'long' }), HINDI_MONTHS[month - 1])} ${year}`;
+  return weekday ? `${text}, ${date.toLocaleDateString(locale, { weekday: 'long' })}` : text;
+}
+const shiftOf = id => L(`Shift ${id.split('-s')[1]}`, `शिफ्ट ${id.split('-s')[1]}`);
+
+function papersScreen() {
+  const days = [...groupBy(bank.papers, p => p.id.slice(0, 10))];
+  return `<h1>${L('Papers added', 'जोड़े गए पेपर')} (${bank.papers.length})</h1>
+    <p class="muted">${L(`From ${days.length} exam days. Tap a paper to see its details.`, `${days.length} परीक्षा दिनों के पेपर। जानकारी के लिए पेपर दबाएँ।`)}</p>
+    ${days.map(([day, papers]) => `<h2>${paperDate(day, true)}</h2><div class="card lines">${papers.map(p =>
+      `<button type="button" class="leaf" data-paper="${esc(p.id)}" aria-haspopup="dialog"><span class="row"><span>${shiftOf(p.id)}</span><span class="muted">${L('Details', 'जानकारी')} ›</span></span></button>`).join('')}</div>`).join('')}
+    <dialog aria-labelledby="paper-title"></dialog>`;
+}
+
+function paperDetails(id) {
+  const paper = paperById.get(id), questions = paperQuestions(id);
+  const count = list => sum(list, q => q.papers.filter(p => p === id).length); // two papers ask one question twice
+  const row = (name, value) => `<div><dt>${name}</dt><dd>${value}</dd></div>`;
+  return `<div class="row"><h2 id="paper-title">${esc(paperName(id))}</h2><button type="button" class="close" data-close aria-label="${L('Close', 'बंद करें')}">✕</button></div>
+    <dl>${row(L('Exam', 'परीक्षा'), english(`RRB ${paper.cycle}`))}
+      ${row(L('Exam date', 'परीक्षा की तारीख'), paperDate(id, true))}
+      ${row(L('Shift', 'शिफ्ट'), id.split('-s')[1])}
+      ${row(L('Questions', 'प्रश्न'), count(questions))}
+      ${[...groupBy(questions, LEVELS[0])].map(([name, list]) => row(`<span class="inner">${title(name)}</span>`, count(list))).join('')}
+      ${row(L('Difficulty', 'कठिनाई'), EASE_ORDER.map(d => `${levelOf(d)} ${count(questions.filter(q => q.difficulty === d))}`).join(' · '))}
+      ${row(L('Also asked in another paper', 'दूसरे पेपर में भी आए'), count(questions.filter(q => new Set(q.papers).size > 1)))}
+      ${row(L('Your progress', 'आपकी प्रगति'), doneOf(questions.filter(STATUSES.done).length, questions.length))}
+      ${row(L('PDF file', 'PDF फ़ाइल'), `<span class="file" lang="en">${esc(paper.file)}</span>`)}</dl>
+    ${button(url('paper', [id]), L('See its questions', 'इसके प्रश्न देखें'))}`;
+}
+
+function paperScreen(id) {
+  if (!paperById.has(id)) return papersScreen();
+  return `<p class="crumbs"><a href="#papers">${L('All papers', 'सभी पेपर')}</a></p><h1>${esc(paperName(id))}</h1>
+    ${listView(paperQuestions(id).sort((a, b) => numberIn(a, id) - numberIn(b, id)), 'paper', id)}`;
+}
+
+app.addEventListener('click', e => {
+  const opener = e.target.closest('[data-paper]'), dialog = app.querySelector('dialog');
+  if (opener) {
+    dialog.innerHTML = paperDetails(opener.dataset.paper);
+    dialog.showModal();
+  } else if (e.target === dialog || e.target.closest('[data-close]')) dialog.close(); // a tap outside the window lands on the dialog itself
+});
 
 // ---------- repeated: groups of questions that keep coming back ----------
 const came = times => L(`This question came ${plural(times, 'time')}`, `यह प्रश्न ${plural(times, 'time')} आया`);
@@ -321,18 +454,21 @@ function setMark(id, mark) {
 const select = (name, label, choices, current) => `<label>${label} <select data-filter="${name}">${choices.map(([value, text]) =>
   `<option value="${esc(value)}" ${value === current ? 'selected' : ''}>${esc(text)}</option>`).join('')}</select></label>`;
 
-function listView(questions, sort) {
-  listing = { questions, sort, difficulty: 'all', limit: PAGE, step: PAGE, render: listItems };
+const LIST_SORTS = () => [['type', L('By question type', 'प्रश्न के प्रकार से')], ['asked', L('Most asked first', 'सबसे ज़्यादा पूछे गए पहले')], ['ease', L('Easiest first', 'सबसे आसान पहले')]];
+const difficultySelect = () => select('difficulty', L('Difficulty', 'कठिनाई'), [['all', L('All', 'सभी')], ...EASE_ORDER.map(d => [d, levelOf(d)])]);
+
+function listView(questions, sort, paper) {
+  listing = { questions, sort, paper, difficulty: 'all', limit: PAGE, step: PAGE, render: listItems };
   return `<div class="filters">
-      ${select('sort', L('Arrange', 'क्रम'), [['type', L('By question type', 'प्रश्न के प्रकार से')], ['asked', L('Most asked first', 'सबसे ज़्यादा पूछे गए पहले')], ['ease', L('Easiest first', 'सबसे आसान पहले')]], sort)}
-      ${select('difficulty', L('Difficulty', 'कठिनाई'), [['all', L('All', 'सभी')], ...EASE_ORDER.map(d => [d, levelOf(d)])])}
+      ${select('sort', L('Arrange', 'क्रम'), [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS()], sort)}
+      ${difficultySelect()}
     </div><div id="list">${listItems()}</div>`;
 }
 
 function listItems() {
-  const { questions, sort, difficulty, limit } = listing;
-  let items = questions.filter(q => difficulty === 'all' || q.difficulty === difficulty)
-    .sort((a, b) => asked(b) - asked(a));
+  const { questions, sort, difficulty, limit, paper } = listing;
+  let items = questions.filter(q => difficulty === 'all' || q.difficulty === difficulty);
+  if (sort !== 'best' && sort !== 'paper') items.sort((a, b) => asked(b) - asked(a)); // these two come in their final order
   if (sort === 'ease') items.sort((a, b) => EASE_ORDER.indexOf(a.difficulty) - EASE_ORDER.indexOf(b.difficulty));
   const typeOf = q => `${q.chapter}: ${q.type}`;
   const groups = sort === 'type' ? mostAskedGroups(items, typeOf) : [];
@@ -343,7 +479,7 @@ function listItems() {
   const html = items.slice(0, limit).map((q, i) => {
     const isNew = sort === 'type' && typeOf(q) !== heading;
     if (isNew) heading = typeOf(q);
-    return (isNew ? `<h2>${title(q.chapter)}: ${title(q.type)} <span class="muted">(${sizes.get(heading)})</span></h2>` : '') + questionCard(q, i + 1);
+    return (isNew ? `<h2>${title(q.chapter)}: ${title(q.type)} <span class="muted">(${sizes.get(heading)})</span></h2>` : '') + questionCard(q, paper ? numberIn(q, paper) : i + 1);
   }).join('');
   return `<p class="muted" role="status">${plural(items.length, 'question')}</p>${html}
     ${items.length > limit ? `<button class="button" data-more>${L('Show more', 'और दिखाएँ')}</button>` : ''}`;
@@ -359,7 +495,38 @@ function questionCard(q, number, inside = false) {
 }
 
 const optionList = q => q.optionsInImage ? '' : `<ol class="options" type="A" lang="hi">${q.options.map(o => `<li>${esc(o)}</li>`).join('')}</ol>`;
-const trickBox = q => q.trick ? `<details class="trick"><summary>⚡ ${L('Quick trick', 'झटपट ट्रिक')}</summary><p>${english(q.trick)}</p></details>` : '';
+// Draws who sits where. The names come in order from tools/labels/diagrams.list.
+const DAYS = () => L('Mon Tue Wed Thu Fri Sat Sun', 'सोम मंगल बुध गुरु शुक्र शनि रवि').split(' ');
+function roundTable(order, outward) {
+  const at = (i, r) => { const a = 2 * Math.PI * i / order.length; return [130 + r * Math.sin(a), 120 - r * Math.cos(a)].map(v => v.toFixed(1)); };
+  const seats = order.map((name, i) => {
+    const [x, y] = at(i, 88), [nx, ny] = at(i, 43), nose = outward ? 116 : 60, back = outward ? 107 : 69, turn = 360 * i / order.length;
+    return `<path class="nose" d="M124 ${120 - back}h12L130 ${120 - nose}z" transform="rotate(${turn} 130 120)"/><circle class="seat" cx="${x}" cy="${y}" r="21"/>`
+      + `<text x="${x}" y="${y}" class="${name.length > 3 ? 'long' : 'name'}">${esc(name)}</text><text x="${nx}" y="${ny}" class="place">${i + 1}</text>`;
+  }).join('');
+  return `<svg viewBox="0 0 260 240" aria-hidden="true"><circle class="table" cx="130" cy="120" r="56"/>${seats}</svg>`;
+}
+function diagramBox({ diagram }) {
+  if (!diagram) return '';
+  const { kind, order } = diagram, round = kind.startsWith('round');
+  const places = order.map((name, i) => ({ name, place: kind === 'days' ? DAYS()[i] : i + 1 }));
+  if (kind === 'floors') places.reverse(); // the top floor is drawn first
+  const note = {
+    round: L('Facing the centre: left = clockwise ↻, right = anticlockwise ↺', 'केंद्र की ओर मुख: बाएँ = दक्षिणावर्त ↻, दाएँ = वामावर्त ↺'),
+    'round-out': L('Facing outward: right = clockwise ↻, left = anticlockwise ↺', 'बाहर की ओर मुख: दाएँ = दक्षिणावर्त ↻, बाएँ = वामावर्त ↺'),
+    row: L('← Left end · Right end →', '← बायाँ छोर · दायाँ छोर →'),
+    stack: L('1 = top box', '1 = सबसे ऊपर का बॉक्स'),
+    floors: L('1 = lowest floor', '1 = सबसे निचला तल'),
+    days: L('Monday to Sunday', 'सोमवार से रविवार'),
+  }[kind];
+  const long = order.some(name => name.length > 3);
+  const down = kind === 'stack' || kind === 'floors' || (kind === 'days' && long);
+  return `<figure class="diagram">${round ? roundTable(order, kind === 'round-out')
+    : `<ol class="${down ? 'down' : long ? 'across upright' : 'across'}">${places.map(p => `<li><b lang="en">${esc(p.name)}</b><small>${p.place}</small></li>`).join('')}</ol>`}<figcaption class="muted">${note}</figcaption></figure>`;
+}
+const sketchBox = ({ sketch: s }) => s ? `<figure class="diagram pen">${sketch(s)}${s.kind === 'tree' ? `<figcaption class="muted">${L('□ man · ○ woman · = married · - - brother or sister', '□ पुरुष · ○ महिला · = पति-पत्नी · - - भाई-बहन')}</figcaption>`
+  : s.kind === 'path' ? `<figcaption class="muted">${L('Rough drawing, not to scale', 'कच्चा चित्र, नाप के अनुसार नहीं')}</figcaption>` : ''}</figure>` : '';
+const trickBox = q => q.trick ? `<details class="trick"><summary>⚡ ${L('Quick trick', 'झटपट ट्रिक')}</summary><p>${english(q.trick)}</p>${diagramBox(q)}${sketchBox(q)}</details>` : '';
 const keyNote = q => q.keyNote ? `<p class="notice">${english(q.keyNote)}</p>` : '';
 const cameLine = q => `<p class="muted"><b>${came(asked(q))}</b> · ${levelOf(q.difficulty)}<br>${esc(askedIn(q))}</p>`;
 const similarBox = q => {
@@ -409,7 +576,7 @@ function questionView() {
 }
 
 // ---------- routing and events ----------
-const screens = { home, topics, list, quiz, repeated: repeatedScreen, report, status: statusScreen };
+const screens = { home, topics, list, quiz, repeated: repeatedScreen, report, status: statusScreen, search: searchScreen, papers: papersScreen, paper: paperScreen };
 
 function show(html) {
   app.innerHTML = (bank.papers.length < FEW ? `<div class="notice">${L(`Only ${plural(bank.papers.length, 'paper')} loaded so far, so counts and priorities are not reliable yet.`, `अभी केवल ${plural(bank.papers.length, 'paper')} जोड़े गए हैं, इसलिए गिनती और प्राथमिकता पर अभी पूरा भरोसा न करें।`)}</div>` : '') + html;
@@ -426,6 +593,7 @@ function route() {
   document.querySelectorAll('nav a').forEach(a =>
     a.hash === `#${tab}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, 0);
+  if (screen === 'search' && !args[0]) document.getElementById('query').focus();
 }
 
 // The switch shows the language you can change to.
@@ -434,6 +602,7 @@ function showLanguage() {
   document.documentElement.lang = lang;
   langButton.textContent = L('हिंदी', 'English');
   langButton.lang = L('hi', 'en');
+  document.getElementById('find').ariaLabel = L('Search', 'खोजें');
   const tabs = [L('Home', 'होम'), L('Subjects', 'विषय'), L('Repeated', 'दोहराए गए'), L('Report', 'रिपोर्ट')];
   document.querySelectorAll('nav a').forEach((a, i) => { a.textContent = tabs[i]; });
 }

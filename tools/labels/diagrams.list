@@ -1,0 +1,188 @@
+# Picture of the final order for every Seating and Arrangement question: question id|kind|names in order
+# round: seats clockwise, facing the centre · round-out: seats clockwise, facing outward · row: left to right
+# stack: top to bottom · floors: floor 1 upwards · days: Monday to Sunday · none: cannot be solved
+# B/R means that B and R can swap places.
+2026-08-03-s1-q52|row|O P E D C Q
+2026-08-03-s1-q53|stack|R G T Y F B H
+2026-08-03-s1-q60|row|C Y T D R J V
+2026-08-03-s1-q65|floors|H F M L E G
+2026-08-03-s1-q69|stack|B E D G A C F
+2026-08-03-s2-q60|stack|E S T C K A R
+2026-08-03-s2-q67|days|B E R T U O L
+2026-08-03-s2-q70|round|D E P Q C O
+2026-08-03-s2-q75|row|Firoz Akhil Deepak Ekta Binod Charu Gaurav Hira
+2026-08-03-s2-q77|floors|G Y P S A H
+2026-08-03-s3-q63|days|T E R A C N I
+2026-08-03-s3-q67|floors|A D G F S H
+2026-08-03-s3-q68|days|N G V C B P L
+2026-08-03-s3-q74|round|O C E P D Q
+2026-08-03-s3-q76|round|T C Y R V J D
+2026-08-04-s1-q56|days|R L E B T U O
+2026-08-04-s1-q60|stack|R Y F H B T G
+2026-08-04-s1-q67|round|O D E P Q C
+2026-08-04-s1-q68|days|R Q W E Y U T
+2026-08-04-s1-q78|round|S V T P W U Q
+2026-08-04-s2-q57|round|D E A B C F
+2026-08-04-s2-q62|days|Q U E W T R Y
+2026-08-04-s2-q79|row|D E Q P C O
+2026-08-04-s3-q67|row|T L J S H D Y
+2026-08-04-s3-q72|stack|D F G Y E X
+2026-08-04-s3-q73|round|P C Q O D E
+2026-08-04-s3-q79|floors|A D G F S H
+2026-08-05-s1-q72|floors|H M F E G L
+2026-08-05-s1-q76|round|Q R P T S U
+2026-08-05-s1-q80|round|E O C D Q P
+2026-08-05-s2-q57|floors|B D M L C G
+2026-08-05-s2-q58|round|E P O Q C D
+2026-08-05-s2-q71|floors|D S H A G F
+2026-08-05-s2-q75|round|N S R I E W T
+2026-08-06-s2-q51|floors|G S D F A H
+2026-08-06-s2-q58|round|D F J L G H K
+2026-08-06-s2-q71|round|K J I Q R Z P
+2026-08-06-s2-q72|days|N U V F B K T
+2026-08-06-s3-q53|row|F Q G N M X T
+2026-08-06-s3-q54|days|G A F E B C D
+2026-08-06-s3-q58|floors|L H I N J M
+2026-08-06-s3-q63|row|E O Q C D P
+2026-08-06-s3-q73|stack|E Y D X G F
+2026-08-09-s1-q62|floors|U Z V Y S T
+2026-08-09-s1-q69|stack|K R S J Q T I
+2026-08-09-s1-q71|row|S T D J Y H L
+2026-08-09-s1-q74|floors|P Y A S H G
+2026-08-09-s1-q75|round|K J P Q R I Z
+2026-08-09-s2-q56|row|E D O C Q P
+2026-08-09-s2-q59|row|F D A C B G E
+2026-08-09-s2-q65|floors|H D F S A G
+2026-08-09-s2-q67|days|P T V Q U S R
+2026-08-09-s3-q56|days|Q E W Y U T R
+2026-08-09-s3-q62|round|H D F K L G J
+2026-08-09-s3-q68|round|Q I K P Z J R
+2026-08-09-s3-q78|stack|A C D B V W U
+2026-08-10-s1-q59|round|J G H F D K L
+2026-08-10-s1-q64|days|R U P S V Q T
+2026-08-10-s1-q66|row|C O E P Q D
+2026-08-10-s1-q72|floors|G S P A Y H
+2026-08-10-s1-q73|floors|N H M I L J
+2026-08-10-s2-q51|floors|G S P A Y H
+2026-08-10-s2-q56|stack|T Q S I K R J
+2026-08-10-s2-q67|stack|G Y X F H E W
+2026-08-10-s2-q76|round|I Q P K J Z R
+2026-08-10-s2-q77|round|F D K G L J H
+2026-08-10-s3-q52|days|U S R P T V Q
+2026-08-10-s3-q69|row|B C F A D E
+2026-08-10-s3-q73|round|I Q P J Z K R
+2026-08-10-s3-q76|floors|K D B F E V
+2026-08-11-s2-q57|days|L B/R U B/R T E O
+2026-08-11-s2-q58|none|
+2026-08-11-s2-q67|stack|R H F Y T B G
+2026-08-11-s2-q68|stack|O L K H G J I
+2026-08-11-s2-q78|round|P D E O Q C
+2026-08-11-s3-q51|days|C X G F E Y D
+2026-08-11-s3-q54|floors|T C A D B S
+2026-08-11-s3-q56|row|J P Q I R K Z
+2026-08-11-s3-q63|round|P O T R Q S N M
+2026-08-12-s1-q71|stack|S I Q R J K T
+2026-08-12-s1-q73|round|J K R Z I Q P
+2026-08-12-s1-q77|row|O L P Q M N
+2026-08-12-s2-q52|floors|H J L K G P
+2026-08-12-s2-q60|row|C A F D E B G
+2026-08-12-s2-q71|stack|S Q N M O P R T
+2026-08-12-s2-q72|row|O P Q E D C
+2026-08-12-s3-q55|row|J P K Q I R Z
+2026-08-12-s3-q74|round|E C G D F A B
+2026-08-12-s3-q76|stack|H B A C F G D E
+2026-08-13-s1-q57|round|P J Z R K I Q
+2026-08-13-s1-q61|days|F X Y E G D C
+2026-08-13-s1-q74|row|P U Q S V T R
+2026-08-13-s1-q76|floors|L K H G P J
+2026-08-13-s1-q79|days|A D Q B C P R
+2026-08-13-s2-q59|round|I Z K R J P Q
+2026-08-13-s2-q69|row|V W S Q U P T
+2026-08-13-s2-q74|floors|C T A S D B
+2026-08-13-s2-q78|stack|Q I J K T R S
+2026-08-13-s3-q62|round|K J R Z I Q P
+2026-08-13-s3-q69|round|F E C B G A D
+2026-08-13-s3-q70|days|Q V T S P U R
+2026-08-13-s3-q78|stack|T S I K R J Q
+2026-08-14-s1-q62|days|V Q P R U T S
+2026-08-14-s1-q65|round|D A E C G B F
+2026-08-14-s1-q66|floors|S G Y A H P
+2026-08-14-s1-q69|days|C Q R D A B P
+2026-08-14-s1-q73|round|J Q I Z R K P
+2026-08-14-s2-q54|stack|Q I T K R J S
+2026-08-14-s2-q69|floors|Y H A P S G
+2026-08-14-s2-q75|row|P V S Q U W T
+2026-08-14-s2-q76|round|W T D E B S P
+2026-08-14-s3-q56|floors|T C B S D A
+2026-08-14-s3-q62|stack|B D H C I G E
+2026-08-14-s3-q68|round|E S P W B T D
+2026-08-14-s3-q70|floors|D S C B T A
+2026-08-14-s3-q79|round|B F C E D A
+2026-08-17-s1-q60|row|U T V W S Q P
+2026-08-17-s1-q63|row|Q I J P Z R K
+2026-08-17-s1-q69|stack|N U T Q P M S R O
+2026-08-17-s1-q76|floors|A T D S C B
+2026-08-17-s2-q56|row|I L J G H M K
+2026-08-17-s2-q62|round|B G A E C F D
+2026-08-17-s2-q69|floors|L K G C E A
+2026-08-17-s2-q70|days|Rishi Janki Swati Tanvi Priti Manvi Pinky
+2026-08-17-s2-q78|days|B M A C O N D
+2026-08-17-s3-q54|round|S E W T D B P
+2026-08-17-s3-q60|floors|G L K E C A
+2026-08-17-s3-q77|round|E D A F B C
+2026-08-18-s1-q65|days|J K G I H L M
+2026-08-18-s1-q67|round-out|A E C D B F
+2026-08-18-s1-q73|row|R J Z I P Q K
+2026-08-18-s2-q52|row|I Q J P Z R K
+2026-08-18-s2-q54|days|E F K D L J C
+2026-08-18-s2-q60|row|W Q V P T S U
+2026-08-18-s2-q76|stack|K R S J Q T I
+2026-08-18-s3-q51|round|U B T D W V C
+2026-08-18-s3-q63|stack|C F E D B A G
+2026-08-18-s3-q77|round|E A F D G B C
+2026-08-19-s1-q53|days|Ravi Pallavi Laxmi Anita Shivani Mani Navi
+2026-08-19-s1-q67|round|D E P S T W B
+2026-08-19-s1-q68|days|A E B C D G F
+2026-08-19-s1-q71|floors|U S T Q R P
+2026-08-19-s1-q78|round|N Z X Y W M
+2026-08-19-s2-q64|round|G B D F E A C
+2026-08-19-s2-q66|days|V P T Q R U S
+2026-08-19-s2-q69|days|S V P T Q R U
+2026-08-19-s2-q70|days|U T P S V Q R
+2026-08-19-s2-q72|round|Kanika Ravi Akash Kajal Shivi Drishti Charu Pari
+2026-08-19-s3-q56|round|V C U B T D W
+2026-08-19-s3-q66|stack|A F B D C E G
+2026-08-19-s3-q71|round|A D C F E B
+2026-08-19-s3-q78|days|E J F K C D L
+2026-08-19-s3-q79|stack|B D G C I E H
+2026-08-20-s1-q52|days|G B D I E C H
+2026-08-20-s1-q55|stack|S I Q R J K T
+2026-08-20-s1-q65|row|Z P J R K I Q
+2026-08-20-s1-q73|row|E H L M G F
+2026-08-20-s1-q74|days|Rinku Tinku Shiv Mini Alok Farheen Kavita
+2026-08-20-s2-q60|round|A B C F E D
+2026-08-20-s2-q66|floors|P Q R S T U
+2026-08-20-s2-q67|stack|T Q S I K R J
+2026-08-20-s2-q76|row|Q K P Z J R I
+2026-08-20-s3-q54|days|Reena Meena Jay Sunny Abhishek Tina Kanika
+2026-08-20-s3-q68|stack|T S I K R J Q
+2026-08-20-s3-q75|row|L G H F E M
+2026-08-20-s3-q76|round|E B T W S P D
+2026-08-21-s1-q66|round|Dipti Karan Bhanu Richa Sonika Shiv Mahi Pari
+2026-08-21-s1-q67|days|T R S V Q P U
+2026-08-21-s1-q79|row|A E C F B D
+2026-08-21-s2-q61|stack|Q I T S R J K
+2026-08-21-s2-q73|floors|S T P Q U R
+2026-08-21-s2-q75|row|H F E G L M
+2026-08-21-s2-q76|row|I R Q P J Z K
+2026-08-21-s3-q54|row|P Z K J R I Q
+2026-08-21-s3-q58|row|E G H F L M
+2026-08-21-s3-q63|days|E C H G I B D
+2026-08-25-s1-q52|round|Nitu Varsha Mahima Om Pavan Anil Sunil Rajesh
+2026-08-25-s1-q70|days|S V R T U Q P
+2026-08-25-s1-q77|days|T S Q P R V U
+2026-08-25-s1-q79|round|C G B D E F A
+2026-08-25-s2-q57|floors|U W V C B A
+2026-08-25-s2-q59|row|R P S Q T
+2026-08-25-s2-q68|row|Q S V R U T W
+2026-08-25-s2-q76|floors|V U W C B A

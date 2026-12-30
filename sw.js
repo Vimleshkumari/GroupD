@@ -1,6 +1,6 @@
 // Network first, so updates appear at once; the saved copy is used when offline.
 const CACHE = 'groupd-v1';
-const FILES = ['./', 'index.html', 'css/style.css', 'js/app.js', 'data/questions.json',
+const FILES = ['./', 'index.html', 'css/style.css', 'js/app.js', 'js/sketch.js', 'fonts/kalam-latin.woff2', 'fonts/kalam-devanagari.woff2', 'data/questions.json',
   'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', e => {

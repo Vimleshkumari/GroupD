@@ -49,6 +49,8 @@ Put the PDFs in `pdf/`, run `npm install` once inside `tools/`, then from `tools
    codes in `labels/types.list`, so the same method always has the same name.
    List reworded repeats in `labels/same.list`.
    Give every new subject, chapter or type a Hindi title in `labels/hindi.list`.
-   Write one pen-free hint for every Maths question in `labels/tricks.list`. Check the answer while
+   Write one pen-free hint for every Maths and Reasoning question in `labels/tricks.list`. Check the answer while
    writing it: if the tick in the PDF is wrong, add the question to `labels/corrections.list`.
+   Write the final order of every seating question in `labels/diagrams.list`; the app draws it.
+   Write a pen sketch for every other Reasoning question in `labels/sketches.list`.
 4. `node build.mjs` updates `data/questions.json`.

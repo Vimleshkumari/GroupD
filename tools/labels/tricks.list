@@ -1,4 +1,4 @@
-# One pen-free hint for every Maths question: question id|quick trick
+# One pen-free hint for every Maths and Reasoning question: question id|quick trick
 2026-08-03-s1-q26|Last digits. Price left = 50 × 0.86 = 43%. Same profit needs 43 × 1.36, which ends in 48, so the discount must end in 52. Only 41.52 fits.
 2026-08-03-s1-q27|20% half-yearly for 2 years = 10% four times. 1.1⁴ = 1.4641, so the interest is just the digits after the 1: 4641.
 2026-08-03-s1-q28|Leak time = product ÷ difference = 8 × 10 ÷ 2 = 40.
@@ -1095,3 +1095,1320 @@
 2026-08-25-s2-q41|2 × 22/7 × 24.5 = 154. 154 × 178 ends in 2: 27,412.
 2026-08-25-s2-q46|5 + 2cos² = 6, so cos² = 1/2 and θ = 45°. The root is sec + tan = √2 + 1.
 2026-08-25-s2-q47|Buys at 2,271, sells at 2,274: profit 3 each. 5,487 ÷ 3 = 1,829.
+
+# Reasoning
+2026-08-03-s1-q51|2→10 and 4→18: the rule is × 4 + 2. For 45 that gives 182; the last digit 2 alone picks the option.
+2026-08-03-s1-q52|4 people between O and Q in a row of 6 means the two ends. C is left of Q, so Q is 6th. Order: O P E D C Q. One between P and D.
+2026-08-03-s1-q53|Only the first clue is needed: 3 boxes are above Y, so 7 − 1 − 3 = 3 are below it.
+2026-08-03-s1-q54|No need to write new words: only B, F, J, P, V turn into vowels. Every word has one of them, so none.
+2026-08-03-s1-q55|Write the sorted word under the original: DOUCELY / CDELOUY. In place: Y, so 1.
+2026-08-03-s1-q56|Swap the first two letters, then swap the last two. ZEAL → EZAL → EZLA is the only one.
+2026-08-03-s1-q57|Two letters are enough. 1st letters: A→I and O→W are +8; 2nd letters: J→R and T→B are +8. Only BIL : JQT fits both. Full pattern: +8, +8, +8.
+2026-08-03-s1-q58|Differences repeat: 28, 14, 28, 14, 28, 14. So 323 + 14 = 337.
+2026-08-03-s1-q59|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −3 in three options (like O→L) but −5 in MK - HY (M→H).
+2026-08-03-s1-q60|Y and J have 3 between and are not at the ends, so seats 2 and 6. T is 3rd, and C is left of Y, D left of R: C Y T D R J V. J has 5 on the left.
+2026-08-03-s1-q61|Check only the 2nd letters: Y→B and F→I are +3. So N→Q, and only LQJY has it. Full pattern: +3, +3, +3, +3.
+2026-08-03-s1-q62|I follows: All + No joins through पर्स. II fails: it goes against statement 2.
+2026-08-03-s1-q63|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +5 in three options (like V→A) but +4 in EF - IM (E→I).
+2026-08-03-s1-q64|Look only for what is new. TIME has one letter that MINT does not: E. Its code 6827 has one new digit: 8.
+2026-08-03-s1-q65|G is 2 or 6. If G is 2, L has no place, so G 6, M 3. Then E 5, F 2, L 4, and H gets 1. Two between H and L.
+2026-08-03-s1-q66|L is a brother, so male. R is C's daughter and N is R's brother, so C is N's parent. T is the father, so C is the mother: mother's brother.
+2026-08-03-s1-q67|63→21 and 84→42: the rule is − 42. For 105 that gives 63; the last digit 3 alone picks the option.
+2026-08-03-s1-q68|I follows: All + No joins through तारे. II fails: the opposite is certain (All + No through तारे).
+2026-08-03-s1-q69|Count from the top: G 4, C 6, D 3. B and E need two places together: 1, 2. A is not at the bottom, so F is 7, just under C.
+2026-08-03-s1-q70|Odd digits +1, even digits −2. Change only the two digits asked for: 2 → 0 and 1 → 2. Sum = 2.
+2026-08-03-s1-q71|Follow only the 1st letters. D, I, N, S, ?: +5 each time, so X. Only XGJ has X there.
+2026-08-03-s1-q72|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: DON and WER, so 2.
+2026-08-03-s1-q73|Add up each direction. East 51 + 5 and West 56 cancel. North 65, South 56: 9 north. So go back 9 km south.
+2026-08-03-s1-q74|Vowels +1, consonants −1: SAENCHY → RBFMBGX. Twice: B, so 1.
+2026-08-03-s1-q75|Slide along looking only for consonant – vowel – vowel. Found: F O E, M O U. That is 2.
+2026-08-03-s1-q76|Slide along looking only for vowel – consonant – consonant. Found: I F R, U K Y. That is 2.
+2026-08-03-s1-q77|S is M's son, M is H's wife, H is Y's father, Y is U's brother. S is male, the same generation as U. So S is U's brother.
+2026-08-03-s1-q78|Slide along looking only for symbol – digit – symbol. Found: # 7 @, @ 2 %, % 8 &, & 4 $, $ 3 !, ! 9 *. That is 6.
+2026-08-03-s1-q79|After the swap: 26 + 27 ÷ 3 × 5 − 33. Do × and ÷ first: 26 + 45 − 33; only the last digit is needed: it is 8, so 38.
+2026-08-03-s1-q80|After the swap: 6 × 5 − 10 ÷ 2 + 5. Do × and ÷ first: 30 − 5 + 5; only the last digit is needed: it is 0, so 30.
+2026-08-03-s2-q51|Slide along looking only for symbol – consonant – vowel. Found: % T U. That is 1.
+2026-08-03-s2-q52|Both pairs must have the same jump. Test only the 2nd letters: G→J and T→W are both +3. No other option matches.
+2026-08-03-s2-q53|Do not sort everything, just pick from the ends: 3rd smallest is 4, 3rd largest is 8. Sum = 12.
+2026-08-03-s2-q54|I fails: पुस्तक gives no sure link between कागज़ and तौलिया. II fails: पुस्तक gives no sure link between तौलिया and कागज़. But one of them must be true, so it is "either I or II".
+2026-08-03-s2-q55|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +4 in three options (like C→G) but 0 in JK - NK (K→K).
+2026-08-03-s2-q56|Ignore the distances, follow only the turns: North, left → West, right → North, left → West.
+2026-08-03-s2-q57|2nd group = letters 3, 2, 5, 4, 1 of the first. Only EARTH → RAHTE fits, so there is no need to check the 3rd group.
+2026-08-03-s2-q58|Differences repeat: 12, 24, 12, 24, 12, 24. So 282 + 24 = 306.
+2026-08-03-s2-q59|Follow only the 1st letters. A, F, K, P, ?: +5 each time, so U. Only UGO has U there.
+2026-08-03-s2-q60|From the top: E 1, S 2, C 4, so R is 7. Places 3, 5, 6 go to T, K, A in that order. 6 is second from the bottom: A.
+2026-08-03-s2-q61|Check only the 1st letters: F→A and M→H are −5. Only JYA : ETV has the same (J→E). Full pattern: −5, −5, −5.
+2026-08-03-s2-q62|I fails: घड़ी gives no sure link between लैपटॉप and कंप्यूटर. II follows: "Some" can be turned around (statement 1).
+2026-08-03-s2-q63|M is N's father, N is O's sister, O is P's wife, P is S's brother. So M is male and 1 generation above S. Only "brother's wife's father" fits.
+2026-08-03-s2-q64|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +7 in three options (like B→I) but +6 in HL - NU (H→N).
+2026-08-03-s2-q65|Vowels +1, consonants −1: DERVISH → CFQUJRG. Nothing repeats, so none.
+2026-08-03-s2-q66|Pick only two digits: 782 gives 2 (3rd digit), 563 gives 5 (1st digit). 2 + 5 = 7.
+2026-08-03-s2-q67|U Fri, E Tue, L Sun. R and T need two days together: Wed, Thu. O is not on Monday, so O Sat, B Mon. Four between.
+2026-08-03-s2-q68|G is L's wife, L is R's father, R is Q's father. So Q is female and 2 generations below G. Only "son's daughter" fits.
+2026-08-03-s2-q69|Shift only the letter asked for. 4th from the left in DRAFTED is F, a consonant, so −1 gives E.
+2026-08-03-s2-q70|Seats clockwise, left = +, right = −. Put D at 1: E 2. Count 3 people to the right of E: Q 4. C is between Q and O: C 5, O 6. P gets 3. Two between P and O, whichever way you count.
+2026-08-03-s2-q71|First digits + 2 over second digits: 7/3, 8/3, 9/2, 5/8, 6/5. None divides exactly.
+2026-08-03-s2-q72|One step is enough: 3rd → 4th number is + 8 (12→20). Only 4–8–14–22 has it (14→22). Full pattern: + 4; + 6; + 8.
+2026-08-03-s2-q73|Slide along looking only for even digit – odd digit – square (1, 4, 9). Found: 8 1 9, 2 3 4. That is 2.
+2026-08-03-s2-q74|Rewrite with the real signs: 33 × 7 + 81 − 44 ÷ 22. Do × and ÷ first: 231 + 81 − 2 = 310.
+2026-08-03-s2-q75|Ekta is 4th, so Binod is 5th and Akhil 2nd. Then Deepak 3, Charu 6, Hira 8. Firoz cannot be 7th (next to Charu), so he is 1st.
+2026-08-03-s2-q76|Try to name the tallest. (I) R > F > H, (II) T > H > U. R or T can be the tallest even with both, so not enough.
+2026-08-03-s2-q77|H is 2 or 6. If H is 2, S has no place, so H 6, P 3. Then A 5, Y 2, S 4, and G gets 1. Two between G and S.
+2026-08-03-s2-q78|After the swap: 35 ÷ 7 × 9 + 28 − 31. Do × and ÷ first: 45 + 28 − 31; only the last digit is needed: it is 2, so 42.
+2026-08-03-s2-q79|Do not rewrite the series. Count from the right, skipping letters: # ^ & $ ? + ?. The 7th is ?.
+2026-08-03-s2-q80|15→46 and 2→7: the rule is × 3 + 1. For 8 that gives 25; the last digit 5 alone picks the option.
+2026-08-03-s3-q51|After the swap: 9 + 34 − 38 ÷ 18 × 27. Do × and ÷ first: 9 + 34 − 57 = −14.
+2026-08-03-s3-q52|Follow only the 1st letters. E, H, K, N, ?: +3 each time, so Q. Only QUG has Q there.
+2026-08-03-s3-q53|Two letters are enough. 1st letters: B→I and E→L are +7; 2nd letters: I→P and A→H are +7. Only PIC : WPJ fits both. Full pattern: +7, +7, +7.
+2026-08-03-s3-q54|Compare first digits to spot the numbers: largest 736 gives 3 (2nd digit), smallest 275 gives 2 (1st digit). 3 − 2 = 1.
+2026-08-03-s3-q55|One step is enough: 3rd → 4th number is × 4 (128→512). Only 3–12–48–192 has it (48→192). Full pattern: × 4; × 4; × 4.
+2026-08-03-s3-q56|Odd digits −1, even digits +1: 812347695 → 9 0 3 2 5 6 7 8 4. Add the odd ones: 9 + 3 + 5 + 7 = 24.
+2026-08-03-s3-q57|Check only the 4th letters: C→E and J→L are +2. So P→R, and only YPCR has it. Full pattern: +2, +2, +2, +2.
+2026-08-03-s3-q58|Add up each direction. East 41, West 24: 17 east. North 22 + 16 and South 38 cancel. So go back 17 km west.
+2026-08-03-s3-q59|Check one gap only, from the 2nd to the 3rd letter. It is −2 in three options (like N→L) but −3 in VSP (S→P).
+2026-08-03-s3-q60|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: COG, so 1.
+2026-08-03-s3-q61|Odd digits +1, even digits −2: 6 8 6 4 4 2 2. Largest 8 − smallest 2 = 6.
+2026-08-03-s3-q62|Slide along looking only for odd digit – odd digit – even digit. Found: 1 3 6, 9 7 2, 5 3 4, 1 5 6. That is 4.
+2026-08-03-s3-q63|C Fri, E Tue, I Sun. R and A need two days together: Wed, Thu. N is not on Monday, so N Sat, T Mon. Four between.
+2026-08-03-s3-q64|Slide along looking only for consonant – consonant – vowel. Found: D H A, S H I, P P E. That is 3.
+2026-08-03-s3-q65|Slide along looking only for consonant – vowel – consonant. Found: R O F, F A J, J E Z. That is 3.
+2026-08-03-s3-q66|Sort first, shift later: shifting does not change the order. EUCHRAD sorted is ACDEHRU; 4th from the right is E, and the next letter is F.
+2026-08-03-s3-q67|D and H have 3 between and G + D = 5, so D 2, H 6, G 3. F and S need two floors together: 4 and 5. G + F = 3 + 4 = 7.
+2026-08-03-s3-q68|B Fri, G Tue. P and L need two days together and L is not Thu, so Sat, Sun. The rest go N, V, C: N Mon. Three between N and B.
+2026-08-03-s3-q69|One step is enough: 2nd → 3rd number is + 4 (26→30). Only 4–8–12–24 has it (8→12). Full pattern: × 2; + 4; × 2.
+2026-08-03-s3-q70|Check one gap only, from the 1st to the 2nd letter. It is −1 in three options (like D→C) but 0 in AAC (A→A).
+2026-08-03-s3-q71|(I) V is shorter than only one stick, and N is longer than V. So N is the longest: (I) alone is enough.
+2026-08-03-s3-q72|(I) F is shorter than only one pole, and T is taller than F. So T is the tallest: (I) alone is enough.
+2026-08-03-s3-q73|Both pairs must have the same jump. Test only the 2nd letters: T→Y and X→C are both +5. No other option matches.
+2026-08-03-s3-q74|Seats clockwise, left = +, right = −. Put O at 1: P 4, D 5. The rest fit only as C 2, E 3, Q 6. From E (3) going right to Q (6), there are 2 between.
+2026-08-03-s3-q75|Vowels +1, consonants −1: BRISANT → AQJRBMS. Nothing repeats, so none.
+2026-08-03-s3-q76|Seats clockwise, left = +, right = −. Put T at 1: R 4, D 7, Y 3. The rest fit only as C 2, V 5, J 6. From T (1) going right to V (5), there are 2 between.
+2026-08-03-s3-q77|Differences are 9, 18, 27, 36, 45: they change by 9 each time. So 157 + 45 = 202.
+2026-08-03-s3-q78|S is L's daughter (E is L's wife). N is L's sister, so N is S's father's sister.
+2026-08-03-s3-q79|G is P's daughter, P is Q's father, Q is K's mother. So K is female and 1 generation below G. Only "sister's daughter" fits.
+2026-08-03-s3-q80|Add up each direction. East 46 and West 29 + 5 + 12 cancel. North 36, South 11 + 9: 16 north. So go back 16 km south.
+2026-08-04-s1-q51|P is Q's wife, Q is S's father, S is T's sister, T is U's brother. P is female, 1 generation above U. So P is U's mother.
+2026-08-04-s1-q52|Together: V is 5th and U is 4th, so R, T, S fill the first three with T in the middle. The 3rd can be R or S, so not enough.
+2026-08-04-s1-q53|No need to write new words: only B, F, J, P, V turn into vowels. No word has any of them, so all 4.
+2026-08-04-s1-q54|Rewrite with the real signs: 4 × 2 − 18 ÷ 6 + 3. Do × and ÷ first: 8 − 3 + 3 = 8.
+2026-08-04-s1-q55|Check one gap only, from the 2nd to the 3rd letter. It is +5 in three options (like Y→D) but +6 in IOU (O→U).
+2026-08-04-s1-q56|E Wed, U Sat, O Sun. L and B have one between: Tue and Thu. R is just before L, so R Mon, L Tue. T gets Fri: two between.
+2026-08-04-s1-q57|Both pairs must have the same jump. Test only the 2nd letters: M→R and G→L are both +5. No other option matches.
+2026-08-04-s1-q58|Differences are squares: 2², 3², 4², 5², 6². So 349 + 36 = 385.
+2026-08-04-s1-q59|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −4 in three options (like N→J) but −1 in ML - IK (L→K).
+2026-08-04-s1-q60|From the top: R 1, B 5, H 4. Y must be 2 so that G fits at 7. F 3 and T 6, so 1 box is below T.
+2026-08-04-s1-q61|Shift only the letter asked for. 5th from the left in EXPLAIN is A, a vowel, so +1 gives B.
+2026-08-04-s1-q62|Sort first, shift later: shifting does not change the order. HUMECTS sorted is CEHMSTU; 4th from the right is M, and the next letter is N.
+2026-08-04-s1-q63|Slide along looking only for symbol – letter – symbol. Found: # O ^, + S #, ? Y $. That is 3.
+2026-08-04-s1-q64|Look only for what is new. EARL has one letter that DEAL does not: R. Its code 8541 has one new digit: 8.
+2026-08-04-s1-q65|91→182 and 104→208: the rule is × 2. For 117 that gives 234; the last digit 4 alone picks the option.
+2026-08-04-s1-q66|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: TEA, so 1.
+2026-08-04-s1-q67|Seats clockwise, left = +, right = −. Put O at 1: E 3, P 4, Q 5. The rest fit only as D 2, C 6. From D (2) going right to C (6), there is 1 between.
+2026-08-04-s1-q68|4 people between R and U, not Sunday: Mon and Sat. Q and W need two days together: Tue, Wed. T is not on Fri, so Y is, just after E (Thu).
+2026-08-04-s1-q69|Change only the first two and last two digits: 5 + 9 + 7 + 6 = 27.
+2026-08-04-s1-q70|Follow only the 2nd letters. L, O, R, U, ?: +3 each time, so X. Only QXU has X there.
+2026-08-04-s1-q71|Slide along looking only for square (1, 4, 9) – even digit – odd digit. Found: 1 4 5. That is 1.
+2026-08-04-s1-q72|Add up each direction. East 39, West 19 + 15: 5 east. North 26 + 28 and South 12 + 42 cancel. So go back 5 km west.
+2026-08-04-s1-q73|Only "high" is in both sentences and only "su" is in both codes, so they match. Ignore the rest.
+2026-08-04-s1-q74|The rule is + 6 (16→22). Only 2–8 has it (2→8).
+2026-08-04-s1-q75|S is M's son, M is H's father, H is Y's wife, Y is U's brother. S is male, the same generation as U. So S is U's brother's wife's brother.
+2026-08-04-s1-q76|Check only the 2nd letters: A→F and K→P are +5. Only PUH : UZM has the same (U→Z). Full pattern: +5, +5, +5.
+2026-08-04-s1-q77|Slide along looking only for digit – symbol – symbol. Found: 1 % <, 5 \ /, 1 < +. That is 3.
+2026-08-04-s1-q78|Seats clockwise, left = +, right = −. Put S at 1: P 4, V 2. The rest fit only as T 3, W 5, U 6, Q 7. 2nd right of T (3) is S (1).
+2026-08-04-s1-q79|Rewrite with the real signs: 56 × 3 + 19 − 81 ÷ 9. Do × and ÷ first: 168 + 19 − 9; only the last digit is needed: it is 8, so 178.
+2026-08-04-s1-q80|Check only the 3rd letters: M→W and P→Z are +10. Only SWA : CGK has the same (A→K). Full pattern: +10, +10, +10.
+2026-08-04-s2-q51|Both pairs must have the same jump. Test only the 2nd letters: X→W and Z→Y are both −1. No other option matches.
+2026-08-04-s2-q52|Look only for what is new. STOM has one letter that BOST does not: M. Its code 8764 has one new digit: 4.
+2026-08-04-s2-q53|39→117 and 46→138: the rule is × 3. For 54 that gives 162; the last digit 2 alone picks the option.
+2026-08-04-s2-q54|Add up each direction. East 16 + 2, West 29: 11 west. North 12 + 15 and South 19 + 8 cancel. So go back 11 km east.
+2026-08-04-s2-q55|Slide along looking only for consonant – consonant – vowel. Found: K V I, V Z E, F M I. That is 3.
+2026-08-04-s2-q56|Rewrite with the real signs: 68 × 2 + 21 − 63 ÷ 9. Do × and ÷ first: 136 + 21 − 7 = 150.
+2026-08-04-s2-q57|Seats clockwise, left = +, right = −. Put D at 1: F 6, B 4. The rest fit only as E 2, A 3, C 5. From B (4) going left to F (6), there is 1 between.
+2026-08-04-s2-q58|Count from each end, skipping symbols: 4th from the right is F (6), 4th from the left is N (14). Between = 8 − 1 = 7.
+2026-08-04-s2-q59|Look only for what is new. UREN has one letter that NUKE does not: R. Its code 9418 has one new digit: 9.
+2026-08-04-s2-q60|Think of O and A as the vowels: only WOMAN uses all five letters, so one.
+2026-08-04-s2-q61|Check one gap only, from the 2nd to the 3rd letter. It is −3 in three options (like C→Z) but −4 in DBX (B→X).
+2026-08-04-s2-q62|3 people between R and U, not Sunday, and Fri is T's: Tue and Sat. Q is just before U, so Q Mon, U Tue. E Wed, W Thu, then T Fri.
+2026-08-04-s2-q63|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +5 in three options (like T→Y) but +6 in DF - IL (F→L).
+2026-08-04-s2-q64|Moving left lowers the rank from the left: 10 − 5 = 5.
+2026-08-04-s2-q65|Write the sorted word under the original: BYCEPAL / ABCELPY. In place: C and E, so 2.
+2026-08-04-s2-q66|Differences are squares: 5², 6², 7², 8², 9². So 359 + 81 = 440.
+2026-08-04-s2-q67|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: MIX and LED, so 2.
+2026-08-04-s2-q68|Rank from the other end = total − rank + 1 = 27 − 6 + 1 = 22.
+2026-08-04-s2-q69|Look only for what is new. RACK has one letter that BARK does not: C. Its code 6941 has one new digit: 6.
+2026-08-04-s2-q70|Two letters are enough. 1st letters: R→M and J→E are −5; 2nd letters: K→E and N→H are −6. Only VXHK fits both. Full pattern: −5, −6, −5, −6.
+2026-08-04-s2-q71|Follow only the 1st letters. Y, U, Q, M, ?: −4 each time, so I. Only ITN has I there.
+2026-08-04-s2-q72|Rewrite with the real signs: 4 × 5 + 21 − 7 ÷ 1. Do × and ÷ first: 20 + 21 − 7 = 34.
+2026-08-04-s2-q73|Rewrite with the real signs: 15 ÷ 5 + 12 × 2 − 11. Do × and ÷ first: 3 + 24 − 11 = 16.
+2026-08-04-s2-q74|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: RED, so 1.
+2026-08-04-s2-q75|C is L's daughter, L is M's father, M is P's wife, P is R's brother. C is female, the same generation as R. So C is R's brother's wife's sister.
+2026-08-04-s2-q76|T is E's husband, so father of V and of her sister M. M is K's wife, so T is the wife's father.
+2026-08-04-s2-q77|One step is enough: 3rd → 4th number is × 2 (12→24). Only 10–12–14–28 has it (14→28). Full pattern: + 2; + 2; × 2.
+2026-08-04-s2-q78|Slide along looking only for letter – symbol – digit. Found: D # 6. That is 1.
+2026-08-04-s2-q79|Q is 3rd, so O 6, P 4, E 2. Seats 1 and 5 are left: D 1, C 5. D has 5 on the right.
+2026-08-04-s2-q80|The number alone is enough: 1→4 and 9→12 are +3, so 5→8. Only UN 8 has it.
+2026-08-04-s3-q51|The number alone is enough: 14→16 and 11→13 are +2, so 17→19. Only NL 19 has it.
+2026-08-04-s3-q52|Follow only the 1st letters. B, E, H, K, ?: +3 each time, so N. Only NFM has N there.
+2026-08-04-s3-q53|K is the daughter of N and Z. Q is Z's mother, and Z is the father: father's mother.
+2026-08-04-s3-q54|After the swap: 15 + 2 × 48 ÷ 24 − 24. Do × and ÷ first: 15 + 4 − 24 = −5.
+2026-08-04-s3-q55|Shift only the letter asked for. 5th from the right in COLLAGE is L, a consonant, so −1 gives K.
+2026-08-04-s3-q56|(I) D > H > N, (II) V > N > Y. D or V can be the longest, so both together are not enough.
+2026-08-04-s3-q57|(I) D > R > C, (II) Z > Y. D and Z are never compared, so both together are not enough.
+2026-08-04-s3-q58|Check one gap only, from the 1st to the 2nd letter. It is −2 in three options (like I→G) but −1 in QPL (Q→P).
+2026-08-04-s3-q59|Total = both ranks added − 1, because the person is counted twice: 25 + 21 − 1 = 45. The last digit 5 alone picks the option.
+2026-08-04-s3-q60|Rewrite with the real signs: 88 ÷ 4 − 7 × 2 + 6. Do × and ÷ first: 22 − 14 + 6 = 14.
+2026-08-04-s3-q61|68→34 and 84→42: the rule is ÷ 2. For 56 that gives 28; the last digit 8 alone picks the option.
+2026-08-04-s3-q62|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +6 in three options (like G→M) but +5 in IL - NT (I→N).
+2026-08-04-s3-q63|Compare first digits to spot the numbers: smallest 197 gives 1 (1st digit), largest 762 gives 7 (1st digit). 7 − 1 = 6.
+2026-08-04-s3-q64|Only "shines" is in both sentences and only "lo" is in both codes, so they match. Ignore the rest.
+2026-08-04-s3-q65|Slide along looking only for vowel – vowel – consonant. Found: I E P. That is 1.
+2026-08-04-s3-q66|Check only the 1st letters: O→J and Z→U are −5. So F→A, and only ARGV has it. Full pattern: −5, −5, −5, −5.
+2026-08-04-s3-q67|J is 3rd and H 5th. L is 2 people away from H, so 2nd (8th does not exist). That leaves 1 on the left; no need to place the rest.
+2026-08-04-s3-q68|Do not rewrite the series. Count from the right, skipping symbols: 9 5 7 5 1 6 3. The 7th is 3.
+2026-08-04-s3-q69|Odd digits +1, even digits −2: 1742683 → 2 8 2 0 4 6 4. Repeated: 2 and 4, so 2.
+2026-08-04-s3-q70|Slide along looking only for consonant – consonant – vowel. Found: Z M U, V G I. That is 2.
+2026-08-04-s3-q71|S is M's son, M is H's father, H is Y's brother, Y is U's wife. S is male, the same generation as U. So S is U's wife's brother.
+2026-08-04-s3-q72|From the top: D 1, G 3, Y 4, E 5, X 6. F gets 2, so 3 between F and X.
+2026-08-04-s3-q73|Seats clockwise, left = +, right = −. Put P at 1. Count 3 people to the left of P: D 5. Then 2 to the left of D: C 2. E is 2nd left of O: O 4, E 6. Q gets 3. Two between Q and E, whichever way you count.
+2026-08-04-s3-q74|Compare first digits to spot the numbers: smallest 294 gives 2 (1st digit), largest 912 gives 2 (3rd digit). 2 + 2 = 4.
+2026-08-04-s3-q75|Sorted: CEEFILNORT. The letters are I (9) and O (15). Letters between = difference − 1 = 6 − 1 = 5.
+2026-08-04-s3-q76|Two letters are enough. 2nd letters: J→H and L→J are −2; 3rd letters: P→R and M→O are +2. Only JVI : MTK fits both. Full pattern: +3, −2, +2.
+2026-08-04-s3-q77|The rule is squared + 2 (5→27). Only 1–3 has it (1→3).
+2026-08-04-s3-q78|Differences are 8, 16, 24, 32, 40: they change by 8 each time. So 296 + 40 = 336.
+2026-08-04-s3-q79|Product 20 means floors 4 and 5. S and A have 3 between, so S 5, A 1, F 4. D and G fill 2 and 3, so 2 live below G.
+2026-08-04-s3-q80|I fails: चंद्रमा gives no sure link between सफेद and तारे. II follows: "Some" can be turned around (statement 2).
+2026-08-05-s1-q51|After the swap: 7 × 36 ÷ 4 + 27 − 13. Do × and ÷ first: 63 + 27 − 13; only the last digit is needed: it is 7, so 77.
+2026-08-05-s1-q52|Add up each direction. East 56, West 45: 11 east. North 41 and South 36 + 5 cancel. So go back 11 km west.
+2026-08-05-s1-q53|Follow the steps in the first set: squared; + 10; + 10. Only 16–256–266–276 follows them all.
+2026-08-05-s1-q54|(I) N is 3rd with D and Y above it, so V and H are the last two. (II) V > H makes H the shortest. Both are needed.
+2026-08-05-s1-q55|Compare first digits to spot the numbers: largest 793 gives 9 (2nd digit), smallest 523 gives 3 (3rd digit). 9 + 3 = 12.
+2026-08-05-s1-q56|One step is enough: 3rd → 4th number is × 2 (44→88). Only 15–30–60–120 has it (60→120). Full pattern: × 2; × 2; × 2.
+2026-08-05-s1-q57|Check one gap only, from the 1st to the 2nd letter. It is −2 in three options (like P→N) but −1 in ONK (O→N).
+2026-08-05-s1-q58|Vowels +1, consonants −1: COUTERY → BPVSFQX. Nothing repeats, so none.
+2026-08-05-s1-q59|Both pairs must have the same jump. Test only the 2nd letters: N→Q and J→M are both +3. No other option matches.
+2026-08-05-s1-q60|I follows: All + All joins through पेशेवर. II follows: All + All joins through पेशेवर.
+2026-08-05-s1-q61|After the swap: 5 × 2 − 12 ÷ 4 + 3. Do × and ÷ first: 10 − 3 + 3; only the last digit is needed: it is 0, so 10.
+2026-08-05-s1-q62|Both pairs must have the same jump. Test only the 1st letters: M→P and E→H are both +3. No other option matches.
+2026-08-05-s1-q63|Differences are 6, 12, 18, 24, 30: they change by 6 each time. So 255 + 30 = 285.
+2026-08-05-s1-q64|Do not rewrite the series. Count from the left, skipping symbols: O G K S 6 C. The 6th is C.
+2026-08-05-s1-q65|I fails: कप gives no sure link between टैंक and कटोरे. II fails: the opposite is certain (All + No through कप).
+2026-08-05-s1-q66|Total = both ranks added − 1, because the person is counted twice: 14 + 98 − 1 = 111. The last digit 1 alone picks the option.
+2026-08-05-s1-q67|Compare first digits to spot the numbers: largest 761 gives 7 (1st digit), smallest 173 gives 7 (2nd digit). 7 + 7 = 14.
+2026-08-05-s1-q68|One symbol is enough: P is Q's brother, so P is male. Only one option is male: wife's brother.
+2026-08-05-s1-q69|Two letters are enough. 1st letters: F→Z and J→D are −6; 2nd letters: K→E and M→G are −6. Only HSVI fits both. Full pattern: −6, −6, −6, −6.
+2026-08-05-s1-q70|Slide along looking only for consonant – vowel – vowel. Found: N U U, Y U U, Z I A, X A O. That is 4.
+2026-08-05-s1-q71|M is E's son, E is W's brother, W is P's wife, P is K's father. M is male, the same generation as K. So M is K's mother's brother's son.
+2026-08-05-s1-q72|H 1, M 2, L 6, G 5, E 4, so F gets 3. One between F and H.
+2026-08-05-s1-q73|Write the sorted word under the original: BUSGIRL / BGILRSU. In place: B, so 1.
+2026-08-05-s1-q74|Do not rewrite the series. Count from the right, skipping letters: + & $ @ # $ %. The 7th is %.
+2026-08-05-s1-q75|Write the sorted number under the original: 354892716 / 123456789. In place: 7, so 1.
+2026-08-05-s1-q76|Seats clockwise, left = +, right = −. Put Q at 1: S 5, T 4, P 3, U 6. The rest fit only as R 2. Just right of P (3) is R (2).
+2026-08-05-s1-q77|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +3 in three options (like N→Q) but +2 in GI - IN (G→I).
+2026-08-05-s1-q78|Count all from the right: 9, 11, so Victoria is 13th (equal gaps). Total = 13 + 2 − 1 = 14.
+2026-08-05-s1-q79|Follow only the 1st letters. W, R, M, H, ?: −5 each time, so C. Only CNY has C there.
+2026-08-05-s1-q80|Seats clockwise, left = +, right = −. Put E at 1: D 4, Q 5. The rest fit only as O 2, C 3, P 6. 3rd right of C (3) is P (6).
+2026-08-05-s2-q51|Two letters are enough. 1st letters: K→Q and F→L are +6; 3rd letters: P→V and K→Q are +6. Only GNLI fits both. Full pattern: +6, +6, +6, +6.
+2026-08-05-s2-q52|Check only the 3rd letters: R→W and N→S are +5. So U→Z, and only XLZI has it. Full pattern: +5, −3, +5, −3.
+2026-08-05-s2-q53|Slide along looking only for letter – symbol – letter. Found: S + T, R $ Y. That is 2.
+2026-08-05-s2-q54|Add up each direction. East 67, West 65: 2 east. North 53 + 15 and South 68 cancel. So go back 2 km west.
+2026-08-05-s2-q55|Do not rewrite the series. Count from the right, skipping letters: # + # $ % ? +. The 7th is +.
+2026-08-05-s2-q56|After the swap: 4 × 3 − 16 ÷ 4 + 4. Do × and ÷ first: 12 − 4 + 4; only the last digit is needed: it is 2, so 12.
+2026-08-05-s2-q57|G 6, M 3. L is even with C just above: L 4, C 5. B is odd, so B 1 and D 2. Two between D and C.
+2026-08-05-s2-q58|Seats clockwise, left = +, right = −. Put E at 1: C 5, Q 4, D 6. The rest fit only as P 2, O 3. 3rd right of P (2) is C (5).
+2026-08-05-s2-q59|The rule is + 20 (11→31). Only 9–29 has it (9→29).
+2026-08-05-s2-q60|Shift only the letter asked for. 1st from the right in COLLECT is T, a consonant, so −1 gives S.
+2026-08-05-s2-q61|Total = both ranks added − 1, because the person is counted twice: 54 + 78 − 1 = 131. The last digit 1 alone picks the option.
+2026-08-05-s2-q62|Differences are 7, 14, 21, 28, 35: they change by 7 each time. So 163 + 35 = 198.
+2026-08-05-s2-q63|Add up each direction. East 8 and West 8 cancel. North 13, South 15 + 5: 7 south. So go back 7 km north.
+2026-08-05-s2-q64|Two letters are enough. 2nd: P, N, L, J, ?: −2 each time, so H. 3rd: T, Q, N, K, ?: −3 each time, so H. Only FHH fits both.
+2026-08-05-s2-q65|F is G's mother and G is H's wife. So F is the wife's mother. E is not needed.
+2026-08-05-s2-q66|One step is enough: 3rd → 4th number is × 4 (16→64). Only 6–24–20–80 has it (20→80). Full pattern: × 4; − 4; × 4.
+2026-08-05-s2-q67|After the swap: 41 + 25 − 2 ÷ 1 × 15. Do × and ÷ first: 41 + 25 − 30; only the last digit is needed: it is 6, so 36.
+2026-08-05-s2-q68|Rewrite with the real signs: 12 × 2 − 48 ÷ 3 + 14. Do × and ÷ first: 24 − 16 + 14 = 22.
+2026-08-05-s2-q69|Both pairs must have the same jump. Test only the 2nd letters: I→L and K→N are both +3. No other option matches.
+2026-08-05-s2-q70|Add up each direction. East 9, West 11 + 10: 12 west. North 42 and South 15 + 17 + 10 cancel. So go back 12 km east.
+2026-08-05-s2-q71|F + H = 9 with F 2 or 6 gives F 6, H 3. S + D = 3 means floors 1 and 2; D is 4 away from G, so D 1, G 5, S 2. A gets 4: 4 + 5 = 9.
+2026-08-05-s2-q72|I fails: the opposite is certain (All + No through पेन). II follows: All + No joins through पेन.
+2026-08-05-s2-q73|Slide along looking only for digit – symbol – digit. Found: 4 \ 2. That is 1.
+2026-08-05-s2-q74|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like O→S) but +5 in HMI (H→M).
+2026-08-05-s2-q75|Seats clockwise, left = +, right = −. Put N at 1: I 4, W 6. The rest fit only as S 2, R 3, E 5, T 7. 3rd right of T (7) is I (4).
+2026-08-05-s2-q76|S is E's brother, E is W's wife, W is T's father, T is N's sister. So E is N's mother and S is the mother's brother.
+2026-08-05-s2-q77|Compare first digits to spot the numbers: largest 579 gives 7 (2nd digit), smallest 211 gives 1 (2nd digit). 7 + 1 = 8.
+2026-08-05-s2-q78|Shift only the letter asked for. 2nd from the left in CONTAIN is O, a vowel, so +1 gives P.
+2026-08-05-s2-q79|Compare first digits to spot the numbers: largest 899 gives 9 (3rd digit), smallest 131 gives 1 (1st digit). 9 + 1 = 10.
+2026-08-05-s2-q80|Check one gap only, from the 2nd to the 3rd letter. It is +6 in three options (like I→O) but +5 in JOT (O→T).
+2026-08-06-s2-q51|H is 6, so S cannot be 6: A 5, S 2. D and F need two floors together: 3 and 4. G gets 1: 6 + 1 = 7.
+2026-08-06-s2-q52|Total = both ranks added − 1, because the person is counted twice: 49 + 69 − 1 = 117. The last digit 7 alone picks the option.
+2026-08-06-s2-q53|Check only the 3rd letters: A→U and V→P are −6. Only SOP : MIJ has the same (P→J). Full pattern: −6, −6, −6.
+2026-08-06-s2-q54|Do not rewrite the series. Count from the right, skipping letters: ! $ @ & ^ # $. The 7th is $.
+2026-08-06-s2-q55|Do not rewrite the series. Count from the left, skipping letters: & @ 8 9 * $. The 6th is $.
+2026-08-06-s2-q56|Do not sort everything, just pick from the ends: 2nd smallest is 3, 3rd largest is 7. Sum = 10.
+2026-08-06-s2-q57|Only "get" is in both sentences and only "bn" is in both codes, so they match. Ignore the rest.
+2026-08-06-s2-q58|Seats clockwise, left = +, right = −. Put D at 1: L 4. The rest fit only as F 2, J 3, G 5, H 6, K 7. From G (5) going left to J (3), there are 4 between.
+2026-08-06-s2-q59|Sorted: AADKLMNR. The letters are K (11) and N (14). Letters between = difference − 1 = 3 − 1 = 2.
+2026-08-06-s2-q60|Shift only the letter asked for. 2nd from the right in CHEMIST is S, a consonant, so −1 gives R.
+2026-08-06-s2-q61|Only "only" is in both sentences and only "ta" is in both codes, so they match. Ignore the rest.
+2026-08-06-s2-q62|Follow only the 3rd letters. F, L, R, X, ?: +6 each time, so D. Only ZBD has D there.
+2026-08-06-s2-q63|The rule is × 2 + 2 (13→28). Only 17–36 has it (17→36).
+2026-08-06-s2-q64|Fb is Ki's daughter, Ki is Tn's wife, Tn is Ec's father, Ec is Yt's wife. So Fb is female and in the same generation as Yt. Only "wife's sister" fits.
+2026-08-06-s2-q65|Check one gap only, from the 2nd to the 3rd letter. It is +5 in three options (like I→N) but +6 in HNT (N→T).
+2026-08-06-s2-q66|Add up each direction. East 13, West 8: 5 east. North 12 + 2 and South 14 cancel. So go back 5 km west.
+2026-08-06-s2-q67|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: KEY and GYM, so 2.
+2026-08-06-s2-q68|Two letters are enough. 2nd letters: T→W and S→V are +3; 3rd letters: N→L and U→S are −2. Only NGJ : QJH fits both. Full pattern: +3, +3, −2.
+2026-08-06-s2-q69|S is E's wife, E is W's father, W is T's brother, T is N's sister. So S is female and 1 generation above N. Only "mother" fits.
+2026-08-06-s2-q70|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: WAR, ITS and NOT, so 3.
+2026-08-06-s2-q71|Seats clockwise, left = +, right = −. Put K at 1: Q 4, P 7, R 5, J 2. The rest fit only as I 3, Z 6. 2nd right of I (3) is K (1).
+2026-08-06-s2-q72|B Fri, U Tue, F Thu. K and T need two days together: Sat, Sun. V is not on Monday, so V Wed. One between V and B.
+2026-08-06-s2-q73|Check one gap only, from the 1st to the 2nd letter. It is −1 in three options (like C→B) but 0 in XXT (X→X).
+2026-08-06-s2-q74|After the swap: 3 × 2 − 15 ÷ 3 + 5. Do × and ÷ first: 6 − 5 + 5 = 6.
+2026-08-06-s2-q75|One step is enough: 2nd → 3rd number is × 3 (6→18). Only 5–15–45–65 has it (15→45). Full pattern: × 3; × 3; + 20.
+2026-08-06-s2-q76|Add up each direction. East 25 + 14, West 31: 8 east. North 42 and South 26 + 11 + 5 cancel. So go back 8 km west.
+2026-08-06-s2-q77|Slide along looking only for consonant – vowel – vowel. Found: N E U, M I A, Y E A. That is 3.
+2026-08-06-s2-q78|Differences are 4, 8, 12, 16, 20: they change by 4 each time. So 91 + 20 = 111.
+2026-08-06-s2-q79|Both pairs must have the same jump. Test only the 2nd letters: K→N and E→H are both +3. No other option matches.
+2026-08-06-s2-q80|No full sorting needed: pick the 4th smallest digit of 81532976, which is 5.
+2026-08-06-s3-q51|Number: × 3, so 8→24. Letters: −4, −4, so LO→HK. Only HK 24 fits.
+2026-08-06-s3-q52|Slide along looking only for consonant – vowel – consonant. Found: C U J, S U V, V U H. That is 3.
+2026-08-06-s3-q53|T 7, X 6, N 4, F 1. Seats 2, 3, 5 go to Q, G, M in that order. G is 3rd, so 2 on the left.
+2026-08-06-s3-q54|A Tue, F Wed, G Mon. B, C, D come in a row: Fri, Sat, Sun. Only Thursday is left for E.
+2026-08-06-s3-q55|After the swap: 25 + 12 × 3 − 10 ÷ 2. Do × and ÷ first: 25 + 36 − 5 = 56.
+2026-08-06-s3-q56|Slide along looking only for even digit – even digit – odd digit. Found: 6 4 1, 8 6 7, 8 4 5. That is 3.
+2026-08-06-s3-q57|Check only the 3rd letters: F→K and G→L are +5. Only JNR : OSW has the same (R→W). Full pattern: +5, +5, +5.
+2026-08-06-s3-q58|M 6, H 2, L 1. N is even, so 4. I is odd but not 5, so 3. J gets 5: two between J and H.
+2026-08-06-s3-q59|Follow the steps in the first set: × 2; × 2; × 2. Only 18–36–72–144 follows them all.
+2026-08-06-s3-q60|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +2 in three options (like V→X) but +1 in JM - KQ (J→K).
+2026-08-06-s3-q61|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +4 in three options (like P→T) but +3 in VL - YO (V→Y).
+2026-08-06-s3-q62|Follow the steps in the first set: + 3; + 8; − 4. Only 8–11–19–15 follows them all.
+2026-08-06-s3-q63|C is 4th, so E 1, D 5, P 6, Q 3, and O gets 2. Between seats 2 and 6 there are 3.
+2026-08-06-s3-q64|Differences are 13, 15, 17, 19, 21: they change by 2 each time. So 200 + 21 = 221.
+2026-08-06-s3-q65|Odd digits +1, even digits −2: 1735862 → 2 8 4 6 6 4 0. Largest 8 + smallest 0 = 8.
+2026-08-06-s3-q66|E is the wife of G's father, so G's mother. G is H's mother: mother's mother.
+2026-08-06-s3-q67|Slide along looking only for even digit – odd digit – even digit. Found: 4 9 2, 8 3 4, 4 9 8, 8 5 2, 6 7 2. That is 5.
+2026-08-06-s3-q68|Follow only the 3rd letters. E, A, W, S, ?: −4 each time, so O. Only RSO has O there.
+2026-08-06-s3-q69|Together D > N > Y, but H is never mentioned. Y or H can be the shortest, so not enough.
+2026-08-06-s3-q70|Du is common to both. (II) gives Bt next to Du, (I) gives Ci next to Ez, so Ah has one seat left. Each alone leaves two choices, so both are needed.
+2026-08-06-s3-q71|A is B's mother, B is H's daughter, H is K's father, K is T's wife. So A is female and 1 generation above T. Only "wife's mother" fits.
+2026-08-06-s3-q72|After the swap: 231 × 61 ÷ 427 + 321 − 217. Do × and ÷ first: 33 + 321 − 217 = 137.
+2026-08-06-s3-q73|From the top: E 1, Y 2, D 3, F 6. X is above G: X 4, G 5. One between F and X.
+2026-08-06-s3-q74|E is the only letter in both words, and 7 is the only digit in both codes.
+2026-08-06-s3-q75|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: TWE and HEQ, so 2.
+2026-08-06-s3-q76|Add up each direction. East 13, West 22: 9 west. North 24 and South 19 + 5 cancel. So go back 9 km east.
+2026-08-06-s3-q77|The two letters are M (DIM) = 13 and R (CRY) = 18. Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-06-s3-q78|Check only the 4th letters: E→K and I→O are +6. So M→S, and only QXUS has it. Full pattern: +6, +6, +6, +6.
+2026-08-06-s3-q79|Shift only the letter asked for. 4th from the right in COMBINE is B, a consonant, so −1 gives A.
+2026-08-06-s3-q80|Sorted: AACRTTT. The letters are C (3) and T (20). Letters between = difference − 1 = 17 − 1 = 16.
+2026-08-09-s1-q51|Eq is Vc's brother, Vc is Tg's mother, Tg is Yk's daughter. Yk is male, the same generation as Eq. So Yk is Eq's sister's husband.
+2026-08-09-s1-q52|Slide along looking only for symbol – letter – digit. Found: ? J 8. That is 1.
+2026-08-09-s1-q53|Rewrite with the real signs: 2 × 6 − 15 ÷ 3 + 5. Do × and ÷ first: 12 − 5 + 5; only the last digit is needed: it is 2, so 12.
+2026-08-09-s1-q54|Add up each direction. East 19, West 12: 7 east. North 24 and South 17 + 7 cancel. So go back 7 km west.
+2026-08-09-s1-q55|Code = sum of letter positions + 12: DPKA = 32 → 44. RZOI = 18 + 26 + 15 + 9 = 68, so 80.
+2026-08-09-s1-q56|Number: −7, so 22→15. Letters: +5, +5, so NK→SP. Only SP 15 fits.
+2026-08-09-s1-q57|21→86 and 29→118: the rule is × 4 + 2. For 33 that gives 134; the last digit 4 alone picks the option.
+2026-08-09-s1-q58|Differences are −23, −22, −21, −20, −19: they change by 1 each time. So 55 − 19 = 36.
+2026-08-09-s1-q59|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +5 in three options (like R→W) but +4 in EF - IM (E→I).
+2026-08-09-s1-q60|I fails: व्हेल gives no sure link between मछलियाँ and ऑक्टोपस. II follows: "Some" can be turned around (statement 1).
+2026-08-09-s1-q61|Both pairs must have the same jump. Test only the 2nd letters: O→S and I→M are both +4. No other option matches.
+2026-08-09-s1-q62|From the top: T 6, S 5, Y 4. From the bottom: U 1, Z 2. Only floor 3 is left, for V.
+2026-08-09-s1-q63|The rule is − 11 (101→90). Only 82–71 has it (82→71).
+2026-08-09-s1-q64|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: MEN, so 1.
+2026-08-09-s1-q65|Rewrite with the real signs: 1125 × 5 + 314 − 224 ÷ 4. Do × and ÷ first: 5625 + 314 − 56 = 5883.
+2026-08-09-s1-q66|Sorted: CCENOPT. The letters are N (14) and P (16). Letters between = difference − 1 = 2 − 1 = 1.
+2026-08-09-s1-q67|S is E's sister, E is W's brother, W is T's wife, T is N's father. S is female, 1 generation above N. So S is N's mother's sister.
+2026-08-09-s1-q68|Shift only the letter asked for. 3rd from the left in COLLEGE is L, a consonant, so −1 gives K.
+2026-08-09-s1-q69|From the top: K 1, R 2, I 7, J 4. Places 3, 5, 6 go to S, Q, T in that order. Two above T (6) is 4: J.
+2026-08-09-s1-q70|Slide along looking only for vowel – consonant – consonant. Found: I F K, O Q G. That is 2.
+2026-08-09-s1-q71|Only L is right of H, so H is 6th of 7. That gives 5 on the left at once. Skip the other clues.
+2026-08-09-s1-q72|Check one gap only, from the 1st to the 2nd letter. It is −4 in three options (like E→A) but −3 in HEZ (H→E).
+2026-08-09-s1-q73|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: HIS, so 1.
+2026-08-09-s1-q74|P 1, S 4, G 6, H 5. Y is even, so 2, and A gets 3. Two between A and G.
+2026-08-09-s1-q75|Seats clockwise, left = +, right = −. Put K at 1: R 5. The rest fit only as J 2, P 3, Q 4, I 6, Z 7. 4th left of P (3) is Z (7).
+2026-08-09-s1-q76|(I) T is 3rd with S and N above it, so U and R are the last two. (II) U > R makes R the shortest. Both are needed.
+2026-08-09-s1-q77|Two letters are enough. 1st: M, L, K, J, ?: −1 each time, so I. 2nd: T, S, R, Q, ?: −1 each time, so P. Only IPT fits both.
+2026-08-09-s1-q78|Slide along looking only for even digit – symbol – odd digit. Found: 4 Ω 3, 6 * 9. That is 2.
+2026-08-09-s1-q79|Both pairs must have the same jump. Test only the 2nd letters: K→N and M→P are both +3. No other option matches.
+2026-08-09-s1-q80|Rewrite with the real signs: 26 × 6 + 34 − 40 ÷ 8. Do × and ÷ first: 156 + 34 − 5 = 185.
+2026-08-09-s2-q51|Vowel → next vowel, consonant −4: OLYMPICS → UHUILOYO. The three latest letters are Y, U, U, so the 3rd from the right is U.
+2026-08-09-s2-q52|Only "less" is in both sentences and only "vc" is in both codes, so they match. Ignore the rest.
+2026-08-09-s2-q53|Check only the 3rd letters: U→W and Q→S are +2. Only XAW : ZCY has the same (W→Y). Full pattern: +2, +2, +2.
+2026-08-09-s2-q54|(I) R > S > U, but T is missing. (II) S > T puts T below too, so R is the longest. Both are needed.
+2026-08-09-s2-q55|C is P's mother, P is L's brother. So C is female and 1 generation above L. Only "mother" fits.
+2026-08-09-s2-q56|E 1, Q 5, O 3, D 2. Seats 4 and 6 are left; P is not next to O, so P 6 and C 4. One between.
+2026-08-09-s2-q57|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −6 in three options (like T→N) but −5 in ME - HA (M→H).
+2026-08-09-s2-q58|Differences are 16, 32, 48, 64, 80: they change by 16 each time. So 209 + 80 = 289.
+2026-08-09-s2-q59|B 5, D 2, F 1. E is at an end, so E 7 and G 6. A and C fill 3 and 4 in that order: A is 3rd.
+2026-08-09-s2-q60|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +4 in three options (like K→O) but +5 in AS - EX (S→X).
+2026-08-09-s2-q61|Do not rewrite the series. Count from the right, skipping letters: # & ? + & % @. The 7th is @.
+2026-08-09-s2-q62|Sort first, shift later: shifting does not change the order. BLARING sorted is ABGILNR; 3rd from the right is N, and the previous letter is M.
+2026-08-09-s2-q63|Rewrite with the real signs: 207 − 14 × 6 + 105 ÷ 5. Do × and ÷ first: 207 − 84 + 21; only the last digit is needed: it is 4, so 144.
+2026-08-09-s2-q64|Add up each direction. East 11, West 17: 6 west. North 22 + 3 and South 25 cancel. So go back 6 km east.
+2026-08-09-s2-q65|S is 2 or 4, but A + S = 9 needs S 4, A 5. Then H 1. D and F need two floors together: 2 + 3 = 5.
+2026-08-09-s2-q66|Do not rewrite the series. Count from the right, skipping symbols: 1 6 3 9 7 4 9. The 7th is 9.
+2026-08-09-s2-q67|R is Fri or Sun. Fri puts T and S too close, so R Sun, Q Thu, V Wed, U Fri. P and T need two days together: Mon, Tue. So T.
+2026-08-09-s2-q68|Check only the 3rd letters: R→W and Q→V are +5. Only BDC : GIH has the same (C→H). Full pattern: +5, +5, +5.
+2026-08-09-s2-q69|N is O's mother, O is P's wife, P is Q's brother. So brother's wife's mother.
+2026-08-09-s2-q70|Total = both ranks added − 1, because the person is counted twice: 46 + 70 − 1 = 115. The last digit 5 alone picks the option.
+2026-08-09-s2-q71|Follow only the 2nd letters. L, N, P, R, ?: +2 each time, so T. Only PTS has T there.
+2026-08-09-s2-q72|Both pairs must have the same jump. Test only the 2nd letters: E→K and Q→W are both +6. No other option matches.
+2026-08-09-s2-q73|Slide along looking only for consonant – consonant – vowel. Found: G R E, Z N A, V G I. That is 3.
+2026-08-09-s2-q74|One step is enough: 2nd → 3rd number is × 4 (182→728). Only 15–195–780 has it (195→780). Full pattern: × 13; × 4.
+2026-08-09-s2-q75|Follow the steps in the first set: + 4; × 2 − 3; + 8. Only 10–14–25–33 follows them all.
+2026-08-09-s2-q76|After the swap: 2×1−6÷3+2. Do × and ÷ first: 2 − 2 + 2 = 2.
+2026-08-09-s2-q77|The two letters are C (CUT) = 3 and O (VOW) = 15. Letters between = difference − 1 = 12 − 1 = 11.
+2026-08-09-s2-q78|O is the only letter in both words, and 6 is the only digit in both codes.
+2026-08-09-s2-q79|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: ION, ILK and ASH, so 3.
+2026-08-09-s2-q80|Rewrite with the real signs: 55 ÷ 5 × 6 + 2 − 4. Do × and ÷ first: 66 + 2 − 4; only the last digit is needed: it is 4, so 64.
+2026-08-09-s3-q51|Do not rewrite the series. Count from the right, skipping symbols: C G T B Q. The 5th is Q.
+2026-08-09-s3-q52|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +6 in three options (like H→N) but +5 in FN - KS (F→K).
+2026-08-09-s3-q53|Check only the 3rd letters: H→K and T→W are +3. So C→F, and only DEFI has it. Full pattern: +3, +3, +3, +3.
+2026-08-09-s3-q54|Add up each direction. East 6, West 8: 2 west. North 13 + 2 and South 15 cancel. So go back 2 km east.
+2026-08-09-s3-q55|Both pairs must have the same jump. Test only the 2nd letters: A→I and M→U are both +8. No other option matches.
+2026-08-09-s3-q56|E Tue, T Sat. W, Y, U need three days in a row: Wed, Thu, Fri. Q is 2 days from W: Mon. R gets Sun, just after T.
+2026-08-09-s3-q57|Follow only the 2nd letters. U, O, I, C, ?: −6 each time, so W. Only UWS has W there.
+2026-08-09-s3-q58|(II) fixes Es, then Dv 2nd to its right, with Cg and At beside Es. The seat right of Dv must be Bn. (I) leaves two choices. So (II) alone.
+2026-08-09-s3-q59|Two letters are enough. 1st letters: N→T and J→P are +6; 3rd letters: I→O and E→K are +6. Only XVSZ fits both. Full pattern: +6, +6, +6, +6.
+2026-08-09-s3-q60|Odd digits +2, even digits +3. Change only the two digits asked for: 4 → 7 and 6 → 9. Sum = 16.
+2026-08-09-s3-q61|P is Q's brother, Q is R's son, R is S's husband, S is T's daughter. P is male, 2 generations below T. So P is T's daughter's son.
+2026-08-09-s3-q62|Seats clockwise, left = +, right = −. Put H at 1: L 5, F 3. The rest fit only as D 2, K 4, G 6, J 7. From F (3) going left to G (6), there are 2 between.
+2026-08-09-s3-q63|22→474 and 25→615: the rule is squared − 10. For 29 that gives 831.
+2026-08-09-s3-q64|Differences are 7, 14, 21, 28, 35: they change by 7 each time. So 105 + 35 = 140.
+2026-08-09-s3-q65|The two letters are E (DEW) = 5 and O (JOG) = 15. Letters between = difference − 1 = 10 − 1 = 9.
+2026-08-09-s3-q66|Rewrite with the real signs: 37 × 3 + 5 − 18 ÷ 6. Do × and ÷ first: 111 + 5 − 3; only the last digit is needed: it is 3, so 113.
+2026-08-09-s3-q67|The two letters are P (ZIP) = 16 and K (KIT) = 11. Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-09-s3-q68|Seats clockwise, left = +, right = −. Put Q at 1: P 4. The rest fit only as I 2, K 3, Z 5, J 6, R 7. 2nd right of K (3) is Q (1).
+2026-08-09-s3-q69|Slide along looking only for consonant – vowel – consonant. Found: Z A F, F U V, L A K, K I D, D O T, T U V, Q U S, P O P. That is 8.
+2026-08-09-s3-q70|Write the reverse sorted word under the original: GAUCHOS / USOHGCA. No letter matches, so none.
+2026-08-09-s3-q71|19→58 and 31→94: the rule is × 3 + 1. For 43 that gives 130; the last digit 0 alone picks the option.
+2026-08-09-s3-q72|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −2 in three options (like J→H) but −1 in LV - KU (L→K).
+2026-08-09-s3-q73|The two ranks overlap: 16 + 22 = 38, which is 8 more than 30. Both people are inside that 8, so 8 − 2 = 6.
+2026-08-09-s3-q74|I fails: जूते gives no sure link between कालीन and पेन. II follows: "All" in statement 2 also gives "Some" the other way round.
+2026-08-09-s3-q75|Code = sum of letter positions − 5: HSAL = 40 → 35. OJDZ = 15 + 10 + 4 + 26 = 55, so 50.
+2026-08-09-s3-q76|Pv is Df's mother, Df is Ly's daughter, Ly is Gi's father, Gi is Kt's wife. So Pv is female and 1 generation above Kt. Only "wife's mother" fits.
+2026-08-09-s3-q77|Write the sorted number under the original: 789245361 / 123456789. No digit matches, so none.
+2026-08-09-s3-q78|From the top: C 2, B 4, V 5. W and U need two places together: 6, 7. A is above D: A 1, D 3. Between 1 and 6 there are 4.
+2026-08-09-s3-q79|Sort first, shift later: shifting does not change the order. FUTILE sorted is EFILTU; 4th from the right is I, and the next letter is J.
+2026-08-09-s3-q80|Do not rewrite the series. Count from the right, skipping symbols: 5 1 2 8 7 4 9. The 7th is 9.
+2026-08-10-s1-q51|Slide along looking only for even digit – odd digit – odd digit. Found: 6 7 5, 2 7 3, 8 1 9. That is 3.
+2026-08-10-s1-q52|Number: ÷ 2, so 18→9. First letter: −5, so V→Q. Only QS 9 fits.
+2026-08-10-s1-q53|Both pairs must have the same jump. WRO→IDA and CXU→OJG are both +12, +12, +12.
+2026-08-10-s1-q54|I follows: All + Some joins through हंस. II follows: "All" in statement 1 also gives "Some" the other way round.
+2026-08-10-s1-q55|Do not rewrite the series. Count from the left, skipping letters: $ % 4 3 © 8. The 6th is 8.
+2026-08-10-s1-q56|Check one gap only, from the 1st to the 2nd letter. It is +1 in three options (like A→B) but +2 in BDE (B→D).
+2026-08-10-s1-q57|After the swap: 84 × 1 ÷ 1 + 1 − 9. Do × and ÷ first: 84 + 1 − 9; only the last digit is needed: it is 6, so 76.
+2026-08-10-s1-q58|4→63 and 3→26: the rule is cubed − 1. For 5 that gives 124; the last digit 4 alone picks the option.
+2026-08-10-s1-q59|Seats clockwise, left = +, right = −. Put J at 1: H 3. The rest fit only as G 2, F 4, D 5, K 6, L 7. From H (3) going left to L (7), there are 3 between.
+2026-08-10-s1-q60|Ranbir is Kartik's son, Kartik is Himansh's wife, Himansh is Sunny's father, Sunny is Kajal's sister. Ranbir is male, the same generation as Kajal. So Ranbir is Kajal's brother.
+2026-08-10-s1-q61|I fails: हॉल gives no sure link between डेस्क and मेज. II fails: it goes against statement 2.
+2026-08-10-s1-q62|Sorted: AEEILRR. The letters are I (9) and L (12). Letters between = difference − 1 = 3 − 1 = 2.
+2026-08-10-s1-q63|Shift only the letter asked for. 5th from the right in COMPANY is M, a consonant, so −1 gives L.
+2026-08-10-s1-q64|P Wed, so R is Mon or Fri. S and V must fit before Q, so R Mon, U Tue, Q Sat, S Thu, V Fri. Only Sunday is left for T.
+2026-08-10-s1-q65|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: LOG and GUM, so 2.
+2026-08-10-s1-q66|D 6, E 3, P 4, C 1, O 2, so Q is 5. Between seats 2 and 5 there are 2.
+2026-08-10-s1-q67|Follow only the 3rd letters. P, L, H, D, ?: −4 each time, so Z. Only BCZ has Z there.
+2026-08-10-s1-q68|One step is enough: 3rd → 4th number is + 10 (30→40). Only 7–21–42–52 has it (42→52). Full pattern: × 3; × 2; + 10.
+2026-08-10-s1-q69|The two letters are X (ZAX) = 24 and T (TUG) = 20. Letters between = difference − 1 = 4 − 1 = 3.
+2026-08-10-s1-q70|Odd digits +1, even digits −2. Change only the two digits asked for: 5 → 6 and 8 → 6. Sum = 12.
+2026-08-10-s1-q71|Slide along looking only for vowel – consonant – vowel. Found: A K A, I T U. That is 2.
+2026-08-10-s1-q72|From the top: H 6, Y 5, A 4. From the bottom: G 1, S 2. Only floor 3 is left, for P.
+2026-08-10-s1-q73|L 5, J 6, N 1, H 2. I is even, so 4, and M gets 3. Two live below M.
+2026-08-10-s1-q74|I follows: Some + All joins through सब्जियां. II fails: सब्जियां gives no sure link between फल and जानवर.
+2026-08-10-s1-q75|After the swap: 217 × 62 ÷ 434 + 493 − 307. Do × and ÷ first: 31 + 493 − 307 = 217.
+2026-08-10-s1-q76|Add up each direction. North 25 + 1 and South 26 cancel. East 19, West 15: 4 east. So go back 4 km west.
+2026-08-10-s1-q77|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like O→S) but +5 in AFG (A→F).
+2026-08-10-s1-q78|Differences are 5, 8, 11, 14, 17: they change by 3 each time. So 62 + 17 = 79.
+2026-08-10-s1-q79|P is Q's sister, Q is R's son, R is S's husband, S is T's daughter. P is female, 2 generations below T. So P is T's daughter's daughter.
+2026-08-10-s1-q80|Two letters are enough. 2nd letters: W→Y and V→X are +2; 3rd letters: U→R and F→C are −3. Only NGQ : MIN fits both. Full pattern: −1, +2, −3.
+2026-08-10-s2-q51|A 4, G 1, P 3. So Y must be above A: Y 5, H 6. Only floor 2 is left, for S.
+2026-08-10-s2-q52|After the swap: 245 × 64 ÷ 448 + 562 − 381. Do × and ÷ first: 35 + 562 − 381 = 216.
+2026-08-10-s2-q53|Differences are 12, 13, 14, 15, 16: they change by 1 each time. So 113 + 16 = 129.
+2026-08-10-s2-q54|After the swap: 23 × 4 ÷ 2 − 4 + 6. Do × and ÷ first: 46 − 4 + 6; only the last digit is needed: it is 8, so 48.
+2026-08-10-s2-q55|Only "have" is in both sentences and only "ku" is in both codes, so they match. Ignore the rest.
+2026-08-10-s2-q56|From the top: Q 2, I 4, K 5. R and J need two places together: 6, 7. T is above S: T 1. Between 1 and 7 there are 5.
+2026-08-10-s2-q57|T is the brother of V's mother U, and S is T's wife. So mother's brother's wife.
+2026-08-10-s2-q58|Add up each direction. East 31 + 12 + 8 and West 51 cancel. North 4 + 15, South 39: 20 south. So go back 20 km north.
+2026-08-10-s2-q59|Follow only the 2nd letters. K, F, A, V, ?: −5 each time, so Q. Only NQM has Q there.
+2026-08-10-s2-q60|Both pairs must have the same jump. Test only the 2nd letters: D→G and S→V are both +3. No other option matches.
+2026-08-10-s2-q61|No need to write new words: only B, F, J, P, V turn into vowels. No word has any of them, so all 4.
+2026-08-10-s2-q62|Do not rewrite the series. Count from the left, skipping symbols: M J M 2. The 4th is 2.
+2026-08-10-s2-q63|I fails: पक्षी gives no sure link between पालतू and कुत्ते. II follows: Some + All joins through पक्षी.
+2026-08-10-s2-q64|P is Q's sister, Q is R's daughter, R is S's wife, S is T's son. P is female, 2 generations below T. So P is T's son's daughter.
+2026-08-10-s2-q65|Check one gap only, from the 1st to the 2nd letter. It is +1 in three options (like B→C) but +2 in KMI (K→M).
+2026-08-10-s2-q66|Do not rewrite the series. Count from the right, skipping letters: $ ? + ? + & #. The 7th is #.
+2026-08-10-s2-q67|From the top: G 1, Y 2, X 3, F 4. E 6, W 7. H gets 5, so one between H and W.
+2026-08-10-s2-q68|Check only the 3rd letters: G→A and U→O are −6. Only YUV : SOP has the same (V→P). Full pattern: −6, −6, −6.
+2026-08-10-s2-q69|I fails: बाघ gives no sure link between कीवी and कबूतर. II fails: it goes against statement 2.
+2026-08-10-s2-q70|Follow the steps in the first set: + 11; × 3 − 6; + 7. Only 6–17–45–52 follows them all.
+2026-08-10-s2-q71|Write the sorted word under the original: HANDOUTS / ADHNOSTU. In place: O and T, so 2.
+2026-08-10-s2-q72|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: HEN and INK, so 2.
+2026-08-10-s2-q73|Odd digits −2, even digits +1: 74295863 → 5 5 3 7 3 9 7 1. Repeated: 5, 3 and 7, so 3.
+2026-08-10-s2-q74|Slide along looking only for letter – symbol – letter. Found: N * A, Y # T. That is 2.
+2026-08-10-s2-q75|Sorted: ADINSTT. The letters are N (14) and S (19). Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-10-s2-q76|Seats clockwise, left = +, right = −. Put I at 1: Z 6. The rest fit only as Q 2, P 3, K 4, J 5, R 7. 4th right of Q (2) is J (5).
+2026-08-10-s2-q77|Seats clockwise, left = +, right = −. Put F at 1: G 4. The rest fit only as D 2, K 3, L 5, J 6, H 7. From J (6) going left to F (1), there is 1 between.
+2026-08-10-s2-q78|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +4 in three options (like Q→U) but +5 in MP - RT (M→R).
+2026-08-10-s2-q79|One step is enough: 2nd → 3rd number is × 3 (228→684). Only 16–304–912 has it (304→912). Full pattern: × 19; × 3.
+2026-08-10-s2-q80|Two letters are enough. 1st letters: K→Q and G→M are +6; 3rd letters: F→L and B→H are +6. Only TQOV fits both. Full pattern: +6, +6, +6, +6.
+2026-08-10-s3-q51|Slide along looking only for letter – letter – symbol. Found: C X #, C J *, F N @. That is 3.
+2026-08-10-s3-q52|R is Mon or Wed. With Mon, S has no place, so R Wed, V Sat, Q Sun, U Mon. P Thu, T Fri, so S is on Tuesday.
+2026-08-10-s3-q53|Check only the 4th letters: G→E and X→V are −2. So S→Q, and only KMOQ has it. Full pattern: −2, −2, −2, −2.
+2026-08-10-s3-q54|Slide along looking only for even digit – odd digit – odd digit. Found: 4 7 3, 6 9 5. That is 2.
+2026-08-10-s3-q55|Each group moves +8: M→U→C. The first two groups are the same in every option, so only I→Q is needed: QU.
+2026-08-10-s3-q56|F is the father of G and also of H. H is I's mother: mother's father.
+2026-08-10-s3-q57|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +10 in three options (like E→O) but +9 in CG - KP (G→P).
+2026-08-10-s3-q58|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: HER, KID and SKY, so 3.
+2026-08-10-s3-q59|Differences are squares: 2², 3², 4², 5², 6². So 152 + 36 = 188.
+2026-08-10-s3-q60|Both pairs must have the same jump. RUX→TSZ and JGD→LEF are both +2, −2, +2.
+2026-08-10-s3-q61|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: BOX and SEW, so 2.
+2026-08-10-s3-q62|Odd digits +2, even digits −2: 52183475 → 7 0 3 6 5 2 9 7. Largest 9 − smallest 0 = 9.
+2026-08-10-s3-q63|17→68 and 29→116: the rule is × 4. For 41 that gives 164; the last digit 4 alone picks the option.
+2026-08-10-s3-q64|After the swap: 35 ÷ 5 × 7 + 11 − 9. Do × and ÷ first: 49 + 11 − 9; only the last digit is needed: it is 1, so 51.
+2026-08-10-s3-q65|Odd digits +1, even digits −2: 1537246 → 2 6 4 8 0 2 4. Largest 8 − smallest 0 = 8.
+2026-08-10-s3-q66|Follow only the 2nd letters. U, X, A, D, ?: +3 each time, so G. Only HGJ has G there.
+2026-08-10-s3-q67|21→199 and 16→154: the rule is × 9 + 10. For 19 that gives 181.
+2026-08-10-s3-q68|Slide along looking only for consonant – consonant – consonant. Found: C H R. That is 1.
+2026-08-10-s3-q69|D 5, A 4, F 3. B and C need two seats together, so 1 and 2 with B on the left. B is at the left end.
+2026-08-10-s3-q70|Only "good" is in both sentences and only "yb" is in both codes, so they match. Ignore the rest.
+2026-08-10-s3-q71|Total = both ranks added − 1, because the person is counted twice: 45 + 81 − 1 = 125. The last digit 5 alone picks the option.
+2026-08-10-s3-q72|Add up each direction. East 32 and West 26 + 6 cancel. North 15, South 21: 6 south. So go back 6 km north.
+2026-08-10-s3-q73|Seats clockwise, left = +, right = −. Put I at 1: Q 2, Z 5. The rest fit only as P 3, J 4, K 6, R 7. From J (4) going right to Q (2), there is 1 between.
+2026-08-10-s3-q74|Use opposite positions (A = 26 … Z = 1) and subtract 13: KBNY = 56 → 43. WIJM = 4 + 18 + 17 + 14 = 53, so 40.
+2026-08-10-s3-q75|Sort first, shift later: shifting does not change the order. DROUGHT sorted is DGHORTU; 5th from the right is H, and the previous letter is G.
+2026-08-10-s3-q76|F 4, V 6, K 1. D and B need two floors together: 2 and 3. E gets 5, just above F, so none between.
+2026-08-10-s3-q77|Only "down" is in both sentences and only "np" is in both codes, so they match. Ignore the rest.
+2026-08-10-s3-q78|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +3 in three options (like B→E) but +4 in JO - NR (J→N).
+2026-08-10-s3-q79|P is Q's brother, Q is R's daughter, R is S's husband, S is T's daughter. P is male, 2 generations below T. So P is T's daughter's son.
+2026-08-10-s3-q80|Shift only the letter asked for. 2nd from the left in QUALITY is U, a vowel, so +1 gives V.
+2026-08-11-s2-q51|Look only at the first two digits: 57 and 48 go up; 61, 82 and 30 go down. So 2.
+2026-08-11-s2-q52|Two letters are enough. 1st letters: G→L and L→Q are +5; 2nd letters: K→P and I→N are +5. Only FOXZ fits both. Full pattern: +5, +5, +5, +5.
+2026-08-11-s2-q53|Rewrite with the real signs: 13 × 16 + 22 − 87 ÷ 3. Do × and ÷ first: 208 + 22 − 29; only the last digit is needed: it is 1, so 201.
+2026-08-11-s2-q54|S is T's brother, T is U's father, U is V's sister, V is N's son. S is male, the same generation as N. So S is N's husband's brother.
+2026-08-11-s2-q55|Both pairs must have the same jump. Test only the 2nd letters: D→E and O→P are both +1. No other option matches.
+2026-08-11-s2-q56|Slide along looking only for digit – symbol – letter. Found: 3 # P, 7 & K. That is 2.
+2026-08-11-s2-q57|O Sun, U Wed. L is not on Fri, so B and R take Tue and Thu, T Fri, E Sat, L Mon. Three between L and T.
+2026-08-11-s2-q58|Names are missing in the PDF, so it cannot be solved. Skip it; only the key (A) is known.
+2026-08-11-s2-q59|The rule is × 3 + 3 (6→21). Only 9–30 has it (9→30).
+2026-08-11-s2-q60|Both pairs must have the same jump. Test only the 2nd letters: I→E and W→S are both −4. No other option matches.
+2026-08-11-s2-q61|Add up each direction. East 44, West 51: 7 west. North 34 + 12 and South 46 cancel. So go back 7 km east.
+2026-08-11-s2-q62|Odd digits +1, even digits −2. Change only the two digits asked for: 3 → 4 and 1 → 2. Sum = 6.
+2026-08-11-s2-q63|Write the sorted word under the original: DANGEROUS / ADEGNORSU. In place: G, so 1.
+2026-08-11-s2-q64|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +1 in three options (like T→U) but 0 in EI - EL (E→E).
+2026-08-11-s2-q65|Rewrite with the real signs: 72 ÷ 8 − 4 × 5 + 15. Do × and ÷ first: 9 − 20 + 15 = 4.
+2026-08-11-s2-q66|Follow only the 1st letters. R, O, L, I, ?: −3 each time, so F. Only FYU has F there.
+2026-08-11-s2-q67|Only one clue is needed: just R is above H, so H is 2nd of 7 and 5 boxes are below it.
+2026-08-11-s2-q68|From the top: O 1, L 2, G 5, J 6, I 7. K is not just above G, so K 3 and H 4. Two between H and I.
+2026-08-11-s2-q69|It is the square root: 144 → 12, 225 → 15. 13² = 169, so 13.
+2026-08-11-s2-q70|S is M's son, M is H's wife, H is Y's brother, Y is U's father. So S is male and in the same generation as U. Only "father's brother's son" fits.
+2026-08-11-s2-q71|Differences repeat: 32, 16, 32, 16, 32, 16. So 843 + 16 = 859.
+2026-08-11-s2-q72|D is 3rd and R, Y are the last two, so Z and C are the top two. They are never compared, so not enough.
+2026-08-11-s2-q73|Compare first digits to spot the numbers: largest 297 gives 7 (3rd digit), smallest 213 gives 3 (3rd digit). 7 + 3 = 10.
+2026-08-11-s2-q74|Do not rewrite the series. Count from the left, skipping digits: $ # & @. The 4th is @.
+2026-08-11-s2-q75|Add up each direction. West 4 + 10: 14 west. North 6 and South 6 cancel. So the distance is 14.
+2026-08-11-s2-q76|Shift only the letter asked for. 4th from the right in CONNECT is N, a consonant, so −1 gives M.
+2026-08-11-s2-q77|Check one gap only, from the 2nd to the 3rd letter. It is −3 in three options (like H→E) but +1 in LJK (J→K).
+2026-08-11-s2-q78|Seats clockwise, left = +, right = −. Put P at 1: D 2, O 4. The rest fit only as E 3, Q 5, C 6. 3rd right of E (3) is C (6).
+2026-08-11-s2-q79|Slide along looking only for odd digit – odd digit – even digit. Found: 3 1 2, 3 5 6, 5 3 4. That is 3.
+2026-08-11-s2-q80|I follows: "All" in statement 2 also gives "Some" the other way round. II follows: Some + All joins through नीले.
+2026-08-11-s3-q51|D is last (Sun), so Y Sat, and X is 4 days earlier: Tue. After Tuesday there are 5 days. Skip the rest.
+2026-08-11-s3-q52|Differences are all 27. So 223 + 27 = 250.
+2026-08-11-s3-q53|Two letters are enough. 1st letters: G→I and T→V are +2; 2nd letters: A→C and W→Y are +2. Only OKJI fits both. Full pattern: +2, +2, −2, −2.
+2026-08-11-s3-q54|D 4, T 1, A 3. So B must be above D: B 5, S 6. Only floor 2 is left, for C.
+2026-08-11-s3-q55|Total = both ranks added − 1, because the person is counted twice: 87 + 67 − 1 = 153. The last digit 3 alone picks the option.
+2026-08-11-s3-q56|Q 3, R 5, Z 7, P 2. Seats 1, 4, 6 go to J, I, K in that order. I is 4th, so 3 on the right.
+2026-08-11-s3-q57|Together R > U > N and S > T, but R and S are never compared. So not enough.
+2026-08-11-s3-q58|Follow only the 1st letters. R, O, L, ?, F: −3 each time, so I. Only IOL has I there.
+2026-08-11-s3-q59|I follows: Some + All joins through उपन्यास. II fails: the opposite is certain (Some + All through उपन्यास).
+2026-08-11-s3-q60|Slide along looking only for even digit – even digit – odd digit. Found: 2 6 7. That is 1.
+2026-08-11-s3-q61|Check only the 2nd letters: O→R→U and C→F→I are +3. Only MA – PD – SG has it (A→D→G).
+2026-08-11-s3-q62|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 6. Sum = 8.
+2026-08-11-s3-q63|Seats clockwise, left = +, right = −. Put P at 1: M 8, T 3. The rest fit only as O 2, R 4, Q 5, S 6, N 7. Just left of P (1) is O (2).
+2026-08-11-s3-q64|Both pairs must have the same jump. Test only the 2nd letters: E→B and Q→N are both −3. No other option matches.
+2026-08-11-s3-q65|I follows: All + No joins through पंख. II fails: it goes against statement 2.
+2026-08-11-s3-q66|Do not rewrite the series. Count from the left, skipping symbols: 5 8 3 1 7. The 5th is 7.
+2026-08-11-s3-q67|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −2 in three options (like J→H) but −3 in IK - FH (I→F).
+2026-08-11-s3-q68|19→57 and 16→48: the rule is × 3. For 2 that gives 6.
+2026-08-11-s3-q69|Odd digits −1, even digits +2. Change only the first two digits: 6 + 0 = 6.
+2026-08-11-s3-q70|P is Q's son, Q is R's husband, R is S's daughter, S is T's wife. P is male, 2 generations below T. So P is T's daughter's son.
+2026-08-11-s3-q71|The two letters are L (GEL) = 12 and O (COT) = 15. Letters between = difference − 1 = 3 − 1 = 2.
+2026-08-11-s3-q72|Write the sorted word under the original: TEAMWORK / AEKMORTW. In place: E and M, so 2.
+2026-08-11-s3-q73|Vowels +1, consonants −1. Two letters must land on the same one: I and K, and both become J.
+2026-08-11-s3-q74|Add up each direction. East 15, West 19: 4 west. North 29 and South 23 + 6 cancel. So go back 4 km east.
+2026-08-11-s3-q75|Change only the digit asked for. 3rd from the left is 1, and 1 + 2 = 3.
+2026-08-11-s3-q76|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: OUH and WIN, so 2.
+2026-08-11-s3-q77|18→37 and 36→73: the rule is × 2 + 1. For 54 that gives 109; the last digit 9 alone picks the option.
+2026-08-11-s3-q78|Slide along looking only for odd digit – even digit – odd digit. Found: 1 6 7, 9 6 3, 9 8 7, 3 6 9, 1 8 7. That is 5.
+2026-08-11-s3-q79|Pranav is Geeta's wife, Geeta is Harsha's brother, Harsha is Jyoti's mother, Jyoti is Shilpa's father. Pranav is female, 2 generations above Shilpa. So Pranav is Shilpa's father's mother's brother's wife.
+2026-08-11-s3-q80|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +5 in three options (like V→A) but +4 in OR - SY (O→S).
+2026-08-12-s1-q51|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: NOR, so 1.
+2026-08-12-s1-q52|One step is enough: 3rd → 4th number is × 2 (26→52). Only 9–81–91–182 has it (91→182). Full pattern: squared; + 10; × 2.
+2026-08-12-s1-q53|Only "business" is in both sentences and only "gv" is in both codes, so they match. Ignore the rest.
+2026-08-12-s1-q54|Rewrite with the real signs: (12 ÷ 3) × 7 − 5 × 4 + 12 = 20.
+2026-08-12-s1-q55|Shift only the letter asked for. 2nd from the left in ABILITY is B, a consonant, so −1 gives A.
+2026-08-12-s1-q56|Code = sum of letter positions × 3: QEHU = 51 → 153. SWGJ = 19 + 23 + 7 + 10 = 59, so 177.
+2026-08-12-s1-q57|Both pairs must have the same jump. LPR→NRP and FSW→HUU are both +2, +2, −2.
+2026-08-12-s1-q58|Check one gap only, from the 1st to the 2nd letter. It is −1 in three options (like S→R) but 0 in QQT (Q→Q).
+2026-08-12-s1-q59|Slide along looking only for letter – symbol – symbol. Found: L & >, V @ &. That is 2.
+2026-08-12-s1-q60|After the swap: 1184 × 2 − 909 ÷ 3 + 401. Do × and ÷ first: 2368 − 303 + 401 = 2466.
+2026-08-12-s1-q61|Abhishek from the left = 100 − 34 + 1 = 67. Gap = 67 − 25 = 42, and the middle is half of it: 21.
+2026-08-12-s1-q62|P is Q's sister, Q is R's daughter, R is S's husband, S is T's daughter. P is female, 2 generations below T. So P is T's daughter's daughter.
+2026-08-12-s1-q63|Slide along looking only for even digit – even digit – even digit. Found: 4 2 6. That is 1.
+2026-08-12-s1-q64|Vowels +1, consonants −1. Two letters must land on the same one: G and E, and both become F.
+2026-08-12-s1-q65|The number alone is enough: 5→−5 and 9→−1 are −10, so 11→1. Only MK 1 has it.
+2026-08-12-s1-q66|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: SON, WIL and TEN, so 3.
+2026-08-12-s1-q67|Only "door" is in both sentences and only "yb" is in both codes, so they match. Ignore the rest.
+2026-08-12-s1-q69|Differences are 6, 7, 8, 9, 10, 11: they change by 1 each time. So 73 + 11 = 84.
+2026-08-12-s1-q70|(I) M is longer than only one stick, (II) that stick is D. So D is the shortest and both are needed.
+2026-08-12-s1-q71|From the top: S 1, I 2, R 4, T 7. Places 3, 5, 6 go to Q, J, K in that order. Between 3 and 7 there are 3.
+2026-08-12-s1-q72|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −3 in three options (like K→H) but −4 in QR - MP (Q→M).
+2026-08-12-s1-q73|Seats clockwise, left = +, right = −. Put J at 1: I 5, P 7. The rest fit only as K 2, R 3, Z 4, Q 6. 3rd left of K (2) is I (5).
+2026-08-12-s1-q74|Rewrite with the real signs: 25 ÷ 5 × 6 + 2 − 4. Do × and ÷ first: 30 + 2 − 4; only the last digit is needed: it is 8, so 28.
+2026-08-12-s1-q75|One step is enough: 2nd → 3rd number is ÷ 7 (266→38). Only 35–490–70 has it (490→70). Full pattern: × 14; ÷ 7.
+2026-08-12-s1-q76|Slide along looking only for symbol – symbol – digit. Found: > / 5, + & 5. That is 2.
+2026-08-12-s1-q77|N 6, P 3. O and L need two seats together: 1 and 2. L and Q have one between, so Q is 4, just right of P.
+2026-08-12-s1-q78|Two letters are enough. 1st letters: E→K and H→N are +6; 3rd letters: I→O and L→R are +6. Only ROVT fits both. Full pattern: +6, +6, +6, +6.
+2026-08-12-s1-q79|A is the father of B and also of C. C is D's wife: wife's father.
+2026-08-12-s1-q80|Follow only the 2nd letters. P, R, T, V, ?: +2 each time, so X. Only TXT has X there.
+2026-08-12-s2-q51|Differences are −7, −6, −5, −4, −3, −2: they change by 1 each time. So 41 − 2 = 39.
+2026-08-12-s2-q52|H 1, K 4, P 6, G 5. J is even, so 2, and L gets 3. Two between L and P.
+2026-08-12-s2-q53|Sorted: DEIJNRU. The letters are J (10) and R (18). Letters between = difference − 1 = 8 − 1 = 7.
+2026-08-12-s2-q54|Slide along looking only for vowel – consonant – vowel. Found: I F O. That is 1.
+2026-08-12-s2-q55|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like Z→D) but +5 in NSP (N→S).
+2026-08-12-s2-q56|After the swap: 238 × 65 ÷ 455 + 265 − 139. Do × and ÷ first: 34 + 265 − 139; only the last digit is needed: it is 0, so 160.
+2026-08-12-s2-q57|After the swap: 73 + 13 × 8 − 123 ÷ 3. Do × and ÷ first: 73 + 104 − 41; only the last digit is needed: it is 6, so 136.
+2026-08-12-s2-q58|Add up each direction. East 16, West 19: 3 west. North 17 + 5 and South 22 cancel. So go back 3 km east.
+2026-08-12-s2-q59|3→12 and 12→48: the rule is × 4. For 16 that gives 64; the last digit 4 alone picks the option.
+2026-08-12-s2-q60|G is 7th and 3 people are between G and F, so F is 3rd. That gives 4 on the right. Skip the rest.
+2026-08-12-s2-q61|Add up each direction. East 9, West 7: 2 east. North 7 and South 5 + 2 cancel. So go back 2 km west.
+2026-08-12-s2-q62|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +8 in three options (like U→C) but −7 in CG - VO (C→V).
+2026-08-12-s2-q63|Rewrite with the real signs: 213 − 48 + 5 × 54 ÷ 9. Do × and ÷ first: 213 − 48 + 30; only the last digit is needed: it is 5, so 195.
+2026-08-12-s2-q64|Both pairs must have the same jump. PMC→NOA and RUZ→PWX are both −2, +2, −2.
+2026-08-12-s2-q65|Two letters are enough. 2nd letters: N→P and P→R are +2; 3rd letters: O→L and H→E are −3. Only HGR : GIO fits both. Full pattern: −1, +2, −3.
+2026-08-12-s2-q66|Sort first, shift later: shifting does not change the order. ENCRYPT sorted is CENPRTY; 3rd from the right is R, and the previous letter is Q.
+2026-08-12-s2-q67|Add up each direction. East 13, West 8: 5 east. North 13 + 8 and South 21 cancel. So go back 5 km west.
+2026-08-12-s2-q68|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: TSO, MUD and KID, so 3.
+2026-08-12-s2-q69|I follows: All + Some joins through वॉलेट. II fails: statement 2 does not say that much.
+2026-08-12-s2-q70|Kartik is Manish's brother, Manish is Uday's father, Uday is Chanchal's mother, Chanchal is Nayra's wife. Kartik is male, 2 generations above Nayra. So Kartik is Nayra's wife's mother's father's brother.
+2026-08-12-s2-q71|From the top: T 8 (bottom), R 7, and M is two boxes away from R, so 4. Between 4 and 8 there are 3.
+2026-08-12-s2-q72|E 4, D 5, C 6, P 2. O and Q take 1 and 3, so one between.
+2026-08-12-s2-q73|P is Q's daughter, Q is R's wife, R is S's son, S is T's husband. So R is T's son and P is the son's daughter.
+2026-08-12-s2-q74|Moving left raises the rank from the right: 5 + 10 = 15.
+2026-08-12-s2-q75|23→258 and 31→346: the rule is × 11 + 5. For 46 that gives 511; the last digit 1 alone picks the option.
+2026-08-12-s2-q76|Do not rewrite the series. Count from the right, skipping digits: * N B V H. The 5th is H.
+2026-08-12-s2-q77|Two letters are enough. 1st letters: D→G and B→E are +3; 2nd letters: O→R and S→V are +3. Only KAL : NDO fits both. Full pattern: +3, +3, +3.
+2026-08-12-s2-q78|Slide along looking only for consonant – consonant – vowel. Found: L Z O, Q W E, B D E, X D E. That is 4.
+2026-08-12-s2-q79|Only A, B, E, F, I, J, O, P, U, V end up as vowels. Words with two or more of them: FIRE, BOND and GULP, so 3.
+2026-08-12-s2-q80|Follow only the 2nd letters. C, G, K, O, ?: +4 each time, so S. Only TSV has S there.
+2026-08-12-s3-q51|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like P→S) but +4 in KOR (K→O).
+2026-08-12-s3-q52|Use opposite positions (A = 26 … Z = 1) and × 3: YCMI = 58 → 174. LAMU = 15 + 26 + 14 + 6 = 61, so 183.
+2026-08-12-s3-q53|Slide along looking only for odd digit – odd digit – even digit. Found: 7 7 6, 7 3 6. That is 2.
+2026-08-12-s3-q54|Total = both ranks added − 1, because the person is counted twice: 56 + 12 − 1 = 67. The last digit 7 alone picks the option.
+2026-08-12-s3-q55|5 people between J and Z means the two ends. R is left of Z, so Z 7, R 6, Q 4. Seats 2, 3, 5 go to P, K, I: K is 3rd.
+2026-08-12-s3-q56|Sorted: ABELOTV. The letters are O (15) and V (22). Letters between = difference − 1 = 7 − 1 = 6.
+2026-08-12-s3-q57|I is J's father and H is his wife, so H is J's mother. G is her mother: mother's mother.
+2026-08-12-s3-q58|Slide along looking only for letter – digit – symbol. Found: A 4 &, T 6 &, R 5 #. That is 3.
+2026-08-12-s3-q59|No need to write new words: only D, H, N, T, Z turn into vowels. Every word has one of them, so none.
+2026-08-12-s3-q60|S is directly north of M, and L is north-west of M. So S is to the east of L, and it is in N's row, above L: north-east.
+2026-08-12-s3-q61|M is N's brother, N is P's father, P is S's wife, S is T's son. M is male, the same generation as T. So M is T's son's wife's father's brother.
+2026-08-12-s3-q62|Rewrite with the real signs: 20 − 66 ÷ 3 + 10 × 9. Do × and ÷ first: 20 − 22 + 90; only the last digit is needed: it is 8, so 88.
+2026-08-12-s3-q63|Check only the 1st letters: N→P and E→G are +2. So O→Q, and only QP has it. Full pattern: +2, −1.
+2026-08-12-s3-q64|One step is enough: 2nd → 3rd number is − 33 (456→423). Only 93–558–525 has it (558→525). Full pattern: × 6; − 33.
+2026-08-12-s3-q65|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: HUS, DOG and THY, so 3.
+2026-08-12-s3-q66|Sorted: CDEFHIL. The letters are F (6) and H (8). Letters between = difference − 1 = 2 − 1 = 1.
+2026-08-12-s3-q67|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +5 in three options (like I→N) but −1 in KQ - JI (K→J).
+2026-08-12-s3-q68|Follow only the 2nd letters. U, S, Q, ?, M: −2 each time, so O. Only FOC has O there.
+2026-08-12-s3-q69|Slide along looking only for digit – digit – symbol. Found: 1 1 %. That is 1.
+2026-08-12-s3-q70|I fails: पौधे gives no sure link between पेड़ and फूल. II fails: पौधे gives no sure link between फूल and पेड़.
+2026-08-12-s3-q71|I fails: शुतुरमुर्ग gives no sure link between कीवी and कबूतर. II fails: it goes against statement 2.
+2026-08-12-s3-q72|Total = both ranks added − 1, because the person is counted twice: 15 + 10 − 1 = 24. The last digit 4 alone picks the option.
+2026-08-12-s3-q73|31→62 and 26→52: the rule is × 2. For 4 that gives 8.
+2026-08-12-s3-q74|Seats clockwise, left = +, right = −. Put E at 1: B 7, D 4, F 5, C 2. The rest fit only as G 3, A 6. From C (2) going right to A (6), there are 2 between.
+2026-08-12-s3-q75|Rewrite with the real signs: 227 + 135 ÷ 9 × 5 − 89. Do × and ÷ first: 227 + 75 − 89; only the last digit is needed: it is 3, so 213.
+2026-08-12-s3-q76|From the top: A 3, D 7. C, F, G need three places together: 4, 5, 6. H fits only if C is 4 (H 1), so G is 6. Two between A and G.
+2026-08-12-s3-q77|The number alone is enough: 8→−1 and 5→−4 are −9, so 12→3. Only SM 3 has it.
+2026-08-12-s3-q78|Rewrite with the real signs: 12 × 6 − (40 ÷ 8) × 7 = 72 − 35 = 37.
+2026-08-12-s3-q79|Differences are 3, 6, 9, 12, 15, 18: they change by 3 each time. So 98 + 18 = 116.
+2026-08-12-s3-q80|Two letters are enough. 2nd letters: N→P and P→R are +2; 3rd letters: U→X and P→S are +3. Only KJE : HLH fits both. Full pattern: −3, +2, +3.
+2026-08-13-s1-q51|Vowels −1, consonants +1. Two letters must land on the same one: I and G, and both become H.
+2026-08-13-s1-q52|(I) D is 3rd with M and N above it, so B and U are the last two. (II) B > U makes U the shortest. Both are needed.
+2026-08-13-s1-q53|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −2 in three options (like B→Z) but −3 in LO - IL (L→I).
+2026-08-13-s1-q54|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: CUT and DIE, so 2.
+2026-08-13-s1-q55|Two letters are enough. 1st letters: M→S and J→P are +6; 3rd letters: R→X and O→U are +6. Only KIPM fits both. Full pattern: +6, +6, +6, +6.
+2026-08-13-s1-q56|Follow only the 1st letters. P, M, J, G, ?: −3 each time, so D. Only DCL has D there.
+2026-08-13-s1-q57|Seats clockwise, left = +, right = −. Put P at 1: K 5, Q 7, Z 3. The rest fit only as J 2, R 4, I 6. 3rd left of R (4) is Q (7).
+2026-08-13-s1-q58|(I) N beats M and O, and M beats P and Q. N beats everyone, so (I) alone is enough.
+2026-08-13-s1-q59|Slide along looking only for letter – letter – symbol. Found: M A @, M S <, V P &, F J >. That is 4.
+2026-08-13-s1-q60|Vowels −1, consonants +1. Two letters must land on the same one: S comes twice, and both become T.
+2026-08-13-s1-q61|C Sun, Y Wed, X Tue, E Thu. G and D need two days together: Fri, Sat. F gets Monday, so all 6 others are after F.
+2026-08-13-s1-q62|One step is enough: 3rd → 4th number is + 30 (68→98). Only 23–46–92–122 has it (92→122). Full pattern: × 2; × 2; + 30.
+2026-08-13-s1-q63|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 8. Sum = 10.
+2026-08-13-s1-q64|The two letters are T (WANT) = 20 and N (PLAN) = 14. Letters between = difference − 1 = 6 − 1 = 5.
+2026-08-13-s1-q65|Slide along looking only for consonant – vowel – consonant. Found: T E D, W U X. That is 2.
+2026-08-13-s1-q66|P is Q's daughter, Q is R's wife, R is S's son, S is T's wife. P is female, 2 generations below T. So P is T's son's daughter.
+2026-08-13-s1-q67|Only "cut" is in both sentences and only "vd" is in both codes, so they match. Ignore the rest.
+2026-08-13-s1-q68|Check one gap only, from the 1st to the 2nd letter. It is −2 in three options (like L→J) but −1 in VUW (V→U).
+2026-08-13-s1-q69|Slide along looking only for odd digit – odd digit – odd digit. Found: 7 3 1, 3 1 7. That is 2.
+2026-08-13-s1-q70|After the swap: 259 × 66 ÷ 462 + 483 − 321. Do × and ÷ first: 37 + 483 − 321 = 199.
+2026-08-13-s1-q71|Together U > S > T and R > T, but N is never mentioned. T or N can be the shortest, so not enough.
+2026-08-13-s1-q72|Check only the 3rd letters: B→C and F→G are +1. Only TCR : WES has the same (R→S). Full pattern: +3, +2, +1.
+2026-08-13-s1-q73|Sid is Kashish's brother, Kashish is Tarun's wife, Tarun is Puneet's father, Puneet is Aditya's mother. Sid is male, 2 generations above Aditya. So Sid is Aditya's mother's mother's brother.
+2026-08-13-s1-q74|Q is 3rd, S is 4th, so R is 1st or 7th. It is not at the left end, so R is at the right end. Stop there.
+2026-08-13-s1-q75|No full sorting needed: pick the 5th smallest digit of 52369841, which is 5.
+2026-08-13-s1-q76|G 4, L 1, H 3. So P must be above G: P 5, J 6. Only floor 2 is left, for K.
+2026-08-13-s1-q77|Differences are all 18. So 154 + 18 = 172.
+2026-08-13-s1-q78|Both pairs must have the same jump. RAL→SBM and GOD→HPE are both +1, +1, +1.
+2026-08-13-s1-q79|C Fri, D Tue, R Sun. Q and B need two days together: Wed, Thu. P is not on Monday, so P Sat, A Mon. Four between.
+2026-08-13-s1-q80|2nd → 3rd number is −321 (725→404). Only 820→499 has it; check the first step too: 164 × 5 = 820.
+2026-08-13-s2-q51|Check only the last letter of the third group: J→Q and M→T are +7. P + 7 = W, and only RN-TP-VW ends in W.
+2026-08-13-s2-q52|Between = total − both ranks = 66 − 18 − 28 = 20.
+2026-08-13-s2-q53|Do not rewrite the series. Count from the right, skipping digits: D C Ω E # R K. The 7th is K.
+2026-08-13-s2-q54|Just count letters × 3: JUMOC has 5 → 15. VTGZXAIW has 8, so 24.
+2026-08-13-s2-q55|One step is enough: 2nd → 3rd number is ÷ 4 (976→244). Only 107–856–214 has it (856→214). Full pattern: × 8; ÷ 4.
+2026-08-13-s2-q56|Two letters are enough. 2nd letters: T→W and Q→T are +3; 3rd letters: Y→W and X→V are −2. Only PSG : TVE fits both. Full pattern: +4, +3, −2.
+2026-08-13-s2-q57|Only B, F, J, P, V end up as vowels. Words with two or more of them: none, so none.
+2026-08-13-s2-q58|I follows: All + No joins through पंख. II fails: it goes against statement 2.
+2026-08-13-s2-q59|Seats clockwise, left = +, right = −. Put I at 1: R 4, Z 2. The rest fit only as K 3, J 5, P 6, Q 7. 2nd right of Q (7) is J (5).
+2026-08-13-s2-q60|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 8. Sum = 10.
+2026-08-13-s2-q61|Suzy is Alex's mother, Alex is Kabir's father, Kabir is George's brother, George is Brit's wife. Suzy is female, 2 generations above Brit. So Suzy is Brit's wife's father's mother.
+2026-08-13-s2-q62|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like N→Q) but +4 in MQR (M→Q).
+2026-08-13-s2-q63|Change only the first and last digits: 5 → 6 and 4 → 3. Difference = 3.
+2026-08-13-s2-q64|Slide along looking only for symbol – letter – symbol. Found: * H /, / J +. That is 2.
+2026-08-13-s2-q65|Write the sorted number under the original: 7942586 / 2456789. In place: 8, so 1.
+2026-08-13-s2-q66|Follow only the 3rd letters. W, T, Q, N, ?: −3 each time, so K. Only SOK has K there.
+2026-08-13-s2-q67|Check one gap only, from the 1st to the 2nd letter. It is −2 in three options (like C→A) but −1 in DCX (D→C).
+2026-08-13-s2-q68|I follows: All + Some joins through फोन. II fails: statement 2 does not say that much.
+2026-08-13-s2-q69|V 1, W 2, P 6. S, Q, U need three seats together: 3, 4, 5. Only seat 7 is left, for T.
+2026-08-13-s2-q70|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: RAY and AMP, so 2.
+2026-08-13-s2-q71|Vowels +1, consonants −1: CAPTURE → BBOSVQF. Twice: B, so 1.
+2026-08-13-s2-q72|Ignore D and B. X is west of C, and C is west of A. So X is west of A.
+2026-08-13-s2-q73|9→32 and 18→59: the rule is × 3 + 5. For 12 that gives 41; the last digit 1 alone picks the option.
+2026-08-13-s2-q74|D 5, B 6, C 1, T 2. S is even, so 4, and A gets 3. Two live below A.
+2026-08-13-s2-q75|Differences come in pairs: 15, 15, 17, 17, 19, 19. So 131 + 19 = 150.
+2026-08-13-s2-q76|D is Y's daughter, Y is R's wife, R is B's father, B is G's brother. D is female, the same generation as G. So D is G's sister.
+2026-08-13-s2-q77|Sorted: EIKLNRW. The letters are E (5) and W (23). Letters between = difference − 1 = 18 − 1 = 17.
+2026-08-13-s2-q78|From the top: T 5, Q 1, K 4, I 2, S 7. J is above R: J 3, R 6. Two below J is 5: T.
+2026-08-13-s2-q79|Slide along looking only for consonant – consonant – vowel. Found: P H E, B J E. That is 2.
+2026-08-13-s2-q80|Check only the 1st letters: J→L and H→J are +2. So S→U, and only UP has it. Full pattern: +2, −4.
+2026-08-13-s3-q51|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −1 in three options (like K→J) but +3 in MP - PU (M→P).
+2026-08-13-s3-q52|Write the sorted word under the original: BLOCKING / BCGIKLNO. In place: B, K and N, so 3.
+2026-08-13-s3-q53|14→213 and 22→333: the rule is × 15 + 3. For 31 that gives 468; the last digit 8 alone picks the option.
+2026-08-13-s3-q54|19→57 and 25→75: the rule is × 3. For 10 that gives 30; the last digit 0 alone picks the option.
+2026-08-13-s3-q55|Slide along looking only for letter – symbol – digit. Found: A $ 3. That is 1.
+2026-08-13-s3-q56|Sorted: EFIKNRS. The letters are I (9) and R (18). Letters between = difference − 1 = 9 − 1 = 8.
+2026-08-13-s3-q57|Only "is" is in both sentences and only "cy" is in both codes, so they match. Ignore the rest.
+2026-08-13-s3-q58|Add up each direction. East 17, West 15: 2 east. North 18 + 3 and South 21 cancel. So go back 2 km west.
+2026-08-13-s3-q59|(I) A is shorter than B, C and D, but E is missing. (II) says A is shorter than E. So A, and both are needed.
+2026-08-13-s3-q60|Follow only the 2nd letters. D, G, J, M, ?: +3 each time, so P. Only DPA has P there.
+2026-08-13-s3-q61|Both pairs must have the same jump. Test only the 3rd letters: R→O and V→S are both −3. No other option matches.
+2026-08-13-s3-q62|Seats clockwise, left = +, right = −. Put K at 1: P 7, Z 4, R 3. The rest fit only as J 2, I 5, Q 6. 2nd right of J (2) is P (7).
+2026-08-13-s3-q63|Differences repeat: 12, 9, 12, 9, 12, 9. So 126 + 9 = 135.
+2026-08-13-s3-q64|Add up each direction. East 6, West 10: 4 west. North 16 + 1 and South 17 cancel. So go back 4 km east.
+2026-08-13-s3-q65|Manoj is Palak's mother, Palak is Saumya's father, Saumya is Jagriti's wife, Jagriti is Wasim's brother. Manoj is female, 2 generations above Wasim. So Manoj is Wasim's brother's wife's father's mother.
+2026-08-13-s3-q66|Slide along looking only for letter – symbol – digit. Found: P % 7. That is 1.
+2026-08-13-s3-q67|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: LIE and JOY, so 2.
+2026-08-13-s3-q68|Both pairs must have the same jump. Test only the 2nd letters: L→I and G→D are both −3. No other option matches.
+2026-08-13-s3-q69|Seats clockwise, left = +, right = −. Put F at 1: B 4. The rest fit only as E 2, C 3, G 5, A 6, D 7. From E (2) going right to G (5), there are 3 between.
+2026-08-13-s3-q70|P Fri, so R is Wed or Sun. T and S must fit after V, so U Sat, R Sun, V Tue, T Wed, S Thu. Only Monday is left for Q.
+2026-08-13-s3-q71|Check only the 2nd letters: J→H and L→J are −2. Only BPW : DNY has the same (P→N). Full pattern: +2, −2, +2.
+2026-08-13-s3-q72|Slide along looking only for consonant – consonant – vowel. Found: V L E, N F I, P V O, Z Y E, W P O. That is 5.
+2026-08-13-s3-q73|Between = total − both ranks = 85 − 25 − 28 = 32.
+2026-08-13-s3-q74|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: MIC, HAS and WET, so 3.
+2026-08-13-s3-q75|D is Y's daughter, Y is R's father, R is B's brother, B is G's wife. D is female, the same generation as G. So D is G's wife's sister.
+2026-08-13-s3-q76|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −4 in three options (like S→O) but −3 in BE - XB (E→B).
+2026-08-13-s3-q77|Odd digits +2, even digits −2. Change only the two digits asked for: 5 → 7 and 5 → 7. Sum = 14.
+2026-08-13-s3-q78|From the top: Q 7, S 2, T 1. I and J are 3 apart: 3 and 6. K and R fill 4 and 5, so K is 4th.
+2026-08-13-s3-q79|After the swap: 112 + 32 × 6 − 88 ÷ 11. Do × and ÷ first: 112 + 192 − 8; only the last digit is needed: it is 6, so 296.
+2026-08-13-s3-q80|After the swap: 40 × 2 − 12 ÷ 3 + 9. Do × and ÷ first: 80 − 4 + 9 = 85.
+2026-08-14-s1-q51|Vowels +1, consonants −2. Two letters must land on the same one: D comes twice, and both become B.
+2026-08-14-s1-q52|Look only for what is new. ANTI has one letter that TINY does not: A. Its code 7618 has one new digit: 8.
+2026-08-14-s1-q53|Only C, G, M, S, Y end up as vowels. Words with two or more of them: none, so none.
+2026-08-14-s1-q54|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: RUG and DIM, so 2.
+2026-08-14-s1-q55|Follow only the 2nd letters. R, O, L, I, ?: −3 each time, so F. Only ZFA has F there.
+2026-08-14-s1-q56|After the swap: 8 × 4 + 38 − 49 ÷ 7. Do × and ÷ first: 32 + 38 − 7; only the last digit is needed: it is 3, so 63.
+2026-08-14-s1-q57|D is Y's daughter, Y is R's father, R is B's wife, B is G's brother. D is female, the same generation as G. So D is G's brother's wife's sister.
+2026-08-14-s1-q58|35→283 and 27→219: the rule is × 8 + 3. For 41 that gives 331.
+2026-08-14-s1-q59|Slide along looking only for letter – symbol – symbol. Found: M % &, H # *. That is 2.
+2026-08-14-s1-q60|Differences are all −24. So 109 − 24 = 85.
+2026-08-14-s1-q61|Look only for what is new. AUNT has one letter that TANK does not: U. Its code 6579 has one new digit: 7.
+2026-08-14-s1-q62|R Thu, so V is Mon or Sun. Q cannot be on Monday, so V Mon, U Fri, T Sat, S Sun, Q Tue, P Wed. One between V and P.
+2026-08-14-s1-q63|I fails: फल gives no sure link between सेब and मीठे. II fails: फल gives no sure link between मीठे and सेब.
+2026-08-14-s1-q64|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −1 in three options (like C→B) but −2 in TQ - SO (Q→O).
+2026-08-14-s1-q65|Seats clockwise, left = +, right = −. Put D at 1: A 2, F 7, G 5, E 3. The rest fit only as C 4, B 6. Just right of F (7) is B (6).
+2026-08-14-s1-q66|P 6, G 2, S 1. A is even, so 4. Y is odd but not 5, so 3. H gets 5: two between H and G.
+2026-08-14-s1-q67|After the swap: 77 × 11 − 225 ÷ 5 + 126. Do × and ÷ first: 847 − 45 + 126; only the last digit is needed: it is 8, so 928.
+2026-08-14-s1-q68|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +9 in three options (like C→L) but +11 in TJ - EI (T→E).
+2026-08-14-s1-q69|P is last (Sun) and B is Sat. Q is 4 days before B: Tue. After Tuesday there are 5 days. Skip the rest.
+2026-08-14-s1-q70|Both pairs must have the same jump. Test only the 1st letters: I→L and S→V are both +3. No other option matches.
+2026-08-14-s1-q71|Add up each direction. East 12, West 8: 4 east. North 6 + 4 and South 10 cancel. So go back 4 km west.
+2026-08-14-s1-q72|Both pairs must have the same jump. Test only the 2nd letters: O→L and H→E are both −3. No other option matches.
+2026-08-14-s1-q73|Seats clockwise, left = +, right = −. Put J at 1: Q 2, Z 4. The rest fit only as I 3, R 5, K 6, P 7. 3rd right of I (3) is P (7).
+2026-08-14-s1-q74|One step is enough: 1st → 2nd number is + 8 (24→32). Only 34–42–52–64 has it (34→42). Full pattern: + 8; + 10; + 12.
+2026-08-14-s1-q75|Slide along looking only for digit – symbol – digit. Found: 5 * 1. That is 1.
+2026-08-14-s1-q76|Both pairs must have the same jump. Test only the 1st letters: I→L and S→V are both +3. No other option matches.
+2026-08-14-s1-q77|W is the brother of Y's father X, and V is W's wife. So father's brother's wife.
+2026-08-14-s1-q78|Vowels +2, consonants −1. O becomes Q and R becomes Q, so Q comes twice.
+2026-08-14-s1-q79|Slide along looking only for symbol – symbol – letter. Found: € > K, @ $ U. That is 2.
+2026-08-14-s1-q80|Rewrite with the real signs: 201 − 400 ÷ 5 × 2 + 31. Do × and ÷ first: 201 − 160 + 31; only the last digit is needed: it is 2, so 72.
+2026-08-14-s2-q51|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +5 in three options (like O→T) but +6 in IK - NQ (K→Q).
+2026-08-14-s2-q52|Slide along looking only for even digit – odd digit – even digit. Found: 2 3 8. That is 1.
+2026-08-14-s2-q53|Only "mistakes" is in both sentences and only "ht" is in both codes, so they match. Ignore the rest.
+2026-08-14-s2-q54|From the top: Q 1, I 2. From the bottom: S 7, J 6, R 5, K 4. Between Q (1) and R (5) there are 3.
+2026-08-14-s2-q55|M is E's brother, E is W's son, W is P's wife, P is K's father. M is male, the same generation as K. So M is K's brother.
+2026-08-14-s2-q56|Both pairs must have the same jump. Test only the 2nd letters: R→O and F→C are both −3. No other option matches.
+2026-08-14-s2-q57|Slide along looking only for odd digit – even digit – odd digit. Found: 9 2 7, 7 6 5, 3 2 5. That is 3.
+2026-08-14-s2-q58|Rewrite with the real signs: 80 ÷ 10 × 3 + 12 − 7. Do × and ÷ first: 24 + 12 − 7; only the last digit is needed: it is 9, so 29.
+2026-08-14-s2-q59|(I) V > H > Y, (II) D > N. V and D are never compared, so not enough.
+2026-08-14-s2-q60|The two letters are U (TOFU) = 21 and Z (ZERO) = 26. Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-14-s2-q61|Vowels +1, consonants −2. Two letters must land on the same one: I comes twice, and both become J.
+2026-08-14-s2-q62|33→136 and 28→116: the rule is × 4 + 4. For 18 that gives 76; the last digit 6 alone picks the option.
+2026-08-14-s2-q63|Two letters are enough. 1st: S, A, I, Q, ?: +8 each time, so Y. 3rd: R, Z, H, P, ?: +8 each time, so X. Only YNX fits both.
+2026-08-14-s2-q64|Odd digits −1, even digits +1: 5891632 → 4 9 8 0 7 2 3. Largest 9 − smallest 0 = 9.
+2026-08-14-s2-q65|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like W→A) but +5 in EJH (E→J).
+2026-08-14-s2-q66|Check only the 1st letters: Q→T and H→K are +3. So L→O, and only OG has it. Full pattern: +3, −4.
+2026-08-14-s2-q67|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 7. Sum = 9.
+2026-08-14-s2-q68|Differences are 14, 22, 30, 38, 46: they change by 8 each time. So 111 + 46 = 157.
+2026-08-14-s2-q69|S 5, G 6, Y 1, H 2. P is even, so 4, and A gets 3. Two live below A.
+2026-08-14-s2-q70|Corey is Ashley's mother, Ashley is Shana's wife, Shana is Jess's father, Jess is Marsha's brother. Corey is female, 2 generations above Marsha. So Corey is Marsha's mother's mother.
+2026-08-14-s2-q71|Sorted: AGIKNNY. The letters are A (1) and K (11). Letters between = difference − 1 = 10 − 1 = 9.
+2026-08-14-s2-q72|(I) leaves Dinu and Ish in two open seats, one of them right of Kona. (II) Amu just right of Dinu settles it: Ish. Both are needed.
+2026-08-14-s2-q73|3rd group is the first word reversed: BUNK → KNUB. That leaves DEAR and RING. In the 2nd group the first letter stays and the rest reverse: only DRAE.
+2026-08-14-s2-q74|Between = total − both ranks = 54 − 18 − 17 = 19.
+2026-08-14-s2-q75|5 people between P and T means the two ends. W is left of T, so T 7, W 6, Q 4. Seats 2, 3, 5 go to V, S, U: S is 3rd.
+2026-08-14-s2-q76|Seats clockwise, left = +, right = −. Put W at 1: P 7, E 4, B 5, T 2. The rest fit only as D 3, S 6. From D (3) going right to W (1), there is 1 between.
+2026-08-14-s2-q77|Together D > N > Y, but V and H are never mentioned. So not enough.
+2026-08-14-s2-q78|The two letters are T (SAT) = 20 and Y (EYE) = 25. Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-14-s2-q79|57→173 and 65→197: the rule is × 3 + 2. For 49 that gives 149; the last digit 9 alone picks the option.
+2026-08-14-s2-q80|Slide along looking only for letter – symbol – digit. It never occurs, so none.
+2026-08-14-s3-q51|Only two signs change: 30 + 20 ÷ 5. Divide first: 30 + 4 = 34.
+2026-08-14-s3-q52|Write the sorted word under the original: BLUEPRINTS / BEILNPRSTU. In place: B and T, so 2.
+2026-08-14-s3-q53|14→52 and 18→68: the rule is × 4 − 4. For 13 that gives 48; the last digit 8 alone picks the option.
+2026-08-14-s3-q54|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +3 in three options (like R→U) but +13 in YN - LL (Y→L).
+2026-08-14-s3-q55|M is E's son, E is W's father, W is P's brother. M is male, the same generation as P. So M is P's brother.
+2026-08-14-s3-q56|A 6, C 2, T 1. S is even, so 4. B is odd but not 5, so 3. D gets 5: two between D and C.
+2026-08-14-s3-q57|Shift only the letter asked for. 3rd from the left in CONVERT is N, a consonant, so +1 gives O.
+2026-08-14-s3-q58|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like B→E) but +4 in HLN (H→L).
+2026-08-14-s3-q59|The two letters are U (JUG) = 21 and Y (TRY) = 25. Letters between = difference − 1 = 4 − 1 = 3.
+2026-08-14-s3-q60|Add up each direction. East 18 + 9 and West 27 cancel. North 23, South 13: 10 north. So go back 10 km south.
+2026-08-14-s3-q61|Shreya is Fahan's brother, Fahan is Palak's mother, Palak is Bhanu's wife, Bhanu is Kavita's father. Shreya is male, 2 generations above Kavita. So Shreya is Kavita's mother's mother's brother.
+2026-08-14-s3-q62|From the top: D 2, C 4, I 5. G and E need two places together: 6, 7. B is above H: B 1. Between 1 and 6 there are 4.
+2026-08-14-s3-q63|Rewrite with the real signs: 124 − 48 + 56 ÷ 4 × 3. Do × and ÷ first: 124 − 48 + 42; only the last digit is needed: it is 8, so 118.
+2026-08-14-s3-q64|Multiply by 2, 3, 4, 5, 6 in turn. So the missing number is 720.
+2026-08-14-s3-q65|L is north-west of Y, and A is further east in Y's row. So L is still north-west of A.
+2026-08-14-s3-q66|Check only the 2nd letters: K→A and W→M are −10. So S→I, and only FIAL has it. Full pattern: −10, −10, −10, −10.
+2026-08-14-s3-q67|Slide along looking only for odd digit – odd digit – even digit. Found: 5 1 6, 3 5 2, 5 5 8, 3 5 8. That is 4.
+2026-08-14-s3-q68|Seats clockwise, left = +, right = −. Put E at 1: B 5. The rest fit only as S 2, P 3, W 4, T 6, D 7. From P (3) going left to E (1), there are 4 between.
+2026-08-14-s3-q69|Do not rewrite the series. Count from the right, skipping letters: & @ € = % &. The 6th is &.
+2026-08-14-s3-q70|D 1, B 4, A 6, T 5. S is even, so 2, and C gets 3. Two between C and A.
+2026-08-14-s3-q71|I follows: All + All joins through सेब. II fails: "All" cannot be turned around fully (statement 2).
+2026-08-14-s3-q72|Write the sorted number under the original: 8539264 / 9865432. No digit matches, so none.
+2026-08-14-s3-q73|29→206 and 35→248: the rule is × 7 + 3. For 44 that gives 311; the last digit 1 alone picks the option.
+2026-08-14-s3-q74|The two letters are D (KID) = 4 and M (TOM) = 13. Letters between = difference − 1 = 9 − 1 = 8.
+2026-08-14-s3-q75|Follow only the 1st letters. E, I, M, Q, ?: +4 each time, so U. Only UHT has U there.
+2026-08-14-s3-q76|Do not rewrite the series. Count from the left, skipping digits: A & P % @ T &. The 7th is &.
+2026-08-14-s3-q77|Look only for what is new. DISK has one letter that SKIN does not: D. Its code 9823 has one new digit: 9.
+2026-08-14-s3-q79|Seats clockwise, left = +, right = −. Put B at 1: D 5, F 2. The rest fit only as C 3, E 4, A 6. A (6) is two seats right of F (2).
+2026-08-14-s3-q80|Both pairs must have the same jump. KQX→LPY and DWF→EVG are both +1, −1, +1.
+2026-08-17-s1-q51|Only "is" is in both sentences and only "mn" is in both codes, so they match. Ignore the rest.
+2026-08-17-s1-q52|Vowels +2, consonants −1: DECOLORISES → CGBQKQQKRGR. Twice: G, K and R, so 3.
+2026-08-17-s1-q53|Slide along looking only for consonant – vowel – consonant. Found: D O J, B E K, K E H. That is 3.
+2026-08-17-s1-q54|D is Y's daughter, Y is R's brother, R is B's father, B is G's wife. D is female, the same generation as G. So D is G's wife's father's brother's daughter.
+2026-08-17-s1-q55|Rewrite with the real signs: 9 × 5 + 40 ÷ 8 − 10. Do × and ÷ first: 45 + 5 − 10; only the last digit is needed: it is 0, so 40.
+2026-08-17-s1-q56|Check only the 2nd letters: O→R and K→N are +3. So W→Z, and only XZ has it. Full pattern: +2, +3.
+2026-08-17-s1-q57|Slide along looking only for even digit – odd digit – odd digit. Found: 8 7 5, 4 7 3, 4 9 1. That is 3.
+2026-08-17-s1-q58|(I) Q > R > S and T, but P is missing. (II) P > Q. So P is the oldest and both are needed.
+2026-08-17-s1-q59|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +1 in three options (like J→K) but +2 in UX - VZ (X→Z).
+2026-08-17-s1-q60|U 1, Q 6, W 4. T and V need two seats together: 2 and 3. P is not next to W, so P is 7th, the right end.
+2026-08-17-s1-q61|Total = both ranks added − 1, because the person is counted twice: 18 + 62 − 1 = 79. The last digit 9 alone picks the option.
+2026-08-17-s1-q62|9→22 and 11→28: the rule is × 3 − 5. For 7 that gives 16.
+2026-08-17-s1-q63|Q 1, I 2, R 6. J, P, Z need three seats together: 3, 4, 5. Only seat 7 is left, for K.
+2026-08-17-s1-q64|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: ORA and AND, so 2.
+2026-08-17-s1-q65|Follow only the 3rd letters. X, R, L, F, ?: −6 each time, so Z. Only EBZ has Z there.
+2026-08-17-s1-q66|Rewrite with the real signs: 12 ÷ 4 × 5 + 7 − 8. Do × and ÷ first: 15 + 7 − 8; only the last digit is needed: it is 4, so 14.
+2026-08-17-s1-q67|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +8 in three options (like O→W) but +4 in IK - MK (I→M).
+2026-08-17-s1-q68|Add up each direction. East 40, West 32: 8 east. North 21 + 4 and South 25 cancel. So go back 8 km west.
+2026-08-17-s1-q69|From the top: P 5, N 1, Q 4. M, S, R, O need four places together: 6 to 9, so S is 7. T is not just below N, so U is 2. Four between.
+2026-08-17-s1-q70|Count only from the right. Sorted: ACEEGLLOU, so the 5th from the right is G.
+2026-08-17-s1-q71|After the swap: 620 ÷ 4 − 6 × 8 + 6. Do × and ÷ first: 155 − 48 + 6; only the last digit is needed: it is 3, so 113.
+2026-08-17-s1-q72|Check only the 3rd letters: V→L and H→X are −10. So D→T, and only BKTW has it. Full pattern: −10, −10, −10, −10.
+2026-08-17-s1-q73|One step is enough: 2nd → 3rd number is × 2 (114→228). Only 89–267–534 has it (267→534). Full pattern: × 3; × 2.
+2026-08-17-s1-q74|(I) gives the full order P > Q > R > S > T. So (I) alone is enough.
+2026-08-17-s1-q75|Slide along looking only for letter – symbol – digit. Found: M & 8, L $ 4, K % 7. That is 3.
+2026-08-17-s1-q76|From the top: B 6, C 5, S 4. From the bottom: A 1, T 2. Only floor 3 is left, for D.
+2026-08-17-s1-q77|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: COW, KEY and BAR, so 3.
+2026-08-17-s1-q78|Differences repeat: 57, −32, 57, −32, 57, −32. So 249 − 32 = 217.
+2026-08-17-s1-q79|Charu is Gopal's brother, Gopal is Rahul's mother, Rahul is Vinay's father, Vinay is Atul's wife. Charu is male, 2 generations above Atul. So Charu is Atul's wife's father's mother's brother.
+2026-08-17-s1-q80|Check only the 3rd letters: T→S and R→Q are −1. Only JHF : IGE has the same (F→E). Full pattern: −1, −1, −1.
+2026-08-17-s2-q51|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: CRY, ROW and BOX, so 3.
+2026-08-17-s2-q52|Rewrite with the real signs: 189 ÷ 9 + 13 × 6 − 45. Do × and ÷ first: 21 + 78 − 45; only the last digit is needed: it is 4, so 54.
+2026-08-17-s2-q53|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 8. Sum = 10.
+2026-08-17-s2-q54|Differences are 81, 90, 99, 108, 117: they change by 9 each time. So 719 + 117 = 836.
+2026-08-17-s2-q55|I fails: कार्ड gives no sure link between लैपटॉप and टेबल. II fails: it goes against statement 2.
+2026-08-17-s2-q56|M 6, G 4, then L 2, H 5, I 1, J 3, K 7: I L J G H M K. Three pairs are neighbours; I and K are at the two ends.
+2026-08-17-s2-q57|12→94 and 17→134: the rule is × 8 − 2. For 22 that gives 174; the last digit 4 alone picks the option.
+2026-08-17-s2-q58|Look only for what is new. RAYS has one letter that TRAY does not: S. Its code 3284 has one new digit: 2.
+2026-08-17-s2-q59|(I) Ama is 2nd left of Dami, and Bira must touch both Kurt and Dami, so Kurt is just left of Ama. (II) allows Kurt or Ila. So (I) alone.
+2026-08-17-s2-q60|Check only the 4th letters: T→U and N→O are +1. So J→K, and only EGIK has it. Full pattern: +1, +1, +1, +1.
+2026-08-17-s2-q61|Both pairs must have the same jump. Test only the 1st letters: D→F and N→P are both +2. No other option matches.
+2026-08-17-s2-q62|Seats clockwise, left = +, right = −. Put B at 1: C 5, G 2, E 4. The rest fit only as A 3, F 6, D 7. 2nd right of A (3) is B (1).
+2026-08-17-s2-q63|Vansh is Ram's mother, Ram is Chetan's brother, Chetan is Divya's father, Divya is Kanav's wife. Vansh is female, 2 generations above Kanav. So Vansh is Kanav's wife's father's mother.
+2026-08-17-s2-q64|Odd digits +2, even digits −1: 513674 → 7 3 5 5 9 3. Repeated: 5 and 3, so 2.
+2026-08-17-s2-q65|Two letters are enough. 1st: A, F, K, P, ?: +5 each time, so U. 2nd: K, R, Y, F, ?: +7 each time, so M. Only UMY fits both.
+2026-08-17-s2-q66|Slide along looking only for letter – symbol – digit. Found: K ! 5, J * 8. That is 2.
+2026-08-17-s2-q67|M is E's father, E is W's wife, W is P's brother, P is K's son. M is male, the same generation as K. So M is K's son's wife's father.
+2026-08-17-s2-q68|Check one gap only, from the 2nd to the 3rd letter. It is +4 in three options (like U→Y) but −3 in YCZ (C→Z).
+2026-08-17-s2-q69|E 5, A 6, L 1, K 2. C is even, so 4, and G gets 3. Two between G and A.
+2026-08-17-s2-q70|Priti Fri, Janki Tue, Swati Wed, Pinky Sun, Rishi Mon, Tanvi Thu, Manvi Sat. Three pairs are 2 days apart; Swati and Manvi are 3 apart.
+2026-08-17-s2-q71|Vowels +1, consonants −1: SPEWING → ROFVJMF. Twice: F, so 1.
+2026-08-17-s2-q72|Do not rewrite the series. Count from the left, skipping digits: P A % U I. The 5th is I.
+2026-08-17-s2-q73|M is the only letter in both words, and 3 is the only digit in both codes.
+2026-08-17-s2-q74|Both pairs must have the same jump. Test only the 3rd letters: D→I and S→X are both +5. No other option matches.
+2026-08-17-s2-q75|Ascending: 385, 654, 684, 714, 842. Compare with 654, 842, 684, 714, 385: 684 and 714 stay, so 2.
+2026-08-17-s2-q76|Check one gap only, from the 1st to the 2nd letter. It is +2 in three options (like U→W) but +3 in CFI (C→F).
+2026-08-17-s2-q77|Write the sorted word under the original: STAMPED / ADEMPST. In place: M and P, so 2.
+2026-08-17-s2-q78|C is Thu. O, N, D come after it in order: Fri, Sat, Sun. B, M, A come before: Mon, Tue, Wed. Between M (Tue) and N (Sat) there are 3.
+2026-08-17-s2-q79|Square of the answer + 3: 10² + 3 = 103, 14² + 3 = 199. 147 − 3 = 144 = 12².
+2026-08-17-s2-q80|Slide along looking only for consonant – consonant – vowel. Found: Z K U, K X A, Y Q E, Z T A. That is 4.
+2026-08-17-s3-q51|The two letters are L (MILE) = 12 and P (LEAP) = 16. Letters between = difference − 1 = 4 − 1 = 3.
+2026-08-17-s3-q52|Count from each end: 7th from the right is A (1), 5th from the left is L (12). Between = 11 − 1 = 10.
+2026-08-17-s3-q53|Check one gap only, from the 2nd to the 3rd letter. It is +2 in three options (like S→U) but +3 in KMP (M→P).
+2026-08-17-s3-q54|Seats clockwise, left = +, right = −. Put S at 1: E 2, D 5. The rest fit only as W 3, T 4, B 6, P 7. From T (4) going right to E (2), there is 1 between.
+2026-08-17-s3-q55|Check only the 2nd letters: K→I→E and O→M→I are −2, −4. S→Q→M, and only OS-LQ-JM ends in M.
+2026-08-17-s3-q56|H is the mother of U and also of her sister N. K is N's husband: daughter's husband.
+2026-08-17-s3-q57|Count from each end: 10th from the right is A (1), 3rd from the left is J (10). Between = 9 − 1 = 8.
+2026-08-17-s3-q58|Follow the steps in the first set: × 3 − 2; × 2 + 1; + 14. Only 8–22–45–59 follows them all.
+2026-08-17-s3-q59|Slide along looking only for digit – digit – symbol. Found: 4 9 ©, 1 7 ©, 4 7 $. That is 3.
+2026-08-17-s3-q60|A 6, L 2, G 1. E is even, so 4. K is odd but not 5, so 3. C gets 5: two between C and L.
+2026-08-17-s3-q61|Double it, then square: 16² = 256, 20² = 400. So 24² = 576.
+2026-08-17-s3-q62|Rewrite with the real signs: 199 + 47 × 4 − 63 ÷ 9. Do × and ÷ first: 199 + 188 − 7; only the last digit is needed: it is 0, so 380.
+2026-08-17-s3-q63|Total = both ranks added − 1, because the person is counted twice: 58 + 37 − 1 = 94. The last digit 4 alone picks the option.
+2026-08-17-s3-q64|Sort first, shift later: shifting does not change the order. FRIEND sorted is DEFINR; 3rd from the left is F, and the previous letter is E.
+2026-08-17-s3-q65|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: CRY and ASK, so 2.
+2026-08-17-s3-q66|Together N > R > S, but O and T are never mentioned. So not enough.
+2026-08-17-s3-q67|I follows: All + All joins through केले. II follows: "All" in statement 2 also gives "Some" the other way round.
+2026-08-17-s3-q68|Two letters are enough. 2nd letters: K→F and N→I are −5; 3rd letters: O→K and R→N are −4. Only MHL : OCH fits both. Full pattern: +2, −5, −4.
+2026-08-17-s3-q69|Between = total − both ranks = 45 − 18 − 20 = 7.
+2026-08-17-s3-q70|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +11 in three options (like L→W) but +12 in KE - PQ (E→Q).
+2026-08-17-s3-q71|Vowels +2, consonants −2. Two letters must land on the same one: O and S, and both become Q.
+2026-08-17-s3-q72|After the swap: 38 ÷ 46 × 46 − 14 + 19. Do × and ÷ first: 38 − 14 + 19; only the last digit is needed: it is 3, so 43.
+2026-08-17-s3-q73|Both pairs must have the same jump. Test only the 3rd letters: H→I and O→P are both +1. No other option matches.
+2026-08-17-s3-q74|After the swap: (14 × 2) − (27 ÷ 3) + 15 + 6 − 2 = 38.
+2026-08-17-s3-q75|Only "air" is in both sentences and only "ps" is in both codes, so they match. Ignore the rest.
+2026-08-17-s3-q76|D is O's sister, O is W's wife, W is E's son, E is R's father. So D is female and in the same generation as R. Only "brother's wife's sister" fits.
+2026-08-17-s3-q77|Seats clockwise, left = +, right = −. Put E at 1: C 6, A 3. The rest fit only as D 2, F 4, B 5. F (4) is just right of B (5).
+2026-08-17-s3-q78|Differences are −17, −15, −13, −11, −9: they change by 2 each time. So 41 − 9 = 32.
+2026-08-17-s3-q79|Follow only the 1st letters. H, K, N, Q, ?: +3 each time, so T. Only TEP has T there.
+2026-08-17-s3-q80|Look only for what is new. CHIP has one letter that PICK does not: H. Its code 6318 has one new digit: 3.
+2026-08-18-s1-q51|Slide along looking only for symbol – letter – letter. Found: \ P X, + T A. That is 2.
+2026-08-18-s1-q52|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: LIP and EGG, so 2.
+2026-08-18-s1-q53|After the swap: 70 × 2 − 150 ÷ 3 + 8. Do × and ÷ first: 140 − 50 + 8 = 98.
+2026-08-18-s1-q54|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −1 in three options (like L→K) but +1 in OQ - PV (O→P).
+2026-08-18-s1-q55|Add up each direction. East 5, West 8: 3 west. North 6 + 5 and South 11 cancel. So go back 3 km east.
+2026-08-18-s1-q56|Slide along looking only for vowel – symbol – consonant. Found: I # D, U $ Z. That is 2.
+2026-08-18-s1-q57|After the swap: 21 × 6 + 312 ÷ 6 − 49. Do × and ÷ first: 126 + 52 − 49 = 129.
+2026-08-18-s1-q58|Write the sorted word under the original: SOUNDTRACK / ACDKNORSTU. In place: R, so 1.
+2026-08-18-s1-q59|I follows: Some + All joins through रिंच. II fails: the opposite is certain (Some + All through रिंच).
+2026-08-18-s1-q60|Write the sorted word under the original: TRADITIONAL / AADIILNORTT. In place: I and O, so 2.
+2026-08-18-s1-q61|134→403 and 117→352: the rule is × 3 + 1. For 192 that gives 577; the last digit 7 alone picks the option.
+2026-08-18-s1-q62|Slide along looking only for consonant – vowel – vowel. Found: D O A, F I I. That is 2.
+2026-08-18-s1-q63|One step is enough: 2nd → 3rd number is × 3 (36→108). Only 25–50–150–160 has it (50→150). Full pattern: × 2; × 3; + 10.
+2026-08-18-s1-q64|V is the mother of W and also of X. U is V's father: mother's father.
+2026-08-18-s1-q65|G Wed, L Sat. I and H need two days together with K 2 days from I: I Thu, H Fri, K Tue. J is before M: J Mon, M Sun.
+2026-08-18-s1-q66|Two letters are enough. 2nd letters: J→H and N→L are −2; 3rd letters: M→J and Q→N are −3. Only MSV : RQS fits both. Full pattern: +5, −2, −3.
+2026-08-18-s1-q67|They face outward, so right = clockwise. A 1, C 3, B 5, F 6. D is not next to A, so D is 4, just right of C (3).
+2026-08-18-s1-q68|Both pairs must have the same jump. INX→RWG and WBL→FKU are both +9, +9, +9.
+2026-08-18-s1-q70|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like P→S) but +2 in LNQ (L→N).
+2026-08-18-s1-q71|Check only the 1st letters: O→Q and J→L are +2. So K→M, and only MJ has it. Full pattern: +2, −3.
+2026-08-18-s1-q72|Only "task" is in both sentences and only "nm" is in both codes, so they match. Ignore the rest.
+2026-08-18-s1-q73|K 7, Z 3, Q 6. R, I, P need seats x, x+3, x+4: 1, 4, 5. J gets 2, so 3 between J and Q.
+2026-08-18-s1-q74|Rank from the front = total − people behind = 18 − 4 = 14.
+2026-08-18-s1-q75|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: SYE and GEM, so 2.
+2026-08-18-s1-q76|D is Y's daughter, Y is R's brother, R is B's wife, B is G's father. D is female, the same generation as G. So D is G's mother's brother's daughter.
+2026-08-18-s1-q77|Differences are 4, 6, 8, 10, so next is 12: 30 + 12 = 42.
+2026-08-18-s1-q78|Look only for what is new. WEAR has one letter that CREW does not: A. Its code 5816 has one new digit: 1.
+2026-08-18-s1-q79|Follow only the 1st letters. T, Y, D, I, ?: +5 each time, so N. Only NUH has N there.
+2026-08-18-s1-q80|After the swap: 29 × 17 − 606 ÷ 3 + 359. Do × and ÷ first: 493 − 202 + 359 = 650.
+2026-08-18-s2-q51|Rewrite with the real signs: 20 ÷ 2 × 5 + 4 − 6. Do × and ÷ first: 50 + 4 − 6; only the last digit is needed: it is 8, so 48.
+2026-08-18-s2-q52|K 7, R 6, P 4, I 1. Seats 2, 3, 5 go to Q, J, Z in that order. 3rd from the right is seat 5: Z.
+2026-08-18-s2-q53|After the swap: 17 + 34 × 5 − 120 ÷ 12. Do × and ÷ first: 17 + 170 − 10; only the last digit is needed: it is 7, so 177.
+2026-08-18-s2-q54|C is last (Sun) and J is Sat. F is 4 days before J: Tue. After Tuesday there are 5 days. Skip the rest.
+2026-08-18-s2-q55|Write the sorted word under the original: FORMALIZED / ADEFILMORZ. In place: L, so 1.
+2026-08-18-s2-q56|Look only for what is new. LOUD has one letter that SOLD does not: U. Its code 6318 has one new digit: 1.
+2026-08-18-s2-q57|Check only the 1st letters: G→D and D→A are −3. Only MPN : JMK has the same (M→J). Full pattern: −3, −3, −3.
+2026-08-18-s2-q58|No need to write new words: only B, F, J, P, V turn into vowels. Every word has one of them, so none.
+2026-08-18-s2-q59|Total = both ranks added − 1, because the person is counted twice: 21 + 16 − 1 = 36. The last digit 6 alone picks the option.
+2026-08-18-s2-q60|V 3, U 7, T 5, Q 2. Seats 1, 4, 6 go to W, P, S in that order. P is 4th, so 3 on the right.
+2026-08-18-s2-q61|(II) says only T is shorter than A. So T is the shortest: (II) alone is enough.
+2026-08-18-s2-q62|Look for one rule joining the three numbers: (1st × 3rd) × 2 = 2nd, as in 10–200–10. Only 11–242–11 fits.
+2026-08-18-s2-q63|V is the wife of W, who is the father of X and Y. So mother.
+2026-08-18-s2-q64|Both pairs must have the same jump. Test only the 1st letters: F→G and W→X are both +1. No other option matches.
+2026-08-18-s2-q65|Look only for what is new. DREW has one letter that WIRE does not: D. Its code 4932 has one new digit: 3.
+2026-08-18-s2-q66|G is P's mother, P is Q's brother, Q is K's father, K is S's daughter, S is N's mother. So G is female and 2 generations above N. Only "father's mother" fits.
+2026-08-18-s2-q67|23→368 and 47→752: the rule is × 16. For 33 that gives 528.
+2026-08-18-s2-q68|Two letters are enough. 2nd: K, N, ?, T, W: +3 each time, so Q. 3rd: M, K, ?, G, E: −2 each time, so I. Only ZQIP fits both.
+2026-08-18-s2-q69|Check one gap only, from the 1st to the 2nd letter. It is −4 in three options (like I→E) but −3 in TQM (T→Q).
+2026-08-18-s2-q70|Write the sorted word under the original: BOWL / BLOW. In place: B, so 1.
+2026-08-18-s2-q71|I follows: All + All joins through जाल. II fails: "All" cannot be turned around fully (statement 2).
+2026-08-18-s2-q72|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like J→M) but +2 in SUW (S→U).
+2026-08-18-s2-q73|Rewrite with the real signs: 165 ÷ 5 − 17 + 13 × 6. Do × and ÷ first: 33 − 17 + 78; only the last digit is needed: it is 4, so 94.
+2026-08-18-s2-q74|Slide along looking only for symbol – symbol – digit. It never occurs, so none.
+2026-08-18-s2-q75|Differences are −36, −45, −54, −63, −72: they change by −9 each time. So 406 − 63 = 343.
+2026-08-18-s2-q76|From the top: K 1, R 2, I 7, J 4. Places 3, 5, 6 go to S, Q, T in that order. Two above T (6) is 4: J.
+2026-08-18-s2-q77|Slide along looking only for letter – symbol – symbol. Found: F > £, H * $. That is 2.
+2026-08-18-s2-q78|Check only the 3rd letters: B→Q and J→Y are −11. So C→R, and only HERC has it. Full pattern: −11, −11, −11, −11.
+2026-08-18-s2-q79|Write the reverse sorted word under the original: RESPONSIBLE / SSRPONLIEEB. In place: P, O, N and I, so 4.
+2026-08-18-s2-q80|Slide along looking only for even digit – odd digit – even digit. Found: 8 1 2, 2 7 4, 2 5 6. That is 3.
+2026-08-18-s3-q51|Seats clockwise, left = +, right = −. Put U at 1: D 4. The rest fit only as B 2, T 3, W 5, V 6, C 7. From W (5) going left to T (3), there are 4 between.
+2026-08-18-s3-q52|Sort first, shift later: shifting does not change the order. CONTACT sorted is ACCNOTT; 3rd from the left is N, and the previous letter is M.
+2026-08-18-s3-q53|Follow only the 1st letters. O, Q, S, U, ?: +2 each time, so W. Only WQQ has W there.
+2026-08-18-s3-q54|The two letters are W (OWL) = 23 and U (GUT) = 21. Letters between = difference − 1 = 2 − 1 = 1.
+2026-08-18-s3-q55|R is I's sister, I is G's son, G is H's father, H is T's wife. So R is female and in the same generation as T. Only "wife's sister" fits.
+2026-08-18-s3-q56|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +6 in three options (like D→J) but +5 in ZF - SK (F→K).
+2026-08-18-s3-q57|Ihg from the left = 79 + 9 = 88. From the right = 131 − 88 + 1 = 44.
+2026-08-18-s3-q58|S is A's brother, A is E's son, E is R's father, R is N's wife. S is male, the same generation as N. So S is N's wife's brother.
+2026-08-18-s3-q59|One step is enough: 2nd → 3rd number is × 2 (240→480). Only 125–250–500 has it (250→500). Full pattern: × 2; × 2.
+2026-08-18-s3-q60|(I) S is taller than only two trees, and S > O > T. So T is the shortest: (I) alone is enough.
+2026-08-18-s3-q61|Slide along looking only for vowel – consonant. Found: A R, U N, E D, O H. That is 4.
+2026-08-18-s3-q62|Check one gap only, from the 2nd to the 3rd letter. It is +2 in three options (like D→F) but +3 in RTW (T→W).
+2026-08-18-s3-q63|From the top: C 1, F 2, D 4, G 7. Places 3, 5, 6 go to E, B, A in that order. B is 5th, so 4 are above it.
+2026-08-18-s3-q64|Rewrite with the real signs: 14 + 30 ÷ 3 − 3 × 5. Do × and ÷ first: 14 + 10 − 15 = 9.
+2026-08-18-s3-q65|Total = both ranks added − 1, because the person is counted twice: 34 + 15 − 1 = 48. The last digit 8 alone picks the option.
+2026-08-18-s3-q66|Odd digits −1, even digits +1. Change only the two digits asked for: 3 → 2 and 2 → 3. Sum = 5.
+2026-08-18-s3-q67|72→430 and 55→328: the rule is × 6 − 2. For 63 that gives 376; the last digit 6 alone picks the option.
+2026-08-18-s3-q68|Do not rewrite the series. Count from the left, skipping vowels: G K } ? L. The 5th is L.
+2026-08-18-s3-q69|I fails: कैन gives no sure link between बिन and प्लास्टिक. II follows: "All" in statement 2 also gives "Some" the other way round.
+2026-08-18-s3-q70|Add up each direction. East 17 + 10 and West 27 cancel. North 19, South 20: 1 south. So go back 1 km north.
+2026-08-18-s3-q71|Only two signs change: 12 × 5 − 8 = 60 − 8 = 52.
+2026-08-18-s3-q72|Differences are 39, 52, 65, 78, 91: they change by 13 each time. So 649 + 91 = 740.
+2026-08-18-s3-q73|Only "leave" is in both sentences and only "bu" is in both codes, so they match. Ignore the rest.
+2026-08-18-s3-q74|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: ROW, SAD and MUD, so 3.
+2026-08-18-s3-q75|Write the sorted word under the original: EDUCATIONAL / AACDEILNOTU. No letter matches, so none.
+2026-08-18-s3-q76|Slide along looking only for square (1, 4, 9) – even digit – odd digit. Found: 4 2 9, 9 6 3, 4 6 1. That is 3.
+2026-08-18-s3-q77|Seats clockwise, left = +, right = −. Put E at 1: G 5, A 2, D 4. The rest fit only as F 3, B 6, C 7. 3rd left of F (3) is B (6).
+2026-08-18-s3-q78|2nd group = swap letters in pairs: JO IN → OJ NI. Only CITY → ICYT does it.
+2026-08-18-s3-q79|Check only the 1st letters: U→Y and L→P are +4. So M→Q, and only QG has it. Full pattern: +4, +4.
+2026-08-18-s3-q80|Two letters are enough. 1st letters: U→V and V→W are +1; 2nd letters: F→C and N→K are −3. Only MG fits both. Full pattern: +1, −3.
+2026-08-19-s1-q51|Slide along looking only for vowel – vowel – vowel. Found: U I I. That is 1.
+2026-08-19-s1-q52|S is A's brother, A is E's son, E is R's wife, R is N's father. S is male, the same generation as N. So S is N's brother.
+2026-08-19-s1-q53|Shivani Fri, Ravi Mon, Pallavi Tue, Laxmi Wed, Mani Sat, Anita Thu, Navi Sun. Three pairs are 2 days apart; Anita and Ravi are 3 apart.
+2026-08-19-s1-q54|Two letters are enough. 1st letters: N→O and U→V are +1; 2nd letters: X→U and O→L are −3. Only PK fits both. Full pattern: +1, −3.
+2026-08-19-s1-q55|Write the sorted number under the original: 9357146 / 1345679. In place: 3, so 1.
+2026-08-19-s1-q56|Both pairs must have the same jump. MRB→VAK and OTD→XCM are both +9, +9, +9.
+2026-08-19-s1-q57|Check one gap only, from the 2nd to the 3rd letter. It is +3 in three options (like U→X) but +2 in GIK (I→K).
+2026-08-19-s1-q58|Rewrite with the real signs: 90 × 5 − 120 ÷ 4 + 18. Do × and ÷ first: 450 − 30 + 18 = 438.
+2026-08-19-s1-q59|Slide along looking only for consonant – vowel – consonant. Found: Y U S, X U Q, T I W. That is 3.
+2026-08-19-s1-q60|Add 1, then take the square root: 121 → 11, 256 → 16. 324 → 18.
+2026-08-19-s1-q61|Check one gap only, from the 1st to the 2nd letter. It is −8 in three options (like O→G) but +8 in TBU (T→B).
+2026-08-19-s1-q62|Follow only the 2nd letters. B, C, D, E, ?: +1 each time, so F. Only NFL has F there.
+2026-08-19-s1-q63|Follow the steps in the first set: × 2; + 10; × 2. Only 11–22–32–64 follows them all.
+2026-08-19-s1-q64|(I) O is shorter than only one tree, and M is taller than O. So M: (I) alone is enough.
+2026-08-19-s1-q65|Differences are 2, 4, 6, 8, so next is 10: 41 + 10 = 51.
+2026-08-19-s1-q66|Count from each end: 6th from the right is R (18), 3rd from the left is W (23). Between = 5 − 1 = 4.
+2026-08-19-s1-q67|Seats clockwise, left = +, right = −. Put D at 1: S 4. The rest fit only as E 2, P 3, T 5, W 6, B 7. From P (3) going right to B (7), there are 2 between.
+2026-08-19-s1-q68|B Wed, D Fri, C Thu, so F is Mon or Sun. G is not on Sunday, so F is. The rest go A, E, G in order: A is on Monday.
+2026-08-19-s1-q69|M is E's wife, E is W's son, W is P's father, P is K's brother. M is female, the same generation as K. So M is K's brother's wife.
+2026-08-19-s1-q70|Add up each direction. West 11 + 5: 16 west. North 3 + 3 and South 6 cancel. So go back 16 km east.
+2026-08-19-s1-q71|U 1, Q 4, P 6, R 5. S is even, so 2, and T gets 3. Two between T and P.
+2026-08-19-s1-q72|Vowels +1, consonants −1. A, C and C all become B, so B comes three times and nothing comes exactly twice.
+2026-08-19-s1-q73|The two letters are J (JAW) = 10 and C (ICE) = 3. Letters between = difference − 1 = 7 − 1 = 6.
+2026-08-19-s1-q74|Odd digits −2, even digits +2. Change only the two digits asked for: 7 → 5 and 5 → 3. Sum = 8.
+2026-08-19-s1-q75|Look only for what is new. BAIL has one letter that RAIL does not: B. Its code 9316 has one new digit: 1.
+2026-08-19-s1-q76|2nd group = first letter jumps to 3rd place: SHIP → HISP. Only PARK → ARPK does it.
+2026-08-19-s1-q77|Compare first digits to spot the numbers: second largest 845 gives 4 (2nd digit), smallest 372 gives 2 (3rd digit). 4 + 2 = 6.
+2026-08-19-s1-q78|Seats clockwise, left = +, right = −. Put N at 1: W 5, M 6. The rest fit only as Z 2, X 3, Y 4. Just right of M (6) is W (5).
+2026-08-19-s1-q79|Vowels +1, consonants −1. Two letters must land on the same one: A comes twice, and both become B.
+2026-08-19-s1-q80|I follows: "All" in statement 2 also gives "Some" the other way round. II follows: All + All joins through बत्तखें.
+2026-08-19-s2-q51|Check only the 3rd letters: Y→J and Z→K are +11. So F→Q, and only LNQU has it. Full pattern: +11, +11, +11, +11.
+2026-08-19-s2-q52|Rewrite with the real signs: 30 × 5 + 15 − 24 ÷ 6. Do × and ÷ first: 150 + 15 − 4 = 161.
+2026-08-19-s2-q53|Check one gap only, from the 1st to the 2nd letter. It is −2 in three options (like X→V) but −5 in PKH (P→K).
+2026-08-19-s2-q54|I fails: कुत्ते gives no sure link between चमगादड़ and कैन. II follows: "Some" can be turned around (statement 1).
+2026-08-19-s2-q55|Differences are squares + 1: 2, 5, 10, 17, so next is 26: 53 + 26 = 79.
+2026-08-19-s2-q56|Look only for what is new. SACK has one letter that SCAM does not: K. Its code 5742 has one new digit: 4.
+2026-08-19-s2-q57|Odd digits −1, even digits +2. Change only the two digits asked for: 3 → 2 and 7 → 6. Sum = 8.
+2026-08-19-s2-q58|Do not rewrite the series. Count from the left, skipping symbols: K E 9 3 T 8. The 6th is 8.
+2026-08-19-s2-q59|D is R's father, R is T's brother, T is K's son. D is male, the same generation as K. So D is K's husband.
+2026-08-19-s2-q60|The two letters are L (LAG) = 12 and E (DEW) = 5. Letters between = difference − 1 = 7 − 1 = 6.
+2026-08-19-s2-q61|Check one gap only, from the 2nd to the 3rd letter. It is +7 in three options (like L→S) but +6 in DKQ (K→Q).
+2026-08-19-s2-q62|35→11 and 47→15: the rule is − 2, then ÷ 3. For 23 that gives 7.
+2026-08-19-s2-q63|Look only for what is new. DECK has one letter that CODE does not: K. Its code 0736 has one new digit: 0.
+2026-08-19-s2-q64|Seats clockwise, left = +, right = −. Put G at 1: E 5, C 7. The rest fit only as B 2, D 3, F 4, A 6. From B (2) going right to C (7), there is 1 between.
+2026-08-19-s2-q65|Descending: 780, 529, 420, 288, 126, 103. Compare with the original: 529 (2nd) and 103 (6th) stay, so 2.
+2026-08-19-s2-q66|3 people between U and P, not Sunday, and Fri is R's: Tue and Sat. V is just before P, so P Tue, V Mon. T Wed, Q Thu, S Sun. Four between.
+2026-08-19-s2-q67|Do not rewrite the series. Count from the right, skipping symbols: 6 3 8 4 1 5 2. The 7th is 2.
+2026-08-19-s2-q68|Follow only the 1st letters. V, A, F, K, ?: +5 each time, so P. Only PWL has P there.
+2026-08-19-s2-q69|V Tue, R Sat. P, T, Q need three days in a row: Wed, Thu, Fri. One between T (Thu) and R (Sat).
+2026-08-19-s2-q70|T Tue, V Fri. P–S and Q–R need two pairs of days: Wed, Thu and Sat, Sun. S and Q have one between, so S Thu, Q Sat, R Sun.
+2026-08-19-s2-q71|8→510 and 9→727: the rule is cubed − 2. For 10 that gives 998; the last digit 8 alone picks the option.
+2026-08-19-s2-q72|Seats clockwise, left = +, right = −. Put Kanika at 1: Akash 3, Kajal 4. The rest fit only as Ravi 2, Shivi 5, Drishti 6, Charu 7, Pari 8. From Ravi (2) going left to Shivi (5), there are 2 between.
+2026-08-19-s2-q73|Change only the digit asked for. 3rd from the right is 8, and 8 −2 = 6.
+2026-08-19-s2-q74|Both pairs must have the same jump. TOM→WRP and JUG→MXJ are both +3, +3, +3.
+2026-08-19-s2-q75|Slide along looking only for symbol – letter – symbol. Found: & L %, * T @. That is 2.
+2026-08-19-s2-q76|Write the sorted word under the original: MIXABLE / ABEILMX. No letter matches, so none.
+2026-08-19-s2-q77|I follows: Some + All joins through मेज. II fails: the opposite is certain (Some + All through मेज).
+2026-08-19-s2-q78|S is A's son, A is E's brother, E is R's wife, R is N's father. So E is N's mother: mother's brother's son.
+2026-08-19-s2-q79|Two letters are enough. 2nd letters: H→G and E→D are −1; 3rd letters: Y→U and O→K are −4. Only NQV : QPR fits both. Full pattern: +3, −1, −4.
+2026-08-19-s2-q80|Sorted: CGILORW. The letters are I (9) and R (18). Letters between = difference − 1 = 9 − 1 = 8.
+2026-08-19-s3-q51|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: APE, CAR and FAR, so 3.
+2026-08-19-s3-q52|Check only the 4th letters: H→J and O→Q are +2. So Y→A, and only WXZA has it. Full pattern: +2, +2, +2, +2.
+2026-08-19-s3-q53|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −6 in three options (like F→Z) but −7 in PM - II (P→I).
+2026-08-19-s3-q54|Every 2nd number is a square, so check only the 3rd: 1st − 10 (21→11, 16→6). Only 19→9 fits.
+2026-08-19-s3-q55|Slide along looking only for symbol – symbol – letter. Found: & # J. That is 1.
+2026-08-19-s3-q56|Seats clockwise, left = +, right = −. Put V at 1: T 5, W 7, U 3. The rest fit only as C 2, B 4, D 6. From D (6) going right to C (2), there are 3 between.
+2026-08-19-s3-q57|58→233 and 77→309: the rule is × 4 + 1. For 46 that gives 185; the last digit 5 alone picks the option.
+2026-08-19-s3-q58|Slide along looking only for odd digit – even digit – even digit. Found: 7 4 4, 9 6 6. That is 2.
+2026-08-19-s3-q59|Add up each direction. East 12 + 1 and West 13 cancel. North 12, South 7: 5 north. So go back 5 km south.
+2026-08-19-s3-q60|Rewrite with the real signs: 11 × 3 + 14 − 15 ÷ 5. Do × and ÷ first: 33 + 14 − 3; only the last digit is needed: it is 4, so 44.
+2026-08-19-s3-q61|Two letters are enough. 2nd letters: I→E and K→G are −4; 3rd letters: K→I and M→K are −2. Only LSU : POS fits both. Full pattern: +4, −4, −2.
+2026-08-19-s3-q62|Follow only the 1st letters. W, A, E, I, ?: +4 each time, so M. Only MTE has M there.
+2026-08-19-s3-q63|Do not rewrite the series. Count from the right, skipping symbols: D C E 3 5 R 2. The 7th is 2.
+2026-08-19-s3-q64|M is E's wife, E is W's brother, W is P's father, P is K's son. M is female, the same generation as K. So M is K's husband's brother's wife.
+2026-08-19-s3-q65|Rewrite with the real signs: 61 × 5 − 231 ÷ 21 + 33. Do × and ÷ first: 305 − 11 + 33; only the last digit is needed: it is 7, so 327.
+2026-08-19-s3-q66|From the top: F 2, B 3, D 4. E is one box away from D, so 6. G is just below E: 7, the bottom.
+2026-08-19-s3-q67|Check one gap only, from the 2nd to the 3rd letter. It is −2 in three options (like P→N) but −3 in QOL (O→L).
+2026-08-19-s3-q68|2nd group is the first word reversed: IRON → NORI. Only REST → TSER does it.
+2026-08-19-s3-q69|Add up each direction. East 11 + 12 and West 23 cancel. North 12, South 19: 7 south. So go back 7 km north.
+2026-08-19-s3-q70|Sorted: ACGHIKN. The letters are H (8) and K (11). Letters between = difference − 1 = 3 − 1 = 2.
+2026-08-19-s3-q71|Seats clockwise, left = +, right = −. Put A at 1: D 2. The rest fit only as C 3, F 4, E 5, B 6. In A to F order the seats would be 1 to 6, so A, C and E stay: 3.
+2026-08-19-s3-q72|Differences are 10, 11, 12, 13, 14: they change by 1 each time. So 55 + 14 = 69.
+2026-08-19-s3-q73|I fails: कलाकार gives no sure link between डांसर and इंजीनियर. II follows: "All" in statement 1 also gives "Some" the other way round.
+2026-08-19-s3-q74|Add the last two digits: 9, 5, 6, 3, 13. Divisible by 3: 9, 6 and 3, so three.
+2026-08-19-s3-q75|Vowels +1, consonants −1: VATLETS → UBSKFSR. Twice: S, so 1.
+2026-08-19-s3-q76|Rv is Qe's brother, Qe is Hp's daughter, Hp is Ki's mother, Ki is Lg's daughter. So Lg is 1 generation above Rv. Only "father" fits.
+2026-08-19-s3-q77|Odd digits −2, even digits +1. Change only the two digits asked for: 2 → 3 and 8 → 9. Sum = 12.
+2026-08-19-s3-q78|F Wed, D Sat, L Sun. J and K have one between: Tue and Thu. E is just before J, so E Mon, J Tue. C gets Fri: two between.
+2026-08-19-s3-q79|From the top: B 1, D 2, C 4, H 7. Places 3, 5, 6 go to G, I, E in that order. Three above E (6) is 3: G.
+2026-08-19-s3-q80|(I) H > D > V and Y is 4th, but N is missing. (II) D > N. So H is the longest and both are needed.
+2026-08-20-s1-q51|Differences are 1, 2, 3, 4, 5: they change by 1 each time. So 11 + 5 = 16.
+2026-08-20-s1-q52|E Fri, B Tue, H Sun. D and I need two days together: Wed, Thu. C is not on Monday, so C Sat, G Mon. Four between.
+2026-08-20-s1-q53|One step is enough: 3rd → 4th number is × 2 (35→70). Only 7–49–59–118 has it (59→118). Full pattern: squared; + 10; × 2.
+2026-08-20-s1-q54|Look only for what is new. OVEN has one letter that MOVE does not: N. Its code 6218 has one new digit: 8.
+2026-08-20-s1-q55|From the top: S 1, I 2, R 4, T 7. Places 3, 5, 6 go to Q, J, K in that order. Between 3 and 7 there are 3.
+2026-08-20-s1-q56|Rewrite with the real signs: 15 + 4 − 6 ÷ 3 × 2. Do × and ÷ first: 15 + 4 − 4; only the last digit is needed: it is 5, so 15.
+2026-08-20-s1-q57|Letters go down: 1st letters N→L→J are −2 each. BF and AB go up, and T→Q is −3. Only GL-EJ-CF fits (G→E→C).
+2026-08-20-s1-q58|Two letters are enough. 1st letters: B→D and U→W are +2; 3rd letters: G→I and F→H are +2. Only QOM : SRO fits both. Full pattern: +2, +3, +2.
+2026-08-20-s1-q59|Check one gap only, from the 1st to the 2nd letter. It is +2 in three options (like K→M) but +1 in LMQ (L→M).
+2026-08-20-s1-q60|The two letters are V (IVY) = 22 and Z (ZAG) = 26. Letters between = difference − 1 = 4 − 1 = 3.
+2026-08-20-s1-q61|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −9 in three options (like I→Z) but −8 in UM - CE (M→E).
+2026-08-20-s1-q62|Vowels +1, consonants −1: EPIDERM → FOJCFQL. Only F comes twice (from E, E), so 1.
+2026-08-20-s1-q63|M is the wife of Z's father, so Z's mother. K is the sister of H, M's brother, so K is M's sister: mother's sister.
+2026-08-20-s1-q64|I fails: प्लेन gives no sure link between बसें and ट्रेन. II follows: "Some" can be turned around (statement 2).
+2026-08-20-s1-q65|J 3, Q 7, K 5. Z and P need two seats together: 1 and 2. R is not next to Q, so R 4 and I 6. One on the right of I.
+2026-08-20-s1-q66|Slide along looking only for symbol – letter – symbol. Found: $ F $, $ G ©, & M #. That is 3.
+2026-08-20-s1-q67|After the swap: 36 + 1 × 9 − 6 ÷ 6. Do × and ÷ first: 36 + 9 − 1; only the last digit is needed: it is 4, so 44.
+2026-08-20-s1-q68|Slide along looking only for odd digit – odd digit – odd digit. Found: 9 7 3. That is 1.
+2026-08-20-s1-q69|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: ARM and RAG, so 2.
+2026-08-20-s1-q70|Both pairs must have the same jump. Test only the 3rd letters: D→C and F→E are both −1. No other option matches.
+2026-08-20-s1-q71|58→405 and 67→468: the rule is × 7 − 1. For 91 that gives 636; the last digit 6 alone picks the option.
+2026-08-20-s1-q72|Together J > K > H > G and I. G and I are never compared, so the shortest is not known: not enough.
+2026-08-20-s1-q73|L 3, F 6, M 4, E 1. H is left of L and G is right: H 2, G 5. G has 4 on the left.
+2026-08-20-s1-q74|Mini Thu, Rinku Mon, Kavita Sun, Tinku Tue, Shiv Wed, Alok Fri, Farheen Sat. Three pairs are on neighbouring days; Shiv and Alok have a gap.
+2026-08-20-s1-q75|Write the sorted word under the original: JOURNALISM / AIJLMNORSU. In place: S, so 1.
+2026-08-20-s1-q76|After the swap: (4 × 2) − 2 + 14 − 18 ÷ 2 + 24 = 35.
+2026-08-20-s1-q77|Two letters are enough. 1st: C, H, M, R, W, ?: +5 each time, so B. 3rd: X, T, P, L, H, ?: −4 each time, so D. Only BFDU fits both.
+2026-08-20-s1-q78|Slide along looking only for odd digit – odd digit – odd digit. Found: 7 9 1, 9 1 1, 1 1 5, 1 5 5, 1 1 5, 1 5 7. That is 6.
+2026-08-20-s1-q79|I fails: मांद gives no sure link between झोपड़ियां and गुफा. II follows: "Some" can be turned around (statement 1).
+2026-08-20-s1-q80|Q is W's son, W is R's wife, R is G's father, G is H's sister. Q is male, the same generation as H. So Q is H's brother.
+2026-08-20-s2-q51|Both pairs must have the same jump. ONF→QMG and XKR→ZJS are both +2, −1, +1.
+2026-08-20-s2-q52|Do not sort everything, just pick from the ends: 2nd smallest is 2, 2nd largest is 8. Sum = 10.
+2026-08-20-s2-q53|Total = both ranks added − 1, because the person is counted twice: 22 + 27 − 1 = 48. The last digit 8 alone picks the option.
+2026-08-20-s2-q54|Follow the steps in the first set: + 10; × 2; × 3 ÷ 2. Only 7–17–34–51 follows them all.
+2026-08-20-s2-q55|(I) S is left of R and T is just right of U, but V can sit in two places. (II) U between T and V puts V right of R. Both are needed.
+2026-08-20-s2-q56|Only two signs change: 48 ÷ 4 + 7 = 12 + 7 = 19.
+2026-08-20-s2-q57|Differences are 4, 8, 12, 16, 20: they change by 4 each time. So 73 + 20 = 93.
+2026-08-20-s2-q58|Both statements give the same seats for Sema, Dani and Eta. Ari or Bitu can sit right of Dani, so not enough.
+2026-08-20-s2-q59|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: APE, CAR and FAR, so 3.
+2026-08-20-s2-q60|Seats clockwise, left = +, right = −. Put A at 1: F 4. The rest fit only as B 2, C 3, E 5, D 6. In A to F order the seats would be 1 to 6, so A, B, C and E stay: 4.
+2026-08-20-s2-q61|71→427 and 85→511: the rule is × 6 + 1. For 93 that gives 559; the last digit 9 alone picks the option.
+2026-08-20-s2-q62|L, P and G are brothers and sisters. M is their father and V is his wife: mother.
+2026-08-20-s2-q63|(I) E > D > B, C and A. So D is second: (I) alone is enough.
+2026-08-20-s2-q64|Check one gap only, from the 2nd to the 3rd letter. It is −1 in three options (like M→L) but −2 in XVT (V→T).
+2026-08-20-s2-q65|Sort first, shift later: shifting does not change the order. VARLETS sorted is AELRSTV; 4th from the right is R, and the next letter is S.
+2026-08-20-s2-q66|U 6, Q 2, P 1. S is even, so 4. R is odd but not 5, so 3. T gets 5: two between T and Q.
+2026-08-20-s2-q67|From the top: Q 2, I 4, K 5. R and J need two places together: 6, 7. T is above S: T 1. Between 1 and 7 there are 5.
+2026-08-20-s2-q68|Slide along looking only for even digit – even digit – even digit. Found: 6 4 2, 8 6 4. That is 2.
+2026-08-20-s2-q69|Check only the 3rd letters: D→E and U→V are +1. Only LES : OGT has the same (S→T). Full pattern: +3, +2, +1.
+2026-08-20-s2-q70|Slide along looking only for letter – symbol – digit. Found: N % 4, F ! 5. That is 2.
+2026-08-20-s2-q71|Q is W's son, W is R's father, R is G's sister, G is H's wife. Q is male, the same generation as H. So Q is H's wife's brother.
+2026-08-20-s2-q72|The two letters are L (OWL) = 12 and Z (ZED) = 26. Letters between = difference − 1 = 14 − 1 = 13.
+2026-08-20-s2-q73|Slide along looking only for symbol – symbol – letter. Found: = < B, £ * N. That is 2.
+2026-08-20-s2-q74|Add up each direction. North 24 and South 17 + 7 cancel. East 29, West 25: 4 east. So go back 4 km west.
+2026-08-20-s2-q75|Check only the 4th letters: M→B and U→J are −11. So N→C, and only ZKLC has it. Full pattern: −11, −11, −11, −11.
+2026-08-20-s2-q76|I 7, R 6, Z 4, K 2. Seats 1, 3, 5 go to Q, P, J in that order. Between seats 1 and 5 there are 3.
+2026-08-20-s2-q77|Two letters are enough. 1st: A, X, U, R, ?: −3 each time, so O. 2nd: H, D, Z, V, ?: −4 each time, so R. Only OROE fits both.
+2026-08-20-s2-q78|Sort first, shift later: shifting does not change the order. DISPLACE sorted is ACDEILPS; 4th from the right is I, and the next letter is J.
+2026-08-20-s2-q79|Rewrite with the real signs: 17 + 7 − 5 ÷ 5 × 16. Do × and ÷ first: 17 + 7 − 16 = 8.
+2026-08-20-s2-q80|Check one gap only, from the 2nd to the 3rd letter. It is +3 in three options (like R→U) but +2 in HJL (J→L).
+2026-08-20-s3-q51|I follows: All + No joins through वन. II fails: it goes against statement 2.
+2026-08-20-s3-q52|366→731 and 413→825: the rule is × 2 − 1. For 287 that gives 573; the last digit 3 alone picks the option.
+2026-08-20-s3-q53|Follow the steps in the first set: cubed; + 10; + 10. Only 5–125–135–145 follows them all.
+2026-08-20-s3-q54|Reena, Sunny, Kanika are 3 days apart: Mon, Thu, Sun. Then Meena Tue, Jay Wed, Abhishek Fri, Tina Sat. Only Kanika and Reena are not on neighbouring days.
+2026-08-20-s3-q55|Both pairs must have the same jump. TAI→BIQ and BIQ→JQY are both +8, +8, +8.
+2026-08-20-s3-q56|G is male, so only "sister's son" is a male option. Check: G is B's child and B is J's sister.
+2026-08-20-s3-q57|Slide along looking only for even digit – symbol – anything but an even digit. Found: 2 Ω 9. That is 1.
+2026-08-20-s3-q58|Add up each direction. East 7 + 4 and West 11 cancel. South 5 + 6: 11 south. So go back 11 km north.
+2026-08-20-s3-q59|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: KEG and LAM, so 2.
+2026-08-20-s3-q60|Differences are all −29. So 129 − 29 = 100.
+2026-08-20-s3-q61|Two letters are enough. 1st letters: K→L and I→J are +1; 2nd letters: K→H and P→M are −3. Only IK fits both. Full pattern: +1, −3.
+2026-08-20-s3-q63|Write the sorted number under the original: 5274381 / 1234578. In place: 2 and 4, so 2.
+2026-08-20-s3-q64|Follow only the 2nd letters. I, U, G, S, ?: +12 each time, so E. Only LEG has E there.
+2026-08-20-s3-q65|Slide along looking only for symbol – digit – symbol. Found: € 4 #, # 7 £, $ 4 ©. That is 3.
+2026-08-20-s3-q66|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +9 in three options (like G→P) but −2 in UD - SX (U→S).
+2026-08-20-s3-q67|Odd digits −2, even digits +1: 298576 → 3 7 9 3 5 7. Repeated: 3 and 7, so 2.
+2026-08-20-s3-q68|From the top: Q 7, S 2, T 1. I and J are 3 apart: 3 and 6. K and R fill 4 and 5, so K is 4th.
+2026-08-20-s3-q69|P is A's wife, A is G's father, G is E's mother, E is R's daughter. P is female, 1 generation above R. So P is R's wife's mother.
+2026-08-20-s3-q70|Total = both ranks added − 1: 15 + 66 − 1 = 80. The last digit 0 alone picks the option.
+2026-08-20-s3-q71|I follows: All + Some joins through घोड़े. II follows: "Some" can be turned around (statement 2).
+2026-08-20-s3-q72|Left side: 5 × 4 − 6 ÷ 2 + 3 = 20. The right side is ? − 4, so ? = 20 + 4 = 24. Do not stop at 20.
+2026-08-20-s3-q73|Do not rewrite the series. Count from the left, skipping letters: 4 & % 7 @ 8 6. The 7th is 6.
+2026-08-20-s3-q74|Write the sorted word under the original: RAINBOW / ABINORW. In place: I, N and W, so 3.
+2026-08-20-s3-q75|4 people between L and M means the two ends. E is left of M, so M 6, E 5, H 3. G 2, F 4, so one between.
+2026-08-20-s3-q76|Seats clockwise, left = +, right = −. Put E at 1: P 6. The rest fit only as B 2, T 3, W 4, S 5, D 7. B (2) has E (1) on the right and T (3) on the left.
+2026-08-20-s3-q77|Check one gap only, from the 1st to the 2nd letter. It is +3 in three options (like S→V) but +2 in KMO (K→M).
+2026-08-20-s3-q78|Two letters are enough. 1st letters: N→O and E→F are +1; 2nd letters: P→L and G→C are −4. Only QG fits both. Full pattern: +1, −4.
+2026-08-20-s3-q79|Look only for what is new. DIAL has one letter that LEAD does not: I. Its code 3615 has one new digit: 6.
+2026-08-20-s3-q80|Write the reverse sorted word under the original: SUBSTANTIAL / UTTSSNLIBAA. In place: S and A, so 2.
+2026-08-21-s1-q51|Check only the 3rd letters: R→Y and M→T are +7. Only NHR : UOY has the same (R→Y). Full pattern: +7, +7, +7.
+2026-08-21-s1-q52|5 seats: 2nd left of Chip is Bina, and just left of Bina is 2nd right of Chip. (I) puts Ajit there, so (I) alone is enough.
+2026-08-21-s1-q53|Odd digits −2, even digits +1. Change only the two digits asked for: 2 → 3 and 5 → 3. Sum = 6.
+2026-08-21-s1-q54|Shift only the letter asked for. 4th from the left in FARMING is M, a consonant, so −1 gives L.
+2026-08-21-s1-q55|Differences are 6, 7, 8, 9, so next is 10: 52 + 10 = 62.
+2026-08-21-s1-q56|(I) Q is below L, M and O, but P is missing. (II) P is taller than one tree, so P is not the shortest. So Q, and both are needed.
+2026-08-21-s1-q57|Do not rewrite the series. Count from the right, skipping digits: Ω + $. The 3rd is $.
+2026-08-21-s1-q58|Total = both ranks added − 1, because the person is counted twice: 24 + 13 − 1 = 36. The last digit 6 alone picks the option.
+2026-08-21-s1-q59|Check one gap only, from the 1st to the 2nd letter. It is +2 in three options (like S→U) but +5 in MRV (M→R).
+2026-08-21-s1-q60|Slide along looking only for even digit – odd digit – even digit. Found: 8 3 6, 2 3 8, 6 9 2. That is 3.
+2026-08-21-s1-q61|12→147 and 19→364: the rule is squared + 3. For 14 that gives 199; the last digit 9 alone picks the option.
+2026-08-21-s1-q62|C is D's mother, D is S's brother, S is T's father, T is Y's wife. So C is female and 2 generations above Y. Only "wife's father's mother" fits.
+2026-08-21-s1-q63|Compare first digits to spot the numbers: smallest 245 gives 2 (1st digit), largest 903 gives 3 (3rd digit). 2 + 3 = 5.
+2026-08-21-s1-q64|Slide along looking only for square (1, 4, 9) – even digit – odd digit. Found: 1 6 1. That is 1.
+2026-08-21-s1-q65|Follow only the 3rd letters. R, S, ?, U, V: +1 each time, so T. Only DNTQ has T there.
+2026-08-21-s1-q66|Seats clockwise, left = +, right = −. Put Dipti at 1: Richa 4, Karan 2, Shiv 6, Pari 8, Sonika 5. The rest fit only as Bhanu 3, Mahi 7. From Mahi (7) going left to Karan (2), there are 2 between.
+2026-08-21-s1-q67|4 people between T and P, not Sunday: Mon and Sat. R and S need two days together: Tue, Wed. U is not on Fri, so Sun. Three between S and U.
+2026-08-21-s1-q68|Sort first, shift later: shifting does not change the order. BRIDGE sorted is BDEGIR; 1st from the right is R, and the previous letter is Q.
+2026-08-21-s1-q69|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −7 in three options (like G→Z) but −8 in YW - QR (Y→Q).
+2026-08-21-s1-q70|Both pairs must have the same jump. Test only the 2nd letters: E→G and Q→S are both +2. No other option matches.
+2026-08-21-s1-q71|Both pairs must have the same jump. Test only the 2nd letters: M→I and B→X are both −4. No other option matches.
+2026-08-21-s1-q72|S is A's son, A is E's wife, E is R's brother, R is N's father. S is male, the same generation as N. So S is N's father's brother's son.
+2026-08-21-s1-q73|Add up each direction. East 21 + 2 and West 23 cancel. North 25, South 20: 5 north. So go back 5 km south.
+2026-08-21-s1-q74|Odd numbers end in 1, 3, 5, 7, 9: 307, 821, 653. First digits 3 + 8 + 6 = 17.
+2026-08-21-s1-q75|Total = both ranks added − 1, because the person is counted twice: 29 + 17 − 1 = 45. The last digit 5 alone picks the option.
+2026-08-21-s1-q76|Odd digits +1, even digits −2. Change only the two digits asked for: 3 → 4 and 8 → 6. Sum = 10.
+2026-08-21-s1-q77|(I) T > O > S. (II) R > O and N > S. S is below everyone, so both are needed.
+2026-08-21-s1-q78|Rewrite with the real signs: 214 + 28 ÷ 7 − 12 × 11. Do × and ÷ first: 214 + 4 − 132; only the last digit is needed: it is 6, so 86.
+2026-08-21-s1-q79|F is 4th from the left, so E 2 and A 1. B and D then go to 5 and 6, and C gets 3. 2nd right of A is C.
+2026-08-21-s1-q80|10→110 and 15→240: the rule is × (itself + 1). For 17 that gives 306; the last digit 6 alone picks the option.
+2026-08-21-s2-q51|Slide along looking only for digit – symbol – digit. Found: 6 @ 1, 9 $ 2. That is 2.
+2026-08-21-s2-q52|Differences are all 5. So 26 + 5 = 31.
+2026-08-21-s2-q53|Number × (number − 2): 13 × 11 = 143, 5 × 3 = 15. So 7 × 5 = 35.
+2026-08-21-s2-q54|Check only the 3rd letters: C→J and Y→F are +7. Only RSV : YZC has the same (V→C). Full pattern: +7, +7, +7.
+2026-08-21-s2-q55|R is the son of D (father) and N, so N is D's wife. J is the mother of U and N: wife's mother.
+2026-08-21-s2-q56|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +6 in three options (like Q→W) but +9 in RA - ZJ (A→J).
+2026-08-21-s2-q57|Odd digits +1, even digits −2: 7168543 → 8 2 4 6 6 2 4. Repeated: 6, 2 and 4, so 3.
+2026-08-21-s2-q58|Two letters are enough. 2nd: H, J, L, N, ?: +2 each time, so P. 3rd: C, E, G, I, ?: +2 each time, so K. Only LPK fits both.
+2026-08-21-s2-q59|Two letters are enough. 1st letters: I→J and T→U are +1; 2nd letters: N→Q and T→W are +3. Only QX fits both. Full pattern: +1, +3.
+2026-08-21-s2-q60|Follow the steps in the first set: + 10; × 2; × 2. Only 9–19–38–76 follows them all.
+2026-08-21-s2-q61|From the top: Q 1, I 2, T 3, S 4. J is not 3rd from the bottom, so J 6, K 7 and R 5. Three between R and Q.
+2026-08-21-s2-q62|Look only for digits with a symbol on both sides: 3, 8, 6, 6, 6 and the last 8. That is 6.
+2026-08-21-s2-q63|Total = both ranks added − 1, because the person is counted twice: 90 + 56 − 1 = 145.
+2026-08-21-s2-q64|Together O, P and N are above L and M. L is not the youngest, so M is, and L is second youngest. Both are needed.
+2026-08-21-s2-q65|Write the sorted word under the original: CHAMBER / ABCEHMR. In place: R, so 1.
+2026-08-21-s2-q66|I fails: स्टेडियम gives no sure link between कीचड़ and मैदान. II follows: "Some" can be turned around (statement 1).
+2026-08-21-s2-q67|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: EGO and CUB, so 2.
+2026-08-21-s2-q68|P is A's father, A is G's daughter, G is E's mother, E is R's wife. P is male, 1 generation above R. So P is R's wife's father.
+2026-08-21-s2-q69|Check one gap only, from the 2nd to the 3rd letter. It is +2 in three options (like U→W) but +3 in DFI (F→I).
+2026-08-21-s2-q70|After the swap: 9 + 34 − 38 ÷ 18 × 27. Do × and ÷ first: 9 + 34 − 57 = −14.
+2026-08-21-s2-q71|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: YES and SIP, so 2.
+2026-08-21-s2-q72|Write the sorted word under the original: CASTLE / ACELST. No letter matches, so none.
+2026-08-21-s2-q73|U 5, R 6, S 1, T 2. Q is even, so 4, and P gets 3. Two live below P.
+2026-08-21-s2-q74|3rd group = the two halves swapped: FU EL → EL FU. That leaves DUSK and EARL. 2nd group is letters 4, 1, 3, 2: only LERA.
+2026-08-21-s2-q75|M 6, F 2, E 3. H and G are 3 apart: 1 and 4. L gets 5, so 3 between L and H.
+2026-08-21-s2-q76|K 7, P 4, J 5, I 1. R and Q need two seats together: 2 and 3. Z gets 6, so 2 between Z and Q.
+2026-08-21-s2-q77|(I) Abhi is 2nd right of Chari, and Dipu and Bani need two seats together, so only one order works: Abhi. (II) leaves two choices. So (I) alone.
+2026-08-21-s2-q78|Slide along looking only for letter – symbol – digit. Found: R % 7. That is 1.
+2026-08-21-s2-q79|I fails: कैमरे gives no sure link between गेंदें and पंख. II follows: "All" in statement 2 also gives "Some" the other way round.
+2026-08-21-s2-q80|After the swap: 24 − 4 × 6 ÷ 2 + 3. Do × and ÷ first: 24 − 12 + 3; only the last digit is needed: it is 5, so 15.
+2026-08-21-s3-q51|8→25 and 16→49: the rule is × 3 + 1. For 30 that gives 91.
+2026-08-21-s3-q52|(I) Z > X > W and Y, but V is missing. (II) Z > V. So Z is the heaviest and both are needed.
+2026-08-21-s3-q53|Write the sorted word under the original: DOSAGE / ADEGOS. No letter matches, so none.
+2026-08-21-s3-q54|P 1, I 6, J 4. Z and K need two seats together: 2 and 3. Q is not next to J, so Q is 7th, the right end.
+2026-08-21-s3-q55|One step is enough: 3rd → 4th number is + 10 (64→74). Only 16–6–36–46 has it (36→46). Full pattern: − 10; squared; + 10.
+2026-08-21-s3-q56|Rewrite with the real signs: 8 × 2 ÷ 4 + 5 − 3 = 4 + 2 = 6.
+2026-08-21-s3-q57|Check only the 3rd letters: L→J and T→R are −2. Only YWA : WUY has the same (A→Y). Full pattern: −2, −2, −2.
+2026-08-21-s3-q58|E 1, G 2, L 5, H 3, F 4, so M gets 6. Between seats 2 and 6 there are 3.
+2026-08-21-s3-q59|Write the sorted word under the original: FIGHTER / EFGHIRT. In place: G and H, so 2.
+2026-08-21-s3-q60|Check only the 3rd letters: S→U and P→R are +2. Only UXZ : WZB has the same (Z→B). Full pattern: +2, +2, +2.
+2026-08-21-s3-q61|(II) Bina is 2nd right of Kara, and Dola is between Avi and Bina, so Emma sits between Bina and Kara. (I) leaves two choices. So (II) alone.
+2026-08-21-s3-q62|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: MAT, CAN and LAD, so 3.
+2026-08-21-s3-q63|H Wed, B Sat, D Sun. C and G have one between: Tue and Thu. E is just before C, so E Mon, C Tue. I gets Fri: two between.
+2026-08-21-s3-q64|Differences are 7, 8, 9, 10, 11: they change by 1 each time. So 47 + 11 = 58.
+2026-08-21-s3-q65|Equal gaps from the left: 12, 22, so Kashish is 32nd. Total = 32 + 13 − 1 = 44.
+2026-08-21-s3-q66|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +9 in three options (like O→X) but +2 in RA - TY (R→T).
+2026-08-21-s3-q67|F is the wife of H, so the mother of L and M. T is F's mother: mother's mother.
+2026-08-21-s3-q68|I is J's mother, J is O's father, O is P's brother, P is X's wife. So I is female and 2 generations above X. Only "wife's father's mother" fits.
+2026-08-21-s3-q69|Check one gap only, from the 2nd to the 3rd letter. It is +3 in three options (like P→S) but +2 in CEG (E→G).
+2026-08-21-s3-q70|Slide along looking only for odd digit – even digit – odd digit. Found: 3 4 5, 1 6 3, 1 2 7, 7 2 9, 9 6 3. That is 5.
+2026-08-21-s3-q71|Slide along looking only for letter – symbol – digit. Found: R @ 9, T % 4, M ! 6. That is 3.
+2026-08-21-s3-q72|Only two signs change: 25 × 3 − 10 = 75 − 10 = 65.
+2026-08-21-s3-q73|Check only the 4th letters: K→Y and O→C are −12. So E→S, and only QWTS has it. Full pattern: −12, −12, −12, −12.
+2026-08-21-s3-q74|Slide along looking only for digit – symbol – digit. Found: 8 & 3. That is 1.
+2026-08-21-s3-q75|(I) N > M > K and J, but L is missing. (II) L > N. So L is the heaviest and both are needed.
+2026-08-21-s3-q76|I follows: "All" in statement 2 also gives "Some" the other way round. II follows: All + All joins through क्रे न.
+2026-08-21-s3-q77|Rewrite with the real signs: 8 × 5 − 8 ÷ 2 + 4. The −4 and +4 cancel, so 40.
+2026-08-21-s3-q78|Two letters are enough. 2nd: E, G, I, K, ?: +2 each time, so M. 3rd: H, J, L, N, ?: +2 each time, so P. Only IMP fits both.
+2026-08-21-s3-q80|No need to write new words: only D, H, N, T, Z turn into vowels. Words without them: ASK, so 1.
+2026-08-25-s1-q51|Differences are squares − 1: 3, 8, 15, 24, so next is 35: 57 + 35 = 92.
+2026-08-25-s1-q52|Seats clockwise, left = +, right = −. Put Nitu at 1: Om 4, Varsha 2, Rajesh 8. The rest fit only as Mahima 3, Pavan 5, Anil 6, Sunil 7. From Pavan (5) going left to Varsha (2), there are 4 between.
+2026-08-25-s1-q53|After the swap: 36 − 6 ÷ 3 + 5 × 7. Do × and ÷ first: 36 − 2 + 35; only the last digit is needed: it is 9, so 69.
+2026-08-25-s1-q54|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +8 in three options (like Y→G) but +7 in BG - IQ (B→I).
+2026-08-25-s1-q55|Two letters are enough. 2nd: H, G, ?, E, D: −1 each time, so F. 3rd: C, F, ?, L, O: +3 each time, so I. Only HFIJ fits both.
+2026-08-25-s1-q56|Slide along looking only for square (1, 4, 9) – even digit – odd digit. Found: 9 6 1. That is 1.
+2026-08-25-s1-q57|The two letters are U (MUD) = 21 and P (LAP) = 16. Letters between = difference − 1 = 5 − 1 = 4.
+2026-08-25-s1-q58|38→17 and 52→24: the rule is ÷ 2 − 2. For 26 that gives 11; the last digit 1 alone picks the option.
+2026-08-25-s1-q59|Total = both ranks added − 1, because the person is counted twice: 25 + 16 − 1 = 40. The last digit 0 alone picks the option.
+2026-08-25-s1-q60|Sort first, shift later: shifting does not change the order. FRIEND sorted is DEFINR; 2nd from the left is E, and the previous letter is D.
+2026-08-25-s1-q61|Vowels +1, consonants −1: DISPLAY → CJROKBX. The earliest letter in A–Z is B.
+2026-08-25-s1-q62|(I) P is taller than only two trees, and P > O > Q. So Q is the shortest: (I) alone is enough.
+2026-08-25-s1-q63|Odd digits −1, even digits −2. Change only the two digits asked for: 3 → 2 and 9 → 8. Sum = 10.
+2026-08-25-s1-q64|E is F's father, F is K's brother, K is L's mother, L is P's wife. So E is male and 2 generations above P. Only "wife's mother's father" fits.
+2026-08-25-s1-q65|Check only the 3rd letters: A→O and E→S are −12. So U→I, and only ZMIO has it. Full pattern: −12, −12, −12, −12.
+2026-08-25-s1-q66|Check only the 3rd letters: U→E and Z→J are +10. So I→S, and only PTSV has it. Full pattern: +10, +10, +10, +10.
+2026-08-25-s1-q67|Look only for odd – even – odd: 5 8 3, 1 4 7, 7 6 9, 5 8 3. That is already more than three, so stop.
+2026-08-25-s1-q68|Check one gap only, from the 2nd to the 3rd letter. It is +3 in three options (like O→R) but +5 in MPU (P→U).
+2026-08-25-s1-q69|One step is enough: 2nd → 3rd number is + 44 (53→97). Only 35–69–113–137 has it (69→113). Full pattern: + 34; + 44; + 24.
+2026-08-25-s1-q70|Q Sat. 4 people between V and P, not Monday: Tue and Sun. R, T, U need three days in a row: Wed, Thu, Fri. Only Monday is left, for S.
+2026-08-25-s1-q71|Look only for what is new. FEAT has one letter that FAST does not: E. Its code 5874 has one new digit: 8.
+2026-08-25-s1-q72|S is A's son, A is E's father, E is R's wife, R is N's brother. S is male, the same generation as N. So S is N's brother's wife's brother.
+2026-08-25-s1-q73|Slide along looking only for consonant – consonant – vowel. Found: G Y I, N S I, Z B I, V Y A, S Y U. That is 5.
+2026-08-25-s1-q74|Look only for what is new. TOAN has one letter that AUTO does not: N. Its code 4517 has one new digit: 4.
+2026-08-25-s1-q75|Two letters are enough. 2nd letters: L→H and K→G are −4; 3rd letters: L→K and I→H are −1. Only GPR : ILQ fits both. Full pattern: +2, −4, −1.
+2026-08-25-s1-q76|I fails: इत्र gives no sure link between रग and जूते. II follows: "All" in statement 2 also gives "Some" the other way round.
+2026-08-25-s1-q77|Q Wed, U Sun. P, R, V need three days in a row: Thu, Fri, Sat. Two between Q (Wed) and V (Sat).
+2026-08-25-s1-q78|Rewrite with the real signs: 91 × 2 + 180 ÷ 18 − 12. Do × and ÷ first: 182 + 10 − 12; only the last digit is needed: it is 0, so 180.
+2026-08-25-s1-q79|Seats clockwise, left = +, right = −. Put C at 1: A 7, D 4, B 3. The rest fit only as G 2, E 5, F 6. From A (7) going right to D (4), there are 2 between.
+2026-08-25-s1-q80|Compare first digits to spot the numbers: largest 953 gives 9 (1st digit), smallest 284 gives 4 (3rd digit). 4 − 9 = −5.
+2026-08-25-s2-q51|The two letters are A (MAP) = 1 and Y (FRY) = 25. Letters between = difference − 1 = 24 − 1 = 23.
+2026-08-25-s2-q52|Only "judge" is in both sentences and only "yf" is in both codes, so they match. Ignore the rest.
+2026-08-25-s2-q53|Two letters are enough. 1st letters: F→K and I→N are +5; 3rd letters: D→I and G→L are +5. Only QUOR fits both. Full pattern: +5, +5, +5, +5.
+2026-08-25-s2-q54|Add up each direction. East 22, West 27: 5 west. North 23 and South 21 + 2 cancel. So go back 5 km east.
+2026-08-25-s2-q55|Compare first digits to spot the numbers: largest 821 gives 2 (2nd digit), smallest 356 gives 3 (1st digit). 2 × 3 = 6.
+2026-08-25-s2-q56|F is G's brother, G is H's husband, H is I's mother, I is J's sister. So F is male and 1 generation above J. Only "father's brother" fits.
+2026-08-25-s2-q57|B 5, A 6, U 1, W 2. C is even, so 4, and V gets 3. Two live below V.
+2026-08-25-s2-q58|Slide along looking only for consonant – vowel – consonant. Found: V U H, J I V, V A Y, Y E D, L U H. That is 5.
+2026-08-25-s2-q59|R 1, P 2, S 3, Q 4, so T is 5. 2nd left of T is S.
+2026-08-25-s2-q60|12→143 and 7→48: the rule is squared − 1. For 9 that gives 80; the last digit 0 alone picks the option.
+2026-08-25-s2-q61|After all swaps: 24 ÷ 4 + 18 × 8 − 5 = 6 + 144 − 5 = 145.
+2026-08-25-s2-q62|Slide along looking only for letter – symbol – symbol. Found: S £ *. That is 1.
+2026-08-25-s2-q63|Slide along looking only for symbol – letter – digit. Found: & K 6. That is 1.
+2026-08-25-s2-q64|P is Q's mother, Q is R's brother, R is X's wife, X is Y's father. So P is female and 2 generations above Y. Only "mother's mother" fits.
+2026-08-25-s2-q65|I fails: डेस्कटॉप gives no sure link between लैपटॉप and कंप्यूटर. II fails: it goes against statement 1.
+2026-08-25-s2-q66|Sorted: CDEGLSU. The letters are C (3) and S (19). Letters between = difference − 1 = 16 − 1 = 15.
+2026-08-25-s2-q67|I follows: Some + All joins through कुर्सियाँ. II fails: "All" cannot be turned around fully (statement 2).
+2026-08-25-s2-q68|T 6, V 3, then Q 1, S 2, U 5. R is not at an end, so R 4, W 7: Q S V R U T W. Three pairs are neighbours; U and W are not.
+2026-08-25-s2-q69|Total = both ranks added − 1, because the person is counted twice: 65 + 34 − 1 = 98. The last digit 8 alone picks the option.
+2026-08-25-s2-q70|After all swaps: 16 − 8 ÷ 2 × 4 + 5. 8 ÷ 2 × 4 = 16 cancels the first 16, so 5.
+2026-08-25-s2-q71|Differences are all 13. So 70 + 13 = 83.
+2026-08-25-s2-q72|Both pairs must have the same jump. AHP→HOW and DKS→KRZ are both +7, +7, +7.
+2026-08-25-s2-q73|Change only the digit asked for. 4th from the left is 2, and 2 + 2 = 4.
+2026-08-25-s2-q74|10→98 and 9→79: the rule is squared − 2. For 13 that gives 167.
+2026-08-25-s2-q75|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is −9 in three options (like W→N) but −10 in ZU - PN (Z→P).
+2026-08-25-s2-q76|C 4, V 1, W 3. So B must be above C: B 5, A 6. Only floor 2 is left, for U.
+2026-08-25-s2-q77|Follow only the 2nd letters. J, L, N, P, ?: +2 each time, so R. Only ORU has R there.
+2026-08-25-s2-q78|Write the sorted word under the original: DANGERS / ADEGNRS. In place: G, R and S, so 3.
+2026-08-25-s2-q79|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like Y→C) but +5 in FKN (F→K).
+2026-08-25-s2-q80|Check only the 3rd letters: V→Y and M→P are +3. So P→S, and only WTSV has it. Full pattern: +3, +3, +3, +3.

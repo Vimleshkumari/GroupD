@@ -1,6 +1,7 @@
 // Combines every labelled paper into ../data/questions.json. Usage: node build.mjs
 // A question that appears in several papers is stored once, with all its papers listed.
 import fs from 'node:fs';
+import { sketchKinds } from '../js/sketch.js';
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
 const SAME_FACT_SUBJECTS = ['General Science', 'General Awareness'];
@@ -17,6 +18,15 @@ const sameAs = new Map(readRows('labels/same.list').flatMap(([line]) => { const 
 const tricks = new Map(readRows('labels/tricks.list'));
 const corrections = new Map(readRows('labels/corrections.list').map(([id, letter, note]) => [id, { answer: 'ABCD'.indexOf(letter), note }]));
 
+// The final order of every seating question, drawn by the app: question id|kind|names in order.
+const DIAGRAMS = ['round', 'round-out', 'row', 'stack', 'floors', 'days', 'none'];
+const diagrams = new Map(readRows('labels/diagrams.list').map(([id, kind, order = '']) => [id, { kind, order: order.split(' ').filter(Boolean) }]));
+for (const [id, { kind, order }] of diagrams) if (!DIAGRAMS.includes(kind) || (kind !== 'none' && order.length < 4) || (kind === 'days' && order.length !== 7)) problems.push(`diagrams.list: ${id} incomplete`);
+
+// Pen sketches of the other Reasoning questions, drawn by js/sketch.js: question id|kind|data as JSON.
+const sketches = new Map(readRows('labels/sketches.list').map(([id, kind, ...json]) => [id, { kind, data: JSON.parse(json.join('|')) }]));
+for (const [id, { kind }] of sketches) if (!sketchKinds.includes(kind)) problems.push(`sketches.list: ${id} has an unknown kind`);
+
 const names = Object.fromEntries(readRows('labels/hindi.list')); // Hindi titles, shown instead of the English names
 
 // A label is one of: type code|difficulty, news topic|difficulty|fact, or chapter|type|difficulty|method or fact.
@@ -31,7 +41,7 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
   const id = file.replace('.txt', '');
   const paper = JSON.parse(fs.readFileSync(`work/${id}.json`));
   const [y, m, d] = paper.date.split('-');
-  papers.push({ id, name: `${+d} ${MONTHS[m - 1]} ${y}, Shift ${paper.shift}`, cycle: paper.cycle });
+  papers.push({ id, name: `${+d} ${MONTHS[m - 1]} ${y}, Shift ${paper.shift}`, cycle: paper.cycle, file: paper.file });
   const labels = new Map(readRows(`labels/${file}`).map(([n, ...rest]) => [+n, expand(rest)]));
 
   paper.questions.forEach((q, i) => {
@@ -51,17 +61,19 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
       if (q.question !== first.question) (first.otherWordings ??= []).push(q.question);
       return;
     }
-    const fix = corrections.get(q.id), trick = tricks.get(q.id);
-    if (q.subject === 'Maths' && !trick) problems.push(`${q.id}: no quick trick in tricks.list`);
+    const fix = corrections.get(q.id), trick = tricks.get(q.id), diagram = diagrams.get(q.id), sketch = sketches.get(q.id);
+    if (['Maths', 'Reasoning'].includes(q.subject) && !trick) problems.push(`${q.id}: no quick trick in tricks.list`);
+    if (q.subject === 'Reasoning' && chapter !== 'Seating and Arrangement' && !sketch) problems.push(`${q.id}: no sketch in sketches.list`);
+    if (chapter === 'Seating and Arrangement' && !diagram) problems.push(`${q.id}: no picture in diagrams.list`);
     byKey.set(key, {
       id: q.id, subject: q.subject, chapter, type, [SAME_FACT_SUBJECTS.includes(q.subject) ? 'fact' : 'method']: note, difficulty,
       question: q.question, ...(image && { image }), options: optionsInImage ? ['A', 'B', 'C', 'D'] : q.options, ...(optionsInImage && { optionsInImage }),
-      ...(trick && { trick }), answer: fix?.answer ?? q.answer, ...(fix && { keyNote: fix.note }), verified: true, papers: [id], numbers: [i + 1], // numbers: its question number in each paper
+      ...(trick && { trick }), ...(diagram && diagram.kind !== 'none' && { diagram }), ...(sketch && { sketch }), answer: fix?.answer ?? q.answer, ...(fix && { keyNote: fix.note }), verified: true, papers: [id], numbers: [i + 1], // numbers: its question number in each paper
     });
   });
 }
 for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) problems.push(`same.list: ${id} not found`);
-for (const id of [...tricks.keys(), ...corrections.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list or corrections.list: ${id} not found`);
+for (const id of [...tricks.keys(), ...corrections.keys(), ...diagrams.keys(), ...sketches.keys()]) if (![...byKey.values()].some(q => q.id === id)) problems.push(`tricks.list, corrections.list, diagrams.list or sketches.list: ${id} not found`);
 for (const [id, { answer, note }] of corrections) if (answer < 0 || !note) problems.push(`corrections.list: ${id} incomplete`);
 for (const name of new Set([...byKey.values()].flatMap(q => [q.subject, q.chapter, q.type]))) if (name && !names[name]) problems.push(`hindi.list: no Hindi title for "${name}"`);
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }

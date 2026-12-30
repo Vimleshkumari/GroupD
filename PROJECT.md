@@ -22,18 +22,20 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 | Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list" |
 | Repeated | The repeated questions themselves, with how often, in which papers, and similar questions. Can be sorted and filtered |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
+| Search (🔍 on every screen) | Finds topics and questions by words in the topic, question, options or fact, in Hindi or English. Can be filtered by subject and difficulty |
+| Papers (from Home) | The papers added, by exam date. Tapping one opens a window with its date, shift, question counts and PDF name, and a link to its questions in paper order. The PDFs do not give the exam time |
 
 **Two totals:** counts on Home and in Subjects include every time a question was asked (4,400 in all). Progress and Report count a repeated question once (4,264).
 
 Every question shows how many times it came and in which papers, the similar questions of its type, its difficulty, its answer, and the method or fact behind it.
-Every Maths question also has a **⚡ Quick trick**: last digit, digit sum, testing the options, and so on.
+Every Maths and Reasoning question also has a **⚡ Quick trick**: last digit, digit sum, ruling out options, and so on. Seating and Arrangement tricks also show a picture of the final order: a round table, a row, a stack, floors or weekdays. All other Reasoning tricks have a pen sketch: jumps between numbers, a family tree, a walking path, overlapping circles and so on.
 
 ### Where it stands
 
 - 44 papers done, 3 to 25 August 2026. The file names in `tools/labels/` show which ones.
 - 4,400 questions asked, 4,264 after joining repeats: Reasoning 1,315, Maths 1,096, General Science 1,073, General Awareness 780.
 - 396 questions use a picture, because they contain a formula, chart or table.
-- Every Maths question has a quick trick, and every Maths answer was worked out.
+- Every Maths and Reasoning question has a quick trick, and its answer was worked out.
 - 11 August shift 1 is not included: that PDF is in Marathi. Get the Hindi version.
 
 ## Decisions, and the reasons
@@ -80,7 +82,11 @@ A paper id looks like `2026-08-03-s1` (date and shift). A question id adds the n
 | `tools/labels/types.list` | Codes for Maths and Reasoning: chapter, type and method |
 | `tools/labels/same.list` | The same question asked in different words |
 | `tools/labels/hindi.list` | Hindi title of every subject, chapter and type |
-| `tools/labels/tricks.list` | Quick tricks for Maths |
+| `tools/labels/tricks.list` | Quick tricks for Maths and Reasoning |
+| `tools/labels/diagrams.list` | The final order for each seating picture; the app draws it (`diagramBox` in `js/app.js`) |
+| `tools/labels/sketches.list` | The data of each pen sketch for the other Reasoning questions |
+| `js/sketch.js` | Draws the pen sketches; a comment above each kind explains its data |
+| `fonts/` | Kalam, a free handwriting font for Hindi and English, with its licence |
 | `tools/labels/corrections.list` | Answers that are wrong in the PDF |
 | `maths/`, `reasoning/`, `general-science/`, `general-awareness/` | Syllabus checklists |
 
@@ -134,13 +140,13 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 - Use an existing code, chapter or type name whenever one fits. New names split the counts.
 - After `build.mjs`, open the app and check the new questions in both languages.
-- Work out every Maths answer yourself while writing its trick. The ticks in the PDFs can be wrong.
+- Work out every Maths and Reasoning answer yourself while writing its trick. The ticks in the PDFs can be wrong.
 
 ## Known problems
 
-- **Three PDF answers are wrong** and are corrected in the app with a note: 3 August shift 3 Q.38 (D, not C), 5 August shift 2 Q.47 (D, not A) and 12 August shift 2 Q.88 (A, not B).
+- **Five PDF answers are wrong** and are corrected in the app with a note: 3 August shift 3 Q.38 (D, not C), 5 August shift 1 Q.58 (A, not B), 5 August shift 2 Q.47 (D, not A), 10 August shift 1 Q.76 (D, not B) and 12 August shift 2 Q.88 (A, not B).
 - **Two questions cannot be solved**, because their text is damaged in the PDF: 11 August shift 2 Q.58 and 12 August shift 3 Q.31. Other misprints are noted in `corrections.list`, and the note shows with the answer.
-- **Only Maths answers were worked out.** Reasoning, Science and General Awareness answers are the PDF's ticks, so a few could be wrong.
+- **Only Maths and Reasoning answers were worked out.** Science and General Awareness answers are the PDF's ticks, so a few could be wrong.
 - **All 44 papers are from one exam cycle**, within one month. Year-by-year trends need older papers.
 - Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `extract.mjs`; add new ones there.
 - Python and the GitHub command-line tool were not installed on the first computer, so nothing here depends on them.
@@ -149,4 +155,4 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 
 1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
 2. Add more papers, with older years included, to see what changes from year to year.
-3. Study features the owner wants after the papers: a daily plan (needs the exam date and minutes per day), smart revision, a revision sheet, a speed check, weak topics, a progress backup, fact cards, and steps for Reasoning questions.
+3. Study features the owner wants after the papers: a daily plan (needs the exam date and minutes per day), smart revision, a revision sheet, a speed check, weak topics, a progress backup, and fact cards.
