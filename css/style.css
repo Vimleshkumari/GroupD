@@ -1,4 +1,4 @@
-:root { --bg:#f6f7f5; --card:#fff; --text:#1b1f1c; --muted:#5c665f; --line:#dde2dd; --brand:#14532d; --on-brand:#fff; --link:#14532d; --good:#dcf5e3; --mid:#fdf0cf; --bad:#fde2e0; }
+:root { --bg:#f6f7f5; --card:#fff; --text:#1b1f1c; --muted:#5c665f; --line:#dde2dd; --brand:#14532d; --on-brand:#fff; --link:#14532d; --good:#dcf5e3; --mid:#fdf0cf; --bad:#fde2e0; --focus-a:#b42318; --focus-b:#f5b82e; }
 @media (prefers-color-scheme: dark) {
   :root { --bg:#121513; --card:#1c211e; --text:#e8ece9; --muted:#a2ada5; --line:#323a35; --link:#7fd6a0; --good:#1c4a2c; --mid:#54430f; --bad:#5a2522; }
 }
@@ -26,7 +26,10 @@ nav a[aria-current] { color:var(--link); font-weight:700; box-shadow:inset 0 3px
 .actions { display:flex; flex-wrap:wrap; gap:10px; margin:14px 0; }
 .plain { background:transparent; color:var(--link); box-shadow:inset 0 0 0 2px var(--link); }
 .badge { display:inline-block; white-space:nowrap; font-size:13px; font-weight:600; padding:2px 8px; border-radius:6px; background:var(--good); }
-.badge.B { background:var(--mid); } .badge.C { background:var(--line); }
+/* What to focus on: red = must study, yellow = next, grey = last. The words say it too, for anyone who cannot see the colour. */
+.badge.A { color:#fff; background:var(--focus-a); } .badge.B { color:#1b1f1c; background:var(--focus-b); } .badge.C { background:var(--line); }
+.focus { border-left:6px solid var(--muted); } .focus.A { border-left-color:var(--focus-a); } .focus.B { border-left-color:var(--focus-b); }
+.key { list-style:none; margin:8px 0 14px; padding:0; font-size:14px; } .help .key { padding:0; } .key li { margin:6px 0; } .key .badge { min-width:112px; text-align:center; }
 .count { white-space:nowrap; }
 .bar { display:block; height:6px; margin:8px 0; border-radius:3px; background:var(--line); } .bar span { display:block; height:100%; border-radius:3px; background:var(--link); }
 .help { margin:14px 0; font-size:15px; } .help summary { padding:8px 0; cursor:pointer; } .help ul { margin:4px 0 0; padding-left:20px; } .help li { margin:6px 0; }
@@ -34,6 +37,8 @@ nav a[aria-current] { color:var(--link); font-weight:700; box-shadow:inset 0 3px
 .filters label { flex:1 1 150px; } .filters select { display:block; width:100%; margin-top:4px; padding:10px; font:inherit; font-size:16px; color:inherit; background:var(--card); border:1px solid var(--muted); border-radius:8px; }
 .kinds { display:grid; grid-template-columns:repeat(3, 1fr); gap:8px; margin:14px 0; } .kinds button { font:inherit; font-size:15px; padding:10px 4px; color:inherit; background:var(--card); border:1px solid var(--muted); border-radius:8px; cursor:pointer; }
 .kinds [aria-pressed=true] { font-weight:700; color:var(--on-brand); background:var(--brand); border-color:var(--brand); }
+.kinds.two { grid-template-columns:1fr 1fr; } .kinds a { padding:10px 4px; font-size:15px; text-align:center; color:inherit; text-decoration:none; background:var(--card); border:1px solid var(--muted); border-radius:8px; }
+.kinds [aria-current] { font-weight:700; color:var(--on-brand); background:var(--brand); border-color:var(--brand); }
 .question { margin:0; } .options { margin:8px 0; padding-left:28px; }
 summary { cursor:pointer; padding:8px 0; color:var(--link); font-weight:600; }
 /* marks and report */
@@ -133,4 +138,4 @@ dt { color:var(--muted); } dd { margin:0; text-align:right; font-weight:600; } .
 table { width:100%; margin:12px 0; border-collapse:collapse; font-size:15px; }
 th, td { padding:7px 8px; text-align:left; vertical-align:top; border:1px solid var(--line); } th { background:var(--line); }
 .example { padding-top:6px; border-top:1px dashed var(--muted); }
-@media (max-width:360px) { header { padding:14px 10px; font-size:16px; } #find, #years { margin-right:6px; } #lang { padding:4px 8px; } }
+@media (max-width:360px) { nav a { padding-inline:0; font-size:12px; white-space:nowrap; } header { padding:14px 10px; font-size:16px; } #find, #years { margin-right:6px; } #lang { padding:4px 8px; } }

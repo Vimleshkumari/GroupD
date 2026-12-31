@@ -74,6 +74,7 @@ const mostAskedGroups = (list, keyOf) =>
 // Score = times asked (easy ones count more) x papers it appears in.
 // Chapters are compared within their subject, types within their chapter:
 // A covers the first 50% of the score, B up to 80%, C the rest. Equal scores get the same priority.
+// A type never gets a higher priority than its chapter, so A always means "must study".
 function rankTopics(path, questions = inTopic(path)) {
   const rows = [...groupBy(questions, LEVELS[path.length])].map(([name, list]) => ({
     name, list,
@@ -85,7 +86,20 @@ function rankTopics(path, questions = inTopic(path)) {
     r.priority = r.score === rows[i - 1]?.score ? rows[i - 1].priority : before < total * 0.5 ? 'A' : before < total * 0.8 ? 'B' : 'C';
     before += r.score;
   });
+  if (path.length === 2) {
+    const chapter = priorityOf(path);
+    for (const r of rows) if (r.priority < chapter) r.priority = chapter; // 'A' < 'B' < 'C'
+  }
   return rows;
+}
+
+// The priority of a chapter [subject, chapter] or a type [subject, chapter, type], worked out once for the chosen year.
+const priorities = new WeakMap();
+function priorityOf(path) {
+  if (!priorities.has(bank.questions)) priorities.set(bank.questions, new Map());
+  const known = priorities.get(bank.questions), parent = path.slice(0, -1), key = JSON.stringify(parent);
+  if (!known.has(key)) known.set(key, new Map(rankTopics(parent).map(r => [r.name, r.priority])));
+  return known.get(key).get(path.at(-1));
 }
 
 // ---------- HTML helpers ----------
@@ -99,7 +113,13 @@ const body = q => q.image ? picture(q) : text(q); // the picture already contain
 const url = (screen, path = []) => '#' + [screen, ...path.map(encodeURIComponent)].join('/');
 const button = (href, text, extra = '') => `<a class="button ${extra}" href="${esc(href)}">${text}</a>`;
 const bar = share => `<span class="bar" aria-hidden="true"><span style="width:${Math.round(share * 100)}%"></span></span>`;
-const badge = priority => `<span class="badge ${priority}">${L('Priority', 'प्राथमिकता')} ${priority}</span>`;
+const FOCUS = () => ({ // name on the badge, then what the colour means
+  A: [L('Must study', 'ज़रूर पढ़ें'), L('asked the most, start here', 'सबसे ज़्यादा पूछा गया, यहीं से शुरू करें')],
+  B: [L('Study next', 'इसके बाद'), L('after the red ones', 'लाल वाले पूरे होने पर')],
+  C: [L('Study last', 'आख़िर में'), L('asked less, if time is left', 'कम पूछा गया, समय बचे तो')],
+});
+const badge = priority => `<span class="badge ${priority}">${priority} · ${FOCUS()[priority][0]}</span>`;
+const focusKey = () => `<ul class="key">${Object.entries(FOCUS()).map(([priority, [, meaning]]) => `<li>${badge(priority)} <span>${meaning}</span></li>`).join('')}</ul>`;
 
 const inPapers = n => L(`${n} of ${plural(bank.papers.length, 'paper')}`, `${bank.papers.length} में से ${n} पेपर`);
 // "22 questions came in 8 of 8 papers · 1 repeated"
@@ -110,7 +130,7 @@ function cameIn(list) {
 }
 
 function topicCard(href, name, list, max, priority) {
-  return `<a class="card" href="${esc(href)}">
+  return `<a class="card ${priority ? `focus ${priority}` : ''}" href="${esc(href)}">
     <span class="row"><b>${title(name)}</b>${priority ? badge(priority) : ''}</span>
     <span class="muted">${cameIn(list)}</span>
     ${bar(timesAsked(list) / max)}</a>`;
@@ -126,8 +146,8 @@ function subjectCard(name, list) {
     <span class="muted">${perPaper}</span></a>`;
 }
 
-function crumbs(path, screen = 'topics') {
-  const parts = [[L('All subjects', 'सभी विषय'), url(screen)], ...path.map((name, i) => [nameOf(name), url(screen, path.slice(0, i + 1))])];
+function crumbs(path, screen = 'topics', first = L('All subjects', 'सभी विषय')) {
+  const parts = [[first, url(screen)], ...path.map((name, i) => [nameOf(name), url(screen, path.slice(0, i + 1))])];
   return `<p class="crumbs">${parts.map(([name, href]) => `<a href="${esc(href)}">${esc(name)}</a>`).join(' › ')}</p>`;
 }
 
@@ -141,7 +161,8 @@ function home() {
     <a class="card" href="#learn"><span class="row"><b>${L('Learn Reasoning', 'रीजनिंग सीखें')}</b><span>${L(`${lessons.length} lessons`, `${lessons.length} पाठ`)} ›</span></span>
       <span class="muted">${L('What to remember and how to think, chapter by chapter', 'क्या याद रखें और कैसे सोचें, हर अध्याय के लिए')}</span></a>
     <h2>${L('What to study first', 'पहले क्या पढ़ें')}</h2>
-    <p class="muted">${L('Open a subject, start with a Priority A chapter, then its Priority A types.', 'विषय खोलें, प्राथमिकता A वाले अध्याय से शुरू करें, फिर उसके प्राथमिकता A वाले प्रकार पढ़ें।')}</p>
+    <p class="muted">${L('Open a subject. Start with the red chapters, then the red types inside them.', 'विषय खोलें। लाल अध्यायों से शुरू करें, फिर उनके अंदर के लाल प्रकार पढ़ें।')}</p>
+    ${focusKey()}
     ${mostAskedGroups(bank.questions, LEVELS[0]).map(([subject, questions]) => branch([subject], subjectRow(subject, questions), rankTopics([subject], questions).map(chapter =>
       branch([subject, chapter.name], topicRow(chapter), rankTopics([subject, chapter.name], chapter.list).map(type =>
         `<a class="leaf" href="${esc(url('topics', [subject, chapter.name, type.name]))}">${topicRow(type)}</a>`).join(''))).join(''))).join('')}`;
@@ -184,7 +205,7 @@ function children(path, list) {
   const groups = mostAskedGroups(list, LEVELS[depth]);
   const max = Math.max(1, timesAsked(groups[0][1]));
   const priority = new Map(depth === 1 || depth === 2 ? rankTopics(path).map(r => [r.name, r.priority]) : []);
-  return `<h2>${levelTitle(depth)}</h2>` + groups.map(([name, items]) =>
+  return `<h2>${levelTitle(depth)}</h2>${priority.size ? focusKey() : ''}` + groups.map(([name, items]) =>
     // The last level has nothing below it, so it opens its questions directly.
     topicCard(url(depth === LEVELS.length - 1 ? 'list' : 'topics', [...path, name]), name, items, max, priority.get(name))).join('');
 }
@@ -404,6 +425,38 @@ function lessonScreen(l) {
     <div class="actions">${button(url('quiz', ['topics', 'Reasoning', l.chapter]), L('Practise this chapter', 'इस अध्याय का अभ्यास करें'))}${next ? button(url('learn', [next.chapter]), `${L('Next lesson', 'अगला पाठ')}: ${title(next.chapter)}`, 'plain') : ''}</div>`;
 }
 
+// ---------- must study: only the red chapters and types of one subject ----------
+const mustStudy = path => inTopic(path).filter(q => priorityOf([q.subject, q.chapter, q.type]) === 'A');
+let mustSubject = null; // the subject chosen last
+function mustScreen(subject = mustSubject) {
+  const subjects = mostAskedGroups(bank.questions, LEVELS[0]).map(([name]) => name);
+  mustSubject = subject = subjects.includes(subject) ? subject : subjects[0];
+  const list = mustStudy([subject]), progressLine = items => L(`asked ${plural(timesAsked(items), 'time')}`, `${plural(timesAsked(items), 'time')} पूछा गया`) + ' · ' + doneOf(items.filter(STATUSES.done).length, items.length);
+  const done = list.filter(STATUSES.done).length;
+  const link = (path, name, inside = name) => `<a class="leaf" href="${esc(url('mustlist', path))}"><span class="row"><span>${inside}</span><span aria-hidden="true">›</span></span></a>`;
+  return `<h1>${L('Must study', 'ज़रूर पढ़ें')}</h1>
+    <p class="muted">${L('Only the most asked chapters and question types of a subject.', 'विषय के केवल सबसे ज़्यादा पूछे गए अध्याय और प्रश्नों के प्रकार।')}</p>
+    <div class="kinds two">${subjects.map(s => `<a href="${esc(url('must', [s]))}" ${s === subject ? 'aria-current="true"' : ''}>${title(s)}<br><b>${mustStudy([s]).length}</b></a>`).join('')}</div>
+    <div class="card"><b>${doneOf(done, list.length)}</b>${bar(done / list.length)}</div>
+    <div class="actions">${done < list.length ? button(url('quiz', ['must', subject]), L('Practise what is left', 'बचे हुए का अभ्यास करें')) : ''}${button(url('mustlist', [subject]), L('View all questions', 'सभी प्रश्न देखें'), 'plain')}</div>
+    ${rankTopics([subject]).filter(c => c.priority === 'A').map((c, i) => {
+      const types = rankTopics([subject, c.name], c.list).filter(t => t.priority === 'A');
+      return `<div class="card lines focus A">${link([subject, c.name], c.name, `<b>${i + 1}. ${title(c.name)}</b><br><span class="muted">${progressLine(types.flatMap(t => t.list))}</span>`)}
+        ${types.map(t => link([subject, c.name, t.name], t.name, `${title(t.name)}<br><span class="muted">${progressLine(t.list)}</span>`)).join('')}</div>`;
+    }).join('')}`;
+}
+
+// The questions behind one line of that screen
+function mustList(...path) {
+  path = path.slice(0, 3);
+  const list = mustStudy(path);
+  if (!path.length || !list.length) return mustScreen(path[0]);
+  mustSubject = path[0];
+  return `${crumbs(path.slice(0, 1), 'must', L('Must study', 'ज़रूर पढ़ें'))}<h1>${title(path.at(-1))}</h1>
+    <p>${badge('A')} ${cameIn(list)}</p>
+    <div class="actions">${list.some(q => !STATUSES.done(q)) ? button(url('quiz', ['must', ...path]), L('Practise what is left', 'बचे हुए का अभ्यास करें')) : ''}</div>${listView(list, 'asked')}`;
+}
+
 // ---------- repeated: groups of questions that keep coming back ----------
 const came = times => L(`This question came ${plural(times, 'time')}`, `यह प्रश्न ${plural(times, 'time')} आया`);
 const GROUP_TITLES = {
@@ -482,7 +535,7 @@ function groupItems() {
 function groupCard(g, i) {
   const [q, ...others] = g.items;
   return `<article class="card">
-    <p><b>${i + 1}. ${GROUP_TITLES[g.kind](g)}</b></p>
+    <p class="row"><b>${i + 1}. ${GROUP_TITLES[g.kind](g)}</b>${badge(priorityOf(g.path.slice(0, 3)))}</p>
     <p class="muted">${L(`In ${inPapers(g.papers)}`, `${inPapers(g.papers)} में`)} · ${title(g.path[1])}: ${title(g.path[2])}</p>
     <div class="question"><b>${body(q)}</b></div>${optionList(q)}
     ${answerBox(q)}
@@ -565,7 +618,7 @@ let helpOpen = false; // stays open when the same page is drawn again
 const filterHelp = (sorts, before, after) => {
   const line = ([name, meaning]) => `<li><b>${name}:</b> ${meaning}</li>`;
   return `<details class="help" ${helpOpen ? 'open' : ''}><summary><span aria-hidden="true">ⓘ</span> ${L('What do these filters mean?', 'इन फ़िल्टर का मतलब क्या है?')}</summary>
-    <ul>${[...before, ...sorts.map(([value, name]) => [name, SORT_HELP()[value]]), ...after].map(line).join('')}</ul></details>`;
+    <ul>${[...before, ...sorts.map(([value, name]) => [name, SORT_HELP()[value]]), ...after].map(line).join('')}</ul>${focusKey()}</details>`;
 };
 app.addEventListener('toggle', e => { if (e.target.matches('.help') && e.target.isConnected) helpOpen = e.target.open; }, true); // toggle does not bubble
 
@@ -576,7 +629,9 @@ const difficultySelect = () => select('difficulty', L('Difficulty', 'कठि�
 
 function listView(questions, sort, paper) {
   listing = { questions, sort, paper, difficulty: 'all', limit: PAGE, step: PAGE, render: listItems };
-  const sorts = [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS().filter(([value]) => value !== 'chapter' || new Set(questions.map(q => q.chapter)).size > 1)];
+  // A choice that would change nothing here is left out.
+  const useful = { chapter: new Set(questions.map(q => q.chapter)).size > 1, same: questions.some(q => asked(q) > 1) };
+  const sorts = [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS().filter(([value]) => useful[value] ?? true)];
   return `${filterHelp(sorts, [], [difficultyHelp()])}
     <div class="filters">
       ${select('sort', L('Arrange', 'क्रम'), sorts, sort)}
@@ -601,7 +656,7 @@ function listItems() {
   const html = items.slice(0, limit).map((q, i) => {
     const isNew = byType && typeOf(q) !== heading;
     if (isNew) { heading = typeOf(q); place++; }
-    return (isNew ? `<h2>${sort === 'asked' && groups.length > 1 ? `${place}. ` : ''}${title(q.chapter)}: ${title(q.type)} <span class="muted">${L(`asked ${plural(sizes.get(heading), 'time')}`, `${plural(sizes.get(heading), 'time')} पूछा गया`)}</span></h2>` : '') + questionCard(q, paper ? numberIn(q, paper) : i + 1);
+    return (isNew ? `<h2>${sort === 'asked' && groups.length > 1 ? `${place}. ` : ''}${title(q.chapter)}: ${title(q.type)} <span class="muted">${L(`asked ${plural(sizes.get(heading), 'time')}`, `${plural(sizes.get(heading), 'time')} पूछा गया`)}</span> ${badge(priorityOf([q.subject, q.chapter, q.type]))}</h2>` : '') + questionCard(q, paper ? numberIn(q, paper) : i + 1);
   }).join('');
   return `<p class="muted" role="status">${plural(items.length, 'question')}</p>${html}
     ${items.length > limit ? `<button class="button" data-more>${L('Show more', 'और दिखाएँ')}</button>` : ''}`;
@@ -653,8 +708,8 @@ const keyNote = q => q.keyNote ? `<p class="notice">${english(q.keyNote)}</p>` :
 const cameLine = q => `<p class="muted"><b>${came(asked(q))}</b> · ${levelOf(q.difficulty)}<br>${esc(askedIn(q))}</p>`;
 const similarBox = q => {
   const others = similarTo(q);
-  return others.length ? `<details data-similar="${esc(q.id)}"><summary>${plural(timesAsked(others), 'similar question')}${L(' came', ' आए')}: ${title(q.type)}</summary></details>`
-    : `<p class="muted">${L('No similar question yet', 'अभी कोई मिलता-जुलता प्रश्न नहीं')}: ${title(q.type)}</p>`;
+  return others.length ? `<details data-similar="${esc(q.id)}"><summary>${L(`${timesAsked(others)} more ${timesAsked(others) === 1 ? 'question' : 'questions'} of this type`, `इस प्रकार के ${timesAsked(others)} और प्रश्न`)}: ${title(q.type)}</summary></details>`
+    : `<p class="muted">${L('No other question of this type yet', 'अभी इस प्रकार का कोई और प्रश्न नहीं')}: ${title(q.type)}</p>`;
 };
 const answerBox = q => `${cameLine(q)}
     ${markButtons(q)}
@@ -669,11 +724,11 @@ const notes = q => `${keyNote(q)}${q.method || q.fact ? `<p>${english(q.method |
 
 // ---------- practice, one question at a time ----------
 function quiz(source, ...path) {
-  const status = Object.hasOwn(STATUSES, source) && source;
+  const status = Object.hasOwn(STATUSES, source) && source, must = source === 'must'; // must: the ones not done yet
   session = {
-    list: inTopic(path).filter(status ? STATUSES[status] : () => true).sort((a, b) => asked(b) - asked(a)),
+    list: (must ? mustStudy(path).filter(q => !STATUSES.done(q)) : inTopic(path)).filter(status ? STATUSES[status] : () => true).sort((a, b) => asked(b) - asked(a)),
     index: 0, chosen: null, score: 0,
-    back: status ? url('status', [status, ...path]) : url('topics', path),
+    back: must ? url(path.length > 1 ? 'mustlist' : 'must', path) : status ? url('status', [status, ...path]) : url('topics', path),
   };
   return questionView();
 }
@@ -698,7 +753,7 @@ function questionView() {
 }
 
 // ---------- routing and events ----------
-const screens = { home, topics, list, quiz, repeated: repeatedScreen, report, status: statusScreen, search: searchScreen, papers: papersScreen, paper: paperScreen, learn };
+const screens = { home, topics, list, quiz, must: mustScreen, mustlist: mustList, repeated: repeatedScreen, report, status: statusScreen, search: searchScreen, papers: papersScreen, paper: paperScreen, learn };
 
 function show(html) {
   app.innerHTML = (bank.papers.length < FEW ? `<div class="notice">${L(`Only ${plural(bank.papers.length, 'paper')} loaded so far, so counts and priorities are not reliable yet.`, `अभी केवल ${plural(bank.papers.length, 'paper')} जोड़े गए हैं, इसलिए गिनती और प्राथमिकता पर अभी पूरा भरोसा न करें।`)}</div>` : '') + html;
@@ -711,7 +766,7 @@ function route() {
   try { args = rest.map(decodeURIComponent); } catch { /* broken link: show the top of the screen */ }
   session = listing = null;
   show(screens[screen](...args));
-  const tab = screen === 'list' || screen === 'learn' || (screen === 'quiz' && args[0] === 'topics') ? 'topics' : ['quiz', 'status'].includes(screen) ? 'report' : screen;
+  const tab = screen === 'mustlist' || (screen === 'quiz' && args[0] === 'must') ? 'must' : screen === 'list' || screen === 'learn' || (screen === 'quiz' && args[0] === 'topics') ? 'topics' : ['quiz', 'status'].includes(screen) ? 'report' : screen;
   document.querySelectorAll('nav a').forEach(a =>
     a.hash === `#${tab}` ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current'));
   scrollTo(0, 0);
@@ -728,7 +783,7 @@ function showLanguage() {
   const picker = document.getElementById('years');
   picker.ariaLabel = L('Papers of which year', 'किस वर्ष के पेपर');
   picker.options[2].text = L('Both', 'दोनों');
-  const tabs = [L('Home', 'होम'), L('Subjects', 'विषय'), L('Repeated', 'दोहराए गए'), L('Report', 'रिपोर्ट')];
+  const tabs = [L('Home', 'होम'), L('Subjects', 'विषय'), L('Must study', 'ज़रूर पढ़ें'), L('Repeated', 'दोहराए गए'), L('Report', 'रिपोर्ट')];
   document.querySelectorAll('nav a').forEach((a, i) => { a.textContent = tabs[i]; });
 }
 

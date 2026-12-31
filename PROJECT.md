@@ -20,8 +20,9 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 
 | Screen | What it does |
 |---|---|
-| Home | How many questions are done, and a priority tree: subject → chapter → question type, each with its question count. Chapters and types also show Priority A, B or C |
+| Home | How many questions are done, and a priority tree: subject → chapter → question type, each with its question count. Chapters and types also show Must study (A, red), Study next (B, yellow) or Study last (C, grey) |
 | Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list". The list starts with the most asked question type |
+| Must study | Choose a subject and see only its red chapters and red types, with how many are done. Opens or practises just those questions |
 | Repeated | The repeated questions themselves, in three groups that are never mixed: same question, same fact, same type. Each shows how often and in which papers. Sort by most asked, latest paper or easiest; filter by subject |
 | ⓘ note | Above the filters on every page: one tap explains what each choice on that page does (`filterHelp` in `js/app.js`) |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
@@ -75,7 +76,8 @@ Every 2026 Maths and Reasoning question, and 701 Maths and 1,138 Reasoning quest
 
 **Priority A, B, C:** a chapter's score is the papers it appears in × the sum of (times asked × ease) for its questions.
 Ease is 1 for easy, 0.7 for medium and 0.4 for hard. Chapters covering the first 50% of a subject's score are A, up to 80% are B, the rest are C.
-Question types follow the same rule inside their chapter. Equal scores get the same priority.
+Question types follow the same rule inside their chapter, but never rank above their chapter. Equal scores get the same priority.
+**Colours:** red = A, Must study; yellow = B, Study next; grey = C, Study last. So a red type is always a top type of a top chapter. The words are shown too, and the key is on Home, on the subject pages and in the ⓘ note.
 With fewer than 20 papers the app warns that counts and priorities are not reliable yet.
 
 ## How it works
