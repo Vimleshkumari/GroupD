@@ -1,0 +1,101 @@
+# number | chapter | question type | difficulty | method (Maths, Reasoning) or fact (Science, GK)
+1|Atoms and Molecules|Chemical formulas|easy|Symbols: Ag silver, Au gold, Pb lead
+2|Carbon Compounds|Bonds in carbon compounds|easy|Catenation and valency 4 let carbon make a very large number of compounds
+3|Metals and Non-metals|Ions|easy|A metal gives a cation and a non-metal gives an anion
+4|Life Processes|Heart and blood|medium|Lymph carries the fat absorbed from the intestine
+5|Electricity|Heating effect of current|easy|Tungsten is used in bulb filaments because of its very high melting point
+6|Electricity|Conductors and circuits|easy|Conventional current flows from the positive to the negative terminal
+7|Metals and Non-metals|Extraction of metals|easy|Refining removes impurities from the extracted metal
+8|Diversity of Living Organisms|Fungi|medium|Fungi have cell walls of chitin and reproduce by spores
+9|Force and Motion|Speed and acceleration|easy|Uniform motion on a straight line: constant speed in one direction
+10|Force and Motion|Simple machines|easy|Load is the weight or resistance that a machine lifts or moves
+11|Light|Images by lenses and mirrors|medium|Concave mirror, object between C and F: real, inverted, enlarged image beyond C
+12|Light|Images by lenses and mirrors|easy|Convex lens, object beyond 2F: small, real, inverted image
+13|Force and Motion|Newton's laws|easy|F = ma (2000 × 4 = 8000 N)
+14|Carbon Compounds|Properties of ethanol|medium|Acidified K₂Cr₂O₇ is an oxidising agent: it turns ethanol into ethanoic acid
+15|Metals and Non-metals|Properties of non-metals|easy|Metalloids have properties between metals and non-metals
+16|Life Processes|Transport in plants|easy|Transpiration pull lifts water in the xylem of tall trees
+17|Tissues|Plant tissues|medium|Dead supporting cells give a plant strength without using energy
+18|Our Environment|Waste|easy|Paper is biodegradable; plastic is not
+19|Our Environment|Waste|easy|Non-biodegradable substances stay for a long time and harm living things
+20|Light|Refraction|easy|First law of refraction: incident ray, refracted ray and normal lie in one plane
+21|Reproduction|Sexual reproduction|easy|Fertilisation is the fusion of the male and female gametes
+22|Diversity of Living Organisms|Animal groups|easy|Vertebrates have an internal skeleton that supports and moves the body
+23|Chemical Reactions|Types of reactions|easy|Decomposition: one compound breaks down using heat, light or electricity
+24|Work and Energy|Conservation of energy|medium|A higher start gives a roller coaster more speed at the bottom (mgh = ½mv²)
+25|Acids, Bases and Salts|Indicators|easy|Vanilla essence, onion and clove oil are olfactory (smell) indicators
+26|A5|medium
+27|I3|medium
+28|I5|hard
+29|RP7|easy
+30|SP2|easy
+31|S5|easy
+32|S1|medium
+33|W2|easy
+34|PL3|easy
+35|N3|easy
+36|N3|easy
+37|P4|easy
+38|P4|easy
+39|PL2|medium
+40|G6|easy
+41|T1|hard
+42|SP3|medium
+43|S1|easy
+44|RP6|medium
+45|ME6|medium
+46|I2|easy
+47|D1|medium
+48|N2|medium
+49|ME8|medium
+50|T1|medium
+51|CT|hard
+52|BX|medium
+53|BX|medium
+54|LS|easy
+55|LA|easy
+56|LA|medium
+57|LA|medium
+58|CS|easy
+59|CL|easy
+60|VC|medium
+61|VC|medium
+62|VC|easy
+63|VC|easy
+64|DN|easy
+65|NS|easy
+66|NA|easy
+67|NP|medium
+68|MS|easy
+69|MO|easy
+70|OD|easy
+71|OD|easy
+72|RK|medium
+73|CT|medium
+74|BC|medium
+75|BC|medium
+76|CS|easy
+77|RS|easy
+78|SU|hard
+79|SY|easy
+80|CW|easy
+81|Politics and elections|medium|Samrat Choudhary became Chief Minister of Bihar in April 2026
+82|Defence|hard|The Indian Army launched the AI platforms Kautilya and Q-FORCE in May 2026
+83|Environment|medium|CREA report, March 2026: Gurugram was India's most polluted city
+84|Awards|easy|Group Captain Shubhanshu Shukla received the Ashoka Chakra in January 2026
+85|Budget and schemes|medium|'Run for Sun' (May 2026) marked the success of PM Surya Ghar, the rooftop solar scheme
+86|Sports|medium|Sabastian Sawe ran the London Marathon 2026 in 1:59:30, the first official time under two hours
+87|Awards|medium|Michael B. Jordan won the Best Actor Oscar 2026 for 'Sinners'
+88|Budget and schemes|medium|Railways got much more money in Budget 2026-27 to improve links and logistics
+89|Budget and schemes|easy|Budget 2026-27 launched the Khelo India Mission for long-term sports growth
+90|Defence|medium|JAIMEX-25 is the India-Japan naval exercise of October 2025
+91|Defence|medium|MPATGM is India's third generation fire-and-forget anti-tank missile (test in January 2026)
+92|Laws and governance|medium|NITI Aayog coordinates the ministries' work on the SDGs
+93|States|medium|Wings India 2026, Asia's largest civil aviation event, was held in Hyderabad
+94|Politics and elections|medium|The Trinamool Congress (AITC) won 80 seats in the West Bengal election of May 2026
+95|Reports and indices|hard|NITI Aayog released a roadmap for better quality in school education (May 2026)
+96|Reports and indices|hard|NITI Aayog's 'cylindrical' school model aims to stop students from dropping out
+97|Sports|hard|D. Gukesh led SuperChess to team gold at the European Chess Club Cup 2025
+98|Sports|hard|Stockholm Chess Talents 2026 was held in Sweden
+99|Science and technology|hard|Sahasra Semiconductors built the new chip centre at Salarpur, Khushkhera (May 2026)
+100|International agreements|medium|The BBNJ High Seas Treaty protects sea life beyond national waters (in force January 2026)

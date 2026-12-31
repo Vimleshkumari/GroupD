@@ -1,0 +1,101 @@
+# number | chapter | question type | difficulty | method (Maths, Reasoning) or fact (Science, GK)
+1|Atoms and Molecules|Models of the atom|easy|Rutherford: the nucleus is small, dense and positively charged
+2|Atoms and Molecules|Atomic number and electrons|easy|A shell can hold at most 2n² electrons: K 2, L 8, M 18
+3|Diversity of Living Organisms|Biodiversity|medium|A biodiversity hotspot has many endemic species and has lost most of its habitat
+4|Metals and Non-metals|Ions|medium|Ionic solids are hard because of strong attraction, but break when the layers shift
+5|Electricity|Heating effect of current|easy|H = I²Rt: double resistance gives double heat for the same current
+6|Our Environment|Ozone layer|easy|The ozone layer absorbs the UV rays of the Sun
+7|Our Environment|Biological magnification|easy|Harmful chemicals reach the highest level at the top of the food chain
+8|Carbon Compounds|Hydrocarbons|easy|Unsaturated hydrocarbons such as ethene give addition reactions
+9|Magnetism|Magnetic field lines|easy|The right-hand thumb rule is also called Maxwell's corkscrew rule
+10|Force and Motion|Simple machines|easy|A less steep ramp needs less force for the same height
+11|Force and Motion|Simple machines|easy|Load is the weight or resistance that a machine lifts or moves
+12|Light|Images by lenses and mirrors|easy|A ray through the centre of curvature comes back on the same path
+13|Matter and Solutions|Colloids and suspensions|easy|Muddy water is a suspension
+14|Force and Motion|Newton's laws|easy|An unbalanced force makes an object at rest move
+15|Force and Motion|Newton's laws|easy|An unbalanced force makes an object at rest move
+16|Life Processes|Health and disease|easy|Chewing tobacco can cause mouth cancer
+17|Life Processes|Photosynthesis|easy|Stomata let gases in and out of the leaf
+18|Tissues|Plant tissues|easy|Apical meristem increases the length of the stem and root
+19|Acids, Bases and Salts|Acids and bases in water|easy|A base gives OH⁻ ions in water
+20|Light|Dispersion|medium|A second inverted prism recombines the colours into white light
+21|Light|Refraction|easy|Refraction makes objects in water look shifted from their real position
+22|Reproduction|Cell division and genes|easy|A human zygote has 46 chromosomes: 23 from each parent
+23|Carbon Compounds|Soaps and detergents|easy|Soap solution looks cloudy because micelles scatter light
+24|Diversity of Living Organisms|Adaptations|easy|A camel's hump stores fat to survive in extreme conditions
+25|Chemical Reactions|Types of reactions|easy|Decomposition: one compound breaks into simpler substances
+26|G5|easy
+27|AG|medium
+28|ME15|medium
+29|SP1|medium
+30|PL7|hard
+31|S5|easy
+32|I2|easy
+33|G6|medium
+34|I1|hard
+35|S1|medium
+36|W2|easy
+37|P5|hard
+38|P8|medium
+39|SP5|medium
+40|N3|easy
+41|N3|easy
+42|N3|easy
+43|RP5|easy
+44|PL2|medium
+45|AG|easy
+46|S6|easy
+47|P5|medium
+48|T1|hard
+49|T3|easy
+50|D2|medium
+51|WD|medium
+52|WD|medium
+53|FL|easy
+54|LS|easy
+55|CS|easy
+56|VC|easy
+57|VC|medium
+58|VC|easy
+59|NS|easy
+60|NA|easy
+61|MS|easy
+62|MS|easy
+63|MS|easy
+64|LA|easy
+65|LA|easy
+66|LA|medium
+67|OD|easy
+68|OD|easy
+69|VC|medium
+70|DS|medium
+71|DS|easy
+72|RW|easy
+73|RW|easy
+74|NA|easy
+75|BC|medium
+76|BC|hard
+77|RS|easy
+78|RS|easy
+79|SU|medium
+80|SY|easy
+81|Appointments|medium|Ashok Kumar Lahiri became Vice Chairman of NITI Aayog in April 2026
+82|Appointments|medium|R. Mukundan became President of the Confederation of Indian Industry (CII) for 2026-27
+83|Sports|medium|Vaibhav Sooryavanshi was the Most Valuable Player of IPL 2026
+84|Sports|easy|India and Sri Lanka hosted the men's T20 World Cup 2026
+85|Defence|hard|Yard 1280 (Shachi) was launched in Goa on 31 March 2026
+86|Environment|easy|Cyclone Montha hit the Andhra Pradesh coast in October 2025
+87|Laws and governance|medium|The DPDP Act bans tracking children and showing them targeted advertisements
+88|Sports|medium|Gurindervir Singh is the first Indian to run 100 m under 10.10 seconds (Ranchi, 2026)
+89|Budget and schemes|hard|The gender budget of 2026-27 is about ₹5.00 lakh crore
+90|Defence|medium|Vayushakti-26 was held at the Pokhran range, Jaisalmer (February 2026)
+91|Defence|medium|The India-Sri Lanka diving exercise IN-SLN DIVEX 2026 was held in Colombo
+92|Politics and elections|easy|The BJP formed its first West Bengal government after the 2026 election
+93|Environment|medium|Chhari-Dhand, a Ramsar site of 2026, is in Kutch district, Gujarat
+94|Sports|medium|The Asian Beach Games 2026 were held in Sanya, China
+95|Economy and banking|medium|The RBI kept a neutral policy stance in February 2026
+96|Awards|hard|Miltenyi Biotec won a BioSpectrum India award 2025 for cell and gene therapy
+97|Science and technology|medium|ISRO's LVM3-M6 launched the BlueBird Block-2 communication satellite (December 2025)
+98|Important days|easy|Martyrs' Day is on 30 January, the day Mahatma Gandhi died
+99|International events|medium|Cameroon hosted the WTO's 14th Ministerial Conference, MC14 (March 2026)
+100|International agreements|medium|India rejected the ruling of the Permanent Court of Arbitration on the Indus Waters Treaty (May 2026)

@@ -4253,3 +4253,223 @@
 2026-02-10-s3-q73|The steps +10, +15, +20, +25, +30 change by 5 each time. So 102 + 30 = 132.
 2026-02-10-s3-q76|One letter is enough: 2nd letters K→Z, S→H are −11. So L→A, and only YABE fits. Full pattern: every letter −11.
 2026-02-10-s3-q77|One letter is enough: 1st letters B→F, D→H are +4. Only ELO : IPS fits. Full pattern: every letter +4.
+2026-08-05-s3-q26|a² + b² = 81 − 26 = 55 is a multiple of 11, so the answer is too. Only 20,790 passes the test of 11 (2 − 0 + 7 − 9 + 0 = 0).
+2026-08-05-s3-q27|Try the options by adding 12% twice: 7187.50 + 12% = 8050, a round number, and 8050 + 966 = 9016. So 7187.50.
+2026-08-05-s3-q28|One year apart at 5% means the shares are 21 : 20, and 21 + 20 = 41. 1681 = 41 × 41. Akshay invests for less time, so he gets the bigger share: 21 × 41 = 861 (the only option that is a multiple of 21).
+2026-08-05-s3-q29|6 + 4 − 5 = 5 parts are 165, so one part is 33. The largest is 6 × 33 = 198.
+2026-08-05-s3-q30|1 h 21 min = 81 min. At 80 km/h that is 4/3 km a minute: 81 × 4/3 = 108 km. 108 ÷ 12 = 9.
+2026-08-05-s3-q31|Numbers in a row: the average is the middle, (5 + 71) ÷ 2 = 38.
+2026-08-05-s3-q32|3 × median = mode + 2 × mean, so the median is near the mean, one third of the way towards the mode. The gap is 16.32, one third is 5.44: 45.76 − 5.44 = 40.32.
+2026-08-05-s3-q33|LCM 42: 14 + 1 + 6 = 21 parts an hour, which is half of 42. So half the tank takes 1 hour.
+2026-08-05-s3-q34|Loss = 9500 − 7885 = 1615. 1% is 95, and 95 × 17 = 1615 (last digits 5 × 7 = 35).
+2026-08-05-s3-q35|The known digits add to 19. The next multiple of 3 is 21, so A + B = 2.
+2026-08-05-s3-q36|The zero at the end takes care of 10. The digits add to 25, and the next multiple of 3 is 27, so A = 2.
+2026-08-05-s3-q37|20 became 24: 4 more on 20 is 1/5 = 20%.
+2026-08-05-s3-q38|24 became 18: 6 less on 24 is 1/4 = 25%.
+2026-08-05-s3-q39|Multiply what is left. I: 0.41 × 0.03 ≈ 0.012. IV: 0.2 × 0.54 × 0.1 ≈ 0.011. The other two are far bigger. IV is the cheapest.
+2026-08-05-s3-q40|Half the base is 7, so 7-24-25 is the triangle and the height is 24. Area = 7 × 24 = 168.
+2026-08-05-s3-q41|Put sin A = 1: then cos A = √2 + 1. The value is √2 ÷ (√2 + 2) = 1 ÷ (√2 + 1), which is sin A ÷ cos A = tan A.
+2026-08-05-s3-q42|Same direction: 54 − 36 = 18 km/h = 5 m/s. Length 150 + 120 = 270. 270 ÷ 5 = 54 s.
+2026-08-05-s3-q43|Ten values: the two middle ones must add to 48. (2x − 15) + (x + 3) = 3x − 12 = 48, so x = 20.
+2026-08-05-s3-q44|The squares go down evenly: 4, 3, 2, 1. So the top and the bottom are both 2, and the value is 1.
+2026-08-05-s3-q45|Circumference 16π gives r = 8, and with height 15 the slant is 17 (8-15-17). Only the total surface matters: 8 × 25 = 200π = 628.57, and × 14 = 8800.
+2026-08-05-s3-q46|6% for 3 years is 18%. 18 × 50 = 900.
+2026-08-05-s3-q47|Sales has 20% = 240 people. 15% of 240 = 36 leave, so 240 − 36 = 204. IT gets 36 = 3% of 1200 more: 30 + 3 = 33%.
+2026-08-05-s3-q48|A bar over three digits means ÷ 999, and 74 ÷ 999 = 2 ÷ 27 (both ÷ 37). So 1 + 2/27 = 29/27.
+2026-08-05-s3-q49|Everything except √3 is a round number: 300 × 500√3 = 300 × 866 = 2,59,800.
+2026-08-05-s3-q50|Square both sides: 1 + 2 sin cos = 2, so sin cos = 1/2.
+2026-08-05-s3-q51|Seats clockwise, left = +, right = −. Put N at 1: R 4. E, T, W sit together, so S 2, W 5, T 6, E 7, I 3. From T (6) going left to R (4): E, N, S, I. Four between.
+2026-08-05-s3-q52|X is 4th from the top, so G 2 and D 3 just below it. Y is 3 places from G: 5. E is below X, so E 6 and F 1. Two between F and X.
+2026-08-05-s3-q53|B is 1st, H 2nd, Y 4th from the top. G is 3 places from Y: 7. T, F, R take 3, 5, 6 in that order, so 2 boxes are below F.
+2026-08-05-s3-q54|Every 1st letter in the options is A, so look at the others. 2nd letters: J, H, F, D, then B. 3rd letters: W, V, U, T, then S. So ABS.
+2026-08-05-s3-q55|Every letter moves +4. 1st letters: W→Z is only +3, so two options go. 2nd letters: U→Z is +5, R→V is +4. Only SRV−WVZ fits.
+2026-08-05-s3-q56|Both pairs must have the same jump. Test only the 3rd letters: N→X and L→V are both +10. No other option matches.
+2026-08-05-s3-q57|Both pairs must have the same jump. Test only the 3rd letters: M→P and O→R are both +3. No other option matches.
+2026-08-05-s3-q58|Slide along looking only for vowel – vowel – consonant. Found: I U T. That is 1.
+2026-08-05-s3-q59|Look only for what is new. RACK has one letter that PARK does not: C. Its code 9562 has one new digit: 2.
+2026-08-05-s3-q60|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: TSO, MUD and KID, so 3.
+2026-08-05-s3-q61|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: RUN, TON and OLD, so 3.
+2026-08-05-s3-q62|Change only the letter asked for: 3rd from the right in CLIMATE is A, a vowel, so +1 = B.
+2026-08-05-s3-q63|Change only the letter asked for: 5th from the left in BOUNCED is C, a consonant, so −1 = B.
+2026-08-05-s3-q64|Odd digits +3, even digits −1: 5216438 → 8145367. All seven digits are different, so none.
+2026-08-05-s3-q65|Differences grow by 15: 15, 30, 45, 60, then 75. So 541 + 75 = 616; the last digit 6 alone picks the option.
+2026-08-05-s3-q66|145→174 and 158→187: the rule is + 29. For 169 that gives 198; the last digit 8 alone picks the option.
+2026-08-05-s3-q67|Two steps are enough: 2nd → 3rd is × 2 + 4 (22→48) and 3rd → 4th is − 10 (48→38). Only 14–20–44–34 has both.
+2026-08-05-s3-q68|Rewrite with the real signs: 41 × 4 + 36 − 39 ÷ 3. Do × and ÷ first: 164 + 36 − 13 = 187.
+2026-08-05-s3-q69|After the swap: 30 − 12 ÷ 2 + 8 × 4. Do × and ÷ first: 30 − 6 + 32; only the last digit is needed: it is 6, so 56.
+2026-08-05-s3-q70|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +1 in three options (like U→V) but +4 in XV - YZ (V→Z).
+2026-08-05-s3-q71|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like L→P) but +5 in KPL (K→P).
+2026-08-05-s3-q72|The two ranks overlap: 38 + 44 = 82, which is 9 more than 73. Both people are inside that 9, so 9 − 2 = 7.
+2026-08-05-s3-q73|Seats clockwise, left = +, right = −. Put C at 1: P 2, Q 6. O is 3 places from P: 5. D is to the right of E, so D 3, E 4. From Q (6) going left to E (4): C, P, D. Three between.
+2026-08-05-s3-q74|P is Q's wife, Q is S's father, so P is S's mother. S is T's mother and T is U's daughter, so S is U's wife. P is the wife's mother.
+2026-08-05-s3-q75|S, E, W are brothers and sister. W is T's father and T is N's wife. S is female, so she is the wife's father's sister.
+2026-08-05-s3-q76|Slide along looking only for symbol – symbol – digit. Found: ^ / 6, % $ 4. That is 2.
+2026-08-05-s3-q77|Do not rewrite the series. Count from the right, skipping symbols: 8 5 4 9 2 5 8. The 7th is 8.
+2026-08-05-s3-q78|(II) puts Av, Dy, Bg, Em in one line round the table, so Cz gets the last seat and Em is on its right. (I) leaves two seats for Av and Cz. So (II) alone.
+2026-08-05-s3-q79|Both conclusions say the same thing: "some" between पहिए and मेज़. कुर्सी gives no sure link between them, so neither follows.
+2026-08-05-s3-q80|Only "all" is in both sentences and only "lm" is in both codes, so they match. Ignore the rest.
+2026-08-06-s1-q26|One year apart at 5% means the shares are 21 : 20, and 21 + 20 = 41. 1681 = 41 × 41. Manoj invests for less time, so he gets the bigger share: 21 × 41 = 861.
+2026-08-06-s1-q27|4410 ÷ 4000 = 1.1025, and 1.1025 is 1.05². So 5%. Check: 5% twice is 5 + 5 + 0.25 = 10.25%.
+2026-08-06-s1-q28|Take 180 km for A to B and B to C (it divides by 60, 90 and, with 360, by 72). Time 3 + 2 + 5 = 10 h for 720 km: 72.
+2026-08-06-s1-q29|Three equal parts: 3 ÷ (1/62 + 1/99 + 1/51). 62 and 51 average about 56, and 99 pulls it up: 1/62 ≈ .0161, 1/99 ≈ .0101, 1/51 ≈ .0196, together .0458. 3 ÷ .0458 = 65.5.
+2026-08-06-s1-q30|The difference of the radii is 6 and the distance is 10: 6-8-10, so the tangent is 8.
+2026-08-06-s1-q31|Work back: 1841 ÷ 1.4 = 1315, minus transport 118 = 1197. Beeru paid 95% of x, so x = 1197 ÷ 0.95 = 1260. (1197 = 63 × 19, so x = 63 × 20.)
+2026-08-06-s1-q32|3 + 2 + 1 = 6 parts are 18 cups, so one part is 3. Sugar is 2 parts = 6.
+2026-08-06-s1-q33|28 is 8 away from 36 and 12 away from 16, so the parts are 12 : 8 = 3 : 2. The 16% part is 2/5 of 2650 = 1060.
+2026-08-06-s1-q34|The other number is 11 × 1870 ÷ 22 = 1870 ÷ 2 = 935. The last digit is 5.
+2026-08-06-s1-q35|LCM 72: P does 3, Q does 2. In 4 days 20 parts are done, 52 are left. 52 ÷ 3 = 17.33.
+2026-08-06-s1-q36|× first: 16 − 20 + 4 = 0.
+2026-08-06-s1-q37|Savings change = income change − expense change. Income + 5000. Expense is 74.5% of 25,000 = 18,625, and 40% of it is 7450. 5000 − 7450 = −2450.
+2026-08-06-s1-q38|The known digits add to 32. The next multiple of 3 is 33, so A = 1.
+2026-08-06-s1-q39|Same time, so the profit follows the money: 24 : 36 = 2 : 3.
+2026-08-06-s1-q40|Multiply what is left. II: 0.02 × 0.6 = 0.012. No other shop goes below 0.03. II is the cheapest.
+2026-08-06-s1-q41|He keeps 78% and then 3/4 of it: 58.5%. 58.5% of 12,200 = 7137. Quick check: 0.585 × 12,000 = 7020, and 117 more is 0.585 × 200.
+2026-08-06-s1-q42|Put 11 values in order and take the 6th: 15, 17, 19, 21, 25, 28. The median is 28.
+2026-08-06-s1-q43|Same radius, so add the heights: 2200 ÷ (3.14 × 25) = 2200 ÷ 78.5 ≈ 28.03. The other height is 28.03 − 10 = 18.03.
+2026-08-06-s1-q44|At 30° the height is the distance ÷ √3: 90 ÷ √3 = 30√3 m.
+2026-08-06-s1-q45|12, 14, 11, 13 are 11 to 14 in a row, so the average is the middle: 12.5.
+2026-08-06-s1-q46|The interest is 400, which is half of 800: 50% in 8 years. 50 ÷ 8 = 6.25 = 25/4 %.
+2026-08-06-s1-q47|Total 76 gives x + y = 52. The mean gives 5x + 9y = 264. Five times the first is 260, so 4y = 4: y = 1, x = 51. 408 + 9 = 417.
+2026-08-06-s1-q48|Put A = 0 to test the options: the terms are 0 + 0 + 2 + 4 = 6. Only 4 sec²A + 2 also gives 6.
+2026-08-06-s1-q49|"One fifth of m" is m/5, "twice one third of n" is 2n/3. So m/5 = 2n/3.
+2026-08-06-s1-q50|1/3 × 22/7 × 14 × 14 × 28: 7 cancels, so 22 × 2 × 14 × 28 = 17,248, divided by 3. The top ends in 8.
+2026-08-06-s1-q51|T is on Wednesday, so U (three between) is on Sunday. W, E, Q come together: Thu, Fri, Sat. R is 4 days before E: Mon. Y gets Tue, so T is just after Y.
+2026-08-06-s1-q52|Seats clockwise, left = +, right = −. Put P at 1: D 4, Q 6. D is 2 places left of O: O 2. E is not beside O, so C 3, E 5. The 3rd seat to the right of C (3) is 6: Q.
+2026-08-06-s1-q53|R is 1st, H 2nd, so G (four between) is 7th. T and F need two between: 3 and 6. Y–B fill 4, 5, and F may not be just above Y, so T 3. Four boxes are below T.
+2026-08-06-s1-q54|1st letters: C, E, G, I, then K. 2nd letters: P, Q, R, S, then T. Only KTB has K and T.
+2026-08-06-s1-q55|Every letter moves +1. In YZV−ZBY, Z→B is +2, and the other two wrong options keep Y the same. So YAX−ZBY.
+2026-08-06-s1-q56|Test the 3rd letters first: they must move +3 (R→U). Only KUJ and EVH do. 2nd letters must also move +3 (S→V): V→Y is, U→W is not. So EVH : CYK.
+2026-08-06-s1-q57|Every letter moves −2. The 1st letter is enough: Z − 2 = X, and only XPNC starts with X.
+2026-08-06-s1-q58|Look only for what is new. ONCE has one letter that OPEN does not: C. Its code 9187 has one new digit: 9.
+2026-08-06-s1-q59|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: GIR, DEC and NOW, so 3.
+2026-08-06-s1-q60|Compare first digits to spot the numbers: largest 568 gives 8 (3rd digit), smallest 319 gives 1 (2nd digit). 8 + 1 = 9.
+2026-08-06-s1-q61|Odd digits +1, even digits −2. Change only the two digits asked for: 1 → 2 and 2 → 0. Difference = 2.
+2026-08-06-s1-q62|Odd digits −1, even digits +2. Change only the two digits asked for: 2 → 4 and 3 → 2. Sum = 6.
+2026-08-06-s1-q63|Differences are multiples of 11: 11, 22, 33, 44, then 55. So 302 + 55 = 357; the last digit 7 alone picks the option.
+2026-08-06-s1-q64|Add up each direction. East 23 + 3 and West 26 cancel. North 19, South 14: 5 north. So go back 5 km south.
+2026-08-06-s1-q65|Slide along looking only for odd digit – even digit – even digit. Found: 5 2 8, 3 6 8. That is 2.
+2026-08-06-s1-q66|Slide along looking only for odd digit – odd digit – odd digit. Found: 1 3 1, 3 1 3, 1 3 9, 3 9 3, 9 1 9, 1 9 3. That is 6.
+2026-08-06-s1-q67|Two steps are enough: 2nd → 3rd is + 13 (2→15) and 3rd → 4th is × 2 + 1 (15→31). Only 9–5–18–37 has both.
+2026-08-06-s1-q68|210→315 and 180→270: add half of the number. 240 + 120 = 360.
+2026-08-06-s1-q69|Check one gap only, from the 1st letter of the first group to the 1st letter of the second. It is +3 in three options (like C→F) but +6 in FJ - LO (F→L).
+2026-08-06-s1-q70|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −5 in three options (like H→C) but −4 in LJ - GF (J→F).
+2026-08-06-s1-q71|Between = total − both ranks = 44 − 16 − 9 = 19.
+2026-08-06-s1-q72|Sorted: AALNSTY. The letters are L (12) and T (20). Letters between = difference − 1 = 8 − 1 = 7.
+2026-08-06-s1-q73|Write the sorted word under the original: HISTOGRAM / AGHIMORST. In place: R, so 1.
+2026-08-06-s1-q74|Five between S and Y in a row of 7 means the two ends. D is just left of Y: Y 7, D 6, S 1, T 4. L, H, J take 2, 3, 5 in that order. Two people sit to the left of H.
+2026-08-06-s1-q75|Cp is Sj's wife. Sj and Qn are brother and sister, and Qn is Et's daughter. Et + Gy makes Et a mother, so she is the husband's mother.
+2026-08-06-s1-q76|S is E's sister. E is the father of W and T, and T is N's wife. So S is the wife's father's sister.
+2026-08-06-s1-q77|Do not rewrite the series. Count from the left, skipping numbers: E L £ F $. The 5th is $.
+2026-08-06-s1-q78|Rewrite with the real signs: 3 × 2 − 28 ÷ 7 + 4. 28 ÷ 7 = 4, and − 4 + 4 cancel, so 3 × 2 = 6.
+2026-08-06-s1-q79|(II) leaves Nisha or Mehul for the lowest marks. (I) says Mehul is 2nd, so Nisha is the lowest. Both are needed.
+2026-08-06-s1-q80|Together: S, U, then T > N. Nothing is said about R, so N or R can be the shortest. Not enough.
+2026-08-11-s1-q26|The height is twice the shadow (140 and 70). The lamp's full distance to the end of the shadow is 180 + 70 = 250, so the post is 2 × 250 = 500 cm.
+2026-08-11-s1-q27|Test the options in 3 : 5. Age 6 means the other is 10; after 12 years 18 and 22, which is 9 : 11.
+2026-08-11-s1-q28|Volume grows with height once and radius twice: 10 + 5 + 5 = 20, and a little more for growth on growth. 1.1 × 1.1025 = 1.21275, so 21.3%.
+2026-08-11-s1-q29|30 min at 40 is 20 km, 40 min at 60 is 40 km: 60 km in 70 min. 60 × 60 ÷ 70 = 51.43.
+2026-08-11-s1-q30|Add the two cases: the laptop's −10% and +10% cancel, and the desktop gives 15 + 20 = 35% = 28,000. So the desktop is 80,000: 15% is 12,000, and 12,000 − 8000 = 4000 is 10% of the laptop: 40,000.
+2026-08-11-s1-q31|Numbers in even steps: smallest + largest = 2 × average = 72.
+2026-08-11-s1-q32|The options show the rate that was meant: 20% × 3.5 years = 70% of 500 = 350. (With 29% it would be 507.50, which is not an option.)
+2026-08-11-s1-q33|From A take the steps: to B (8, 4), to C (4, 12). Cross multiply: 8 × 12 − 4 × 4 = 80, half is 40.
+2026-08-11-s1-q34|Half a year is 2.25%. The first deposit earns it twice, the second once: about 3 × 2.25% = 6.75% of 8138 = 549.3, plus a little interest on interest (4.1). So 553.43.
+2026-08-11-s1-q35|The median is one third of the way from the mean to the mode. The gap is 25.6, one third is 8.5: 62.4 − 8.5 = 53.9.
+2026-08-11-s1-q36|LCM 18: 6 + 2 + 1 = 9 parts an hour, which is half of 18. So half the tank takes 1 hour.
+2026-08-11-s1-q37|Savings change = income change − expense change. 39% of income − 50% of 88% (44%) of income = −5% of 70,900 = −3545.
+2026-08-11-s1-q38|25% growth is × 5/4 three times: 16,000 × 125/64 = 250 × 125 = 31,250.
+2026-08-11-s1-q39|Speeds 70 and 80: the second train gains 10 km every hour, so 150 km takes 15 hours. Distance = 150 × 15 = 2250.
+2026-08-11-s1-q40|The known digits add to 25. The next multiple of 3 is 27, so A = 2.
+2026-08-11-s1-q41|The known digits add to 18, already a multiple of 3. So A + B = 0.
+2026-08-11-s1-q42|Add the digits: 5 + 3 + 2 + 8 = 18. The others give 15, 15 and 15.
+2026-08-11-s1-q43|A : B = 3 : 1, so A gets 3/4: 5524 ÷ 4 = 1381, × 3 = 4143.
+2026-08-11-s1-q44|Multiply what is left. IV: 0.05 × 0.8 × 0.32 ≈ 0.013. No other shop goes below 0.17. IV is the cheapest.
+2026-08-11-s1-q45|The difference is always 24. When the father is twice the son, the son is 24. That is in 2 years, so now 22.
+2026-08-11-s1-q46|85 and 65 have equal groups of 100 and balance at 75, which is the full average. So the rest is also 75.
+2026-08-11-s1-q47|He saves 1/8, so he spends 7/8 = 3654. One part is 522, and 8 parts are 4176 (3654 + 522).
+2026-08-11-s1-q48|The first part simplifies to cosec + cot, the same as what is taken away, so the value is 0. Test with 45°: cot 1, cosec √2 gives √2 ÷ (2 − √2) = √2 + 1, and √2 + 1 goes away.
+2026-08-11-s1-q49|12 and 13 mean the triangle 5-12-13. Read the ratio from it: 12/5.
+2026-08-11-s1-q50|Air force: 30 in 2021 and 40 in 2022. 10 more on 30 is 1/3 = 33⅓%.
+2026-08-11-s1-q51|D is on Sunday, so R is on Wednesday. If A is Thu and B Sat, Q falls on Friday, which is not allowed. So A Tue, B Thu, C Fri, P Sat, Q Mon. Six after Q.
+2026-08-11-s1-q52|W is on Friday, so Q is on Tuesday. R–U need two days together: Sat, Sun. Y–T: Wed, Thu, and E Mon. One exam after R.
+2026-08-11-s1-q53|Only L is above K: L 6, K 5, H 4. That already gives 3 people below H.
+2026-08-11-s1-q54|Follow only the 2nd letters: F, O, X, G, then P: +9 each time. Only NPT has P there.
+2026-08-11-s1-q55|Slide along looking only for vowel – consonant – vowel. Found: E D I, I S I. That is 2.
+2026-08-11-s1-q56|Change only the letter asked for: 2nd from the right in ABANDON is O, a vowel, so +1 = P.
+2026-08-11-s1-q57|No need to write new words: only B, F, J, P, V turn into vowels. Words without them: KGS, NUS and DAM, so 3.
+2026-08-11-s1-q58|One step back gives a vowel only from B, F, J, P, V. THIS, KIND and CORE have none of them; FLOP has F and P. So one word.
+2026-08-11-s1-q59|Squares going down: 9², 8², 7², 6², 5², so 4² = 16.
+2026-08-11-s1-q60|21→41 and 33→65: the rule is × 2 − 1. For 45 that gives 89; the last digit 9 alone picks the option.
+2026-08-11-s1-q61|Rewrite with the real signs: 8 × 6 − 15 ÷ 3 + 5. 15 ÷ 3 = 5, and − 5 + 5 cancel, so 8 × 6 = 48.
+2026-08-11-s1-q62|Rewrite with the real signs: 89 + 72 ÷ 12 × 4 − 25. 72 ÷ 12 × 4 = 24, and + 24 − 25 is just − 1, so 88.
+2026-08-11-s1-q63|Rewrite with the real signs: 53 × 4 + 18 − 64 ÷ 8. Do × and ÷ first: 212 + 18 − 8; only the last digit is needed: it is 2, so 222.
+2026-08-11-s1-q64|Every letter moves +2. Follow the 2nd letter: C + 2 = E, and only BEHK has E there.
+2026-08-11-s1-q65|Every letter moves −3. The 1st letters are enough: I→F is −3, but T→O is −5, K→G is −4 and E→C is −2.
+2026-08-11-s1-q66|Test the 3rd letters first: they must move +3 (S→V). Only LVW and FPI do. 2nd letters must move +2 (N→P): P→R is, V→W is not. So FPI : CRL.
+2026-08-11-s1-q67|Check one gap only, from the 1st to the 2nd letter. It is −3 in three options (like R→O) but −2 in NLJ (N→L).
+2026-08-11-s1-q68|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is −6 in three options (like R→L) but −5 in OH - LC (H→C).
+2026-08-11-s1-q69|Vowels go back 4: O→K, I→E, E→A, so NOTICE → NKTECA. The latest letters are T, N, then K: the 3rd from the right is K.
+2026-08-11-s1-q70|Add up each direction. South 18 + 7 and North 25 cancel. East 13, West 12: 1 east. So go back 1 km west.
+2026-08-11-s1-q71|East 6 and West 6 cancel. South 4 + 8 = 12. So go back 12 km north.
+2026-08-11-s1-q72|E is 3rd, so Q is 6th and D 4th. O–P need two seats together: 1, 2. C gets 5, so one person is to its right.
+2026-08-11-s1-q73|X is 4th. W is 2 places away and not at the right end, so W 2, Z 3. V–U need two seats together: 5, 6. U is at the right end.
+2026-08-11-s1-q74|16→255 and 11→120: the rule is n² − 1. For 13 that gives 168.
+2026-08-11-s1-q75|P and Q are children of R and S, and S is T's son. P is male and two generations below T: the son's son.
+2026-08-11-s1-q76|हिमेश is the father of ईशांत's wife जया. गौरी is हिमेश's sister and शाहिद is her son: the wife's father's sister's son.
+2026-08-11-s1-q77|Do not rewrite the series. Count from the left, skipping numbers: Ω @ & $ % ^. The 6th is ^.
+2026-08-11-s1-q78|Do not rewrite the series. Count from the right, skipping symbols: 1 7 4 9 6 3 2. The 7th is 2.
+2026-08-11-s1-q79|(I) fixes A, B, D and leaves two seats for C and E. (II) puts E just left of C, which settles them. Both are needed.
+2026-08-11-s1-q80|I fails: "some" + "some" gives no sure link between साबुन and फल. II fails: only some शावक are फल, so "all" is not sure.
+2026-08-25-s3-q26|47 is 24 more than the average 23. Share it among 6 elections: 24 ÷ 6 = 4. 23 + 4 = 27.
+2026-08-25-s3-q27|6048 ÷ 3500 = 1.728, and 1.728 = 1.2³. So 3 years.
+2026-08-25-s3-q28|Test 180, the only option that both 45 and 60 divide: 4 h + 3 h = 7 h.
+2026-08-25-s3-q29|Y's 15 parts are 75, so one part is 5. X has 12 × 5 = 60.
+2026-08-25-s3-q30|Cost 43,670 ÷ 22 = 1985, price 39,760 ÷ 20 = 1988: ₹3 profit on each. 1227 ÷ 3 = 409.
+2026-08-25-s3-q31|4488 is even, and 4 − 4 + 8 − 8 = 0, so 11 divides it. 2 and 11 make 22.
+2026-08-25-s3-q32|Only the difference of the rates matters: 8 − 3.5 = 4.5% a year, 9% in 2 years. 9% of 3,00,000 = 27,000.
+2026-08-25-s3-q33|2 × mother = 4 × daughter, so the mother is twice the daughter. 72 is 3 parts of 24, and the difference is one part: 24.
+2026-08-25-s3-q34|The highest class is 30-40, so the mode is between 30 and 40: only 34 fits inside. Check: 30 + 6/15 × 10 = 34.
+2026-08-25-s3-q35|Take 108 parts: Aman does 4 a day, Bela 25% more = 5. In 10 days 90 are done. 18 ÷ 4 = 4.5 more days: 14.5.
+2026-08-25-s3-q36|X sold for 2500 + 947 = 3447 after 0.16 × 0.63 = 0.1008. Y is sold at 0.14, so 3447 × 0.14 ÷ 0.1008 = 4787.5. That is 2287.5 over 2500 = 91.5%.
+2026-08-25-s3-q37|Take savings 100 and expense 200, income 300. Expense −12, savings +18: +6 on 300 = 2%.
+2026-08-25-s3-q38|The side is 948 ÷ 4 = 237. 7² ends in 9, and 237 is a multiple of 3, so the area is a multiple of 9: 56,169 (digits add to 27). 56,149 does not pass.
+2026-08-25-s3-q39|20% is one fifth: 7545 ÷ 5 = 1509. 7545 + 1509 = 9054; the last digit 4 alone picks the option.
+2026-08-25-s3-q40|Downstream 72 ÷ 3 = 24, upstream 48 ÷ 4 = 12. The boat is the middle: 18.
+2026-08-25-s3-q41|1,20,000 × 0.82 × 0.93: 12 × 82 × 93 ends in 2 (2 × 2 × 3 = 12). Only 91,512 ends in 2.
+2026-08-25-s3-q42|Volume = surface × r ÷ 3. r² = 28.26 ÷ 12.56 = 2.25, so r = 1.5. 28.26 ÷ 2 = 14.13.
+2026-08-25-s3-q43|Girls are 4.5 more, and they are 20 of 45: the boys are 4.5 × 20/45 = 2 below 73. Boys 71, girls 75.5: × 20 = 1510.
+2026-08-25-s3-q44|Work with decimals first: the value is 4.85. .85 = 17/20, so 4 17/20.
+2026-08-25-s3-q45|A is 15% and C is 25%: 15 : 25 = 3 : 5.
+2026-08-25-s3-q46|The third number is double the first, so the fourth is double the second: 2 × 4√5 = 8√5.
+2026-08-25-s3-q47|A rhombus is a parallelogram: base × height = 8 × 6 = 48.
+2026-08-25-s3-q48|Take the roots one by one: 16 + 0.11 − 2.9 = 13.21. The last digit 1 and the size 13 leave only one option.
+2026-08-25-s3-q49|The top is sin² − cos² = (sin − cos)(sin + cos). One bracket cancels: sin x + cos x.
+2026-08-25-s3-q50|The top becomes 1 and the bottom 1 + sin θ. Compare with the given form: k = sin θ.
+2026-08-25-s3-q51|Seats clockwise, left = +, right = −. Put C at 4: E 3, A 1, D 6. G is 2 places left of F: F 5, G 7, and B gets 2. From G (7) going right to E (3): D, F, C. Three between.
+2026-08-25-s3-q52|W 6, so B 2 and A 1. C is odd but not 5: 3. V is even: 4. U gets 5. Two between U and B.
+2026-08-25-s3-q53|H 5, G 6, P 1, L 2. J is on an even floor: 4. K gets 3, so two people are below K.
+2026-08-25-s3-q54|From the top: L, Q, I, S. At the bottom: J, K. R gets the only place left, 5th. One box between R and K.
+2026-08-25-s3-q55|1st letters: J, S, B, K, then T: +9 each time. 2nd letters: T, C, L, U, then D. Only TDC has T and D.
+2026-08-25-s3-q56|All letters move −10. Go back from VRO with +10: F, B, Y. That leaves two options; then Y − 10 = O, so % = SOL.
+2026-08-25-s3-q57|N→K is −3, so go back from BGJ with +3. The 2nd letter is enough: G + 3 = J, and only EJM has J there.
+2026-08-25-s3-q58|Slide along looking only for consonant – vowel – consonant. Found: K I F, R I Z, Z O K, K U F, F U K, X A B. That is 6.
+2026-08-25-s3-q59|Look only for what is new. LONE has one letter that SOLE does not: N. Its code 7281 has one new digit: 7.
+2026-08-25-s3-q60|The two letters are A (ZAP) = 1 and U (YOU) = 21. Letters between = difference − 1 = 20 − 1 = 19.
+2026-08-25-s3-q61|The two letters are B (EBB) = 2 and I (ION) = 9. Letters between = difference − 1 = 7 − 1 = 6.
+2026-08-25-s3-q62|R is N's son and D is his father, so N is his mother. N and U are J's children. J is the mother's mother.
+2026-08-25-s3-q63|Odd digits +1, even digits −2. Change only the two digits asked for: 5 → 6 and 3 → 4. Sum = 10.
+2026-08-25-s3-q64|Odd digits +1, even digits −2. Change only the two digits asked for: 2 → 0 and 6 → 4. Sum = 4.
+2026-08-25-s3-q65|Add up each direction. West 9 + 2 and East 11 cancel. North 13, South 7: 6 north. So go back 6 km south.
+2026-08-25-s3-q66|Slide along looking only for odd digit – odd digit – odd digit. Found: 3 3 7, 1 5 1, 5 1 5, 1 5 7, 7 7 9. That is 5.
+2026-08-25-s3-q67|31→122 and 24→94: the rule is × 4 − 2. For 19 that gives 74.
+2026-08-25-s3-q68|14→195 and 11→120: the rule is n² − 1. For 15 that gives 224.
+2026-08-25-s3-q69|Two options have # = ZBA, and the jump ZBA→XZY is −2. Then S − 2 = Q must be in the middle of %, so OQP.
+2026-08-25-s3-q70|Check one gap only, from the 2nd letter of the first group to the 2nd letter of the second. It is +7 in three options (like U→B) but +6 in HN:OT (N→T).
+2026-08-25-s3-q71|Check one gap only, from the 1st to the 2nd letter. It is +4 in three options (like A→E) but +6 in OUA (O→U).
+2026-08-25-s3-q72|Write the sorted word under the original: STICKER / CEIKRST. In place: I, so 1.
+2026-08-25-s3-q73|Sorted: ADENRTV. The letters are D (4) and R (18). Letters between = difference − 1 = 14 − 1 = 13.
+2026-08-25-s3-q74|J, L, P sit together and so do K, O, M. K is 3 places right of L and N is 2 places left of O: J L P N K O M. Three pairs are neighbours; N and O are not.
+2026-08-25-s3-q75|C is the mother of R and U. U is M's wife and M is B's father, so U is B's mother. C is the mother's mother.
+2026-08-25-s3-q76|Slide along looking only for digit – symbol – letter. Found: 7 % G, 2 * R. That is 2.
+2026-08-25-s3-q77|Rewrite with the real signs: 9 ÷ 3 + 5 × 6 − 10. Do × and ÷ first: 3 + 30 − 10 = 23.
+2026-08-25-s3-q78|I fails: it goes against "no पैर is मुख". II fails: it goes against "some हाथ are पैर".
+2026-08-25-s3-q79|I fails: it goes against "no बिस्किट is कैंडी". II fails: it goes against "all बिस्किट are वेफर".
+2026-08-25-s3-q80|The steps get smaller by 2: −20, −18, −16, −14, so next −12. 22 − 12 = 10.

@@ -1,17 +1,18 @@
-// Reads the 2025 book (one PDF with many papers) and writes one work file per paper, like extract.mjs does.
-// Usage: node extract-book.mjs book.pdf   ->   work/<date>-s<shift>.json
+// Reads a book (one PDF with many papers) and writes one work file per paper, like extract.mjs does.
+// Usage: node extract-book.mjs book.pdf [set numbers, like 9,10]   ->   work/<date>-s<shift>.json
 import fs from 'node:fs';
 import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { joinBookWords, joinSplitWords } from './spaces.mjs';
 
-const file = process.argv[2], PAGES = +(process.argv[3] ?? 1435), PARTS = 6;
+const [, , file, only] = process.argv, PARTS = 6;
+const places = JSON.parse(fs.readFileSync(`work/layout-${path.basename(file, '.pdf')}.json`)), PAGES = places.at(-1).page;
 const run = promisify(execFile), size = Math.ceil(PAGES / PARTS);
 const raw = (await Promise.all(Array.from({ length: PARTS }, (_, i) =>
   run('pdftotext', ['-raw', '-f', i * size + 1, '-l', Math.min(PAGES, (i + 1) * size), '-enc', 'UTF-8', file, '-'].map(String), { encoding: 'utf8', maxBuffer: 1e8 })))).map(r => r.stdout).join('\n');
 
-const layout = new Map(JSON.parse(fs.readFileSync('work/book-layout.json')).map(q => [`${q.set}-${q.n}`, q]));
+const layout = new Map(places.map(q => [`${q.set}-${q.n}`, q]));
 const UP = '⁰¹²³⁴⁵⁶⁷⁸⁹', DOWN = '₀₁₂₃₄₅₆₇₈₉';
 const script = (s, up) => {
   const out = [...s].map(c => /\d/.test(c) ? (up ? UP : DOWN)[c] : /[-−–]/.test(c) ? (up ? '⁻' : '₋') : c === '+' ? (up ? '⁺' : '₊') : null);
@@ -24,18 +25,27 @@ const clean = raw.replace(/\r/g, '').replace(/\f/g, '\n')
 const text = joinBookWords(joinSplitWords(clean, known));
 
 const MONTHS = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'];
-const SUBJECTS = { 'General Science': 'General Science', Mathematics: 'Maths', 'General Intelligence & Reasoning': 'Reasoning', 'General Awareness': 'General Awareness' };
-const tidy = s => (s || '').replace(/\s+/g, ' ').trim();
+// Split words over two lines, and powers and charges that the layout did not mark as small digits.
+const tidy = s => (s || '').replace(/\s+/g, ' ').trim()
+  .replace(/([\u095D\u093C]\u093F) ए(?![\u0900-\u0963])/g, '$1ए').replace(/\b(cm|km|2n)([23])\b/g, (_, a, d) => a + UP[d]).replace(/\bCO32-/g, 'CO₃²⁻').replace(/\bCO2(?!\d)/g, 'CO₂').replace(/SO4(?=\()/g, 'SO₄')
+  .replace(/(?<=\((?:H|Na)|Cu)\+(?=\)|में)/g, '⁺').replace(/\(OH-\)/g, '(OH⁻)').replace(/⁺में/g, '⁺ में').replace(/CO₂के/g, 'CO₂ के').replace(/(^|\s)के ले(?= के पत्ते)/g, '$1केले');
 const shifts = new Map();
 const totals = {};
 fs.mkdirSync('work', { recursive: true });
-for (const part of text.split(/(?=RRB Level-1 2024 Set \d+ ·)/).slice(1)) {
-  const [, set, day, month, year, time] = /^RRB Level-1 2024 Set (\d+) · (\d+) (\w+) (\d+) · (.*?) · Hindi/.exec(part);
+for (const part of text.split(/(?=RRB Level-1 \d{4} Set \d+ ·)/).slice(1)) {
+  const [, exam, set, day, month, year, time] = /^RRB Level-1 (\d{4}) Set (\d+) · (\d+) (\w+) (\d+) · (.*?) · Hindi/.exec(part);
   const date = `${year}-${String(MONTHS.indexOf(month) + 1).padStart(2, '0')}-${day.padStart(2, '0')}`;
   const shift = (shifts.get(date) ?? 0) + 1; shifts.set(date, shift);
+  if (only && !only.split(',').includes(set)) continue;
   const id = `${date}-s${shift}`;
-  const questions = part.split(/\n(?=Q\d+ (?:General Science|Mathematics|General Intelligence & Reasoning|General Awareness)\s*\n)/).slice(1).map(chunk => {
-    const [, n, tag] = /^Q(\d+) (.*?)\s*\n/.exec(chunk);
+  // Some books name the subject after the question number, others the topic, so the subject comes from the number.
+  let next = 1;
+  const chunks = part.split(/\n(?=Q\d+ .*\n)/).slice(1).reduce((all, chunk) => {
+    if (+/^Q(\d+)/.exec(chunk)[1] === next) { all.push(chunk); next++; } else all[all.length - 1] += '\n' + chunk;
+    return all;
+  }, []);
+  const questions = chunks.map(chunk => {
+    const n = +/^Q(\d+)/.exec(chunk)[1];
     const place = layout.get(`${set}-${n}`), flags = [];
     let body = chunk.slice(chunk.indexOf('\n')), from = 0;
     for (const s of place.small) { // digits that belong above or below the line
@@ -54,10 +64,10 @@ for (const part of text.split(/(?=RRB Level-1 2024 Set \d+ ·)/).slice(1)) {
     if (!ask) flags.push('text');
     if (place.images.length) flags.push('formula');
     if (!flags.includes('options') && (place.images.some(([, y, , h]) => y + h / 2 < place.a + 6) || new Set(options.map(tidy)).size < 4)) flags.push('options');
-    return { id: `${id}-q${n}`, subject: SUBJECTS[tag], question: ask.replace(/(?<=[ऀ-ॿ)] ?\?) \d{4,6}$/, ''), options: options.map(o => tidy(o.replace('✓', ''))), answer: ticks.indexOf(true), flags };
+    return { id: `${id}-q${n}`, subject: n < 26 ? 'General Science' : n < 51 ? 'Maths' : n < 81 ? 'Reasoning' : 'General Awareness', question: ask.replace(/(?<=[ऀ-ॿ)] ?\?) \d{4,6}$/, ''), options: options.map(o => tidy(o.replace('✓', ''))), answer: ticks.indexOf(true), flags };
   });
   for (const q of questions) for (const f of q.flags) (totals[f] ??= []).push(q.id);
   if (questions.length !== 100 || questions.some((q, i) => !q.id.endsWith(`-q${i + 1}`))) console.log(id, 'questions', questions.length);
-  fs.writeFileSync(`work/${id}.json`, JSON.stringify({ id, cycle: 'Group D 2024', date, shift, time, set: +set, file: path.basename(file), questions }, null, 1));
+  fs.writeFileSync(`work/${id}.json`, JSON.stringify({ id, cycle: `Group D ${exam}`, date, shift, time, set: +set, file: path.basename(file), questions }, null, 1));
 }
 console.log(shifts.size, 'days', Object.entries(totals).map(([f, l]) => `${f}: ${l.length} ${l.slice(0, 8)}`));

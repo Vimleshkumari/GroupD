@@ -44,8 +44,12 @@ function expand([a, b, c, d]) {
   return [chapter, type, b, method];
 }
 
+// These papers were added after the others. They are read last in their year, because a repeated question keeps the id of
+// the first paper read, and the tricks and the Done marks in the app hang on that id. The app still gets everything by date.
+const ADDED_LATER = ['2026-08-05-s3', '2026-08-06-s1', '2026-08-11-s1', '2026-08-25-s3'];
+const late = file => ADDED_LATER.includes(file.replace('.txt', '')) ? 1 : 0;
 const yearOf = id => id < '2026-03' ? 2025 : 2026; // the 2025 exam ran from November 2025 to February 2026
-for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort((a, b) => yearOf(b) - yearOf(a) || a.localeCompare(b))) {
+for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort((a, b) => yearOf(b) - yearOf(a) || late(a) - late(b) || a.localeCompare(b))) {
   const id = file.replace('.txt', ''), year = years[yearOf(id)], { papers, byKey, partial } = year;
   const paper = JSON.parse(fs.readFileSync(`work/${id}.json`));
   const [y, m, d] = paper.date.split('-');
@@ -88,6 +92,14 @@ for (const file of fs.readdirSync('labels').filter(f => f.endsWith('.txt')).sort
     });
   });
 }
+const byDate = (a, b) => a.id.localeCompare(b.id, 'en', { numeric: true });
+for (const { papers, byKey } of Object.values(years)) {
+  papers.sort(byDate);
+  for (const q of byKey.values()) {
+    const seen = q.papers.map((id, i) => ({ id, n: q.numbers[i] })).sort(byDate);
+    q.papers = seen.map(p => p.id); q.numbers = seen.map(p => p.n);
+  }
+}
 const every = Object.values(years).flatMap(y => [...y.byKey.values()]);
 for (const id of [...sameAs.keys(), ...sameAs.values()]) if (!keyOf.has(id)) problems.push(`same.list: ${id} not found`);
 for (const id of [...tricks.keys(), ...corrections.keys(), ...diagrams.keys(), ...sketches.keys()]) if (!every.some(q => q.id === id)) problems.push(`tricks.list, corrections.list, diagrams.list or sketches.list: ${id} not found`);
@@ -102,7 +114,7 @@ for (const [, , chapter] of memoryList) if (!lessons.some(l => l.chapter === cha
 if (problems.length) { console.error(problems.join('\n')); process.exit(1); }
 const lines = list => list.map(x => '    ' + JSON.stringify(x)).join(',\n');
 for (const [year, { papers, byKey, waiting }] of Object.entries(years)) {
-  const questions = [...byKey.values()];
+  const questions = year === '2026' ? [...byKey.values()].sort(byDate) : [...byKey.values()];
   fs.writeFileSync(year === '2026' ? '../data/questions.json' : `../data/questions-${year}.json`, `{\n  "names": ${JSON.stringify(names)},\n  "papers": [\n${lines(papers)}\n  ],\n  "questions": [\n${lines(questions)}\n  ]\n}\n`);
   console.log(`${year}: ${papers.length} papers, ${questions.length} questions, ${questions.filter(q => q.image).length} with pictures${waiting ? `, ${waiting} still without a label` : ''}`);
 }

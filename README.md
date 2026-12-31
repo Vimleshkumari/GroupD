@@ -55,5 +55,5 @@ Put the PDFs in `pdf/`, run `npm install` once inside `tools/`, then from `tools
    Write a pen sketch for every other Reasoning question in `labels/sketches.list`.
 4. `node build.mjs` updates the files in `data/`.
 
-The 2025 book of 101 papers has its own tools: `extract-book.mjs`, `crop-book.mjs` and `label-book.mjs`.
+The books with many papers (2025, and four papers of 2026) have their own tools: `extract-book.mjs`, `crop-book.mjs` and `label-book.mjs`.
 See [PROJECT.md](PROJECT.md).

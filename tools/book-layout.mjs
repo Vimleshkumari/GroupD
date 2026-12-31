@@ -1,6 +1,7 @@
-// Finds where each question of the 2025 book is on its page, with its formula pictures, ticks and raised or lowered digits.
-// Usage: node book-layout.mjs book.pdf   ->   work/book-layout.json   (used by extract-book.mjs and crop-book.mjs)
+// Finds where each question of a book (one PDF with many papers) is on its page, with its formula pictures, ticks and raised or lowered digits.
+// Usage: node book-layout.mjs book.pdf   ->   work/layout-<book name>.json   (used by extract-book.mjs and crop-book.mjs)
 import fs from 'node:fs';
+import path from 'node:path';
 import { execFile } from 'node:child_process';
 import { promisify } from 'node:util';
 import { fileURLToPath } from 'node:url';
@@ -13,13 +14,13 @@ if (part === undefined) {
   const pages = all.flat().sort((a, b) => a.page - b.page);
   let set = 0;
   const questions = pages.flatMap(p => p.questions.map(q => { if (q.n === 1) set++; return { set, page: p.page, ...q }; }));
-  fs.writeFileSync('work/book-layout.json', JSON.stringify(questions));
+  fs.writeFileSync(`work/layout-${path.basename(file, '.pdf')}.json`, JSON.stringify(questions));
   console.log('questions', questions.length, 'with pictures', questions.filter(q => q.images.length).length, 'with raised digits', questions.filter(q => q.small.length).length, 'unplaced pictures', pages.reduce((s, p) => s + p.lost, 0));
   process.exit(0);
 }
 
 const doc = await getDocument({ data: new Uint8Array(fs.readFileSync(file)), verbosity: 0 }).promise, out = [];
-for (let page = 5 + +part; page <= doc.numPages; page += PARTS) {
+for (let page = 4 + +part; page <= doc.numPages; page += PARTS) {
   const p = await doc.getPage(page), images = [], questions = [];
   const { items } = await p.getTextContent();
   let last = null;

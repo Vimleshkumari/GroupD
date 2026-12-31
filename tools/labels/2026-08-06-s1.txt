@@ -1,0 +1,101 @@
+# number | chapter | question type | difficulty | method (Maths, Reasoning) or fact (Science, GK)
+1|Atoms and Molecules|Isotopes|medium|Isotopes have the same chemical properties
+2|Atoms and Molecules|Atomic number and electrons|easy|A shell can hold at most 2n² electrons: K 2, L 8, M 18
+3|Life Processes|Heart and blood|easy|Systole is contraction of the heart; diastole is relaxation
+4|Diversity of Living Organisms|Classification|easy|Similar genetic code is the best proof of close relationship
+5|Electricity|Heating effect of current|medium|Heating elements need high resistivity: more heat for the same current
+6|Electricity|Series and parallel|easy|Parallel resistance is less than the smallest resistor
+7|Our Environment|Food chain|easy|Food chains have only 3-4 levels because little energy reaches the next level
+8|Our Environment|Climate change|medium|Venus is hotter than Mercury because of its strong greenhouse effect
+9|Tissues|Animal tissues|medium|Epithelial tissue protects, secretes and absorbs; red blood cells are made in bone marrow
+10|Light|Eye defects|easy|Accommodation: the eye lens changes its focal length
+11|Carbon Compounds|Hydrocarbons|medium|Methane and chlorine in sunlight give a substitution reaction, not addition
+12|Force and Motion|Circular motion|easy|Uniform circular motion: constant speed, but the direction of velocity keeps changing
+13|Force and Motion|Motion graphs|easy|Uniform speed: distance-time graph is a straight line with constant slope
+14|Matter and Solutions|Colloids and suspensions|easy|Suspension particles can be seen with the eye and settle when left still
+15|Control and Coordination|Neuron structure|easy|Path of an impulse: dendrite → cell body → axon → axon ending
+16|Acids, Bases and Salts|Acids and bases in water|medium|A base in water conducts electricity because its OH⁻ ions carry charge
+17|Light|Refraction|easy|Refraction makes objects in water look shifted from their real position
+18|Reproduction|Sexual reproduction|easy|Frogs have external fertilisation in water
+19|Life Processes|Respiration|easy|Respiration uses oxygen to break down food for the work of the cells
+20|Carbon Compounds|Soaps and detergents|medium|Saponification makes soap: sodium or potassium salts of long-chain carboxylic acids
+21|Chemical Reactions|Types of reactions|medium|Na₂SO₄ + BaCl₂ is double displacement and gives a precipitate
+22|Metals and Non-metals|Ores and reactivity series|medium|Iron displaces copper from copper sulphate, so red-brown copper forms on the nail
+23|Sound|Uses of ultrasound|easy|Ultrasound cleans delicate parts without physical damage
+24|Work and Energy|Work done|medium|Area under a force-displacement graph is the work: double displacement, double area
+25|Work and Energy|Power|easy|10 W means 10 J of work every second
+26|I5|hard
+27|I3|easy
+28|SP1|medium
+29|SP1|hard
+30|G2|medium
+31|PL8|hard
+32|RP4|easy
+33|RP2|medium
+34|L2|easy
+35|W3|medium
+36|N2|easy
+37|P5|hard
+38|N3|easy
+39|RP5|easy
+40|PL2|medium
+41|P2|medium
+42|S1|easy
+43|ME5|medium
+44|T2|easy
+45|D4|easy
+46|I2|medium
+47|S4|hard
+48|T1|medium
+49|A6|easy
+50|ME6|medium
+51|WD|medium
+52|CT|medium
+53|BX|hard
+54|LS|easy
+55|LA|easy
+56|LA|medium
+57|LA|easy
+58|CL|easy
+59|VC|medium
+60|TN|easy
+61|DN|easy
+62|DN|easy
+63|NS|easy
+64|DS|medium
+65|CS|easy
+66|CS|medium
+67|NP|medium
+68|NA|easy
+69|OD|easy
+70|OD|easy
+71|RK|easy
+72|AO|medium
+73|AO|medium
+74|RW|medium
+75|BC|hard
+76|BC|medium
+77|RS|easy
+78|MS|easy
+79|SU|medium
+80|SU|medium
+81|Appointments|hard|Dr Joram Aniya became a full-time member of NITI Aayog in 2026
+82|Environment|medium|At COP30 in Belem India asked for more climate finance for developing countries
+83|Awards|hard|Ashok Kumar Haldar of West Bengal won a Padma award 2026 for literature and education
+84|Politics and elections|easy|C.P. Radhakrishnan became the 15th Vice-President of India in 2025
+85|Sports|medium|Sanju Samson made the highest score in the final of the men's T20 World Cup 2026
+86|Environment|hard|NDMA reviewed a glacial lake flood (GLOF) warning system in Himachal Pradesh (2026)
+87|Books and authors|hard|Daniel Kehlmann wrote 'The Director'
+88|International events|medium|The Kyrgyz Republic chaired the SCO defence ministers' meeting on 28 April 2026
+89|States|medium|Tamil Nadu started India's first deeptech startup policy in January 2026
+90|Budget and schemes|medium|NIMHANS-2, announced in Budget 2026-27, is for mental health and neuroscience
+91|Budget and schemes|medium|The Khelo India Mission finds and trains talent through training centres at many levels
+92|Defence|medium|India tested the Agni-1 missile from the Integrated Test Range, Chandipur (May 2026)
+93|Defence|medium|DRDL's scramjet combustor test (9 January 2026) is for hypersonic missiles
+94|Reports and indices|medium|NITI Aayog's Frontier Tech Hub made the roadmap 'Reimagining Agriculture' (2025)
+95|Laws and governance|medium|The Jan Vishwas Bill 2026 is part of trust-based ease of doing business
+96|Reports and indices|medium|HDFC Bank was India's most valuable brand in Kantar BrandZ 2025
+97|Sports|medium|Da Nang, Vietnam was chosen to host the Pickleball World Cup 2026, the first in Asia
+98|Sports|medium|East Bengal won the Indian Super League 2026
+99|Science and technology|hard|India had approved 104 projects for 6G research by February 2026
+100|Budget and schemes|easy|The HPV vaccine protects women from cervical cancer

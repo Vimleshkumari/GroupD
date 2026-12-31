@@ -1,0 +1,101 @@
+# number | chapter | question type | difficulty | method (Maths, Reasoning) or fact (Science, GK)
+1|Atoms and Molecules|Molecules and compounds|easy|A compound has different elements combined in a fixed ratio
+2|Atoms and Molecules|Mass ratio in compounds|medium|In MgS the mass ratio Mg : S is 3 : 4 (24 : 32), not 4 : 3
+3|Reproduction|Asexual reproduction|easy|Asexual reproduction needs one parent and no fusion of gametes
+4|Natural Resources|Fossil fuels|medium|Coal has more carbon than plants because water and gases are lost as it forms
+5|Natural Resources|Air pressure and winds|medium|Valley breeze by day and mountain breeze by night
+6|Magnetism|Electromagnetic induction|medium|Fleming's right-hand rule gives the direction of induced current
+7|Life Processes|Kidneys and excretion|medium|The kidney takes back water according to how much extra water the body has
+8|Metals and Non-metals|Extraction of metals|easy|Sodium and potassium are extracted by electrolysis
+9|Diversity of Living Organisms|Five kingdoms|easy|Bacteria and cyanobacteria are both one-celled prokaryotes
+10|Light|Eye defects|medium|Ciliary muscles change the focal length of the eye lens
+11|Magnetism|Force on a conductor|medium|Fleming's left hand: forefinger = field, middle finger = current, thumb = force
+12|Force and Motion|Motion graphs|medium|Area under a speed-time graph = distance; add the area of each part
+13|Light|Images by lenses and mirrors|medium|Concave mirror, object beyond C: real, inverted image on the same side
+14|Matter and Solutions|Properties of solutions|medium|When temperature rises, solids dissolve more and gases dissolve less in a liquid
+15|Force and Motion|Newton's laws|easy|Action and reaction are equal, opposite and on different bodies
+16|Life Processes|Health and disease|easy|Smoking raises the risk of heart and blood vessel disease
+17|Life Processes|Photosynthesis|medium|Desert plants take in CO₂ at night and store it for the day
+18|The Cell|Cell structure|easy|Plant cells have a cell wall and large vacuoles; animal cells have no wall
+19|Our Environment|Waste|easy|Paper is biodegradable; plastic is not
+20|Acids, Bases and Salts|Acids and bases in water|easy|Strong acids and bases can both burn the skin
+21|Carbon Compounds|Soaps and detergents|medium|The ionic head of soap stays in water; the hydrocarbon tail stays out of it
+22|Chemical Reactions|Types of reactions|medium|Sunlight breaks silver chloride into silver and chlorine, so it turns grey
+23|Sound|Uses of ultrasound|easy|Medical ultrasound makes images from waves reflected by tissues
+24|Work and Energy|Work-energy theorem|hard|800 J − 600 J = 200 J: one fourth of the kinetic energy means half the speed
+25|Work and Energy|Work done|easy|Force = work ÷ distance (250 ÷ 25 = 10 N)
+26|S5|easy
+27|I3|medium
+28|SP2|medium
+29|RP7|easy
+30|PL9|medium
+31|N3|easy
+32|I2|medium
+33|AG|easy
+34|S3|medium
+35|W3|medium
+36|PL1|hard
+37|P5|medium
+38|ME10|easy
+39|P4|easy
+40|SP4|easy
+41|P2|easy
+42|ME7|medium
+43|S6|hard
+44|N2|medium
+45|D1|easy
+46|RP1|medium
+47|ME8|easy
+48|N5|medium
+49|T1|hard
+50|T1|hard
+51|CT|hard
+52|FL|medium
+53|FL|medium
+54|BX|easy
+55|LS|easy
+56|LA|medium
+57|LA|medium
+58|CS|easy
+59|CL|easy
+60|WG|easy
+61|WG|easy
+62|BR|easy
+63|DN|easy
+64|DN|easy
+65|DS|medium
+66|CS|easy
+67|NA|medium
+68|NA|easy
+69|LA|medium
+70|OD|easy
+71|OD|easy
+72|AO|medium
+73|AO|medium
+74|RW|hard
+75|BC|medium
+76|CS|easy
+77|MS|easy
+78|SY|easy
+79|SY|easy
+80|NS|easy
+81|Awards|medium|Bhagat Singh Koshyari, former Governor of Maharashtra, won the Padma Bhushan 2026
+82|International events|medium|Pakistan declared open war on Afghanistan in February 2026
+83|Appointments|hard|Ravi Agrawal was appointed CBDT Chairman again in July 2026
+84|Laws and governance|medium|The Election Commission gets the power for SIR of voter lists from Article 324
+85|Politics and elections|medium|Balendra Shah became Prime Minister of Nepal after the March 2026 election
+86|Reports and indices|easy|Transparency International publishes the Corruption Perceptions Index
+87|Important days|easy|World Water Day is on 22 March; the 2026 theme is 'Water and Gender'
+88|Sports|medium|Sabastian Sawe ran the London Marathon 2026 in 1:59:30, the first official time under two hours
+89|Awards|medium|Parul Chaudhary was named the best woman athlete of 2025 by the Athletics Federation of India
+90|Laws and governance|hard|After the e-Prisons module started, the Supreme Court closed its prison reform case (2026)
+91|Economy and banking|medium|RBI's Mission SAKSHAM (April 2026) makes urban co-operative banks stronger
+92|States|medium|Sushasan Tihar 2026 is a good governance drive of Chhattisgarh
+93|Laws and governance|easy|Viksit Bharat @2047 is India's long-term development plan in line with the SDGs
+94|Environment|hard|India's new climate target (NDC): 47% lower emission intensity by 2035, compared with 2005
+95|Sports|medium|Haryana topped the medal table of the Ladakh leg of the Khelo India Winter Games 2026
+96|Sports|medium|Jannik Sinner beat Carlos Alcaraz to win the Monte-Carlo Masters 2026
+97|Science and technology|hard|INST scientists made the additive BDIM for better zinc-ion batteries (June 2026)
+98|Important days|medium|The 200th birth anniversary of Jyotirao Phule was on 11 April 2026
+99|International events|hard|India International Disputes Week 2026 was held in Chandigarh
+100|International agreements|medium|India joined the Pax Silica alliance on day 5 of the India AI Impact Summit 2026

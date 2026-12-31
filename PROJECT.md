@@ -30,7 +30,7 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 | Search (🔍 on every screen) | Finds topics and questions by words in the topic, question, options or fact, in Hindi or English. Can be filtered by subject and difficulty |
 | Papers (from Home) | The papers added, by exam date. Tapping one opens a window with its date, shift, question counts and PDF name, and a link to its questions in paper order. The PDFs do not give the exam time |
 
-**Two totals:** counts on Home and in Subjects include every time a question was asked (4,400 for 2026). Progress and Report count a repeated question once (4,264 for 2026).
+**Two totals:** counts on Home and in Subjects include every time a question was asked (4,800 for 2026). Progress and Report count a repeated question once (4,664 for 2026).
 
 Every question shows how many times it came and in which papers, the similar questions of its type, its difficulty, its answer, and the method or fact behind it.
 Every 2026 Maths and Reasoning question, and 701 Maths and 1,138 Reasoning questions of 2025, also has a **⚡ Quick trick**: last digit, digit sum, ruling out options, and so on. Seating and Arrangement tricks also show a picture of the final order: a round table, a row, a stack, floors or weekdays. All other Reasoning tricks have a pen sketch: jumps between numbers, a family tree, a walking path, overlapping circles and so on.
@@ -39,11 +39,11 @@ Every 2026 Maths and Reasoning question, and 701 Maths and 1,138 Reasoning quest
 
 **2026: complete**
 
-- 44 papers done, 3 to 25 August 2026. The file names in `tools/labels/` show which ones.
-- 4,400 questions asked, 4,264 after joining repeats: Reasoning 1,315, Maths 1,096, General Science 1,073, General Awareness 780.
-- 396 questions use a picture, because they contain a formula, chart or table.
+- All 48 papers are done, 3 to 25 August 2026. 44 come from single PDFs. The other four (5 August shift 3, 6 August shift 1, 11 August shift 1, 25 August shift 3) come from the book `RRB-Group-D-2026.pdf`, which has all 48 papers with the official answers.
+- 4,800 questions asked, 4,664 after joining repeats: Reasoning 1,435, Maths 1,196, General Science 1,173, General Awareness 860.
+- 423 questions use a picture, because they contain a formula, chart or table.
 - Every Maths and Reasoning question has a quick trick, and its answer was worked out.
-- 11 August shift 1 is not included: that PDF is in Marathi. Get the Hindi version.
+- The book groups its questions by topic, so in those four papers the question number is not the real exam number.
 
 **2025: first pass done, tricks started**
 
@@ -98,7 +98,7 @@ A paper id looks like `2026-08-03-s1` (date and shift). A question id adds the n
 | `images/` | Question pictures, with the answer marks removed |
 | `tools/extract.mjs` | Reads questions, options and the ticked answer from a PDF |
 | `tools/crop.mjs` | Saves pictures of questions that cannot be stored as text |
-| `tools/extract-book.mjs`, `tools/crop-book.mjs`, `tools/book-layout.mjs` | The same two jobs for the 2025 book, which has a different layout |
+| `tools/extract-book.mjs`, `tools/crop-book.mjs`, `tools/book-layout.mjs` | The same two jobs for the books with many papers (all of 2025, and four papers of 2026), which have a different layout |
 | `tools/label-book.mjs` | Writes the Maths and Reasoning labels of the 2025 papers; keeps the lines of other subjects |
 | `tools/labels/book-types.list` | Types set by hand for 2025, where the rules are wrong. Add corrections here |
 | `tools/labels/damaged.list` | 2025 questions left out because the PDF is damaged |
@@ -144,8 +144,9 @@ That is enough to use the app or change how it looks. **To add papers or run `bu
    node build.mjs
    ```
 
-   For the 2025 book, run `node book-layout.mjs` and then `node extract-book.mjs`, each with the book's path, before `build.mjs`.
-   It should print 8,055 questions for 2025 and 4,264 for 2026. The pictures are already in git, so `crop.mjs` is not needed for these papers. Remove the Marathi paper (11 August shift 1) from `pdf/` first.
+   For the two books, run `node book-layout.mjs <book>` and then `node extract-book.mjs <book>` before `build.mjs`. For `RRB-Group-D-2026.pdf` take only the four missing papers, by their set numbers: `node extract-book.mjs ../pdf/RRB-Group-D-2026.pdf 9,10,19,48`.
+   Run `extract.mjs` first and the books after it, because the single 11 August shift 1 PDF is in Marathi and the book replaces it.
+   It should print 8,055 questions for 2025 and 4,664 for 2026. The pictures are already in git, so `crop.mjs` is not needed for these papers.
 
 Run `git pull` before starting work and `git push` after it, so the two computers do not get different versions.
 
@@ -165,6 +166,7 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
   81|Economy and banking|hard|The fact, in one sentence        current affairs topic, difficulty, fact
   ```
 
+- If a new paper is older than papers already in the app, add it to `ADDED_LATER` in `build.mjs`. Otherwise ids of old questions can change, and their tricks and Done marks are lost.
 - Use an existing code, chapter or type name whenever one fits. New names split the counts.
 - After `build.mjs`, open the app and check the new questions in both languages.
 - Work out every Maths and Reasoning answer yourself while writing its trick. The ticks in the PDFs can be wrong.
@@ -175,11 +177,12 @@ The commands are in [README.md](README.md#adding-papers). What to know as well:
 - **Two questions cannot be solved**, because their text is damaged in the PDF: 11 August shift 2 Q.58 and 12 August shift 3 Q.31. Other misprints are noted in `corrections.list`, and the note shows with the answer.
 - **Only the 2026 Maths and Reasoning answers and 1,839 answers of 2025 (701 Maths, 1,138 Reasoning) were worked out.** All other answers are the PDF's ticks, so a few could be wrong.
 - **There are only two exams**, 2025 and August 2026. Longer trends need older papers.
-- Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `extract.mjs`; add new ones there.
+- Some Hindi words come out of the PDF split in two. The known ones are in `SPLIT_WORDS` in `spaces.mjs`; add new ones there.
 - Python and the GitHub command-line tool were not installed on the first computer, so nothing here depends on them.
 
 ## Next steps
 
 1. Host the app so it opens on a phone. The suggestion is Cloudflare Pages: connect this repository, no build command, output directory `/`. The link would be open to anyone who has it.
-2. Priority A tricks of 2025 are done for Maths and Reasoning. Priority B is next if the owner asks; check answers and types while doing it.
-3. Lessons like Learn Reasoning for other subjects, if the owner asks. The owner prefers learning content (how to think, what to remember) to planner features such as a daily plan, timed revision or fact cards; do not build those unless asked.
+2. The owner was offered tricks for the 2025 types Matching number sets (101) and Profit or loss % (77). Also possible: compare the Science and General Awareness answers of the other 44 papers with the official answers in the 2026 book.
+3. Priority A tricks of 2025 are done for Maths and Reasoning. Priority B is next if the owner asks; check answers and types while doing it.
+4. Lessons like Learn Reasoning for other subjects, if the owner asks. The owner prefers learning content (how to think, what to remember) to planner features such as a daily plan, timed revision or fact cards; do not build those unless asked.

@@ -1,4 +1,4 @@
-// Saves pictures of the book's questions that contain formula pictures. Usage: node crop-book.mjs book.pdf [out folder] [question ids]
+// Saves pictures of a book's questions that contain formula pictures. Usage: node crop-book.mjs book.pdf [out folder] [question ids]
 // Needs Google Chrome, and work/ from book-layout.mjs and extract-book.mjs. The tick and the answer colour are removed.
 import fs from 'node:fs';
 import os from 'node:os';
@@ -7,11 +7,11 @@ import http from 'node:http';
 import { spawn } from 'node:child_process';
 
 const [, , file, outDir = '../images', only] = process.argv, TABS = 4;
-const layout = new Map(JSON.parse(fs.readFileSync('work/book-layout.json')).map(q => [`${q.set}-${q.n}`, q]));
+const layout = new Map(JSON.parse(fs.readFileSync(`work/layout-${path.basename(file, '.pdf')}.json`)).map(q => [`${q.set}-${q.n}`, q]));
 const jobs = [];
 for (const f of fs.readdirSync('work').filter(f => /^\d.*\.json$/.test(f))) {
   const paper = JSON.parse(fs.readFileSync(`work/${f}`));
-  if (paper.set) for (const [i, q] of paper.questions.entries())
+  if (paper.set && paper.file === path.basename(file)) for (const [i, q] of paper.questions.entries())
     if (only ? only.split(',').includes(q.id) : q.flags.length) jobs.push({ id: q.id, whole: q.flags.some(x => x === 'options' || x === 'text'), ...layout.get(`${paper.set}-${i + 1}`) });
 }
 const lib = path.resolve('node_modules/pdfjs-dist');
@@ -38,11 +38,13 @@ async function crop(origin, job) { // runs inside Chrome
   for (const [tx, ty] of job.ticks) { x.fillStyle = '#fff'; x.fillRect((tx - 7) * scale, Y(ty + 14), 24 * scale, 22 * scale); }
   const left = (job.x - 3) * scale, top = Y(job.y - 6), width = (wide - job.x + 3) * scale, bottom = job.whole ? Y(job.low - 5) : Y(job.a + 11);
   const d = x.getImageData(left, top, width, bottom - top), px = d.data;
+  const answers = (Y(job.a + 11) - top) * d.width * 4; // colours stay above the options, so chart keys can be read; below, green would give the answer away
   let right = 0, low = 0;
   for (let i = 0; i < px.length; i += 4) { // black text on white, whatever colour the answer had
     let v = Math.min(255, Math.max(0, ((px[i] + px[i + 1] + px[i + 2]) / 3 - 90) * 255 / 110)); // pale backgrounds and lines become white
-    px[i] = px[i + 1] = px[i + 2] = v;
-    if (v < 140) { right = Math.max(right, i / 4 % d.width); low = Math.max(low, Math.floor(i / 4 / d.width)); }
+    const coloured = i < answers && Math.max(px[i], px[i + 1], px[i + 2]) - Math.min(px[i], px[i + 1], px[i + 2]) > 40;
+    if (!coloured) px[i] = px[i + 1] = px[i + 2] = v;
+    if (coloured || v < 140) { right = Math.max(right, i / 4 % d.width); low = Math.max(low, Math.floor(i / 4 / d.width)); }
   }
   const out = Object.assign(document.createElement('canvas'), { width: Math.min(d.width, right + 12), height: Math.min(d.height, low + 10) });
   out.getContext('2d').putImageData(d, 0, 0);
