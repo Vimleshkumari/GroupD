@@ -23,6 +23,7 @@ An offline web app (PWA) that can be installed on a phone. Questions are in Hind
 | Home | How many questions are done, and a priority tree: subject → chapter → question type, each with its question count. Chapters and types also show Priority A, B or C |
 | Subjects | Subject → chapter → question type → method or fact, most asked first. Each level has "Practise all" and "View list". The list starts with the most asked question type |
 | Repeated | The repeated questions themselves, in three groups that are never mixed: same question, same fact, same type. Each shows how often and in which papers. Sort by most asked, latest paper or easiest; filter by subject |
+| ⓘ note | Above the filters on every page: one tap explains what each choice on that page does (`filterHelp` in `js/app.js`) |
 | Report | Pending, Done, Revisit and Mistakes counts by subject, chapter and type. Each count opens those questions. A mistake leaves its list when answered correctly |
 | Learn Reasoning (from Home and each Reasoning chapter) | One lesson per chapter: the first thought, what to remember, the steps and a solved example for each question type, common mistakes, and how to know it is learnt. The text is in `js/learn.js`, in both languages |
 | Search (🔍 on every screen) | Finds topics and questions by words in the topic, question, options or fact, in Hindi or English. Can be filtered by subject and difficulty |

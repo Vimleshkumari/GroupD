@@ -249,12 +249,13 @@ function find(query) {
 
 function searchScreen(query = '') {
   listing = { questions: [], query, sort: 'best', difficulty: 'all', subject: 'all', limit: PAGE, step: PAGE, render: searchItems };
-  const subjects = [...new Set(bank.questions.map(q => q.subject))];
+  const subjects = [...new Set(bank.questions.map(q => q.subject))], sorts = [['best', L('Best match first', 'सबसे मिलते-जुलते पहले')], ...LIST_SORTS()];
   return `<h1>${L('Search', 'खोजें')}</h1>
     <input id="query" type="search" value="${esc(query)}" autocomplete="off" enterkeyhint="search" aria-label="${L('Search a question or topic', 'प्रश्न या विषय खोजें')}" placeholder="${L('Question, topic or fact', 'प्रश्न, विषय या तथ्य')}">
+    ${filterHelp(sorts, [subjectHelp()], [difficultyHelp()])}
     <div class="filters">
       ${select('subject', L('Subject', 'विषय'), [['all', L('All', 'सभी')], ...subjects.map(s => [s, nameOf(s)])])}
-      ${select('sort', L('Arrange', 'क्रम'), [['best', L('Best match first', 'सबसे मिलते-जुलते पहले')], ...LIST_SORTS()])}
+      ${select('sort', L('Arrange', 'क्रम'), sorts)}
       ${difficultySelect()}
     </div><div id="list">${searchItems()}</div>`;
 }
@@ -449,12 +450,14 @@ function repeatedScreen() {
   const all = repeatGroups(), groups = all.filter(g => g.kind === repeatKind);
   listing = { groups, sort: 'times', subject: 'all', limit: GROUP_PAGE, step: GROUP_PAGE, render: groupItems };
   const subjects = [...new Set(bank.questions.map(q => q.subject))].map(s => [s, groups.filter(g => g.path[0] === s).length]).filter(([, n]) => n);
+  const sorts = Object.entries(GROUP_SORTS).map(([value, [en, hi]]) => [value, L(en, hi)]);
   return `<h1>${L('Repeated questions', 'दोहराए गए प्रश्न')}</h1>
+    ${filterHelp(sorts, Object.values(KINDS()), [subjectHelp()])}
     <div class="kinds" role="group" aria-label="${L('What is repeated', 'क्या दोहराया गया')}">${Object.entries(KINDS()).map(([kind, [name]]) =>
       `<button type="button" data-kind="${kind}" aria-pressed="${kind === repeatKind}">${name}<br><b>${all.filter(g => g.kind === kind).length}</b></button>`).join('')}</div>
     <p>${KINDS()[repeatKind][1]}</p>
     <div class="filters">
-      ${select('sort', L('Arrange', 'क्रम'), Object.entries(GROUP_SORTS).map(([value, [en, hi]]) => [value, L(en, hi)]))}
+      ${select('sort', L('Arrange', 'क्रम'), sorts)}
       ${select('subject', L('Subject', 'विषय'), [['all', L('All', 'सभी')], ...subjects.map(([s, n]) => [s, `${nameOf(s)} (${n})`])])}
     </div><div id="list">${groupItems()}</div>`;
 }
@@ -545,6 +548,27 @@ function setMark(id, mark) {
 const select = (name, label, choices, current) => `<label>${label} <select data-filter="${name}">${choices.map(([value, text]) =>
   `<option value="${esc(value)}" ${value === current ? 'selected' : ''}>${esc(text)}</option>`).join('')}</select></label>`;
 
+// The note above every set of filters. It explains only the choices that are on that page.
+const SORT_HELP = () => ({
+  best: L('Questions closest to the words you typed are on top.', 'आपके लिखे शब्दों से सबसे ज़्यादा मिलने वाले प्रश्न ऊपर।'),
+  paper: L('Question 1, 2, 3… just as in the exam.', 'प्रश्न 1, 2, 3… जैसे परीक्षा में थे।'),
+  asked: L('The question type that came most often in the exam is on top, with all its questions.', 'परीक्षा में जो प्रकार सबसे ज़्यादा बार आया, वह अपने सभी प्रश्नों के साथ ऊपर।'),
+  chapter: L('All questions of one chapter stay together. The most asked chapter is on top.', 'एक अध्याय के सभी प्रश्न साथ रहते हैं। सबसे ज़्यादा पूछा गया अध्याय ऊपर।'),
+  same: L('The very same questions that came again are on top.', 'जो प्रश्न बिल्कुल वैसे ही दोबारा आए, वे ऊपर।'),
+  times: L('What came the most times is on top.', 'जो सबसे ज़्यादा बार आया, वह ऊपर।'),
+  last: L('What came in the newest paper is on top.', 'जो सबसे नए पेपर में आया, वह ऊपर।'),
+  ease: L('Easy ones are on top, hard ones at the end.', 'आसान ऊपर, कठिन सबसे नीचे।'),
+});
+const difficultyHelp = () => [L('Difficulty', 'कठिनाई'), L('Shows only easy, only medium or only hard questions.', 'केवल आसान, केवल मध्यम या केवल कठिन प्रश्न दिखाता है।')];
+const subjectHelp = () => [L('Subject', 'विषय'), L('Shows only the subject you choose.', 'केवल चुना हुआ विषय दिखाता है।')];
+let helpOpen = false; // stays open when the same page is drawn again
+const filterHelp = (sorts, before, after) => {
+  const line = ([name, meaning]) => `<li><b>${name}:</b> ${meaning}</li>`;
+  return `<details class="help" ${helpOpen ? 'open' : ''}><summary><span aria-hidden="true">ⓘ</span> ${L('What do these filters mean?', 'इन फ़िल्टर का मतलब क्या है?')}</summary>
+    <ul>${[...before, ...sorts.map(([value, name]) => [name, SORT_HELP()[value]]), ...after].map(line).join('')}</ul></details>`;
+};
+app.addEventListener('toggle', e => { if (e.target.matches('.help') && e.target.isConnected) helpOpen = e.target.open; }, true); // toggle does not bubble
+
 // Hardly any question comes back word for word, so "most asked" counts the question types.
 const LIST_SORTS = () => [['asked', L('Most asked type first', 'सबसे ज़्यादा पूछा गया प्रकार पहले')], ['chapter', L('Chapter by chapter', 'अध्याय के अनुसार')],
   ['same', L('Repeated questions first', 'दोहराए गए प्रश्न पहले')], ['ease', L('Easiest first', 'सबसे आसान पहले')]];
@@ -552,8 +576,10 @@ const difficultySelect = () => select('difficulty', L('Difficulty', 'कठि�
 
 function listView(questions, sort, paper) {
   listing = { questions, sort, paper, difficulty: 'all', limit: PAGE, step: PAGE, render: listItems };
-  return `<div class="filters">
-      ${select('sort', L('Arrange', 'क्रम'), [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS().filter(([value]) => value !== 'chapter' || new Set(questions.map(q => q.chapter)).size > 1)], sort)}
+  const sorts = [...(paper ? [['paper', L('Same order as the paper', 'पेपर के क्रम में')]] : []), ...LIST_SORTS().filter(([value]) => value !== 'chapter' || new Set(questions.map(q => q.chapter)).size > 1)];
+  return `${filterHelp(sorts, [], [difficultyHelp()])}
+    <div class="filters">
+      ${select('sort', L('Arrange', 'क्रम'), sorts, sort)}
       ${difficultySelect()}
     </div><div id="list">${listItems()}</div>`;
 }
@@ -844,7 +870,7 @@ try {
   // If the 2025 papers cannot be loaded, the app still opens with 2026.
   await useYears(years).catch(err => { if (years === '2026') throw err; console.error(err); return useYears('2026'); });
   yearSelect.value = years;
-  addEventListener('hashchange', route);
+  addEventListener('hashchange', () => { helpOpen = false; route(); });
   route();
 } catch (err) {
   console.error(err);
